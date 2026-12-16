@@ -14,3 +14,7 @@ you write the result, which is checked by its value and not by how you write it.
 1. [Proof by induction](tema-1/) · [exam](tema-1/examen/)
 2. [Complex numbers](tema-2/) · [exam](tema-2/examen/)
 3. [Polar form and roots](tema-3/) · [exam](tema-3/examen/)
+
+## Matrices and systems
+
+4. [Matrices and determinants](tema-4/) · [exam](tema-4/examen/)

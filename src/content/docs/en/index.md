@@ -31,7 +31,7 @@ fractions, powers or equations, start with
 
 ### Matrices and systems
 
-4. Matrices and determinants
+4. [Matrices and determinants](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/) · [exam](ejercicios/tema-4/examen/)
 5. Rank of a matrix
 6. Systems of linear equations
 7. Lines and planes

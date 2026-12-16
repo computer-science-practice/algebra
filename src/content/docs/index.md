@@ -31,7 +31,7 @@ ecuaciones, empieza por
 
 ### Matrices y sistemas
 
-4. Matrices y determinantes
+4. [Matrices y determinantes](temario/tema-4/) · [resumen](resumen/tema-4/) · [ejercicios](ejercicios/tema-4/) · [examen](ejercicios/tema-4/examen/)
 5. Rango de una matriz
 6. Sistemas de ecuaciones lineales
 7. Rectas y planos
