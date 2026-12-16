@@ -1,0 +1,13 @@
+nombre: { es: "Dimensión", en: "Dimension" }
+tipo: definicion
+definicion:
+  es: 'Número de vectores de cualquier base de un espacio o un subespacio. Todas las bases tienen los mismos. La del subespacio que solo tiene el vector cero es $0$.'
+  en: 'The number of vectors in any basis of a space or a subspace. All bases have the same number. That of the subspace containing only the zero vector is $0$.'
+formula: '$\dim \langle \vec{v}_1, \dots, \vec{v}_k \rangle = \operatorname{rg}(\vec{v}_1, \dots, \vec{v}_k)$'
+ejemplo:
+  es: '$\dim \mathbb{R}^3 = 3$. Un plano por el origen tiene dimensión $2$ y una recta por el origen, $1$.'
+  en: '$\dim \mathbb{R}^3 = 3$. A plane through the origin has dimension $2$ and a line through the origin, $1$.'
+relacionados: [base, rango, ecuaciones-de-un-subespacio]
+errores:
+  - es: 'Confundirla con el número de coordenadas: un plano de $\mathbb{R}^3$ tiene vectores de $3$ coordenadas, pero dimensión $2$.'
+    en: 'Mixing it up with the number of coordinates: a plane in $\mathbb{R}^3$ has vectors with $3$ coordinates, but dimension $2$.'

@@ -23,7 +23,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 
 ## Espacios vectoriales
 
-8. Subespacios, bases y dimensión
+8. [Subespacios, bases y dimensión](tema-8/)
 9. Coordenadas y cambio de base
 10. Producto escalar y ortogonalidad
 

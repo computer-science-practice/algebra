@@ -1,0 +1,206 @@
+---
+title: 'Tema 8. Subespacios, bases y dimensión'
+description: Qué es un subespacio, cómo se encuentra una base, qué mide la dimensión y cómo se calculan la intersección y la suma de dos subespacios.
+sidebar:
+  label: '8. Subespacios, bases y dimensión'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Un plano que pasa por el origen tiene infinitos puntos, pero para describirlo bastan dos vectores: con ellos
+se llega a todos los demás. Encontrar esos pocos vectores que lo dicen todo es lo que se hace al comprimir
+datos o al buscar qué variables de un problema importan de verdad.
+
+## Espacios y subespacios
+
+<Explica concepto="espacio-vectorial">
+
+Llamamos $\mathbb{R}^n$ al conjunto de todas las listas de $n$ números. $\mathbb{R}^2$ es el plano y
+$\mathbb{R}^3$, el espacio. Con sus elementos se hacen dos cosas: **sumarlos** y **multiplicarlos por un
+número**, y el resultado vuelve a ser una lista de $n$ números.
+
+Un conjunto donde se pueden hacer esas dos operaciones sin salir de él, con las reglas de siempre (el orden
+de la suma da igual, hay un cero, cada elemento tiene su opuesto, se puede sacar factor común…), se llama
+**espacio vectorial**, y sus elementos, **vectores**. A los números se les llama también **escalares**.
+
+No hace falta que sean flechas. Las matrices $2 \times 2$ son un espacio vectorial, y los polinomios de
+grado menor o igual que $2$, también: al sumar dos, o al multiplicar uno por un número, sale otro del mismo
+tipo. Todo lo que sigue vale para ellos.
+
+</Explica>
+
+<Explica concepto="subespacio-vectorial">
+
+Un **subespacio** es una parte del espacio que también se comporta como un espacio vectorial. Para que $S$
+lo sea tiene que cumplir tres cosas:
+
+1. contiene a $\vec{0}$;
+2. la **suma** de dos vectores de $S$ está en $S$;
+3. un **múltiplo** de un vector de $S$ está en $S$.
+
+En la práctica, lo primero es mirar $\vec{0}$: si no está, no hay más que hablar. Después, para decir que
+**no** es un subespacio basta un ejemplo que falle.
+
+- $S = \{(x, y) : y = 2x\}$ **sí** es un subespacio: si la segunda coordenada es el doble de la primera en
+  dos vectores, también lo es en su suma y en sus múltiplos.
+- $\{(x, y) : y = 2x + 1\}$ **no**: no contiene a $(0, 0)$.
+- $\{(x, y) : xy = 0\}$, los dos ejes juntos, **no**: $(1, 0)$ y $(0, 1)$ están, pero su suma, $(1, 1)$, no.
+
+En $\mathbb{R}^3$, los subespacios son exactamente estos: el punto $\vec{0}$ solo, las rectas y los planos
+**que pasan por el origen**, y $\mathbb{R}^3$ entero.
+
+</Explica>
+
+<Grafica
+  descripcion="La recta y = 2x, que pasa por el origen, y la recta paralela y = 2x + 1, discontinua, que no pasa. Dos vectores de la primera recta, u = (1, 2) y −u = (−1, −2), están en ella."
+  x={[-4, 4]} y={[-3, 4]} igual
+  curvas={[{ f: '2*x', etiqueta: '$y = 2x$' }, { f: '2*x + 1', etiqueta: '$y = 2x + 1$', discontinua: true }]}
+  vectores={[{ hasta: [1, 2], color: 3, etiqueta: 'u', lado: 'se' }, { hasta: [-1, -2], color: 3, etiqueta: '−u', lado: 'se' }]}
+/>
+
+## Generar, sin que sobre nada
+
+<Explica concepto="subespacio-generado">
+
+Con unos cuantos vectores y todas sus [[combinacion-lineal|combinaciones lineales]] se llena un subespacio,
+el **generado** por ellos. Se escribe entre ángulos:
+
+$$
+\langle (1, 0, 2), (0, 1, -1) \rangle = \{a(1, 0, 2) + b(0, 1, -1)\} = \{(a, b, 2a - b)\}.
+$$
+
+Son los puntos con $z = 2x - y$: un plano por el origen. De los vectores se dice que son un **sistema
+generador** de ese plano. ¿Está $(3, 1, 5)$? Sí, porque $2 \cdot 3 - 1 = 5$. ¿Y $(1, 1, 0)$? No.
+
+</Explica>
+
+<Explica concepto="base">
+
+Si a esos dos vectores se añade $(1, 1, 1)$, que es su suma, se genera lo mismo: el tercero sobra. Una
+**base** es un sistema generador en el que no sobra ninguno, es decir, sus vectores:
+
+- **generan** todo el subespacio;
+- son **[[independencia-lineal|linealmente independientes]]**.
+
+Para sacar una base de un sistema generador se ponen los vectores como **filas** y se escalona con el
+[[metodo-de-gauss|método de Gauss]]. Las filas que no son de ceros forman una base:
+
+$$
+\begin{pmatrix} 1 & 2 & 1 \\ 2 & 5 & 0 \\ 3 & 7 & 1 \end{pmatrix} \xrightarrow[F_3 - 3F_1]{F_2 - 2F_1} \begin{pmatrix} 1 & 2 & 1 \\ 0 & 1 & -2 \\ 0 & 1 & -2 \end{pmatrix} \xrightarrow{F_3 - F_2} \begin{pmatrix} 1 & 2 & 1 \\ 0 & 1 & -2 \\ 0 & 0 & 0 \end{pmatrix}
+$$
+
+Una base de $\langle (1, 2, 1), (2, 5, 0), (3, 7, 1) \rangle$ es $\{(1, 2, 1), (0, 1, -2)\}$. No es la
+única: también vale $\{(1, 2, 1), (2, 5, 0)\}$, y hay infinitas más.
+
+La más cómoda de $\mathbb{R}^n$ es la **base canónica**: los vectores con un $1$ y lo demás ceros. En
+$\mathbb{R}^3$, $\vec{e}_1 = (1, 0, 0)$, $\vec{e}_2 = (0, 1, 0)$ y $\vec{e}_3 = (0, 0, 1)$.
+
+</Explica>
+
+<Explica concepto="dimension">
+
+Las bases de un subespacio son distintas, pero todas tienen **el mismo número** de vectores. Ese número es
+la **dimensión**. Una recta por el origen tiene dimensión $1$; un plano, $2$, y $\mathbb{R}^n$, $n$. La del
+subespacio que solo tiene a $\vec{0}$ es $0$.
+
+La dimensión de un subespacio generado es el [[rango|rango]] de sus generadores. Y saberla ahorra trabajo:
+si $\dim S = k$,
+
+- más de $k$ vectores de $S$ son siempre dependientes;
+- menos de $k$ no generan $S$;
+- $k$ vectores **independientes** de $S$ ya son una base, sin comprobar que generan.
+
+Por eso tres vectores de $\mathbb{R}^3$ son una base si su [[determinante|determinante]] no es cero.
+
+</Explica>
+
+### Con ecuaciones
+
+<Explica concepto="ecuaciones-de-un-subespacio">
+
+Las soluciones de un [[sistema-homogeneo|sistema homogéneo]] son siempre un subespacio, y todo subespacio de
+$\mathbb{R}^n$ se puede dar así. Cada ecuación **independiente** quita una dimensión:
+
+$$
+\dim S = n - \operatorname{rg}(A).
+$$
+
+**De ecuaciones a base.** Se resuelve con parámetros y se separa cada uno. En $x - 2y + z = 0$,
+$x = 2y - z$:
+
+$$
+(2s - t, s, t) = s(2, 1, 0) + t(-1, 0, 1).
+$$
+
+Una base es $\{(2, 1, 0), (-1, 0, 1)\}$ y la dimensión, $3 - 1 = 2$.
+
+**De base a ecuaciones.** Un vector $(x, y, z)$ está en $\langle (1, 1, 0), (0, 1, 1) \rangle$ si al
+añadirlo no sube el rango. Aquí basta un determinante:
+
+$$
+\begin{vmatrix} x & y & z \\ 1 & 1 & 0 \\ 0 & 1 & 1 \end{vmatrix} = x - y + z = 0.
+$$
+
+Hacen falta $n - \dim S$ ecuaciones: una para un plano de $\mathbb{R}^3$, dos para una recta de
+$\mathbb{R}^3$ o para un subespacio de dimensión $2$ de $\mathbb{R}^4$.
+
+</Explica>
+
+## Dos subespacios a la vez
+
+<Explica concepto="interseccion-de-subespacios">
+
+La **intersección** $S \cap T$ son los vectores que están en los dos. Es un subespacio, y con ecuaciones es
+inmediata: se **juntan** las de los dos y se resuelve el sistema. Con $S: x + y - z = 0$ y $T: x - y = 0$
+sale $(t, t, 2t)$, así que $S \cap T = \langle (1, 1, 2) \rangle$.
+
+</Explica>
+
+<Explica concepto="suma-de-subespacios">
+
+La **suma** $S + T$ son los vectores que se pueden escribir como uno de $S$ más uno de $T$. Con generadores
+es inmediata: se **juntan** los de los dos y se quitan los que sobran. Con los mismos
+$S = \langle (1, 0, 1), (0, 1, 1) \rangle$ y $T = \langle (1, 1, 0), (0, 0, 1) \rangle$, los cuatro vectores
+tienen rango $3$: $S + T = \mathbb{R}^3$.
+
+No es la **unión**. Si $S$ y $T$ son dos rectas distintas por el origen, la unión son solo las dos rectas, y
+la suma es todo el plano que las contiene.
+
+</Explica>
+
+<Explica concepto="formula-de-grassmann">
+
+Las dimensiones están ligadas por la **fórmula de Grassmann**:
+
+$$
+\dim(S + T) = \dim S + \dim T - \dim(S \cap T).
+$$
+
+En el ejemplo, $2 + 2 - 1 = 3$. Sirve para comprobar y para no calcular lo que falta. También explica por
+qué dos planos por el origen de $\mathbb{R}^3$ nunca se cortan solo en un punto: la suma no puede pasar de
+dimensión $3$, así que la intersección tiene, al menos, $2 + 2 - 3 = 1$.
+
+</Explica>
+
+<Explica concepto="suma-directa">
+
+Cuando $S \cap T = \{\vec 0\}$, la suma se llama **directa** y se escribe $S \oplus T$. Entonces las
+dimensiones se suman sin más, al juntar una base de cada uno sale una base de la suma, y cada vector se
+**descompone de una sola forma**.
+
+Si además la suma es todo el espacio, $S$ y $T$ son **suplementarios**. Por ejemplo, en $\mathbb{R}^2$ lo
+son $\langle (1, 0) \rangle$ y $\langle (1, 1) \rangle$: $(5, 2) = 3(1, 0) + 2(1, 1)$, y no hay otra manera.
+
+</Explica>
+
+## Para practicar
+
+1. ¿Es un subespacio de $\mathbb{R}^3$ el conjunto $\{(x, y, z) : x + y = z\}$?
+   ¿Y $\{(x, y, z) : x \ge 0\}$?
+2. Encuentra una base y la dimensión de $\langle (1, 1, 2), (2, 1, 0), (3, 2, 2) \rangle$.
+3. Encuentra una base de $\{(x, y, z) : x + 3y - z = 0\}$.
+4. Escribe la ecuación de $\langle (1, 0, 2), (1, 1, 1) \rangle$.
+5. Con $S: x - y + z = 0$ y $T = \langle (1, 1, 1) \rangle$, calcula $S \cap T$ y $\dim(S + T)$. ¿Es directa
+   la suma?

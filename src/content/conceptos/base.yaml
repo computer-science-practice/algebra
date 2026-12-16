@@ -1,0 +1,13 @@
+nombre: { es: "Base", en: "Basis" }
+tipo: definicion
+definicion:
+  es: 'Conjunto de vectores que generan un espacio o un subespacio y son linealmente independientes. No falta ninguno y no sobra ninguno.'
+  en: 'A set of vectors that span a space or a subspace and are linearly independent. None is missing and none is redundant.'
+ejemplo:
+  es: '$(1, 0)$ y $(0, 1)$ forman una base de $\mathbb{R}^2$, la canónica. También $(1, 1)$ y $(1, -1)$.'
+  en: '$(1, 0)$ and $(0, 1)$ form a basis of $\mathbb{R}^2$, the standard one. So do $(1, 1)$ and $(1, -1)$.'
+alias: { es: ["base canónica", "bases"], en: ["standard basis", "bases"] }
+relacionados: [subespacio-generado, independencia-lineal, dimension]
+errores:
+  - es: 'Dar como base un conjunto que genera, pero con vectores que sobran.'
+    en: 'Giving as a basis a set that spans, but with redundant vectors.'

@@ -1,0 +1,11 @@
+nombre: { es: "Suma directa", en: "Direct sum" }
+tipo: definicion
+definicion:
+  es: 'Suma de dos subespacios que solo tienen en común el vector cero. Entonces cada vector de la suma se escribe de una sola forma como uno de cada subespacio.'
+  en: 'The sum of two subspaces that only have the zero vector in common. Then each vector of the sum can be written in exactly one way as one from each subspace.'
+formula: '$S \oplus T \iff S \cap T = \{\vec{0}\}$'
+ejemplo:
+  es: '$\mathbb{R}^3$ es la suma directa del plano $z = 0$ y el eje $Z$: $(2, 3, 5) = (2, 3, 0) + (0, 0, 5)$.'
+  en: '$\mathbb{R}^3$ is the direct sum of the plane $z = 0$ and the $z$ axis: $(2, 3, 5) = (2, 3, 0) + (0, 0, 5)$.'
+alias: { es: ["subespacios suplementarios", "subespacios complementarios"], en: ["complementary subspaces"] }
+relacionados: [suma-de-subespacios, interseccion-de-subespacios, formula-de-grassmann]

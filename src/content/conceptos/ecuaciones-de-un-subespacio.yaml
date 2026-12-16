@@ -1,0 +1,11 @@
+nombre: { es: "Ecuaciones de un subespacio", en: "Equations of a subspace" }
+tipo: regla
+definicion:
+  es: 'Todo subespacio de $\mathbb{R}^n$ es el conjunto de soluciones de un sistema homogéneo. Cada ecuación independiente quita una dimensión.'
+  en: 'Every subspace of $\mathbb{R}^n$ is the set of solutions of a homogeneous system. Each independent equation takes away one dimension.'
+formula: '$\dim S = n - \operatorname{rg}(A)$'
+ejemplo:
+  es: 'En $\mathbb{R}^3$, $x + y - z = 0$ es un subespacio de dimensión $3 - 1 = 2$, con base $(1, 0, 1)$ y $(0, 1, 1)$.'
+  en: 'In $\mathbb{R}^3$, $x + y - z = 0$ is a subspace of dimension $3 - 1 = 2$, with basis $(1, 0, 1)$ and $(0, 1, 1)$.'
+alias: { es: ["ecuaciones implícitas de un subespacio", "ecuaciones cartesianas de un subespacio"], en: ["implicit equations of a subspace", "Cartesian equations of a subspace"] }
+relacionados: [sistema-homogeneo, dimension, subespacio-vectorial]

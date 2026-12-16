@@ -1,0 +1,14 @@
+nombre: { es: "Subespacio generado", en: "Span" }
+tipo: definicion
+definicion:
+  es: 'Conjunto de todas las combinaciones lineales de unos vectores. Es el subespacio más pequeño que los contiene, y de ellos se dice que lo generan.'
+  en: 'The set of all the linear combinations of some vectors. It is the smallest subspace that contains them, and they are said to span it.'
+formula: '$\langle \vec{v}_1, \dots, \vec{v}_k \rangle = \{c_1 \vec{v}_1 + \dots + c_k \vec{v}_k\}$'
+ejemplo:
+  es: '$\langle (1, 0, 0), (0, 1, 0) \rangle$ es el plano $z = 0$.'
+  en: '$\langle (1, 0, 0), (0, 1, 0) \rangle$ is the plane $z = 0$.'
+alias: { es: ["sistema generador", "generadores"], en: ["spanning set", "generators"] }
+relacionados: [combinacion-lineal, base, subespacio-vectorial]
+errores:
+  - es: 'Pensar que cuantos más generadores, más grande: los que son combinación de otros no añaden nada.'
+    en: 'Thinking that more generators give something larger: those that are combinations of others add nothing.'

@@ -1,0 +1,11 @@
+nombre: { es: "Espacio vectorial", en: "Vector space" }
+tipo: definicion
+definicion:
+  es: 'Conjunto cuyos elementos, los vectores, se pueden sumar entre sí y multiplicar por números sin salir de él, con las reglas habituales del cálculo. El ejemplo principal es $\mathbb{R}^n$, el de las listas de $n$ números.'
+  en: 'A set whose elements, the vectors, can be added together and multiplied by numbers without leaving it, with the usual rules of calculation. The main example is $\mathbb{R}^n$, that of the lists of $n$ numbers.'
+formula: '$\vec{u}, \vec{v} \in V \implies a\vec{u} + b\vec{v} \in V$'
+ejemplo:
+  es: '$\mathbb{R}^3$, las matrices $2 \times 2$ y los polinomios de grado menor o igual que $2$ son espacios vectoriales.'
+  en: '$\mathbb{R}^3$, the $2 \times 2$ matrices and the polynomials of degree at most $2$ are vector spaces.'
+alias: { es: ["vector", "escalar"], en: ["vector", "scalar"] }
+relacionados: [subespacio-vectorial, combinacion-lineal, dimension]

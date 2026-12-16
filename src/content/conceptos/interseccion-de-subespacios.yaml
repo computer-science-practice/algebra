@@ -1,0 +1,10 @@
+nombre: { es: "Intersección de subespacios", en: "Intersection of subspaces" }
+tipo: definicion
+definicion:
+  es: 'Conjunto de los vectores que están en dos subespacios a la vez. Es otro subespacio, y sus ecuaciones son las de los dos juntas.'
+  en: 'The set of the vectors that are in two subspaces at once. It is another subspace, and its equations are those of both together.'
+formula: '$S \cap T$'
+ejemplo:
+  es: 'En $\mathbb{R}^3$, los planos $x = 0$ e $y = 0$ se cortan en el eje $Z$, $\langle (0, 0, 1) \rangle$.'
+  en: 'In $\mathbb{R}^3$, the planes $x = 0$ and $y = 0$ meet in the $z$ axis, $\langle (0, 0, 1) \rangle$.'
+relacionados: [suma-de-subespacios, formula-de-grassmann, ecuaciones-de-un-subespacio]

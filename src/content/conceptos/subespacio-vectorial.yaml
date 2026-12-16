@@ -1,0 +1,14 @@
+nombre: { es: "Subespacio vectorial", en: "Vector subspace" }
+tipo: definicion
+definicion:
+  es: 'Parte no vacía de un espacio vectorial de la que no se sale al sumar sus vectores ni al multiplicarlos por un número. Siempre contiene al vector cero.'
+  en: 'A non-empty part of a vector space that we do not leave when adding its vectors or multiplying them by a number. It always contains the zero vector.'
+formula: '$\vec{u}, \vec{v} \in S \implies \vec{u} + \vec{v} \in S, \ k\vec{u} \in S$'
+ejemplo:
+  es: 'En $\mathbb{R}^2$, la recta $y = 2x$ es un subespacio. La recta $y = 2x + 1$ no lo es, porque no pasa por el origen.'
+  en: 'In $\mathbb{R}^2$, the line $y = 2x$ is a subspace. The line $y = 2x + 1$ is not, because it does not go through the origin.'
+alias: { es: ["subespacio"], en: ["subspace"] }
+relacionados: [espacio-vectorial, subespacio-generado, ecuaciones-de-un-subespacio]
+errores:
+  - es: 'Comprobar solo que contiene a $\vec{0}$: es necesario, pero no basta.'
+    en: 'Checking only that it contains $\vec{0}$: it is necessary, but not enough.'

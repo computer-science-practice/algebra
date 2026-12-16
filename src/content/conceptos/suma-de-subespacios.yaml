@@ -1,0 +1,13 @@
+nombre: { es: "Suma de subespacios", en: "Sum of subspaces" }
+tipo: definicion
+definicion:
+  es: 'Conjunto de los vectores que son un vector de un subespacio más uno del otro. Es un subespacio, y lo generan las bases de los dos juntas.'
+  en: 'The set of the vectors that are one vector of one subspace plus one of the other. It is a subspace, spanned by the bases of both together.'
+formula: '$S + T = \{\vec{s} + \vec{t} : \vec{s} \in S, \vec{t} \in T\}$'
+ejemplo:
+  es: 'La suma de los ejes $X$ e $Y$ de $\mathbb{R}^3$ es el plano $z = 0$.'
+  en: 'The sum of the $x$ and $y$ axes of $\mathbb{R}^3$ is the plane $z = 0$.'
+relacionados: [interseccion-de-subespacios, suma-directa, subespacio-generado]
+errores:
+  - es: 'Confundirla con la unión: $(1, 1, 0)$ está en la suma de los ejes $X$ e $Y$, pero en ninguno de los dos.'
+    en: 'Mixing it up with the union: $(1, 1, 0)$ is in the sum of the $x$ and $y$ axes, but in neither of them.'

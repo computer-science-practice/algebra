@@ -1,0 +1,11 @@
+nombre: { es: "Fórmula de Grassmann", en: "Grassmann's formula" }
+tipo: teorema
+definicion:
+  es: 'La dimensión de la suma de dos subespacios es la suma de sus dimensiones menos la de la intersección, que se ha contado dos veces.'
+  en: 'The dimension of the sum of two subspaces is the sum of their dimensions minus that of the intersection, which has been counted twice.'
+formula: '$\dim(S + T) = \dim S + \dim T - \dim(S \cap T)$'
+ejemplo:
+  es: 'Dos planos distintos por el origen de $\mathbb{R}^3$ se cortan en una recta: $2 + 2 - 1 = 3$, así que suman todo el espacio.'
+  en: 'Two different planes through the origin of $\mathbb{R}^3$ meet in a line: $2 + 2 - 1 = 3$, so their sum is the whole space.'
+alias: { es: ["fórmula de las dimensiones"], en: ["dimension formula"] }
+relacionados: [suma-de-subespacios, interseccion-de-subespacios, dimension]
