@@ -18,3 +18,4 @@ you write the result, which is checked by its value and not by how you write it.
 ## Matrices and systems
 
 4. [Matrices and determinants](tema-4/) · [exam](tema-4/examen/)
+5. [Rank of a matrix](tema-5/) · [exam](tema-5/examen/)

@@ -18,3 +18,4 @@ escribes tú el resultado, que se corrige al momento por lo que vale y no por c�
 ## Matrices y sistemas
 
 4. [Matrices y determinantes](tema-4/) · [examen](tema-4/examen/)
+5. [Rango de una matriz](tema-5/) · [examen](tema-5/examen/)
