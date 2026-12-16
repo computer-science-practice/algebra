@@ -20,3 +20,4 @@ escribes tú el resultado, que se corrige al momento por lo que vale y no por c�
 4. [Matrices y determinantes](tema-4/) · [examen](tema-4/examen/)
 5. [Rango de una matriz](tema-5/) · [examen](tema-5/examen/)
 6. [Sistemas de ecuaciones lineales](tema-6/) · [examen](tema-6/examen/)
+7. [Rectas y planos](tema-7/) · [examen](tema-7/examen/)
