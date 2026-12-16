@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: Con $\vec{u} = (5, 2, -3)$ y $\vec{v} = (1, 0, 2)$, calcula $-\vec{u} + 4\vec{v}$.
+  en: With $\vec{u} = (5, 2, -3)$ and $\vec{v} = (1, 0, 2)$, work out $-\vec{u} + 4\vec{v}$.
+respuesta:
+  punto:
+  - '-1'
+  - '-2'
+  - '11'
+pistas:
+- es: Multiplica cada vector por su número y suma elemento a elemento.
+  en: Multiply each vector by its number and add entry by entry.
+explicacion:
+  es: El primer elemento es $-5 + 4 = -1$, y lo mismo con los demás. La [[combinacion-lineal|combinación
+    lineal]] es $(-1, -2, 11)$.
+  en: The first entry is $-5 + 4 = -1$, and likewise for the others. The [[combinacion-lineal|linear combination]]
+    is $(-1, -2, 11)$.

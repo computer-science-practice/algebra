@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- independencia-lineal
+enunciado:
+  es: Los vectores $\vec{u}$, $\vec{v}$ y $\vec{w}$ son independientes. ¿Cómo son $\vec{u} - \vec{v}$,
+    $\vec{v} - \vec{w}$ y $\vec{w} - \vec{u}$?
+  en: The vectors $\vec{u}$, $\vec{v}$ and $\vec{w}$ are independent. What about $\vec{u} - \vec{v}$,
+    $\vec{v} - \vec{w}$ and $\vec{w} - \vec{u}$?
+opciones:
+- texto:
+    es: Dependientes, porque los tres suman $\vec{0}$
+    en: Dependent, because the three add up to $\vec{0}$
+  correcta: true
+  porque:
+    es: Es una combinación con coeficientes $1, 1, 1$.
+    en: It is a combination with coefficients $1, 1, 1$.
+- texto:
+    es: Independientes, porque no hay dos proporcionales
+    en: Independent, because no two are proportional
+  porque:
+    es: Con tres vectores no basta con eso.
+    en: With three vectors that is not enough.
+- texto:
+    es: Independientes, porque los de partida lo son
+    en: Independent, because the original ones are
+  porque:
+    es: Eso no se hereda siempre.
+    en: That is not always inherited.
+- texto:
+    es: Depende de cuáles sean los tres vectores
+    en: It depends on which three vectors they are
+  porque:
+    es: La suma da $\vec{0}$ siempre.
+    en: The sum is always $\vec{0}$.
+pistas:
+- es: Súmalos.
+  en: Add them up.
+explicacion:
+  es: '$(\vec{u} - \vec{v}) + (\vec{v} - \vec{w}) + (\vec{w} - \vec{u}) = \vec{0}$: hay una combinación
+    con coeficientes no nulos que da $\vec{0}$, así que no son [[independencia-lineal|independientes]].'
+  en: '$(\vec{u} - \vec{v}) + (\vec{v} - \vec{w}) + (\vec{w} - \vec{u}) = \vec{0}$: there is a combination
+    with non-zero coefficients that gives $\vec{0}$, so they are not [[independencia-lineal|independent]].'

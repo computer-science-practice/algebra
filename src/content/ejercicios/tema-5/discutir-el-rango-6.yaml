@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rango-con-parametro
+enunciado:
+  es: ¿Cuál es el rango de $\begin{pmatrix} k & k & 2 \\ 1 & 2 & k \\ 1 & 1 & 1 \end{pmatrix}$ según el
+    valor de $k$?
+  en: What is the rank of $\begin{pmatrix} k & k & 2 \\ 1 & 2 & k \\ 1 & 1 & 1 \end{pmatrix}$ depending
+    on the value of $k$?
+opciones:
+- texto:
+    es: Rango $3$, salvo rango $1$ si $k = 2$
+    en: Rank $3$, except rank $1$ if $k = 2$
+  porque:
+    es: Sustituye esos valores y calcula el rango de cada matriz.
+    en: Substitute those values and find the rank of each matrix.
+- texto:
+    es: Rango $3$, salvo rango $2$ si $k = 2$
+    en: Rank $3$, except rank $2$ if $k = 2$
+  correcta: true
+  porque:
+    es: Es la discusión completa.
+    en: It is the full discussion.
+- texto:
+    es: Rango $2$, salvo rango $1$ si $k = 2$
+    en: Rank $2$, except rank $1$ if $k = 2$
+  porque:
+    es: 'Para casi todos los valores el determinante no es cero: el rango es $3$.'
+    en: 'For almost all values the determinant is not zero: the rank is $3$.'
+- texto:
+    es: Rango $3$, salvo rango $2$ si $k = -2$
+    en: Rank $3$, except rank $2$ if $k = -2$
+  porque:
+    es: El determinante no se anula en $k = -2$.
+    en: The determinant is not zero at $k = -2$.
+pistas:
+- es: Resuelve primero $|A| = 0$.
+  en: First solve $|A| = 0$.
+- es: Después, sustituye cada solución y calcula el rango de esa matriz.
+  en: Then substitute each solution and find the rank of that matrix.
+explicacion:
+  es: El determinante es $k - 2$. Fuera de $k = 2$, el [[rango-con-parametro|rango]] es $3$. Con $k =
+    2$, el rango es $2$.
+  en: The determinant is $k - 2$. Away from $k = 2$, the [[rango-con-parametro|rank]] is $3$. With $k
+    = 2$, the rank is $2$.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- independencia-lineal
+enunciado:
+  es: ¿Pueden ser independientes unos vectores si uno de ellos es $\vec{0}$?
+  en: Can some vectors be independent if one of them is $\vec{0}$?
+opciones:
+- texto:
+    es: No, en ningún caso
+    en: No, never
+  correcta: true
+  porque:
+    es: $1 \cdot \vec{0}$ más cero veces los demás da $\vec{0}$.
+    en: $1 \cdot \vec{0}$ plus zero times the others gives $\vec{0}$.
+- texto:
+    es: Sí, si son solo dos
+    en: Yes, if there are only two
+  porque:
+    es: $\vec{0}$ es $0$ veces el otro.
+    en: $\vec{0}$ is $0$ times the other.
+- texto:
+    es: Sí, si los demás lo son
+    en: Yes, if the others are
+  porque:
+    es: Basta con que uno sobre.
+    en: It is enough for one to be redundant.
+- texto:
+    es: Depende de los demás vectores
+    en: It depends on the other vectors
+  porque:
+    es: 'No depende: $\vec{0}$ siempre sobra.'
+    en: 'It does not: $\vec{0}$ is always redundant.'
+pistas:
+- es: Busca una combinación que dé $\vec{0}$ con algún coeficiente distinto de cero.
+  en: Look for a combination that gives $\vec{0}$ with some non-zero coefficient.
+explicacion:
+  es: 'El coeficiente de $\vec{0}$ puede ser $1$ y los demás, $0$. Hay una combinación con un coeficiente
+    no nulo que da $\vec{0}$: no hay [[independencia-lineal|independencia]].'
+  en: 'The coefficient of $\vec{0}$ can be $1$ and the others, $0$. There is a combination with a non-zero
+    coefficient that gives $\vec{0}$: there is no [[independencia-lineal|independence]].'

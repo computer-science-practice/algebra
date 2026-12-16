@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- rango-con-parametro
+- combinacion-lineal
+enunciado:
+  es: La matriz $\begin{pmatrix} 2 & 1 & 1 \\ 1 & a & 2 \\ 3 & 2 & 3 \end{pmatrix}$ tiene rango $2$. Encuentra
+    $(a, p, q)$, donde $F_3 = pF_1 + qF_2$.
+  en: The matrix $\begin{pmatrix} 2 & 1 & 1 \\ 1 & a & 2 \\ 3 & 2 & 3 \end{pmatrix}$ has rank $2$. Find
+    $(a, p, q)$, where $F_3 = pF_1 + qF_2$.
+respuesta:
+  punto:
+  - '1'
+  - '1'
+  - '1'
+etiqueta:
+  es: $(a, p, q) =$
+  en: $(a, p, q) =$
+pistas:
+- es: 'Con rango $2$, el determinante es cero: eso da $a$.'
+  en: 'With rank $2$, the determinant is zero: that gives $a$.'
+- es: Después, busca los coeficientes columna a columna.
+  en: Then find the coefficients column by column.
+explicacion:
+  es: El determinante se anula con $a = 1$. Entonces $F_3 = F_1 + F_2$, una [[combinacion-lineal|combinación
+    lineal]] de las otras dos.
+  en: The determinant is zero with $a = 1$. Then $F_3 = F_1 + F_2$, a [[combinacion-lineal|linear combination]]
+    of the other two.

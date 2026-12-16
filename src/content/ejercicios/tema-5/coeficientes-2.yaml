@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: Encuentra los números $(a, b)$ que cumplen $a(1, 1) + b(1, -1) = (5, 3)$.
+  en: Find the numbers $(a, b)$ such that $a(1, 1) + b(1, -1) = (5, 3)$.
+respuesta:
+  punto:
+  - '4'
+  - '1'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Iguala los primeros elementos y después los segundos.
+  en: Match the first entries and then the second ones.
+explicacion:
+  es: Sale $a + b = 5$ y $a - b = 3$, y de ahí $a = 4$ y $b = 1$. Son los coeficientes de la [[combinacion-lineal|combinación
+    lineal]].
+  en: This gives $a + b = 5$ and $a - b = 3$, so $a = 4$ and $b = 1$. They are the coefficients of the
+    [[combinacion-lineal|linear combination]].

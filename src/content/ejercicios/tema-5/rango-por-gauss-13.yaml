@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-gauss
+- rango
+enunciado:
+  es: Calcula el rango de $\begin{pmatrix} 1 & 0 & 1 & 2 \\ 2 & 1 & 0 & 1 \\ 0 & 1 & -2 & -3 \\ 1 & 1
+    & -1 & -1 \end{pmatrix}$.
+  en: Find the rank of $\begin{pmatrix} 1 & 0 & 1 & 2 \\ 2 & 1 & 0 & 1 \\ 0 & 1 & -2 & -3 \\ 1 & 1 & -1
+    & -1 \end{pmatrix}$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Haz ceros debajo de cada pivote hasta escalonar la matriz.
+  en: Make zeros below each pivot until the matrix is in echelon form.
+- es: Puedes empezar con $F_2 - 2F_1,\ F_4 - F_1$.
+  en: You can start with $F_2 - 2F_1,\ F_4 - F_1$.
+explicacion:
+  es: 'Por el [[metodo-de-gauss|método de Gauss]]: $\begin{aligned} & \begin{pmatrix} 1 & 0 & 1 & 2 \\
+    2 & 1 & 0 & 1 \\ 0 & 1 & -2 & -3 \\ 1 & 1 & -1 & -1 \end{pmatrix} \xrightarrow{\begin{subarray}{l}
+    F_2 - 2F_1 \\ F_4 - F_1 \end{subarray}} \begin{pmatrix} 1 & 0 & 1 & 2 \\ 0 & 1 & -2 & -3 \\ 0 & 1
+    & -2 & -3 \\ 0 & 1 & -2 & -3 \end{pmatrix} \\ & \xrightarrow{\begin{subarray}{l} F_3 - F_2 \\ F_4
+    - F_2 \end{subarray}} \begin{pmatrix} 1 & 0 & 1 & 2 \\ 0 & 1 & -2 & -3 \\ 0 & 0 & 0 & 0 \\ 0 & 0 &
+    0 & 0 \end{pmatrix} \end{aligned}$. Quedan $2$ filas con pivote: el rango es $2$.'
+  en: 'By [[metodo-de-gauss|Gaussian elimination]]: $\begin{aligned} & \begin{pmatrix} 1 & 0 & 1 & 2 \\
+    2 & 1 & 0 & 1 \\ 0 & 1 & -2 & -3 \\ 1 & 1 & -1 & -1 \end{pmatrix} \xrightarrow{\begin{subarray}{l}
+    F_2 - 2F_1 \\ F_4 - F_1 \end{subarray}} \begin{pmatrix} 1 & 0 & 1 & 2 \\ 0 & 1 & -2 & -3 \\ 0 & 1
+    & -2 & -3 \\ 0 & 1 & -2 & -3 \end{pmatrix} \\ & \xrightarrow{\begin{subarray}{l} F_3 - F_2 \\ F_4
+    - F_2 \end{subarray}} \begin{pmatrix} 1 & 0 & 1 & 2 \\ 0 & 1 & -2 & -3 \\ 0 & 0 & 0 & 0 \\ 0 & 0 &
+    0 & 0 \end{pmatrix} \end{aligned}$. There are $2$ rows with a pivot: the rank is $2$.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: Encuentra los números $(a, b)$ que cumplen $a(2, 1) + b(0, 3) = (-2, 5)$.
+  en: Find the numbers $(a, b)$ such that $a(2, 1) + b(0, 3) = (-2, 5)$.
+respuesta:
+  punto:
+  - '-1'
+  - '2'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Iguala los primeros elementos y después los segundos.
+  en: Match the first entries and then the second ones.
+explicacion:
+  es: Sale $2a = -2$ y $a + 3b = 5$, y de ahí $a = -1$ y $b = 2$. Son los coeficientes de la [[combinacion-lineal|combinación
+    lineal]].
+  en: This gives $2a = -2$ and $a + 3b = 5$, so $a = -1$ and $b = 2$. They are the coefficients of the
+    [[combinacion-lineal|linear combination]].

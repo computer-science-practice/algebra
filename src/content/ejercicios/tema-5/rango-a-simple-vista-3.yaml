@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rango
+enunciado:
+  es: ¿Cuál es el rango de $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ 3 & 6 & 9 \end{pmatrix}$?
+  en: What is the rank of $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ 3 & 6 & 9 \end{pmatrix}$?
+respuesta:
+  valor: '1'
+pistas:
+- es: Mira si unas filas son múltiplos de otras.
+  en: See whether some rows are multiples of others.
+explicacion:
+  es: 'Todas las filas son múltiplos de la primera: el [[rango|rango]] es $1$.'
+  en: 'All the rows are multiples of the first: the [[rango|rank]] is $1$.'

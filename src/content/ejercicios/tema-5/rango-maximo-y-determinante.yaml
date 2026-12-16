@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rango
+enunciado:
+  es: Una matriz cuadrada de orden $4$ tiene determinante $-7$. ¿Cuál es su rango?
+  en: A square matrix of order $4$ has determinant $-7$. What is its rank?
+opciones:
+- texto:
+    es: Es $4$
+    en: It is $4$
+  correcta: true
+  porque:
+    es: 'El determinante no es cero: rango máximo.'
+    en: 'The determinant is not zero: maximum rank.'
+- texto:
+    es: Es $7$
+    en: It is $7$
+  porque:
+    es: El rango no pasa de $4$.
+    en: The rank is never more than $4$.
+- texto:
+    es: Es $3$
+    en: It is $3$
+  porque:
+    es: Con rango $3$, el determinante sería cero.
+    en: With rank $3$, the determinant would be zero.
+- texto:
+    es: Faltan datos
+    en: There is not enough information
+  porque:
+    es: Basta con saber que el determinante no es cero.
+    en: Knowing that the determinant is not zero is enough.
+pistas:
+- es: ¿Qué significa que el determinante no sea cero?
+  en: What does it mean that the determinant is not zero?
+explicacion:
+  es: En una matriz cuadrada de orden $n$, $|A| \ne 0$ equivale a tener [[rango|rango]] $n$.
+  en: In a square matrix of order $n$, $|A| \ne 0$ is equivalent to having [[rango|rank]] $n$.

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rango-por-menores
+enunciado:
+  es: En $\begin{pmatrix} 1 & 2 & 0 \\ 3 & 4 & 1 \\ 5 & 0 & 2 \end{pmatrix}$, calcula el menor de orden
+    $2$ que forman las filas $1$ y $2$ con las columnas $1$ y $3$.
+  en: In $\begin{pmatrix} 1 & 2 & 0 \\ 3 & 4 & 1 \\ 5 & 0 & 2 \end{pmatrix}$, find the minor of order
+    $2$ formed by rows $1$ and $2$ and columns $1$ and $3$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Quédate solo con los cuatro números donde se cruzan y calcula el determinante.
+  en: Keep only the four numbers where they cross and find the determinant.
+explicacion:
+  es: Queda $\begin{vmatrix} 1 & 0 \\ 3 & 1 \end{vmatrix} = 1$. Como no es cero, el [[rango-por-menores|rango]]
+    es al menos $2$.
+  en: This leaves $\begin{vmatrix} 1 & 0 \\ 3 & 1 \end{vmatrix} = 1$. Since it is not zero, the [[rango-por-menores|rank]]
+    is at least $2$.

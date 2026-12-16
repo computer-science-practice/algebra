@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rango-con-parametro
+enunciado:
+  es: ¿Cuál es el rango de $\begin{pmatrix} k - 1 & 2 & 0 \\ 3 & k & 0 \\ 1 & 1 & k \end{pmatrix}$ según
+    el valor de $k$?
+  en: What is the rank of $\begin{pmatrix} k - 1 & 2 & 0 \\ 3 & k & 0 \\ 1 & 1 & k \end{pmatrix}$ depending
+    on the value of $k$?
+opciones:
+- texto:
+    es: Rango $3$, salvo rango $2$ si $k = 2$, rango $2$ si $k = 0$ y rango $2$ si $k = -3$
+    en: Rank $3$, except rank $2$ if $k = 2$, rank $2$ if $k = 0$ and rank $2$ if $k = -3$
+  porque:
+    es: 'Los signos están cambiados: comprueba dónde se anula el determinante.'
+    en: 'The signs are swapped: check where the determinant is zero.'
+- texto:
+    es: Rango $3$, salvo rango $1$ si $k = -2$, rango $2$ si $k = 0$ y rango $2$ si $k = 3$
+    en: Rank $3$, except rank $1$ if $k = -2$, rank $2$ if $k = 0$ and rank $2$ if $k = 3$
+  porque:
+    es: Revisa el caso $k = -2$.
+    en: Check the case $k = -2$.
+- texto:
+    es: Rango $3$, salvo rango $2$ si $k = -2$, rango $2$ si $k = 0$ y rango $2$ si $k = 3$
+    en: Rank $3$, except rank $2$ if $k = -2$, rank $2$ if $k = 0$ and rank $2$ if $k = 3$
+  correcta: true
+  porque:
+    es: Es la discusión completa.
+    en: It is the full discussion.
+- texto:
+    es: Rango $3$, salvo rango $1$ si $k = -2$, rango $1$ si $k = 0$ y rango $1$ si $k = 3$
+    en: Rank $3$, except rank $1$ if $k = -2$, rank $1$ if $k = 0$ and rank $1$ if $k = 3$
+  porque:
+    es: Sustituye esos valores y calcula el rango de cada matriz.
+    en: Substitute those values and find the rank of each matrix.
+pistas:
+- es: Resuelve primero $|A| = 0$.
+  en: First solve $|A| = 0$.
+- es: Después, sustituye cada solución y calcula el rango de esa matriz.
+  en: Then substitute each solution and find the rank of that matrix.
+explicacion:
+  es: El determinante es $k(k + 2)(k - 3)$. Fuera de $k = -2$, $k = 0$ y $k = 3$, el [[rango-con-parametro|rango]]
+    es $3$. Con $k = -2$, el rango es $2$. Con $k = 0$, el rango es $2$. Con $k = 3$, el rango es $2$.
+  en: The determinant is $k(k + 2)(k - 3)$. Away from $k = -2$, $k = 0$ and $k = 3$, the [[rango-con-parametro|rank]]
+    is $3$. With $k = -2$, the rank is $2$. With $k = 0$, the rank is $2$. With $k = 3$, the rank is $2$.

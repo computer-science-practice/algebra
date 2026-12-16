@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rango-por-menores
+enunciado:
+  es: Calcula por menores el rango de $\begin{pmatrix} 0 & 1 & 2 & 1 \\ 0 & 2 & 1 & 5 \\ 0 & 3 & 3 & 6
+    \end{pmatrix}$.
+  en: Find the rank of $\begin{pmatrix} 0 & 1 & 2 & 1 \\ 0 & 2 & 1 & 5 \\ 0 & 3 & 3 & 6 \end{pmatrix}$
+    using minors.
+respuesta:
+  valor: '2'
+pistas:
+- es: Busca un menor de orden $2$ que no sea cero.
+  en: Look for a minor of order $2$ that is not zero.
+- es: Amplíalo de todas las formas posibles a orden $3$.
+  en: Extend it to order $3$ in every possible way.
+explicacion:
+  es: $\begin{vmatrix} 1 & 2 \\ 2 & 1 \end{vmatrix} = -3 \ne 0$, así que el rango es al menos $2$. Los
+    menores de orden $3$ que lo contienen valen cero, porque $F_3 = F_1 + F_2$. El [[rango-por-menores|rango]]
+    es $2$.
+  en: $\begin{vmatrix} 1 & 2 \\ 2 & 1 \end{vmatrix} = -3 \ne 0$, so the rank is at least $2$. The minors
+    of order $3$ that contain it are zero, because $F_3 = F_1 + F_2$. The [[rango-por-menores|rank]] is
+    $2$.

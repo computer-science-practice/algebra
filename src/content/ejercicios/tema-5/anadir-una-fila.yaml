@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- rango
+enunciado:
+  es: A una matriz de rango $3$ se le añade una fila. ¿Qué puede pasar con el rango?
+  en: A row is added to a matrix of rank $3$. What can happen to the rank?
+opciones:
+- texto:
+    es: Que sea $3$ o $4$
+    en: It is $3$ or $4$
+  correcta: true
+  porque:
+    es: Depende de si la fila nueva aporta algo.
+    en: It depends on whether the new row brings something new.
+- texto:
+    es: Que pase a ser $4$ siempre
+    en: It always becomes $4$
+  porque:
+    es: Si la fila es combinación de las otras, no cambia.
+    en: If the row is a combination of the others, it does not change.
+- texto:
+    es: Que baje a $2$
+    en: It drops to $2$
+  porque:
+    es: Las filas independientes que había siguen ahí.
+    en: The independent rows that were there are still there.
+- texto:
+    es: Que siga siendo $3$ siempre
+    en: It always stays at $3$
+  porque:
+    es: Si la fila es independiente de las otras, sube.
+    en: If the row is independent of the others, it goes up.
+pistas:
+- es: La fila nueva puede ser combinación de las otras o no serlo.
+  en: The new row may or may not be a combination of the others.
+explicacion:
+  es: 'Una fila más añade como mucho una fila [[independencia-lineal|independiente]]: el [[rango|rango]]
+    sube una unidad o se queda igual.'
+  en: 'One more row adds at most one [[independencia-lineal|independent]] row: the [[rango|rank]] goes
+    up by one or stays the same.'

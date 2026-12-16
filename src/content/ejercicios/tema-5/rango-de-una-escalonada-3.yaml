@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz-escalonada
+- rango
+enunciado:
+  es: ¿Cuál es el rango de $\begin{pmatrix} 1 & 2 & 3 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$?
+  en: What is the rank of $\begin{pmatrix} 1 & 2 & 3 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$?
+respuesta:
+  valor: '1'
+pistas:
+- es: 'La matriz ya está escalonada: cuenta los pivotes.'
+  en: 'The matrix is already in echelon form: count the pivots.'
+explicacion:
+  es: 'La matriz es [[matriz-escalonada|escalonada]] y tiene $1$ fila que no es de ceros: el rango es
+    $1$.'
+  en: 'The matrix is in [[matriz-escalonada|echelon form]] and has $1$ non-zero row: the rank is $1$.'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- combinacion-lineal
+- rango
+enunciado:
+  es: ¿Para qué valor de $k$ es $(3, k, 4)$ combinación lineal de $(1, 0, 2)$ y $(1, 1, 1)$?
+  en: For which value of $k$ is $(3, k, 4)$ a linear combination of $(1, 0, 2)$ and $(1, 1, 1)$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Encuentra los coeficientes con los elementos que no llevan $k$.
+  en: Find the coefficients using the entries without $k$.
+- es: También puedes pedir que el rango de los tres sea $2$.
+  en: You can also require the rank of the three to be $2$.
+explicacion:
+  es: Los elementos sin $k$ dan los coeficientes $1$ y $2$. Con ellos, la [[combinacion-lineal|combinación
+    lineal]] es $(3, 2, 4)$, así que $k = 2$.
+  en: The entries without $k$ give the coefficients $1$ and $2$. With them, the [[combinacion-lineal|linear
+    combination]] is $(3, 2, 4)$, so $k = 2$.

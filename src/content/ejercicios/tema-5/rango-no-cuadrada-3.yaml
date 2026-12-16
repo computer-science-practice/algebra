@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- rango-con-parametro
+- metodo-de-gauss
+enunciado:
+  es: ¿Para qué valor de $k$ tiene rango $2$ la matriz $\begin{pmatrix} 1 & 2 & k & 0 \\ 0 & 1 & 1 & 2
+    \\ 2 & 5 & 3 & 2 \end{pmatrix}$?
+  en: For which value of $k$ does the matrix $\begin{pmatrix} 1 & 2 & k & 0 \\ 0 & 1 & 1 & 2 \\ 2 & 5
+    & 3 & 2 \end{pmatrix}$ have rank $2$?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: 'No es cuadrada: usa Gauss, o todos los menores de orden $3$.'
+  en: 'It is not square: use Gaussian elimination, or all the minors of order $3$.'
+- es: La tercera fila tiene que ser combinación lineal de las otras dos.
+  en: The third row must be a linear combination of the other two.
+explicacion:
+  es: 'Con $k = 1$, la tercera fila es una [[combinacion-lineal|combinación lineal]] de las otras: $\begin{aligned}
+    & \begin{pmatrix} 1 & 2 & 1 & 0 \\ 0 & 1 & 1 & 2 \\ 2 & 5 & 3 & 2 \end{pmatrix} \xrightarrow{\begin{subarray}{l}
+    F_3 - 2F_1 \end{subarray}} \begin{pmatrix} 1 & 2 & 1 & 0 \\ 0 & 1 & 1 & 2 \\ 0 & 1 & 1 & 2 \end{pmatrix}
+    \\ & \xrightarrow{\begin{subarray}{l} F_3 - F_2 \end{subarray}} \begin{pmatrix} 1 & 2 & 1 & 0 \\ 0
+    & 1 & 1 & 2 \\ 0 & 0 & 0 & 0 \end{pmatrix} \end{aligned}$. Con cualquier otro valor quedan tres pivotes.'
+  en: 'With $k = 1$, the third row is a [[combinacion-lineal|linear combination]] of the others: $\begin{aligned}
+    & \begin{pmatrix} 1 & 2 & 1 & 0 \\ 0 & 1 & 1 & 2 \\ 2 & 5 & 3 & 2 \end{pmatrix} \xrightarrow{\begin{subarray}{l}
+    F_3 - 2F_1 \end{subarray}} \begin{pmatrix} 1 & 2 & 1 & 0 \\ 0 & 1 & 1 & 2 \\ 0 & 1 & 1 & 2 \end{pmatrix}
+    \\ & \xrightarrow{\begin{subarray}{l} F_3 - F_2 \end{subarray}} \begin{pmatrix} 1 & 2 & 1 & 0 \\ 0
+    & 1 & 1 & 2 \\ 0 & 0 & 0 & 0 \end{pmatrix} \end{aligned}$. With any other value three pivots are left.'

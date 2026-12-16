@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: Con $\vec{u} = (1, 0, 2)$, $\vec{v} = (0, 3, 1)$ y $\vec{w} = (4, 1, 1)$, calcula $\vec{u} + 2\vec{v}
+    - \vec{w}$.
+  en: With $\vec{u} = (1, 0, 2)$, $\vec{v} = (0, 3, 1)$ and $\vec{w} = (4, 1, 1)$, work out $\vec{u} +
+    2\vec{v} - \vec{w}$.
+respuesta:
+  punto:
+  - '-3'
+  - '5'
+  - '3'
+pistas:
+- es: Multiplica cada vector por su número y suma elemento a elemento.
+  en: Multiply each vector by its number and add entry by entry.
+explicacion:
+  es: El primer elemento es $1 + 0 - 4 = -3$, y lo mismo con los demás. La [[combinacion-lineal|combinación
+    lineal]] es $(-3, 5, 3)$.
+  en: The first entry is $1 + 0 - 4 = -3$, and likewise for the others. The [[combinacion-lineal|linear
+    combination]] is $(-3, 5, 3)$.

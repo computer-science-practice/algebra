@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rango
+enunciado:
+  es: Una matriz $3 \times 5$ tiene rango $2$. ¿Cuál es el rango de su traspuesta?
+  en: A $3 \times 5$ matrix has rank $2$. What is the rank of its transpose?
+opciones:
+- texto:
+    es: Es $3$, porque ahora hay más filas
+    en: It is $3$, because now there are more rows
+  porque:
+    es: Tener más filas no añade información.
+    en: Having more rows does not add information.
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Es una propiedad que se cumple siempre.
+    en: It is a property that always holds.
+- texto:
+    es: Es $5$, el número de filas de la traspuesta
+    en: It is $5$, the number of rows of the transpose
+  porque:
+    es: El rango no pasa de $3$, sus columnas.
+    en: The rank is never more than $3$, its number of columns.
+- texto:
+    es: También es $2$
+    en: It is also $2$
+  correcta: true
+  porque:
+    es: Filas y columnas dan el mismo número.
+    en: Rows and columns give the same number.
+pistas:
+- es: Las filas de la traspuesta son las columnas de la matriz.
+  en: The rows of the transpose are the columns of the matrix.
+explicacion:
+  es: '$\operatorname{rg}(A) = \operatorname{rg}(A^T)$: el [[rango|rango]] es el mismo por filas que por
+    columnas.'
+  en: '$\operatorname{rg}(A) = \operatorname{rg}(A^T)$: the [[rango|rank]] is the same by rows as by columns.'

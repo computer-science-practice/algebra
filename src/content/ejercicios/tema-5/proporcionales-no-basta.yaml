@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- independencia-lineal
+enunciado:
+  es: ¿Qué tres vectores son dependientes aunque no haya dos proporcionales?
+  en: Which three vectors are dependent even though no two are proportional?
+opciones:
+- texto:
+    es: Los vectores $(1, 2)$, $(2, 1)$ y $(3, 3)$
+    en: The vectors $(1, 2)$, $(2, 1)$ and $(3, 3)$
+  correcta: true
+  porque:
+    es: El tercero es la suma de los otros dos.
+    en: The third is the sum of the other two.
+- texto:
+    es: Los vectores $(1, 0, 0)$, $(0, 1, 0)$ y $(0, 0, 1)$
+    en: The vectors $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 1)$
+  porque:
+    es: Son independientes.
+    en: They are independent.
+- texto:
+    es: Los vectores $(1, 2)$, $(2, 4)$ y $(0, 1)$
+    en: The vectors $(1, 2)$, $(2, 4)$ and $(0, 1)$
+  porque:
+    es: Son dependientes, pero los dos primeros son proporcionales.
+    en: They are dependent, but the first two are proportional.
+- texto:
+    es: Los vectores $(1, 1, 0)$, $(0, 1, 1)$ y $(0, 0, 2)$
+    en: The vectors $(1, 1, 0)$, $(0, 1, 1)$ and $(0, 0, 2)$
+  porque:
+    es: 'Son independientes: forman una matriz escalonada.'
+    en: 'They are independent: they form a matrix in echelon form.'
+pistas:
+- es: Busca uno que sea la suma de los otros dos.
+  en: Look for one that is the sum of the other two.
+explicacion:
+  es: $(3, 3) = (1, 2) + (2, 1)$. Con tres vectores, la [[independencia-lineal|dependencia]] puede no
+    verse en las parejas.
+  en: $(3, 3) = (1, 2) + (2, 1)$. With three vectors, [[independencia-lineal|dependence]] may not show
+    up in the pairs.

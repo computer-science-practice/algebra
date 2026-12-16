@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- independencia-lineal
+- combinacion-lineal
+enunciado:
+  es: $\vec{u}$ y $\vec{v}$ son independientes, y $\vec{u}$, $\vec{v}$ y $\vec{w}$ son dependientes. ¿Qué
+    se puede asegurar?
+  en: $\vec{u}$ and $\vec{v}$ are independent, and $\vec{u}$, $\vec{v}$ and $\vec{w}$ are dependent. What
+    can be said for sure?
+opciones:
+- texto:
+    es: Que $\vec{u}$ es combinación lineal de $\vec{v}$ y $\vec{w}$
+    en: That $\vec{u}$ is a linear combination of $\vec{v}$ and $\vec{w}$
+  porque:
+    es: Falla si $\vec{w} = 2\vec{v}$.
+    en: It fails if $\vec{w} = 2\vec{v}$.
+- texto:
+    es: Que $\vec{w}$ es proporcional a $\vec{u}$ o a $\vec{v}$
+    en: That $\vec{w}$ is proportional to $\vec{u}$ or to $\vec{v}$
+  porque:
+    es: Puede ser $\vec{u} + \vec{v}$.
+    en: It may be $\vec{u} + \vec{v}$.
+- texto:
+    es: Que $\vec{w}$ es combinación lineal de $\vec{u}$ y $\vec{v}$
+    en: That $\vec{w}$ is a linear combination of $\vec{u}$ and $\vec{v}$
+  correcta: true
+  porque:
+    es: En la relación entre los tres, el coeficiente de $\vec{w}$ no puede ser $0$.
+    en: In the relation between the three, the coefficient of $\vec{w}$ cannot be $0$.
+- texto:
+    es: Que $\vec{w}$ es el vector cero
+    en: That $\vec{w}$ is the zero vector
+  porque:
+    es: Es un caso, pero no el único.
+    en: It is one case, but not the only one.
+pistas:
+- es: Escribe $a\vec{u} + b\vec{v} + c\vec{w} = \vec{0}$ con algún coeficiente no nulo. ¿Puede ser $c
+    = 0$?
+  en: Write $a\vec{u} + b\vec{v} + c\vec{w} = \vec{0}$ with some non-zero coefficient. Can $c = 0$?
+explicacion:
+  es: Si $c$ fuera $0$, $\vec{u}$ y $\vec{v}$ serían [[independencia-lineal|dependientes]]. Como $c \ne
+    0$, se despeja $\vec{w}$ y queda como [[combinacion-lineal|combinación lineal]] de los otros dos.
+  en: If $c$ were $0$, $\vec{u}$ and $\vec{v}$ would be [[independencia-lineal|dependent]]. Since $c \ne
+    0$, we can solve for $\vec{w}$, which is a [[combinacion-lineal|linear combination]] of the other
+    two.

@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: 'Escribe $(6, 1, -11)$ como combinación lineal de $(2, 1, 1)$ y $(1, 0, -3)$: encuentra los coeficientes
+    $(a, b)$, en ese orden.'
+  en: 'Write $(6, 1, -11)$ as a linear combination of $(2, 1, 1)$ and $(1, 0, -3)$: find the coefficients
+    $(a, b)$, in that order.'
+respuesta:
+  punto:
+  - '1'
+  - '4'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Plantea $a\vec{u} + b\vec{v} = \vec{w}$ e iguala elemento a elemento.
+  en: Write $a\vec{u} + b\vec{v} = \vec{w}$ and match entry by entry.
+- es: Con dos igualdades salen $a$ y $b$. Las demás sirven para comprobar.
+  en: Two equalities give $a$ and $b$. The others are a check.
+explicacion:
+  es: 'Las igualdades son $2a + b = 6$, $a = 1$, $a - 3b = -11$. Sale $a = 1$ y $b = 4$, y se cumplen
+    todas: es una [[combinacion-lineal|combinación lineal]].'
+  en: 'The equalities are $2a + b = 6$, $a = 1$, $a - 3b = -11$. They give $a = 1$ and $b = 4$, and all
+    of them hold: it is a [[combinacion-lineal|linear combination]].'

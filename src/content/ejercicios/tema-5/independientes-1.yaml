@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- independencia-lineal
+enunciado:
+  es: ¿Cómo son los vectores $(1, -2)$ y $(-3, 6)$?
+  en: What can be said about the vectors $(1, -2)$ and $(-3, 6)$?
+opciones:
+- texto:
+    es: Son independientes
+    en: They are independent
+  porque:
+    es: 'Busca una combinación que dé el vector cero: la hay.'
+    en: 'Look for a combination that gives the zero vector: there is one.'
+- texto:
+    es: Son dependientes
+    en: They are dependent
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Con dos, basta con ver si son proporcionales. Con más, piensa en el rango.
+  en: With two, just check whether they are proportional. With more, think of the rank.
+explicacion:
+  es: 'El segundo es $-3$ veces el primero: son [[independencia-lineal|linealmente dependientes]].'
+  en: 'The second is $-3$ times the first: they are [[independencia-lineal|linearly dependent]].'

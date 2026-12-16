@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rango
+- producto-de-matrices
+enunciado:
+  es: 'Una columna $C$ de $3$ elementos y una fila $F$ de $4$, ninguna de ceros, se multiplican: $C \cdot
+    F$. ¿Cuál es el rango del resultado?'
+  en: 'A column $C$ with $3$ entries and a row $F$ with $4$, neither of them all zeros, are multiplied:
+    $C \cdot F$. What is the rank of the result?'
+opciones:
+- texto:
+    es: Depende de los números
+    en: It depends on the numbers
+  porque:
+    es: Solo importa que no sean de ceros.
+    en: All that matters is that they are not all zeros.
+- texto:
+    es: Siempre es $3$
+    en: It is always $3$
+  porque:
+    es: Tiene tres filas, pero proporcionales.
+    en: It has three rows, but they are proportional.
+- texto:
+    es: No tiene, porque el producto no se puede hacer
+    en: It has none, because the product cannot be done
+  porque:
+    es: $(3 \times 1) \cdot (1 \times 4)$ da una matriz $3 \times 4$.
+    en: $(3 \times 1) \cdot (1 \times 4)$ gives a $3 \times 4$ matrix.
+- texto:
+    es: Siempre es $1$
+    en: It is always $1$
+  correcta: true
+  porque:
+    es: Todas las filas son múltiplos de $F$.
+    en: All the rows are multiples of $F$.
+pistas:
+- es: Haz el producto con $C = (1, 2, 3)^T$ y $F = (1, 0, 1, 5)$ y mira las filas.
+  en: Do the product with $C = (1, 2, 3)^T$ and $F = (1, 0, 1, 5)$ and look at the rows.
+explicacion:
+  es: 'La fila $i$ del resultado es el elemento $i$ de $C$ por $F$. Todas son proporcionales y alguna
+    no es de ceros: [[rango|rango]] $1$.'
+  en: 'Row $i$ of the result is entry $i$ of $C$ times $F$. All of them are proportional and some is not
+    all zeros: [[rango|rank]] $1$.'

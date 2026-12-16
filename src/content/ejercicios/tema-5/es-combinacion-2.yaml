@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: ¿Verdadero o falso? El vector $(3, 5)$ es combinación lineal de $(1, 2)$.
+  en: True or false? The vector $(3, 5)$ is a linear combination of $(1, 2)$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Intenta encontrar los números por los que habría que multiplicar.
+  en: Try to find the numbers you would have to multiply by.
+explicacion:
+  es: El primer elemento pide multiplicar por $3$ y el segundo quedaría $6$, no $5$. No es [[combinacion-lineal|combinación
+    lineal]].
+  en: The first entry requires multiplying by $3$ and the second would be $6$, not $5$. It is not a [[combinacion-lineal|linear
+    combination]].

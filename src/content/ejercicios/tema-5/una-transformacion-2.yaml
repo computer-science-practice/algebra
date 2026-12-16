@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- transformaciones-elementales
+enunciado:
+  es: En la matriz $\begin{pmatrix} 1 & 0 & 4 \\ -2 & 1 & 3 \\ 5 & 2 & 2 \end{pmatrix}$ se hace $F_2 +
+    2F_1$. ¿Cómo queda la fila $2$? Escríbela entre paréntesis.
+  en: In the matrix $\begin{pmatrix} 1 & 0 & 4 \\ -2 & 1 & 3 \\ 5 & 2 & 2 \end{pmatrix}$ we apply $F_2
+    + 2F_1$. What does row $2$ become? Write it in parentheses.
+respuesta:
+  punto:
+  - '0'
+  - '1'
+  - '11'
+pistas:
+- es: A la fila $2$ se le suma el doble de la fila $1$, elemento a elemento.
+  en: Twice row $1$ is added to row $2$, entry by entry.
+explicacion:
+  es: $(-2, 1, 3) + 2(1, 0, 4) = (0, 1, 11)$. La [[transformaciones-elementales|transformación]] ha hecho
+    un cero debajo del pivote.
+  en: $(-2, 1, 3) + 2(1, 0, 4) = (0, 1, 11)$. The [[transformaciones-elementales|operation]] has made
+    a zero below the pivot.

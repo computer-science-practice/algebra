@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: Con $\vec{u} = (1, 3)$ y $\vec{v} = (4, -1)$, calcula $2\vec{u} + \vec{v}$.
+  en: With $\vec{u} = (1, 3)$ and $\vec{v} = (4, -1)$, work out $2\vec{u} + \vec{v}$.
+respuesta:
+  punto:
+  - '6'
+  - '5'
+pistas:
+- es: Multiplica cada vector por su número y suma elemento a elemento.
+  en: Multiply each vector by its number and add entry by entry.
+explicacion:
+  es: El primer elemento es $2 + 4 = 6$, y lo mismo con los demás. La [[combinacion-lineal|combinación
+    lineal]] es $(6, 5)$.
+  en: The first entry is $2 + 4 = 6$, and likewise for the others. The [[combinacion-lineal|linear combination]]
+    is $(6, 5)$.

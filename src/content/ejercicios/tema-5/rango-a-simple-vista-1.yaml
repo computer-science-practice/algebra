@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rango
+enunciado:
+  es: ¿Cuál es el rango de $\begin{pmatrix} 2 & -1 \\ -4 & 2 \end{pmatrix}$?
+  en: What is the rank of $\begin{pmatrix} 2 & -1 \\ -4 & 2 \end{pmatrix}$?
+respuesta:
+  valor: '1'
+pistas:
+- es: Mira si unas filas son múltiplos de otras.
+  en: See whether some rows are multiples of others.
+explicacion:
+  es: 'La segunda fila es $-2$ veces la primera: el [[rango|rango]] es $1$.'
+  en: 'The second row is $-2$ times the first: the [[rango|rank]] is $1$.'

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- independencia-lineal
+enunciado:
+  es: ¿Cómo son los vectores $(2, 1)$ y $(4, 3)$?
+  en: What can be said about the vectors $(2, 1)$ and $(4, 3)$?
+opciones:
+- texto:
+    es: Son independientes
+    en: They are independent
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Son dependientes
+    en: They are dependent
+  porque:
+    es: La única combinación que da el vector cero es la de coeficientes nulos.
+    en: The only combination that gives the zero vector is the one with zero coefficients.
+pistas:
+- es: Con dos, basta con ver si son proporcionales. Con más, piensa en el rango.
+  en: With two, just check whether they are proportional. With more, think of the rank.
+explicacion:
+  es: 'No son proporcionales: $2 \cdot 2 = 4$, pero $2 \cdot 1 \ne 3$: son [[independencia-lineal|linealmente
+    independientes]].'
+  en: 'They are not proportional: $2 \cdot 2 = 4$, but $2 \cdot 1 \ne 3$: they are [[independencia-lineal|linearly
+    independent]].'

@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- rango-con-parametro
+- rango-por-menores
+enunciado:
+  es: Encuentra todos los valores de $k$ para los que $\begin{pmatrix} k & 0 & 1 \\ 2 & k & 4 \\ 1 & 0
+    & k \end{pmatrix}$ **no** tiene rango $3$.
+  en: Find all the values of $k$ for which $\begin{pmatrix} k & 0 & 1 \\ 2 & k & 4 \\ 1 & 0 & k \end{pmatrix}$
+    does **not** have rank $3$.
+respuesta:
+  soluciones:
+  - '-1'
+  - '0'
+  - '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: El rango es $3$ cuando el determinante no es cero.
+  en: The rank is $3$ when the determinant is not zero.
+- es: El determinante es $k(k + 1)(k - 1)$.
+  en: The determinant is $k(k + 1)(k - 1)$.
+explicacion:
+  es: El determinante es $k(k + 1)(k - 1)$, que se anula en $k = -1$, $k = 0$ y $k = 1$. Con $k = -1$,
+    el rango es $2$. Con $k = 0$, el rango es $2$. Con $k = 1$, el rango es $2$. En los demás casos, el
+    [[rango-con-parametro|rango]] es $3$.
+  en: The determinant is $k(k + 1)(k - 1)$, which is zero at $k = -1$, $k = 0$ and $k = 1$. With $k =
+    -1$, the rank is $2$. With $k = 0$, the rank is $2$. With $k = 1$, the rank is $2$. In all other cases,
+    the [[rango-con-parametro|rank]] is $3$.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rango
+enunciado:
+  es: $A$ es una matriz $3 \times 2$ y $B$, una $2 \times 3$. ¿Qué se puede decir de $|A \cdot B|$?
+  en: $A$ is a $3 \times 2$ matrix and $B$, a $2 \times 3$ one. What can be said about $|A \cdot B|$?
+opciones:
+- texto:
+    es: Que vale siempre cero
+    en: It is always zero
+  correcta: true
+  porque:
+    es: Las filas de $A \cdot B$ son combinaciones de las dos filas de $B$.
+    en: The rows of $A \cdot B$ are combinations of the two rows of $B$.
+- texto:
+    es: Que no existe, porque no son cuadradas
+    en: It does not exist, because they are not square
+  porque:
+    es: El producto sí es cuadrado, de orden $3$.
+    en: The product is square, of order $3$.
+- texto:
+    es: Que vale $|A| \cdot |B|$
+    en: It is $|A| \cdot |B|$
+  porque:
+    es: '$A$ y $B$ no son cuadradas: no tienen determinante.'
+    en: '$A$ and $B$ are not square: they have no determinant.'
+- texto:
+    es: Que no es cero si $A$ y $B$ tienen rango $2$
+    en: It is not zero if $A$ and $B$ have rank $2$
+  porque:
+    es: El producto es de orden $3$ y su rango no pasa de $2$.
+    en: The product has order $3$ and its rank is never more than $2$.
+pistas:
+- es: Cada fila de $A \cdot B$ es una combinación de las filas de $B$. ¿Cuántas filas tiene $B$?
+  en: Each row of $A \cdot B$ is a combination of the rows of $B$. How many rows does $B$ have?
+explicacion:
+  es: '$A \cdot B$ es de orden $3$, pero sus tres filas son [[combinacion-lineal|combinaciones lineales]]
+    de solo dos: el [[rango|rango]] es $2$ como mucho, y el determinante, $0$.'
+  en: '$A \cdot B$ has order $3$, but its three rows are [[combinacion-lineal|linear combinations]] of
+    only two: the [[rango|rank]] is at most $2$, and the determinant, $0$.'

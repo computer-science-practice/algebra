@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- rango
+- producto-de-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 1 & 2 & 3 & 4 \end{pmatrix}$, calcula el rango de $A^T
+    \cdot A$.
+  en: With $A = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 1 & 2 & 3 & 4 \end{pmatrix}$, find the rank of $A^T \cdot
+    A$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Haz el producto y después escalona.
+  en: Do the product and then reach echelon form.
+- es: El resultado es una matriz $4 \times 4$.
+  en: The result is a $4 \times 4$ matrix.
+explicacion:
+  es: '$A^T \cdot A = \begin{pmatrix} 2 & 3 & 4 & 5 \\ 3 & 5 & 7 & 9 \\ 4 & 7 & 10 & 13 \\ 5 & 9 & 13
+    & 17 \end{pmatrix}$. Sus filas son combinaciones de las de $A$, y al escalonarla quedan $2$ pivotes:
+    el [[rango|rango]] es $2$.'
+  en: '$A^T \cdot A = \begin{pmatrix} 2 & 3 & 4 & 5 \\ 3 & 5 & 7 & 9 \\ 4 & 7 & 10 & 13 \\ 5 & 9 & 13
+    & 17 \end{pmatrix}$. Its rows are combinations of those of $A$, and in echelon form $2$ pivots are
+    left: the [[rango|rank]] is $2$.'

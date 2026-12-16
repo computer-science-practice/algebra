@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rango-con-parametro
+enunciado:
+  es: ¿Para qué valores de $k$ tiene rango $2$ la matriz $\begin{pmatrix} 1 & k & 1 \\ 0 & 1 & k \end{pmatrix}$?
+  en: For which values of $k$ does the matrix $\begin{pmatrix} 1 & k & 1 \\ 0 & 1 & k \end{pmatrix}$ have
+    rank $2$?
+opciones:
+- texto:
+    es: Solo si $k \ne 0$
+    en: Only if $k \ne 0$
+  porque:
+    es: Con $k = 0$ las filas son $(1, 0, 1)$ y $(0, 1, 0)$.
+    en: With $k = 0$ the rows are $(1, 0, 1)$ and $(0, 1, 0)$.
+- texto:
+    es: Solo si $k \ne 1$ y $k \ne -1$
+    en: Only if $k \ne 1$ and $k \ne -1$
+  porque:
+    es: Ahí se anula otro menor, pero basta con uno que no sea cero.
+    en: Another minor is zero there, but one that is not zero is enough.
+- texto:
+    es: Para cualquier valor de $k$
+    en: For any value of $k$
+  correcta: true
+  porque:
+    es: El menor de las dos primeras columnas vale siempre $1$.
+    en: The minor of the first two columns is always $1$.
+- texto:
+    es: Para ninguno, porque no es cuadrada
+    en: For none, because it is not square
+  porque:
+    es: El rango existe para cualquier matriz.
+    en: The rank exists for any matrix.
+pistas:
+- es: Busca un menor de orden $2$ que no dependa de $k$.
+  en: Look for a minor of order $2$ that does not depend on $k$.
+explicacion:
+  es: $\begin{vmatrix} 1 & k \\ 0 & 1 \end{vmatrix} = 1$ para todo $k$. Basta un [[rango-por-menores|menor]]
+    de orden $2$ distinto de cero para que el rango sea $2$.
+  en: $\begin{vmatrix} 1 & k \\ 0 & 1 \end{vmatrix} = 1$ for every $k$. A single non-zero [[rango-por-menores|minor]]
+    of order $2$ is enough for the rank to be $2$.

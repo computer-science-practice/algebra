@@ -1,0 +1,30 @@
+tipo: test
+dificultad: media
+conceptos:
+- independencia-lineal
+enunciado:
+  es: ¿Cómo son los vectores $\vec{v}_1 = (1, 0, 1)$, $\vec{v}_2 = (1, 1, 0)$ y $\vec{v}_3 = (0, 1, 1)$?
+  en: What can be said about the vectors $\vec{v}_1 = (1, 0, 1)$, $\vec{v}_2 = (1, 1, 0)$ and $\vec{v}_3
+    = (0, 1, 1)$?
+opciones:
+- texto:
+    es: Son independientes
+    en: They are independent
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Son dependientes
+    en: They are dependent
+  porque:
+    es: La única combinación que da el vector cero es la de coeficientes nulos.
+    en: The only combination that gives the zero vector is the one with zero coefficients.
+pistas:
+- es: No basta con mirar parejas.
+  en: Checking pairs is not enough.
+- es: 'Ponlos como filas de una matriz: son independientes si el rango es $3$.'
+  en: 'Write them as rows of a matrix: they are independent if the rank is $3$.'
+explicacion:
+  es: 'El determinante que forman es $2$: son [[independencia-lineal|linealmente independientes]].'
+  en: 'The determinant they form is $2$: they are [[independencia-lineal|linearly independent]].'

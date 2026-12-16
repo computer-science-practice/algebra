@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- inversa-por-gauss
+enunciado:
+  es: Calcula por el método de Gauss la inversa de $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 5 & 3 \\ 1 & 0 &
+    8 \end{pmatrix}$.
+  en: Find the inverse of $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 5 & 3 \\ 1 & 0 & 8 \end{pmatrix}$ by Gaussian
+    elimination.
+respuesta:
+  matriz:
+  - - '-40'
+    - '16'
+    - '9'
+  - - '13'
+    - '-5'
+    - '-3'
+  - - '5'
+    - '-2'
+    - '-1'
+pistas:
+- es: Escribe $(A \mid I)$ y haz ceros debajo de la diagonal.
+  en: Write $(A \mid I)$ and make zeros below the diagonal.
+- es: Después haz ceros encima, de derecha a izquierda.
+  en: Then make zeros above it, from right to left.
+explicacion:
+  es: Al llegar a la identidad en la izquierda, a la derecha queda $A^{-1} = \begin{pmatrix} -40 & 16
+    & 9 \\ 13 & -5 & -3 \\ 5 & -2 & -1 \end{pmatrix}$. Se comprueba con $A \cdot A^{-1} = I$. Es la [[inversa-por-gauss|inversa]].
+  en: On reaching the identity on the left, the right-hand side is $A^{-1} = \begin{pmatrix} -40 & 16
+    & 9 \\ 13 & -5 & -3 \\ 5 & -2 & -1 \end{pmatrix}$. Check it with $A \cdot A^{-1} = I$. It is the [[inversa-por-gauss|inverse]].

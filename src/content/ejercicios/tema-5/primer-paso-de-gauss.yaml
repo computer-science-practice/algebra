@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- metodo-de-gauss
+enunciado:
+  es: La primera columna de una matriz es $0, 2, 1$. ¿Qué conviene hacer primero en el método de Gauss?
+  en: The first column of a matrix is $0, 2, 1$. What is the best first step in Gaussian elimination?
+opciones:
+- texto:
+    es: Quitar la primera columna
+    en: Remove the first column
+  porque:
+    es: Se perdería información.
+    en: Information would be lost.
+- texto:
+    es: Sumar $2$ a todos los elementos de la primera fila
+    en: Add $2$ to every entry of the first row
+  porque:
+    es: Eso no es una transformación elemental.
+    en: That is not an elementary operation.
+- texto:
+    es: Multiplicar la primera fila por $2$
+    en: Multiply the first row by $2$
+  porque:
+    es: El cero seguiría siendo cero.
+    en: The zero would still be zero.
+- texto:
+    es: Subir la tercera fila a la primera posición
+    en: Move the third row up to the first position
+  correcta: true
+  porque:
+    es: Con un $1$ de pivote salen cuentas sin fracciones.
+    en: With a $1$ as the pivot there are no fractions.
+pistas:
+- es: El pivote no puede ser cero, y mejor si es $1$.
+  en: The pivot cannot be zero, and it is best if it is $1$.
+explicacion:
+  es: En el [[metodo-de-gauss|método de Gauss]] hace falta un pivote distinto de cero arriba. El más cómodo
+    es $1$ o $-1$.
+  en: '[[metodo-de-gauss|Gaussian elimination]] needs a non-zero pivot at the top. The handiest one is
+    $1$ or $-1$.'

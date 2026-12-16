@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- independencia-lineal
+- rango
+enunciado:
+  es: Cinco vectores con tres elementos cada uno, ¿pueden ser independientes?
+  en: Can five vectors with three entries each be independent?
+opciones:
+- texto:
+    es: Sí, si ninguno es el vector cero
+    en: Yes, if none is the zero vector
+  porque:
+    es: Eso no asegura nada.
+    en: That guarantees nothing.
+- texto:
+    es: Sí, si no hay dos proporcionales
+    en: Yes, if no two are proportional
+  porque:
+    es: Con más de dos no basta con eso.
+    en: With more than two that is not enough.
+- texto:
+    es: No, porque el rango no pasa de $3$
+    en: No, because the rank is at most $3$
+  correcta: true
+  porque:
+    es: Sobran al menos dos.
+    en: At least two are redundant.
+- texto:
+    es: Depende de los vectores
+    en: It depends on the vectors
+  porque:
+    es: No hay forma de elegirlos independientes.
+    en: There is no way to choose them independent.
+pistas:
+- es: Ponlos como filas. ¿Qué tamaño tiene la matriz?
+  en: Write them as rows. What size is the matrix?
+explicacion:
+  es: El [[rango|rango]] no pasa del número de columnas, $3$. Con cinco vectores haría falta rango $5$
+    para tener [[independencia-lineal|independencia]].
+  en: The [[rango|rank]] is never more than the number of columns, $3$. With five vectors, rank $5$ would
+    be needed for [[independencia-lineal|independence]].

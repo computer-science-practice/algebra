@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: 'Escribe $(4, 4, -4)$ como combinación lineal de $(1, -1, 2)$ y $(3, 1, 0)$: encuentra los coeficientes
+    $(a, b)$, en ese orden.'
+  en: 'Write $(4, 4, -4)$ as a linear combination of $(1, -1, 2)$ and $(3, 1, 0)$: find the coefficients
+    $(a, b)$, in that order.'
+respuesta:
+  punto:
+  - '-2'
+  - '2'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Plantea $a\vec{u} + b\vec{v} = \vec{w}$ e iguala elemento a elemento.
+  en: Write $a\vec{u} + b\vec{v} = \vec{w}$ and match entry by entry.
+- es: Con dos igualdades salen $a$ y $b$. Las demás sirven para comprobar.
+  en: Two equalities give $a$ and $b$. The others are a check.
+explicacion:
+  es: 'Las igualdades son $a + 3b = 4$, $-a + b = 4$, $2a = -4$. Sale $a = -2$ y $b = 2$, y se cumplen
+    todas: es una [[combinacion-lineal|combinación lineal]].'
+  en: 'The equalities are $a + 3b = 4$, $-a + b = 4$, $2a = -4$. They give $a = -2$ and $b = 2$, and all
+    of them hold: it is a [[combinacion-lineal|linear combination]].'

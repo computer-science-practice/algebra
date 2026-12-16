@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: 'Escribe $(5, 3, 2)$ como combinación lineal de $(1, 1, 1)$ y $(2, 0, -1)$: encuentra los coeficientes
+    $(a, b)$, en ese orden.'
+  en: 'Write $(5, 3, 2)$ as a linear combination of $(1, 1, 1)$ and $(2, 0, -1)$: find the coefficients
+    $(a, b)$, in that order.'
+respuesta:
+  punto:
+  - '3'
+  - '1'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Plantea $a\vec{u} + b\vec{v} = \vec{w}$ e iguala elemento a elemento.
+  en: Write $a\vec{u} + b\vec{v} = \vec{w}$ and match entry by entry.
+- es: Con dos igualdades salen $a$ y $b$. Las demás sirven para comprobar.
+  en: Two equalities give $a$ and $b$. The others are a check.
+explicacion:
+  es: 'Las igualdades son $a + 2b = 5$, $a = 3$, $a - b = 2$. Sale $a = 3$ y $b = 1$, y se cumplen todas:
+    es una [[combinacion-lineal|combinación lineal]].'
+  en: 'The equalities are $a + 2b = 5$, $a = 3$, $a - b = 2$. They give $a = 3$ and $b = 1$, and all of
+    them hold: it is a [[combinacion-lineal|linear combination]].'

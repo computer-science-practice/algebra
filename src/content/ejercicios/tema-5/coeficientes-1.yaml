@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: Encuentra los números $(a, b)$ que cumplen $a(1, 0) + b(2, 1) = (7, 2)$.
+  en: Find the numbers $(a, b)$ such that $a(1, 0) + b(2, 1) = (7, 2)$.
+respuesta:
+  punto:
+  - '3'
+  - '2'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Iguala los primeros elementos y después los segundos.
+  en: Match the first entries and then the second ones.
+explicacion:
+  es: Sale $a + 2b = 7$ y $b = 2$, y de ahí $a = 3$ y $b = 2$. Son los coeficientes de la [[combinacion-lineal|combinación
+    lineal]].
+  en: This gives $a + 2b = 7$ and $b = 2$, so $a = 3$ and $b = 2$. They are the coefficients of the [[combinacion-lineal|linear
+    combination]].

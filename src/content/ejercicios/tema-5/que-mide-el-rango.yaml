@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rango
+enunciado:
+  es: ¿Qué cuenta el rango de una matriz?
+  en: What does the rank of a matrix count?
+opciones:
+- texto:
+    es: El número máximo de filas independientes
+    en: The largest number of independent rows
+  correcta: true
+  porque:
+    es: Sale lo mismo si se cuentan columnas.
+    en: Counting columns gives the same.
+- texto:
+    es: El número de filas que no son de ceros
+    en: The number of rows that are not all zeros
+  porque:
+    es: Puede haber filas sin ceros que sobran.
+    en: Some rows with no zeros may be redundant.
+- texto:
+    es: El número de elementos distintos de cero
+    en: The number of non-zero entries
+  porque:
+    es: No depende de cuántos ceros haya.
+    en: It does not depend on how many zeros there are.
+- texto:
+    es: El número de filas menos el de columnas
+    en: The number of rows minus the number of columns
+  porque:
+    es: El tamaño solo pone un tope.
+    en: The size only sets a limit.
+pistas:
+- es: Piensa en cuántas filas aportan algo nuevo.
+  en: Think of how many rows bring something new.
+explicacion:
+  es: El [[rango|rango]] es el mayor número de filas [[independencia-lineal|linealmente independientes]].
+  en: The [[rango|rank]] is the largest number of [[independencia-lineal|linearly independent]] rows.

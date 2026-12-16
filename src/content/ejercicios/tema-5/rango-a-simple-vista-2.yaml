@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rango
+enunciado:
+  es: ¿Cuál es el rango de $\begin{pmatrix} 3 & 1 \\ 2 & 5 \end{pmatrix}$?
+  en: What is the rank of $\begin{pmatrix} 3 & 1 \\ 2 & 5 \end{pmatrix}$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Mira si unas filas son múltiplos de otras.
+  en: See whether some rows are multiples of others.
+explicacion:
+  es: 'El determinante es $13$, distinto de cero: el [[rango|rango]] es $2$.'
+  en: 'The determinant is $13$, which is not zero: the [[rango|rank]] is $2$.'

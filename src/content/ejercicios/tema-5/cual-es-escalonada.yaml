@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz-escalonada
+enunciado:
+  es: ¿Cuál de estas matrices es escalonada?
+  en: Which of these matrices is in row echelon form?
+opciones:
+- texto:
+    es: La matriz $\begin{pmatrix} 1 & 5 & 2 \\ 0 & 0 & 3 \\ 0 & 0 & 0 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 1 & 5 & 2 \\ 0 & 0 & 3 \\ 0 & 0 & 0 \end{pmatrix}$
+  correcta: true
+  porque:
+    es: Cada fila empieza con más ceros que la anterior.
+    en: Each row starts with more zeros than the previous one.
+- texto:
+    es: La matriz $\begin{pmatrix} 0 & 2 & 1 \\ 3 & 0 & 1 \\ 0 & 0 & 4 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 0 & 2 & 1 \\ 3 & 0 & 1 \\ 0 & 0 & 4 \end{pmatrix}$
+  porque:
+    es: La segunda fila empieza con menos ceros que la primera.
+    en: The second row starts with fewer zeros than the first.
+- texto:
+    es: La matriz $\begin{pmatrix} 1 & 5 & 2 \\ 0 & 0 & 0 \\ 0 & 0 & 3 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 1 & 5 & 2 \\ 0 & 0 & 0 \\ 0 & 0 & 3 \end{pmatrix}$
+  porque:
+    es: La fila de ceros tiene que ir al final.
+    en: The row of zeros must be at the end.
+- texto:
+    es: La matriz $\begin{pmatrix} 1 & 5 & 2 \\ 0 & 4 & 3 \\ 0 & 1 & 0 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 1 & 5 & 2 \\ 0 & 4 & 3 \\ 0 & 1 & 0 \end{pmatrix}$
+  porque:
+    es: Las dos últimas filas empiezan con los mismos ceros.
+    en: The last two rows start with the same number of zeros.
+pistas:
+- es: Cuenta los ceros con los que empieza cada fila.
+  en: Count the zeros at the start of each row.
+explicacion:
+  es: En una [[matriz-escalonada|matriz escalonada]], el número de ceros iniciales aumenta de una fila
+    a la siguiente, y las filas de ceros están al final.
+  en: In [[matriz-escalonada|row echelon form]], the number of leading zeros increases from each row to
+    the next, and rows of zeros are at the end.

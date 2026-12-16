@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: Con $\vec{u} = (2, 0, 1)$ y $\vec{v} = (1, -1, 4)$, calcula $3\vec{u} - 2\vec{v}$.
+  en: With $\vec{u} = (2, 0, 1)$ and $\vec{v} = (1, -1, 4)$, work out $3\vec{u} - 2\vec{v}$.
+respuesta:
+  punto:
+  - '4'
+  - '2'
+  - '-5'
+pistas:
+- es: Multiplica cada vector por su número y suma elemento a elemento.
+  en: Multiply each vector by its number and add entry by entry.
+explicacion:
+  es: El primer elemento es $6 - 2 = 4$, y lo mismo con los demás. La [[combinacion-lineal|combinación
+    lineal]] es $(4, 2, -5)$.
+  en: The first entry is $6 - 2 = 4$, and likewise for the others. The [[combinacion-lineal|linear combination]]
+    is $(4, 2, -5)$.

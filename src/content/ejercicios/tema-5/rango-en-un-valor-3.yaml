@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rango-con-parametro
+- metodo-de-gauss
+enunciado:
+  es: ¿Cuál es el rango de $\begin{pmatrix} 1 & 2 & k \\ 2 & 4 & 6 \\ k & 2k & 9 \end{pmatrix}$ cuando
+    $k = 3$?
+  en: What is the rank of $\begin{pmatrix} 1 & 2 & k \\ 2 & 4 & 6 \\ k & 2k & 9 \end{pmatrix}$ when $k
+    = 3$?
+respuesta:
+  valor: '1'
+pistas:
+- es: Sustituye $k$ antes de empezar.
+  en: Substitute $k$ before you start.
+explicacion:
+  es: 'Con $k = 3$ queda $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ 3 & 6 & 9 \end{pmatrix}$, que tiene
+    $1$ fila independiente: el [[rango|rango]] es $1$.'
+  en: 'With $k = 3$ the matrix is $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ 3 & 6 & 9 \end{pmatrix}$,
+    which has $1$ independent row: the [[rango|rank]] is $1$.'

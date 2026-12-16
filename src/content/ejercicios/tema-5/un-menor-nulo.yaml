@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- rango-por-menores
+enunciado:
+  es: En una matriz $3 \times 4$, un menor de orden $3$ vale cero. ¿Qué se puede asegurar?
+  en: In a $3 \times 4$ matrix, one minor of order $3$ is zero. What can be said for sure?
+opciones:
+- texto:
+    es: Que el rango es $2$
+    en: That the rank is $2$
+  porque:
+    es: Otro menor de orden $3$ puede no ser cero.
+    en: Another minor of order $3$ may not be zero.
+- texto:
+    es: Que el rango es menor que $3$
+    en: That the rank is less than $3$
+  porque:
+    es: Haría falta que los cuatro fueran cero.
+    en: All four would have to be zero.
+- texto:
+    es: 'Nada: falta mirar los otros'
+    en: 'Nothing: the others must be checked'
+  correcta: true
+  porque:
+    es: Hay cuatro en total.
+    en: There are four in all.
+- texto:
+    es: Que el rango es $3$
+    en: That the rank is $3$
+  porque:
+    es: Haría falta uno distinto de cero.
+    en: A non-zero one would be needed.
+pistas:
+- es: ¿Cuántos menores de orden $3$ tiene esa matriz?
+  en: How many minors of order $3$ does that matrix have?
+explicacion:
+  es: Para decir que el [[rango-por-menores|rango]] es menor que $3$ tienen que ser cero **todos** los
+    menores de orden $3$.
+  en: To say that the [[rango-por-menores|rank]] is less than $3$, **all** the minors of order $3$ must
+    be zero.

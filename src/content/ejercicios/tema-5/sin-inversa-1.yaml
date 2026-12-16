@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rango-con-parametro
+- matriz-inversa
+enunciado:
+  es: ¿Para qué valor de $k$ **no** tiene inversa la matriz $\begin{pmatrix} 1 & 2 & 3 \\ 0 & 1 & 4 \\
+    2 & 5 & k \end{pmatrix}$?
+  en: For which value of $k$ does the matrix $\begin{pmatrix} 1 & 2 & 3 \\ 0 & 1 & 4 \\ 2 & 5 & k \end{pmatrix}$
+    **not** have an inverse?
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: No tiene inversa cuando el rango es menor que $3$.
+  en: It has no inverse when the rank is less than $3$.
+- es: Es lo mismo que pedir que el determinante sea cero.
+  en: That is the same as requiring the determinant to be zero.
+explicacion:
+  es: El determinante es $k - 10$, que vale cero con $k = 10$. Ahí el [[rango|rango]] es $2$ y no hay
+    [[matriz-inversa|inversa]].
+  en: The determinant is $k - 10$, which is zero at $k = 10$. There the [[rango|rank]] is $2$ and there
+    is no [[matriz-inversa|inverse]].

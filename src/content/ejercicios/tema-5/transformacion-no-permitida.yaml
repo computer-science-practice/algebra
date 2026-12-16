@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- transformaciones-elementales
+enunciado:
+  es: ¿Cuál de estos cambios puede alterar el rango de una matriz?
+  en: Which of these changes can alter the rank of a matrix?
+opciones:
+- texto:
+    es: Multiplicar una fila por menos uno
+    en: Multiplying a row by minus one
+  porque:
+    es: Se puede deshacer multiplicando otra vez.
+    en: It can be undone by multiplying again.
+- texto:
+    es: Sumar a una fila el triple de otra
+    en: Adding three times another row to a row
+  porque:
+    es: Se puede deshacer restando.
+    en: It can be undone by subtracting.
+- texto:
+    es: Multiplicar una fila por cero
+    en: Multiplying a row by zero
+  correcta: true
+  porque:
+    es: Se borra lo que decía esa fila.
+    en: What that row said is erased.
+- texto:
+    es: Cambiar de sitio dos filas
+    en: Swapping two rows
+  porque:
+    es: Las filas siguen siendo las mismas.
+    en: The rows are still the same.
+pistas:
+- es: ¿Cuál no se puede deshacer?
+  en: Which one cannot be undone?
+explicacion:
+  es: Las [[transformaciones-elementales|transformaciones elementales]] se pueden deshacer, y por eso
+    conservan el rango. Al multiplicar por $0$ se pierde la fila para siempre.
+  en: '[[transformaciones-elementales|Elementary operations]] can be undone, and that is why they keep
+    the rank. Multiplying by $0$ loses the row for ever.'

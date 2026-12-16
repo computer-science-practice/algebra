@@ -1,0 +1,34 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inversa-por-gauss
+enunciado:
+  es: Calcula por el método de Gauss la inversa de $\begin{pmatrix} 1 & 0 & 0 \\ 2 & 1 & 0 \\ -1 & 3 &
+    1 \end{pmatrix}$.
+  en: Find the inverse of $\begin{pmatrix} 1 & 0 & 0 \\ 2 & 1 & 0 \\ -1 & 3 & 1 \end{pmatrix}$ by Gaussian
+    elimination.
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+    - '0'
+  - - '-2'
+    - '1'
+    - '0'
+  - - '7'
+    - '-3'
+    - '1'
+pistas:
+- es: Escribe la identidad a la derecha.
+  en: Write the identity on the right.
+- es: Primero haz ceros debajo de la diagonal y después, encima.
+  en: First make zeros below the diagonal and then above it.
+explicacion:
+  es: Se parte de $\left(\begin{array}{rrr|rrr} 1 & 0 & 0 & 1 & 0 & 0 \\ 2 & 1 & 0 & 0 & 1 & 0 \\ -1 &
+    3 & 1 & 0 & 0 & 1 \end{array}\right)$ y se llega a $\left(\begin{array}{rrr|rrr} 1 & 0 & 0 & 1 & 0
+    & 0 \\ 0 & 1 & 0 & -2 & 1 & 0 \\ 0 & 0 & 1 & 7 & -3 & 1 \end{array}\right)$ con transformaciones de
+    filas. La [[inversa-por-gauss|inversa]] queda a la derecha.
+  en: Start from $\left(\begin{array}{rrr|rrr} 1 & 0 & 0 & 1 & 0 & 0 \\ 2 & 1 & 0 & 0 & 1 & 0 \\ -1 &
+    3 & 1 & 0 & 0 & 1 \end{array}\right)$ and reach $\left(\begin{array}{rrr|rrr} 1 & 0 & 0 & 1 & 0 &
+    0 \\ 0 & 1 & 0 & -2 & 1 & 0 \\ 0 & 0 & 1 & 7 & -3 & 1 \end{array}\right)$ with row operations. The
+    [[inversa-por-gauss|inverse]] is on the right.

@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: ¿Verdadero o falso? El vector $(6, -3)$ es combinación lineal de $(2, -1)$.
+  en: True or false? The vector $(6, -3)$ is a linear combination of $(2, -1)$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Intenta encontrar los números por los que habría que multiplicar.
+  en: Try to find the numbers you would have to multiply by.
+explicacion:
+  es: $(6, -3) = 3 \cdot (2, -1)$. Sí es [[combinacion-lineal|combinación lineal]].
+  en: $(6, -3) = 3 \cdot (2, -1)$. It is a [[combinacion-lineal|linear combination]].

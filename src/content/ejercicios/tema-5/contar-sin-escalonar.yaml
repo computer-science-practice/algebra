@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-gauss
+- rango
+enunciado:
+  es: Alguien dice que el rango de $\begin{pmatrix} 1 & 1 & 2 \\ 1 & 2 & 3 \\ 2 & 3 & 5 \end{pmatrix}$
+    es $3$ "porque no hay ninguna fila de ceros". ¿Qué le falta?
+  en: Someone says that the rank of $\begin{pmatrix} 1 & 1 & 2 \\ 1 & 2 & 3 \\ 2 & 3 & 5 \end{pmatrix}$
+    is $3$ "because there is no row of zeros". What is missing?
+opciones:
+- texto:
+    es: 'Nada: el rango es $3$'
+    en: 'Nothing: the rank is $3$'
+  porque:
+    es: El determinante vale cero.
+    en: The determinant is zero.
+- texto:
+    es: 'Contar las columnas: el rango es $3 + 3 = 6$'
+    en: 'Counting the columns: the rank is $3 + 3 = 6$'
+  porque:
+    es: Filas y columnas no se suman.
+    en: Rows and columns are not added.
+- texto:
+    es: 'Restar una fila: el rango es siempre uno menos, $2$'
+    en: 'Subtracting one row: the rank is always one less, $2$'
+  porque:
+    es: No hay ninguna regla así.
+    en: There is no such rule.
+- texto:
+    es: 'Escalonar antes de contar: el rango es $2$'
+    en: 'Reaching echelon form before counting: the rank is $2$'
+  correcta: true
+  porque:
+    es: La tercera fila es la suma de las otras dos.
+    en: The third row is the sum of the other two.
+pistas:
+- es: Calcula $F_1 + F_2$.
+  en: Work out $F_1 + F_2$.
+explicacion:
+  es: Solo se cuentan filas cuando la matriz está [[matriz-escalonada|escalonada]]. Aquí $F_3 = F_1 +
+    F_2$, y el [[rango|rango]] es $2$.
+  en: Rows are counted only when the matrix is in [[matriz-escalonada|echelon form]]. Here $F_3 = F_1
+    + F_2$, and the [[rango|rank]] is $2$.

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rango-con-parametro
+- metodo-de-gauss
+enunciado:
+  es: ¿Cuál es el rango de $\begin{pmatrix} k & 1 & 1 \\ 1 & k & 1 \\ 1 & 1 & k \end{pmatrix}$ cuando
+    $k = 1$?
+  en: What is the rank of $\begin{pmatrix} k & 1 & 1 \\ 1 & k & 1 \\ 1 & 1 & k \end{pmatrix}$ when $k
+    = 1$?
+respuesta:
+  valor: '1'
+pistas:
+- es: Sustituye $k$ antes de empezar.
+  en: Substitute $k$ before you start.
+explicacion:
+  es: 'Con $k = 1$ queda $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$, que tiene
+    $1$ fila independiente: el [[rango|rango]] es $1$.'
+  en: 'With $k = 1$ the matrix is $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$,
+    which has $1$ independent row: the [[rango|rank]] is $1$.'

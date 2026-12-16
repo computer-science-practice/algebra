@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- combinacion-lineal
+enunciado:
+  es: ¿Verdadero o falso? El vector $(4, -2, 1)$ es combinación lineal de $(1, 0, 0)$ y $(0, 1, 0)$.
+  en: True or false? The vector $(4, -2, 1)$ is a linear combination of $(1, 0, 0)$ and $(0, 1, 0)$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Intenta encontrar los números por los que habría que multiplicar.
+  en: Try to find the numbers you would have to multiply by.
+explicacion:
+  es: Las combinaciones de los otros dos tienen siempre un $0$ en el tercer elemento. No es [[combinacion-lineal|combinación
+    lineal]].
+  en: The combinations of the other two always have a $0$ in the third entry. It is not a [[combinacion-lineal|linear
+    combination]].

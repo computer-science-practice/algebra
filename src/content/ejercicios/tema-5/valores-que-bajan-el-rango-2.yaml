@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- rango-con-parametro
+- rango-por-menores
+enunciado:
+  es: Encuentra todos los valores de $k$ para los que $\begin{pmatrix} 1 & 1 & 1 \\ 1 & k & 1 \\ 1 & 1
+    & k^2 \end{pmatrix}$ **no** tiene rango $3$.
+  en: Find all the values of $k$ for which $\begin{pmatrix} 1 & 1 & 1 \\ 1 & k & 1 \\ 1 & 1 & k^2 \end{pmatrix}$
+    does **not** have rank $3$.
+respuesta:
+  soluciones:
+  - '-1'
+  - '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: El rango es $3$ cuando el determinante no es cero.
+  en: The rank is $3$ when the determinant is not zero.
+- es: El determinante es $(k + 1)(k - 1)^2$.
+  en: The determinant is $(k + 1)(k - 1)^2$.
+explicacion:
+  es: El determinante es $(k + 1)(k - 1)^2$, que se anula en $k = -1$ y $k = 1$. Con $k = -1$, el rango
+    es $2$. Con $k = 1$, el rango es $1$. En los demás casos, el [[rango-con-parametro|rango]] es $3$.
+  en: The determinant is $(k + 1)(k - 1)^2$, which is zero at $k = -1$ and $k = 1$. With $k = -1$, the
+    rank is $2$. With $k = 1$, the rank is $1$. In all other cases, the [[rango-con-parametro|rank]] is
+    $3$.

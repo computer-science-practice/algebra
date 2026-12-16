@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rango-con-parametro
+- independencia-lineal
+enunciado:
+  es: ¿Para qué valor de $k$ son dependientes los vectores $(1, 1, 2)$, $(k, 0, 1)$ y $(2, -1, 0)$?
+  en: For which value of $k$ are the vectors $(1, 1, 2)$, $(k, 0, 1)$ and $(2, -1, 0)$ dependent?
+respuesta:
+  soluciones:
+  - 3/2
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: 'La matriz es cuadrada: usa el determinante.'
+  en: 'The matrix is square: use the determinant.'
+- es: El determinante es $-2k + 3$.
+  en: The determinant is $-2k + 3$.
+explicacion:
+  es: El determinante es $-2k + 3$, que vale cero para $k = \frac{3}{2}$. Ahí el [[rango-con-parametro|rango]]
+    baja de $3$.
+  en: The determinant is $-2k + 3$, which is zero for $k = \frac{3}{2}$. There the [[rango-con-parametro|rank]]
+    drops below $3$.

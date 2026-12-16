@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rango
+enunciado:
+  es: ¿Cuál es el mayor rango que puede tener una matriz $6 \times 3$?
+  en: What is the largest rank that a $6 \times 3$ matrix can have?
+respuesta:
+  valor: '3'
+pistas:
+- es: El rango no pasa ni del número de filas ni del de columnas.
+  en: The rank is never larger than the number of rows or the number of columns.
+explicacion:
+  es: 'El [[rango|rango]] es, como mucho, el menor de los dos números: $3$.'
+  en: 'The [[rango|rank]] is at most the smaller of the two numbers: $3$.'

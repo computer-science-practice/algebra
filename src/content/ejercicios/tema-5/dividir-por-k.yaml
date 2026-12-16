@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- rango-con-parametro
+- transformaciones-elementales
+enunciado:
+  es: Al estudiar un rango con un parámetro, alguien divide una fila entre $k - 2$ para simplificar. ¿Qué
+    hay que tener en cuenta?
+  en: When studying a rank with a parameter, someone divides a row by $k - 2$ to simplify. What must be
+    kept in mind?
+opciones:
+- texto:
+    es: Que hay que dividir también las demás filas
+    en: That the other rows must be divided too
+  porque:
+    es: Cada fila se puede multiplicar por su cuenta.
+    en: Each row can be multiplied on its own.
+- texto:
+    es: Que el rango queda dividido entre $k - 2$
+    en: That the rank gets divided by $k - 2$
+  porque:
+    es: El rango no cambia con un múltiplo no nulo.
+    en: The rank does not change with a non-zero multiple.
+- texto:
+    es: Que el caso $k = 2$ hay que estudiarlo aparte
+    en: That the case $k = 2$ must be studied separately
+  correcta: true
+  porque:
+    es: Ahí se estaría dividiendo entre cero.
+    en: There we would be dividing by zero.
+- texto:
+    es: Que no se puede dividir nunca una fila
+    en: That a row can never be divided
+  porque:
+    es: Sí, si es por un número distinto de cero.
+    en: It can, by a non-zero number.
+pistas:
+- es: ¿Por qué números se puede multiplicar o dividir una fila?
+  en: By which numbers can a row be multiplied or divided?
+explicacion:
+  es: Una [[transformaciones-elementales|transformación elemental]] multiplica por un número distinto
+    de cero. Si $k = 2$ no se puede dividir, así que ese caso se mira aparte.
+  en: An [[transformaciones-elementales|elementary operation]] multiplies by a non-zero number. If $k
+    = 2$ we cannot divide, so that case is looked at separately.

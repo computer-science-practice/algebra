@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rango-con-parametro
+- metodo-de-gauss
+enunciado:
+  es: ¿Cuál es el rango de $\begin{pmatrix} k & 2 & 1 \\ 0 & k & 3 \\ 0 & 0 & k - 1 \end{pmatrix}$ cuando
+    $k = 0$?
+  en: What is the rank of $\begin{pmatrix} k & 2 & 1 \\ 0 & k & 3 \\ 0 & 0 & k - 1 \end{pmatrix}$ when
+    $k = 0$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Sustituye $k$ antes de empezar.
+  en: Substitute $k$ before you start.
+explicacion:
+  es: 'Con $k = 0$ queda $\begin{pmatrix} 0 & 2 & 1 \\ 0 & 0 & 3 \\ 0 & 0 & -1 \end{pmatrix}$, que tiene
+    $2$ filas independientes: el [[rango|rango]] es $2$.'
+  en: 'With $k = 0$ the matrix is $\begin{pmatrix} 0 & 2 & 1 \\ 0 & 0 & 3 \\ 0 & 0 & -1 \end{pmatrix}$,
+    which has $2$ independent rows: the [[rango|rank]] is $2$.'

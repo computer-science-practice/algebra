@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rango-con-parametro
+- independencia-lineal
+enunciado:
+  es: ¿Para qué valores de $k$ es menor que $2$ el rango de $\begin{pmatrix} k & 4 \\ 1 & k \end{pmatrix}$?
+  en: For which values of $k$ is the rank of $\begin{pmatrix} k & 4 \\ 1 & k \end{pmatrix}$ less than
+    $2$?
+respuesta:
+  soluciones:
+  - '-2'
+  - '2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: 'La matriz es cuadrada: usa el determinante.'
+  en: 'The matrix is square: use the determinant.'
+- es: El determinante es $k^2 - 4$.
+  en: The determinant is $k^2 - 4$.
+explicacion:
+  es: El determinante es $k^2 - 4$, que vale cero para $k = -2$ o $k = 2$. Ahí el [[rango-con-parametro|rango]]
+    baja de $2$.
+  en: The determinant is $k^2 - 4$, which is zero for $k = -2$ or $k = 2$. There the [[rango-con-parametro|rank]]
+    drops below $2$.

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rango-por-menores
+enunciado:
+  es: En $\begin{pmatrix} 1 & -1 & 2 \\ 0 & 3 & 4 \\ 6 & 2 & 1 \end{pmatrix}$, calcula el menor de orden
+    $2$ que forman las filas $2$ y $3$ con las columnas $1$ y $2$.
+  en: In $\begin{pmatrix} 1 & -1 & 2 \\ 0 & 3 & 4 \\ 6 & 2 & 1 \end{pmatrix}$, find the minor of order
+    $2$ formed by rows $2$ and $3$ and columns $1$ and $2$.
+respuesta:
+  valor: '-18'
+pistas:
+- es: Quédate solo con los cuatro números donde se cruzan y calcula el determinante.
+  en: Keep only the four numbers where they cross and find the determinant.
+explicacion:
+  es: Queda $\begin{vmatrix} 0 & 3 \\ 6 & 2 \end{vmatrix} = -18$. Como no es cero, el [[rango-por-menores|rango]]
+    es al menos $2$.
+  en: This leaves $\begin{vmatrix} 0 & 3 \\ 6 & 2 \end{vmatrix} = -18$. Since it is not zero, the [[rango-por-menores|rank]]
+    is at least $2$.

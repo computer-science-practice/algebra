@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- inversa-por-gauss
+enunciado:
+  es: Al buscar la inversa por Gauss, a la izquierda de la raya aparece una fila de ceros. ¿Qué significa?
+  en: While finding the inverse by Gaussian elimination, a row of zeros appears on the left of the bar.
+    What does it mean?
+opciones:
+- texto:
+    es: Que hay un error de cálculo
+    en: That there is a calculation mistake
+  porque:
+    es: Puede pasar sin ningún error.
+    en: It can happen without any mistake.
+- texto:
+    es: Que hay que cambiar esa fila por otra y seguir
+    en: That this row must be swapped with another to go on
+  porque:
+    es: La fila de ceros seguiría estando.
+    en: The row of zeros would still be there.
+- texto:
+    es: Que la matriz no tiene inversa
+    en: That the matrix has no inverse
+  correcta: true
+  porque:
+    es: Su rango no llega al máximo.
+    en: Its rank does not reach the maximum.
+- texto:
+    es: Que la inversa tiene una fila de ceros
+    en: That the inverse has a row of zeros
+  porque:
+    es: Una matriz con una fila de ceros no puede ser una inversa.
+    en: A matrix with a row of zeros cannot be an inverse.
+pistas:
+- es: ¿Qué rango tiene la matriz de partida?
+  en: What is the rank of the original matrix?
+explicacion:
+  es: Una fila de ceros a la izquierda dice que el rango es menor que $n$. Entonces el determinante es
+    $0$ y no hay [[matriz-inversa|inversa]].
+  en: A row of zeros on the left says that the rank is less than $n$. Then the determinant is $0$ and
+    there is no [[matriz-inversa|inverse]].

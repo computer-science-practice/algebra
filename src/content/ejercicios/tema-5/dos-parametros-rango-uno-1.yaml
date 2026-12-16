@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- rango
+- independencia-lineal
+enunciado:
+  es: Encuentra $(a, b)$ para que $\begin{pmatrix} 1 & 2 & a \\ 3 & b & 6 \end{pmatrix}$ tenga rango $1$.
+  en: Find $(a, b)$ so that $\begin{pmatrix} 1 & 2 & a \\ 3 & b & 6 \end{pmatrix}$ has rank $1$.
+respuesta:
+  punto:
+  - '2'
+  - '6'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Con rango $1$, todas las filas son proporcionales.
+  en: With rank $1$, all the rows are proportional.
+explicacion:
+  es: Todas las filas tienen que ser múltiplos de una. Sale $a = 2$ y $b = 6$, y la matriz es $\begin{pmatrix}
+    1 & 2 & 2 \\ 3 & 6 & 6 \end{pmatrix}$, de [[rango|rango]] $1$.
+  en: All the rows must be multiples of one. This gives $a = 2$ and $b = 6$, and the matrix is $\begin{pmatrix}
+    1 & 2 & 2 \\ 3 & 6 & 6 \end{pmatrix}$, of [[rango|rank]] $1$.

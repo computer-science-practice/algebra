@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- rango
+- combinacion-lineal
+enunciado:
+  es: Una matriz $5 \times 5$ tiene $a_{ij} = i + j$. ¿Cuál es su rango?
+  en: A $5 \times 5$ matrix has $a_{ij} = i + j$. What is its rank?
+respuesta:
+  valor: '2'
+pistas:
+- es: Escribe las dos primeras filas y compáralas.
+  en: Write the first two rows and compare them.
+explicacion:
+  es: 'Cada fila es la anterior más $(1, 1, \dots, 1)$: todas son combinaciones de la primera y de esa.
+    El [[rango|rango]] es $2$.'
+  en: 'Each row is the previous one plus $(1, 1, \dots, 1)$: all of them are combinations of the first
+    one and that one. The [[rango|rank]] is $2$.'
