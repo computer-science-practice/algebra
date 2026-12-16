@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: Un subespacio de $\mathbb{R}^5$ está dado por $4$ ecuaciones homogéneas. ¿Qué se sabe de su dimensión?
+  en: A subspace of $\mathbb{R}^5$ is given by $4$ homogeneous equations. What is known about its dimension?
+opciones:
+- texto:
+    es: Que es $1$ o menos
+    en: It is $1$ or less
+  porque:
+    es: Con rango menor que $4$, la dimensión sube.
+    en: With rank less than $4$, the dimension goes up.
+- texto:
+    es: Que es $4$
+    en: It is $4$
+  porque:
+    es: Las ecuaciones quitan dimensiones, no las dan.
+    en: Equations take dimensions away, they do not give them.
+- texto:
+    es: Que es $1$ o más
+    en: It is $1$ or more
+  correcta: true
+  porque:
+    es: Alguna ecuación puede sobrar.
+    en: Some equation may be redundant.
+- texto:
+    es: Que es exactamente $1$
+    en: It is exactly $1$
+  porque:
+    es: Solo si las cuatro son independientes.
+    en: Only if all four are independent.
+pistas:
+- es: La dimensión es $5$ menos el rango.
+  en: The dimension is $5$ minus the rank.
+explicacion:
+  es: $\dim S = 5 - \operatorname{rg}(A)$, y el rango es $4$ como mucho. En las [[ecuaciones-de-un-subespacio|ecuaciones
+    de un subespacio]] solo cuentan las independientes.
+  en: $\dim S = 5 - \operatorname{rg}(A)$, and the rank is at most $4$. In the [[ecuaciones-de-un-subespacio|equations
+    of a subspace]], only the independent ones count.

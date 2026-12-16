@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- subespacio-vectorial
+enunciado:
+  es: '¿Verdadero o falso? El conjunto $\{(x, y) : x = 3y\}$ es un subespacio de $\mathbb{R}^2$.'
+  en: 'True or false? The set $\{(x, y) : x = 3y\}$ is a subspace of $\mathbb{R}^2$.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Mira primero si contiene al vector cero. Después, si al sumar o multiplicar se sale de él.
+  en: First check whether it contains the zero vector. Then, whether adding or multiplying takes us out
+    of it.
+explicacion:
+  es: 'Si $x = 3y$ en dos vectores, también en su suma y en sus múltiplos: sí es un [[subespacio-vectorial|subespacio]].'
+  en: 'If $x = 3y$ in two vectors, it also holds in their sum and their multiples: it is a [[subespacio-vectorial|subspace]].'

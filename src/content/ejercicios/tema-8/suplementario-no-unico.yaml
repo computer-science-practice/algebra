@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- suma-directa
+enunciado:
+  es: $S$ es el plano $z = 0$ de $\mathbb{R}^3$. ¿Qué recta $T$ cumple $S \oplus T = \mathbb{R}^3$?
+  en: $S$ is the plane $z = 0$ of $\mathbb{R}^3$. Which line $T$ satisfies $S \oplus T = \mathbb{R}^3$?
+opciones:
+- texto:
+    es: Cualquier recta por el origen
+    en: Any line through the origin
+  porque:
+    es: Si está en $S$, la suma es $S$.
+    en: If it is in $S$, the sum is $S$.
+- texto:
+    es: Cualquier recta por el origen que no esté en $S$
+    en: Any line through the origin that is not in $S$
+  correcta: true
+  porque:
+    es: Por ejemplo, la de $(0, 0, 1)$ o la de $(5, 2, 1)$.
+    en: For example, that of $(0, 0, 1)$ or that of $(5, 2, 1)$.
+- texto:
+    es: Ninguna, porque hace falta otro plano
+    en: None, because another plane is needed
+  porque:
+    es: '$2 + 1 = 3$: con una recta basta.'
+    en: '$2 + 1 = 3$: a line is enough.'
+- texto:
+    es: Solo el eje $Z$
+    en: Only the $z$ axis
+  porque:
+    es: $\langle (1, 1, 1) \rangle$ también vale.
+    en: $\langle (1, 1, 1) \rangle$ also works.
+pistas:
+- es: 'Dimensiones: $2 + 1 = 3$ si la intersección es solo $\vec{0}$.'
+  en: 'Dimensions: $2 + 1 = 3$ if the intersection is only $\vec{0}$.'
+explicacion:
+  es: 'Un subespacio tiene muchos suplementarios: basta con que la [[suma-directa|suma sea directa]] y
+    llene el espacio.'
+  en: 'A subspace has many complements: the [[suma-directa|sum just has to be direct]] and fill the space.'

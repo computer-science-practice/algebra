@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- subespacio-vectorial
+enunciado:
+  es: '¿Verdadero o falso? El conjunto $\{(x, y, z) : x = y = z\}$ es un subespacio de $\mathbb{R}^3$.'
+  en: 'True or false? The set $\{(x, y, z) : x = y = z\}$ is a subspace of $\mathbb{R}^3$.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Mira primero si contiene al vector cero. Después, si al sumar o multiplicar se sale de él.
+  en: First check whether it contains the zero vector. Then, whether adding or multiplying takes us out
+    of it.
+explicacion:
+  es: 'Es la recta de los múltiplos de $(1, 1, 1)$: sí es un [[subespacio-vectorial|subespacio]].'
+  en: 'It is the line of the multiples of $(1, 1, 1)$: it is a [[subespacio-vectorial|subspace]].'

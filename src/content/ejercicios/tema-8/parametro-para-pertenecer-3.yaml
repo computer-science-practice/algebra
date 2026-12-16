@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- subespacio-generado
+enunciado:
+  es: ¿Para qué valor de $k$ está $(k, 4, 2)$ en $\langle (1, 2, 0), (3, 1, 5) \rangle$?
+  en: For which value of $k$ is $(k, 4, 2)$ in $\langle (1, 2, 0), (3, 1, 5) \rangle$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Tiene que ser combinación lineal de los generadores.
+  en: It must be a linear combination of the generators.
+- es: Es lo mismo que pedir que el rango siga siendo $2$.
+  en: That is the same as requiring the rank to stay at $2$.
+explicacion:
+  es: Con las coordenadas sin $k$ se hallan los coeficientes y con la otra, $k = 3$. Solo así el vector
+    está en el [[subespacio-generado|subespacio generado]].
+  en: The coordinates without $k$ give the coefficients, and the other one, $k = 3$. Only then is the
+    vector in the [[subespacio-generado|span]].

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- suma-directa
+enunciado:
+  es: $\mathbb{R}^3$ es la suma directa de $S = \langle (1, 1, 0), (0, 1, 1) \rangle$ y $T = \langle (1,
+    0, 1) \rangle$. Al escribir $(5, 3, 4)$ como uno de $S$ más uno de $T$, ¿cuál es el de $S$?
+  en: $\mathbb{R}^3$ is the direct sum of $S = \langle (1, 1, 0), (0, 1, 1) \rangle$ and $T = \langle
+    (1, 0, 1) \rangle$. When writing $(5, 3, 4)$ as one from $S$ plus one from $T$, which is the one from
+    $S$?
+respuesta:
+  punto:
+  - '2'
+  - '3'
+  - '1'
+pistas:
+- es: Escribe el vector como combinación de los generadores de los dos.
+  en: Write the vector as a combination of the generators of both.
+- es: Después, junta solo la parte de $S$.
+  en: Then put together only the part from $S$.
+explicacion:
+  es: '$(5, 3, 4) = (2, 3, 1) + (3, 0, 3)$: el primero está en $S$ y el segundo, en $T$. En una [[suma-directa|suma
+    directa]] solo hay una forma de hacerlo.'
+  en: '$(5, 3, 4) = (2, 3, 1) + (3, 0, 3)$: the first is in $S$ and the second, in $T$. In a [[suma-directa|direct
+    sum]] there is only one way to do it.'

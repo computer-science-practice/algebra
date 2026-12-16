@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- espacio-vectorial
+enunciado:
+  es: ¿Cuál de estos conjuntos es un espacio vectorial?
+  en: Which of these sets is a vector space?
+opciones:
+- texto:
+    es: Los polinomios de grado exactamente $2$
+    en: The polynomials of degree exactly $2$
+  porque:
+    es: $x^2 + (-x^2) = 0$ no tiene grado $2$.
+    en: $x^2 + (-x^2) = 0$ does not have degree $2$.
+- texto:
+    es: Las matrices $2 \times 2$
+    en: The $2 \times 2$ matrices
+  correcta: true
+  porque:
+    es: Al sumarlas o multiplicarlas por un número salen matrices $2 \times 2$.
+    en: Adding them or multiplying them by a number gives $2 \times 2$ matrices.
+- texto:
+    es: Las matrices con determinante $1$
+    en: The matrices with determinant $1$
+  porque:
+    es: La suma de dos no suele tener determinante $1$.
+    en: The sum of two does not usually have determinant $1$.
+- texto:
+    es: Los números enteros
+    en: The integers
+  porque:
+    es: $\frac{1}{2} \cdot 3$ no es entero.
+    en: $\frac{1}{2} \cdot 3$ is not an integer.
+pistas:
+- es: Suma dos elementos y multiplica uno por un número. ¿Te sales?
+  en: Add two elements and multiply one by a number. Do you leave the set?
+explicacion:
+  es: En un [[espacio-vectorial|espacio vectorial]] no se sale ni al sumar ni al multiplicar por un número
+    cualquiera.
+  en: In a [[espacio-vectorial|vector space]] we never leave it by adding or by multiplying by any number.

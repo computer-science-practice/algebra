@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- interseccion-de-subespacios
+enunciado:
+  es: $S$ es el plano $x + y - z = 0$ y $T$, el plano $x - y + z = 0$. Encuentra una base de $S \cap T$.
+  en: $S$ is the plane $x + y - z = 0$ and $T$, the plane $x - y + z = 0$. Find a basis of $S \cap T$.
+respuesta:
+  base:
+  - - '0'
+    - '1'
+    - '1'
+pistas:
+- es: En la intersección se cumplen las dos ecuaciones.
+  en: Both equations hold in the intersection.
+- es: 'Resuelve el sistema: quedará un parámetro.'
+  en: 'Solve the system: one parameter will be left.'
+explicacion:
+  es: Las soluciones de $\left\{\begin{aligned} x + y - z &= 0 \\ x - y + z &= 0 \end{aligned}\right.$
+    son los múltiplos de $(0, 1, 1)$. La [[interseccion-de-subespacios|intersección]] es una recta.
+  en: The solutions of $\left\{\begin{aligned} x + y - z &= 0 \\ x - y + z &= 0 \end{aligned}\right.$
+    are the multiples of $(0, 1, 1)$. The [[interseccion-de-subespacios|intersection]] is a line.

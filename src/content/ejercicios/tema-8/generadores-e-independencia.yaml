@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- dimension
+- base
+enunciado:
+  es: Cuatro vectores generan $\mathbb{R}^3$. ¿Qué se puede asegurar?
+  en: Four vectors span $\mathbb{R}^3$. What can be said for sure?
+opciones:
+- texto:
+    es: Que se puede quitar cualquiera de ellos
+    en: Any of them can be removed
+  porque:
+    es: En $(1, 0, 0)$, $(0, 1, 0)$, $(0, 0, 1)$, $(0, 0, 2)$ no se puede quitar el primero.
+    en: In $(1, 0, 0)$, $(0, 1, 0)$, $(0, 0, 1)$, $(0, 0, 2)$ the first cannot be removed.
+- texto:
+    es: Que sobra exactamente uno para tener una base
+    en: Exactly one is redundant to have a basis
+  correcta: true
+  porque:
+    es: Una base de $\mathbb{R}^3$ tiene tres.
+    en: A basis of $\mathbb{R}^3$ has three.
+- texto:
+    es: Que son una base
+    en: They are a basis
+  porque:
+    es: 'Son dependientes: hay más de tres.'
+    en: 'They are dependent: there are more than three.'
+- texto:
+    es: Que son independientes
+    en: They are independent
+  porque:
+    es: En $\mathbb{R}^3$ no puede haber cuatro independientes.
+    en: There cannot be four independent ones in $\mathbb{R}^3$.
+pistas:
+- es: ¿Cuántos vectores tiene una base de $\mathbb{R}^3$?
+  en: How many vectors are in a basis of $\mathbb{R}^3$?
+explicacion:
+  es: De un sistema generador siempre se puede sacar una [[base|base]] quitando los que sobran, pero no
+    vale quitar uno cualquiera.
+  en: A [[base|basis]] can always be obtained from a spanning set by removing the redundant vectors, but
+    not just any of them.

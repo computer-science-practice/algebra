@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- interseccion-de-subespacios
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: Encuentra una base de $S \cap T$, con $S = \langle (1, 2, 0), (0, 1, 1) \rangle$ y $T = \langle
+    (1, 0, 1), (0, 1, 0) \rangle$.
+  en: Find a basis of $S \cap T$, with $S = \langle (1, 2, 0), (0, 1, 1) \rangle$ and $T = \langle (1,
+    0, 1), (0, 1, 0) \rangle$.
+respuesta:
+  base:
+  - - '1'
+    - '3'
+    - '1'
+pistas:
+- es: Pasa cada subespacio a ecuaciones.
+  en: Write each subspace with equations.
+- es: Junta todas las ecuaciones y resuelve el sistema.
+  en: Put all the equations together and solve the system.
+explicacion:
+  es: $S$ es $2x - y + z = 0$; $T$, $x - z = 0$. Al resolverlas juntas, la [[interseccion-de-subespacios|intersección]]
+    es $\langle (1, 3, 1) \rangle$.
+  en: $S$ is $2x - y + z = 0$; $T$, $x - z = 0$. Solving them together, the [[interseccion-de-subespacios|intersection]]
+    is $\langle (1, 3, 1) \rangle$.

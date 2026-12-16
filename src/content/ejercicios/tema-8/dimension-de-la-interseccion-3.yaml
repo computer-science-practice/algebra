@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- formula-de-grassmann
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: En $\mathbb{R}^4$, $S$ está dado por $x + y + z + u = 0$, y $T = \langle (1, -1, 0, 0), (0, 0, 1,
+    -1) \rangle$. ¿Cuál es la dimensión de $S \cap T$?
+  en: In $\mathbb{R}^4$, $S$ is given by $x + y + z + u = 0$, and $T = \langle (1, -1, 0, 0), (0, 0, 1,
+    -1) \rangle$. What is the dimension of $S \cap T$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Escribe un vector cualquiera de $T$ y pide que cumpla las ecuaciones de $S$.
+  en: Write any vector of $T$ and require it to satisfy the equations of $S$.
+- es: O calcula $\dim(S + T)$ y usa Grassmann.
+  en: Or find $\dim(S + T)$ and use Grassmann.
+explicacion:
+  es: $\dim S = 3$, $\dim T = 2$ y $\dim(S + T) = 3$. Por la [[formula-de-grassmann|fórmula de Grassmann]],
+    $3 + 2 - 3 = 2$.
+  en: $\dim S = 3$, $\dim T = 2$ and $\dim(S + T) = 3$. By [[formula-de-grassmann|Grassmann's formula]],
+    $3 + 2 - 3 = 2$.

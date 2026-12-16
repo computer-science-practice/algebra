@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- subespacio-generado
+enunciado:
+  es: ¿Cuál de estos es igual que $\langle (1, 0, 1), (0, 1, 0) \rangle$?
+  en: Which of these equals $\langle (1, 0, 1), (0, 1, 0) \rangle$?
+opciones:
+- texto:
+    es: El generado por $(1, 1, 0)$ y $(0, 0, 1)$
+    en: The span of $(1, 1, 0)$ and $(0, 0, 1)$
+  porque:
+    es: No contiene a $(0, 1, 0)$.
+    en: It does not contain $(0, 1, 0)$.
+- texto:
+    es: El generado por $(1, 0, 1)$ y $(2, 0, 2)$
+    en: The span of $(1, 0, 1)$ and $(2, 0, 2)$
+  porque:
+    es: Tiene dimensión $1$.
+    en: It has dimension $1$.
+- texto:
+    es: El generado por $(1, 0, 0)$ y $(0, 1, 0)$
+    en: The span of $(1, 0, 0)$ and $(0, 1, 0)$
+  porque:
+    es: No contiene a $(1, 0, 1)$.
+    en: It does not contain $(1, 0, 1)$.
+- texto:
+    es: El generado por $(1, 1, 1)$ y $(1, -1, 1)$
+    en: The span of $(1, 1, 1)$ and $(1, -1, 1)$
+  correcta: true
+  porque:
+    es: Son combinaciones de los otros dos, y son independientes.
+    en: They are combinations of the other two, and they are independent.
+pistas:
+- es: Todos sus vectores cumplen $x = z$.
+  en: All its vectors satisfy $x = z$.
+explicacion:
+  es: Los dos son el plano $x = z$. Un mismo [[subespacio-generado|subespacio]] tiene muchos generadores.
+  en: Both are the plane $x = z$. One [[subespacio-generado|subspace]] has many generators.

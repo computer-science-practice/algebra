@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- base
+- subespacio-generado
+enunciado:
+  es: Encuentra una base de $\langle (1, 2, 0, 1), (2, 4, 1, 0), (1, 2, 1, -1) \rangle$.
+  en: Find a basis of $\langle (1, 2, 0, 1), (2, 4, 1, 0), (1, 2, 1, -1) \rangle$.
+respuesta:
+  base:
+  - - '1'
+    - '2'
+    - '0'
+    - '1'
+  - - '0'
+    - '0'
+    - '1'
+    - '-2'
+pistas:
+- es: Pon los vectores como filas y escalona.
+  en: Write the vectors as rows and take the matrix to echelon form.
+- es: La dimensión es $2$.
+  en: The dimension is $2$.
+explicacion:
+  es: $\begin{aligned} & \begin{pmatrix} 1 & 2 & 0 & 1 \\ 2 & 4 & 1 & 0 \\ 1 & 2 & 1 & -1 \end{pmatrix}
+    \xrightarrow{\begin{subarray}{l} F_2 - 2F_1 \\ F_3 - F_1 \end{subarray}} \begin{pmatrix} 1 & 2 & 0
+    & 1 \\ 0 & 0 & 1 & -2 \\ 0 & 0 & 1 & -2 \end{pmatrix} \\ & \xrightarrow{\begin{subarray}{l} F_3 -
+    F_2 \end{subarray}} \begin{pmatrix} 1 & 2 & 0 & 1 \\ 0 & 0 & 1 & -2 \\ 0 & 0 & 0 & 0 \end{pmatrix}
+    \end{aligned}$. Las filas no nulas, $(1, 2, 0, 1)$ y $(0, 0, 1, -2)$, son una [[base|base]]. Vale
+    cualquier otra con $2$ vectores.
+  en: $\begin{aligned} & \begin{pmatrix} 1 & 2 & 0 & 1 \\ 2 & 4 & 1 & 0 \\ 1 & 2 & 1 & -1 \end{pmatrix}
+    \xrightarrow{\begin{subarray}{l} F_2 - 2F_1 \\ F_3 - F_1 \end{subarray}} \begin{pmatrix} 1 & 2 & 0
+    & 1 \\ 0 & 0 & 1 & -2 \\ 0 & 0 & 1 & -2 \end{pmatrix} \\ & \xrightarrow{\begin{subarray}{l} F_3 -
+    F_2 \end{subarray}} \begin{pmatrix} 1 & 2 & 0 & 1 \\ 0 & 0 & 1 & -2 \\ 0 & 0 & 0 & 0 \end{pmatrix}
+    \end{aligned}$. The non-zero rows, $(1, 2, 0, 1)$ and $(0, 0, 1, -2)$, are a [[base|basis]]. Any other
+    with $2$ vectors also works.

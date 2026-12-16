@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: Escribe las ecuaciones de $\langle (2, 0, 3) \rangle$ en $\mathbb{R}^3$, separadas con un punto
+    y coma.
+  en: Write the equations of $\langle (2, 0, 3) \rangle$ in $\mathbb{R}^3$, separated with a semicolon.
+respuesta:
+  ecuaciones:
+  - y = 0
+  - 3x - 2z = 0
+variables:
+- x
+- y
+- z
+pistas:
+- es: Hacen falta $3 - 1 = 2$ ecuaciones.
+  en: You need $3 - 1 = 2$ equations.
+- es: Escribe $(x, y, z) = t\vec{v}$ y quita $t$.
+  en: Write $(x, y, z) = t\vec{v}$ and eliminate $t$.
+explicacion:
+  es: Al quitar $t$ en $(2t, 0, 3t)$ quedan $y = 0$ y $3x - 2z = 0$. Son las [[ecuaciones-de-un-subespacio|ecuaciones]],
+    y valen otras dos que den la misma recta.
+  en: Eliminating $t$ from $(2t, 0, 3t)$ leaves $y = 0$ and $3x - 2z = 0$. These are the [[ecuaciones-de-un-subespacio|equations]],
+    and any other two that give the same line also work.

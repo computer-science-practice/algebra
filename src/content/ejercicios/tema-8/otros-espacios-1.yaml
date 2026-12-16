@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- espacio-vectorial
+- ecuaciones-de-un-subespacio
+- dimension
+enunciado:
+  es: ¿Cuál es la dimensión del subespacio de las matrices $2 \times 2$ que cumplen $A = A^T$?
+  en: What is the dimension of the subspace of the $2 \times 2$ matrices that satisfy $A = A^T$?
+respuesta:
+  valor: '3'
+pistas:
+- es: Trata los coeficientes como las coordenadas de un vector.
+  en: Treat the coefficients as the coordinates of a vector.
+- es: Escribe las condiciones como ecuaciones y cuenta las independientes.
+  en: Write the conditions as equations and count the independent ones.
+explicacion:
+  es: 'Son las de la forma $\begin{pmatrix} a & b \\ b & c \end{pmatrix}$: tres números libres. La [[dimension|dimensión]]
+    es $3$.'
+  en: 'They are of the form $\begin{pmatrix} a & b \\ b & c \end{pmatrix}$: three free numbers. The [[dimension|dimension]]
+    is $3$.'

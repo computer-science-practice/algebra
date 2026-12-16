@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: Escribe la ecuación, con $x$ e $y$, del subespacio $\langle (3, 1) \rangle$ de $\mathbb{R}^2$.
+  en: Write the equation, in $x$ and $y$, of the subspace $\langle (3, 1) \rangle$ of $\mathbb{R}^2$.
+respuesta:
+  ecuaciones:
+  - x - 3y = 0
+variables:
+- x
+- y
+pistas:
+- es: Es una recta por el origen. ¿Qué relación hay entre las dos coordenadas?
+  en: It is a line through the origin. How are the two coordinates related?
+explicacion:
+  es: Los vectores son $t(3, 1)$, y todos cumplen $x - 3y = 0$. Es una [[ecuaciones-de-un-subespacio|ecuación]]
+    con $2 - 1 = 1$ dimensión.
+  en: The vectors are $t(3, 1)$, and they all satisfy $x - 3y = 0$. It is one [[ecuaciones-de-un-subespacio|equation]],
+    leaving $2 - 1 = 1$ dimension.

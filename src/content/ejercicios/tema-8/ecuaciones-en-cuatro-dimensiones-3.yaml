@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: Escribe ecuaciones, con $x$, $y$, $z$, $u$, del subespacio $\langle (1, 0, 0, 1), (0, 1, 0, 1),
+    (0, 0, 1, 1) \rangle$ de $\mathbb{R}^4$.
+  en: Write equations, in $x$, $y$, $z$, $u$, of the subspace $\langle (1, 0, 0, 1), (0, 1, 0, 1), (0,
+    0, 1, 1) \rangle$ of $\mathbb{R}^4$.
+respuesta:
+  ecuaciones:
+  - x + y + z - u = 0
+variables:
+- x
+- y
+- z
+- u
+pistas:
+- es: 'La dimensión es $3$: hacen falta $4 - 3 = 1$ ecuación.'
+  en: 'The dimension is $3$: you need $4 - 3 = 1$ equation.'
+- es: Escribe $(x, y, z, u)$ como combinación de los generadores y quita los parámetros.
+  en: Write $(x, y, z, u)$ as a combination of the generators and eliminate the parameters.
+explicacion:
+  es: Al quitar los parámetros queda $x + y + z - u = 0$. Los generadores cumplen esa [[ecuaciones-de-un-subespacio|ecuación]],
+    y es una, la justa.
+  en: Eliminating the parameters leaves $x + y + z - u = 0$. The generators satisfy that [[ecuaciones-de-un-subespacio|equation]],
+    and there is one, the right number.

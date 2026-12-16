@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- base
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: Escribe una base del subespacio formado por los vectores $(s - t, s, t)$.
+  en: Write a basis of the subspace formed by the vectors $(s - t, s, t)$.
+respuesta:
+  base:
+  - - '1'
+    - '1'
+    - '0'
+  - - '-1'
+    - '0'
+    - '1'
+pistas:
+- es: Separa la parte de cada parámetro.
+  en: Separate the part of each parameter.
+explicacion:
+  es: $(s - t, s, t) = s(1, 1, 0) + t(-1, 0, 1)$. Una [[base|base]] es $(1, 1, 0)$ y $(-1, 0, 1)$.
+  en: $(s - t, s, t) = s(1, 1, 0) + t(-1, 0, 1)$. A [[base|basis]] is $(1, 1, 0)$ and $(-1, 0, 1)$.

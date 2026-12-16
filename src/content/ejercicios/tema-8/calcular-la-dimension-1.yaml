@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dimension
+enunciado:
+  es: Calcula la dimensión de $\langle (1, 2, 3, 4), (2, 3, 4, 5), (3, 5, 7, 9) \rangle$.
+  en: Find the dimension of $\langle (1, 2, 3, 4), (2, 3, 4, 5), (3, 5, 7, 9) \rangle$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Es el rango de los vectores.
+  en: It is the rank of the vectors.
+- es: Escalona la matriz que los tiene como filas.
+  en: Take to echelon form the matrix that has them as rows.
+explicacion:
+  es: 'El rango de la matriz que forman es $2$: es la [[dimension|dimensión]].'
+  en: 'The rank of the matrix they form is $2$: this is the [[dimension|dimension]].'

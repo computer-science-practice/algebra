@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- formula-de-grassmann
+enunciado:
+  es: En $\mathbb{R}^3$, dos subespacios de dimensión $2$ distintos. ¿Cuál es la dimensión de su intersección?
+  en: In $\mathbb{R}^3$, two different subspaces of dimension $2$. What is the dimension of their intersection?
+opciones:
+- texto:
+    es: Siempre es $0$
+    en: It is always $0$
+  porque:
+    es: Entonces la suma tendría dimensión $4$.
+    en: Then the sum would have dimension $4$.
+- texto:
+    es: Siempre es $1$
+    en: It is always $1$
+  correcta: true
+  porque:
+    es: 'La suma es $\mathbb{R}^3$: $2 + 2 - 3 = 1$.'
+    en: 'The sum is $\mathbb{R}^3$: $2 + 2 - 3 = 1$.'
+- texto:
+    es: Puede ser $0$ o $1$
+    en: It may be $0$ or $1$
+  porque:
+    es: Con $0$ no cabrían en $\mathbb{R}^3$.
+    en: With $0$ they would not fit in $\mathbb{R}^3$.
+- texto:
+    es: Siempre es $2$
+    en: It is always $2$
+  porque:
+    es: Entonces serían el mismo.
+    en: Then they would be the same one.
+pistas:
+- es: Al ser distintos, la suma es más grande que un plano.
+  en: Since they are different, the sum is larger than a plane.
+explicacion:
+  es: 'La suma tiene dimensión $3$, y la [[formula-de-grassmann|fórmula de Grassmann]] da $2 + 2 - 3 =
+    1$: una recta.'
+  en: 'The sum has dimension $3$, and [[formula-de-grassmann|Grassmann''s formula]] gives $2 + 2 - 3 =
+    1$: a line.'

@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- subespacio-vectorial
+enunciado:
+  es: '¿Verdadero o falso? El conjunto $\{(x, y, z) : z = 0\}$ es un subespacio de $\mathbb{R}^3$.'
+  en: 'True or false? The set $\{(x, y, z) : z = 0\}$ is a subspace of $\mathbb{R}^3$.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Mira primero si contiene al vector cero. Después, si al sumar o multiplicar se sale de él.
+  en: First check whether it contains the zero vector. Then, whether adding or multiplying takes us out
+    of it.
+explicacion:
+  es: 'Es el plano de los ejes $X$ e $Y$, que pasa por el origen: sí es un [[subespacio-vectorial|subespacio]].'
+  en: 'It is the plane of the $x$ and $y$ axes, which goes through the origin: it is a [[subespacio-vectorial|subspace]].'

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dimension
+- subespacio-generado
+enunciado:
+  es: ¿Cuál es la dimensión de $\langle (1, 0, 0), (0, 1, 0), (1, 1, 0) \rangle$?
+  en: What is the dimension of $\langle (1, 0, 0), (0, 1, 0), (1, 1, 0) \rangle$?
+respuesta:
+  valor: '2'
+pistas:
+- es: ¿Cuántos de los vectores son independientes?
+  en: How many of the vectors are independent?
+explicacion:
+  es: 'Hay dos vectores independientes: la [[dimension|dimensión]] es $2$.'
+  en: 'There are two independent vectors: the [[dimension|dimension]] is $2$.'

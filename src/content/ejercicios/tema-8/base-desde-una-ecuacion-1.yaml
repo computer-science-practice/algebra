@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuaciones-de-un-subespacio
+- base
+enunciado:
+  es: Encuentra una base del subespacio de $\mathbb{R}^3$ dado por $x + 2y - z = 0$.
+  en: Find a basis of the subspace of $\mathbb{R}^3$ given by $x + 2y - z = 0$.
+respuesta:
+  base:
+  - - '2'
+    - '-1'
+    - '0'
+  - - '1'
+    - '0'
+    - '1'
+pistas:
+- es: Tiene dimensión $3 - 1 = 2$.
+  en: It has dimension $3 - 1 = 2$.
+- es: 'Despeja una incógnita y da valores a las otras: un $1$ a una y ceros a las demás.'
+  en: 'Solve for one unknown and give values to the others: a $1$ to one and zeros to the rest.'
+explicacion:
+  es: 'Los vectores $(2, -1, 0)$ y $(1, 0, 1)$ cumplen la [[ecuaciones-de-un-subespacio|ecuación]] y son
+    independientes: como la dimensión es $2$, son una base.'
+  en: 'The vectors $(2, -1, 0)$ and $(1, 0, 1)$ satisfy the [[ecuaciones-de-un-subespacio|equation]] and
+    are independent: since the dimension is $2$, they are a basis.'

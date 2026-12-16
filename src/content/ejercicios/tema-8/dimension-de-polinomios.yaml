@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- espacio-vectorial
+- dimension
+enunciado:
+  es: ¿Cuál es la dimensión del espacio de los polinomios de grado menor o igual que $2$?
+  en: What is the dimension of the space of polynomials of degree at most $2$?
+opciones:
+- texto:
+    es: La dimensión es $2$
+    en: The dimension is $2$
+  porque:
+    es: Falta contar el término sin $x$.
+    en: The term without $x$ has not been counted.
+- texto:
+    es: La dimensión es infinita
+    en: The dimension is infinite
+  porque:
+    es: Hay infinitos polinomios, pero bastan tres para generarlos.
+    en: There are infinitely many polynomials, but three are enough to span them.
+- texto:
+    es: No tiene, porque no son vectores
+    en: It has none, because they are not vectors
+  porque:
+    es: 'Se suman y se multiplican por números: forman un espacio vectorial.'
+    en: 'They can be added and multiplied by numbers: they form a vector space.'
+- texto:
+    es: La dimensión es $3$
+    en: The dimension is $3$
+  correcta: true
+  porque:
+    es: Una base es $1$, $x$, $x^2$.
+    en: A basis is $1$, $x$, $x^2$.
+pistas:
+- es: 'Escribe uno cualquiera: $a + bx + cx^2$.'
+  en: 'Write any one of them: $a + bx + cx^2$.'
+explicacion:
+  es: Cada polinomio es combinación de $1$, $x$ y $x^2$, y de una sola forma. La [[dimension|dimensión]]
+    es $3$.
+  en: Each polynomial is a combination of $1$, $x$ and $x^2$, in just one way. The [[dimension|dimension]]
+    is $3$.

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- suma-directa
+enunciado:
+  es: ¿Verdadero o falso? Con $S = \langle (1, 0, 0, 0), (0, 1, 0, 0) \rangle$ y $T = \langle (0, 0, 1,
+    1), (1, 1, 1, 1) \rangle$, la suma $S + T$ es directa.
+  en: True or false? With $S = \langle (1, 0, 0, 0), (0, 1, 0, 0) \rangle$ and $T = \langle (0, 0, 1,
+    1), (1, 1, 1, 1) \rangle$, the sum $S + T$ is direct.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Es directa si la intersección es solo el vector cero. Grassmann ayuda.
+  en: It is direct if the intersection is only the zero vector. Grassmann helps.
+explicacion:
+  es: 'El rango de todos los vectores juntos es $3$, menos que $2 + 2$: la intersección tiene dimensión
+    $1$ y la suma no es [[suma-directa|directa]].'
+  en: 'The rank of all the vectors together is $3$, less than $2 + 2$: the intersection has dimension
+    $1$ and the sum is not [[suma-directa|direct]].'

@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: Escribe ecuaciones, con $x$, $y$, $z$, $u$, del subespacio $\langle (1, 2, 0, 1), (0, 0, 1, -1),
+    (1, 2, 1, 0) \rangle$ de $\mathbb{R}^4$.
+  en: Write equations, in $x$, $y$, $z$, $u$, of the subspace $\langle (1, 2, 0, 1), (0, 0, 1, -1), (1,
+    2, 1, 0) \rangle$ of $\mathbb{R}^4$.
+respuesta:
+  ecuaciones:
+  - 2x - y = 0
+  - x - z - u = 0
+variables:
+- x
+- y
+- z
+- u
+pistas:
+- es: 'La dimensión es $2$: hacen falta $4 - 2 = 2$ ecuaciones.'
+  en: 'The dimension is $2$: you need $4 - 2 = 2$ equations.'
+- es: Escribe $(x, y, z, u)$ como combinación de los generadores y quita los parámetros.
+  en: Write $(x, y, z, u)$ as a combination of the generators and eliminate the parameters.
+explicacion:
+  es: Al quitar los parámetros quedan $2x - y = 0$ y $x - z - u = 0$. Los generadores cumplen esas [[ecuaciones-de-un-subespacio|ecuaciones]],
+    y son dos, las justas.
+  en: Eliminating the parameters leaves $2x - y = 0$ and $x - z - u = 0$. The generators satisfy those
+    [[ecuaciones-de-un-subespacio|equations]], and there are two, the right number.

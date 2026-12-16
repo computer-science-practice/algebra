@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interseccion-de-subespacios
+enunciado:
+  es: En $\mathbb{R}^3$, ¿qué es la intersección de los planos $x = 0$ y $z = 0$?
+  en: In $\mathbb{R}^3$, what is the intersection of the planes $x = 0$ and $z = 0$?
+opciones:
+- texto:
+    es: Solo el origen
+    en: Only the origin
+  porque:
+    es: $(0, 1, 0)$ cumple las dos.
+    en: $(0, 1, 0)$ satisfies both.
+- texto:
+    es: El eje $Y$
+    en: The $y$ axis
+  correcta: true
+  porque:
+    es: Son los vectores $(0, y, 0)$.
+    en: They are the vectors $(0, y, 0)$.
+- texto:
+    es: El eje $X$
+    en: The $x$ axis
+  porque:
+    es: Ahí $x$ no es cero.
+    en: There $x$ is not zero.
+- texto:
+    es: El plano $y = 0$
+    en: The plane $y = 0$
+  porque:
+    es: Es la coordenada que queda libre.
+    en: That is the coordinate left free.
+pistas:
+- es: ¿Qué coordenada puede ser cualquiera?
+  en: Which coordinate can be anything?
+explicacion:
+  es: 'En la [[interseccion-de-subespacios|intersección]] se cumplen las dos ecuaciones: quedan los vectores
+    $(0, y, 0)$.'
+  en: 'In the [[interseccion-de-subespacios|intersection]] both equations hold: the vectors $(0, y, 0)$
+    are left.'

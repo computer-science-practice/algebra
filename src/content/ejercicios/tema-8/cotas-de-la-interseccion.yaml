@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- formula-de-grassmann
+enunciado:
+  es: En $\mathbb{R}^5$, $\dim S = 3$ y $\dim T = 4$. ¿Qué valores puede tomar $\dim(S \cap T)$?
+  en: In $\mathbb{R}^5$, $\dim S = 3$ and $\dim T = 4$. What values can $\dim(S \cap T)$ take?
+opciones:
+- texto:
+    es: Los valores $2$ o $3$
+    en: The values $2$ or $3$
+  correcta: true
+  porque:
+    es: La suma tiene dimensión $5$ o $4$.
+    en: The sum has dimension $5$ or $4$.
+- texto:
+    es: Los valores $3$ o $4$
+    en: The values $3$ or $4$
+  porque:
+    es: No puede ser mayor que $\dim S$.
+    en: It cannot be greater than $\dim S$.
+- texto:
+    es: Los valores $0$, $1$, $2$ o $3$
+    en: The values $0$, $1$, $2$ or $3$
+  porque:
+    es: Con $0$ o $1$, la suma pasaría de $5$.
+    en: With $0$ or $1$, the sum would exceed $5$.
+- texto:
+    es: Solo el valor $2$
+    en: Only the value $2$
+  porque:
+    es: Si $S$ está dentro de $T$, es $3$.
+    en: If $S$ is inside $T$, it is $3$.
+pistas:
+- es: La suma contiene a $T$ y cabe en $\mathbb{R}^5$.
+  en: The sum contains $T$ and fits in $\mathbb{R}^5$.
+explicacion:
+  es: $\dim(S + T)$ es $4$ o $5$, y la [[formula-de-grassmann|fórmula de Grassmann]] da $7 - 4 = 3$ o
+    $7 - 5 = 2$.
+  en: $\dim(S + T)$ is $4$ or $5$, and [[formula-de-grassmann|Grassmann's formula]] gives $7 - 4 = 3$
+    or $7 - 5 = 2$.

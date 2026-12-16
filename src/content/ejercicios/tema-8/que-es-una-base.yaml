@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- base
+enunciado:
+  es: ¿Qué se pide a unos vectores para que sean una base de un subespacio $S$?
+  en: What is required of some vectors for them to be a basis of a subspace $S$?
+opciones:
+- texto:
+    es: Tener ceros y unos
+    en: Having zeros and ones
+  porque:
+    es: Eso es la base canónica, solo una de ellas.
+    en: That is the standard basis, just one of them.
+- texto:
+    es: Generar y no sobrar
+    en: Spanning and independence
+  correcta: true
+  porque:
+    es: Ni falta ninguno ni sobra ninguno.
+    en: None is missing and none is redundant.
+- texto:
+    es: Solo ser independientes
+    en: Only independence
+  porque:
+    es: Podrían faltar.
+    en: Some might be missing.
+- texto:
+    es: Solo generar $S$
+    en: Only spanning $S$
+  porque:
+    es: Podría sobrar alguno.
+    en: Some might be redundant.
+pistas:
+- es: Son dos condiciones.
+  en: There are two conditions.
+explicacion:
+  es: Una [[base|base]] genera todo el subespacio sin que sobre ningún vector.
+  en: A [[base|basis]] spans the whole subspace with no redundant vector.

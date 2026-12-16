@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- base
+enunciado:
+  es: ¿Verdadero o falso? Los vectores $(1, 2)$ y $(3, 5)$ forman una base de $\mathbb{R}^2$.
+  en: True or false? The vectors $(1, 2)$ and $(3, 5)$ form a basis of $\mathbb{R}^2$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Hacen falta $2$ vectores, y que sean independientes.
+  en: You need $2$ vectors, and they must be independent.
+explicacion:
+  es: 'El determinante es $-1$: son dos vectores independientes de $\mathbb{R}^2$. Sí son una [[base|base]].'
+  en: 'The determinant is $-1$: they are two independent vectors of $\mathbb{R}^2$. They are a [[base|basis]].'

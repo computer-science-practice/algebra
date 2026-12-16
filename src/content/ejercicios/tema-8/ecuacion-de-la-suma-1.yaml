@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- suma-de-subespacios
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: Escribe la ecuación de $S + T$, con $S = \langle (1, 2, 0) \rangle$ y $T = \langle (1, 1, 1) \rangle$.
+  en: Write the equation of $S + T$, with $S = \langle (1, 2, 0) \rangle$ and $T = \langle (1, 1, 1) \rangle$.
+respuesta:
+  ecuaciones:
+  - 2x - y - z = 0
+variables:
+- x
+- y
+- z
+pistas:
+- es: La suma de dos rectas distintas por el origen es un plano.
+  en: The sum of two different lines through the origin is a plane.
+- es: Lo generan los dos vectores juntos.
+  en: It is spanned by the two vectors together.
+explicacion:
+  es: La [[suma-de-subespacios|suma]] es $\langle (1, 2, 0), (1, 1, 1) \rangle$, y el determinante con
+    $(x, y, z)$ da $2x - y - z = 0$.
+  en: The [[suma-de-subespacios|sum]] is $\langle (1, 2, 0), (1, 1, 1) \rangle$, and the determinant with
+    $(x, y, z)$ gives $2x - y - z = 0$.

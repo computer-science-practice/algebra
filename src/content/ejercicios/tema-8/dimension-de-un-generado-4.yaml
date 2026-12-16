@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dimension
+- subespacio-generado
+enunciado:
+  es: ¿Cuál es la dimensión de $\langle (2, 0, 1, 3) \rangle$?
+  en: What is the dimension of $\langle (2, 0, 1, 3) \rangle$?
+respuesta:
+  valor: '1'
+pistas:
+- es: ¿Cuántos de los vectores son independientes?
+  en: How many of the vectors are independent?
+explicacion:
+  es: 'Solo hay un vector independiente: la [[dimension|dimensión]] es $1$.'
+  en: 'There is only one independent vector: the [[dimension|dimension]] is $1$.'

@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- subespacio-vectorial
+enunciado:
+  es: '¿Verdadero o falso? El conjunto $\{(x, y) : x \ge 0\}$ es un subespacio de $\mathbb{R}^2$.'
+  en: 'True or false? The set $\{(x, y) : x \ge 0\}$ is a subspace of $\mathbb{R}^2$.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Mira primero si contiene al vector cero. Después, si al sumar o multiplicar se sale de él.
+  en: First check whether it contains the zero vector. Then, whether adding or multiplying takes us out
+    of it.
+explicacion:
+  es: '$(1, 0)$ está, pero $-1 \cdot (1, 0) = (-1, 0)$, no: no es un [[subespacio-vectorial|subespacio]].'
+  en: '$(1, 0)$ is there, but $-1 \cdot (1, 0) = (-1, 0)$ is not: it is not a [[subespacio-vectorial|subspace]].'

@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- base
+enunciado:
+  es: ¿Verdadero o falso? Los vectores $(1, 0, 0)$ y $(0, 1, 0)$ forman una base de $\mathbb{R}^3$.
+  en: True or false? The vectors $(1, 0, 0)$ and $(0, 1, 0)$ form a basis of $\mathbb{R}^3$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Hacen falta $3$ vectores, y que sean independientes.
+  en: You need $3$ vectors, and they must be independent.
+explicacion:
+  es: 'Son independientes, pero faltan vectores: no generan $\mathbb{R}^3$. No son una [[base|base]].'
+  en: 'They are independent, but there are not enough: they do not span $\mathbb{R}^3$. They are not a
+    [[base|basis]].'

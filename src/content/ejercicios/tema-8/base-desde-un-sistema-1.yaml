@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuaciones-de-un-subespacio
+- base
+enunciado:
+  es: Encuentra una base del subespacio de $\mathbb{R}^3$ dado por $\left\{\begin{aligned} x + y + z &=
+    0 \\ x - y + 2z &= 0 \end{aligned}\right.$
+  en: Find a basis of the subspace of $\mathbb{R}^3$ given by $\left\{\begin{aligned} x + y + z &= 0 \\
+    x - y + 2z &= 0 \end{aligned}\right.$
+respuesta:
+  base:
+  - - '3'
+    - '-1'
+    - '-2'
+pistas:
+- es: Resuelve el sistema con parámetros.
+  en: Solve the system with parameters.
+- es: La dimensión es $3 - 2 = 1$.
+  en: The dimension is $3 - 2 = 1$.
+explicacion:
+  es: 'El rango es $2$ y la dimensión, $3 - 2 = 1$. Una base es $(3, -1, -2)$: cumple las [[ecuaciones-de-un-subespacio|ecuaciones]].'
+  en: 'The rank is $2$ and the dimension, $3 - 2 = 1$. A basis is $(3, -1, -2)$: it satisfies the [[ecuaciones-de-un-subespacio|equations]].'

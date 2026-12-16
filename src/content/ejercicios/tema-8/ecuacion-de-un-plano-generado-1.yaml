@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuaciones-de-un-subespacio
+- subespacio-generado
+enunciado:
+  es: Escribe la ecuación del subespacio $\langle (1, 1, 0), (0, 1, 2) \rangle$ de $\mathbb{R}^3$.
+  en: Write the equation of the subspace $\langle (1, 1, 0), (0, 1, 2) \rangle$ of $\mathbb{R}^3$.
+respuesta:
+  ecuaciones:
+  - 2x - 2y + z = 0
+variables:
+- x
+- y
+- z
+pistas:
+- es: Pide que el determinante de $(x, y, z)$ y dos generadores independientes sea cero.
+  en: Require the determinant of $(x, y, z)$ and two independent generators to be zero.
+- es: 'La ecuación no tiene término independiente: pasa por el origen.'
+  en: 'The equation has no constant term: it goes through the origin.'
+explicacion:
+  es: $\begin{vmatrix} x & y & z \\ 1 & 1 & 0 \\ 0 & 1 & 2 \end{vmatrix} = 0$ da $2x - 2y + z = 0$. Todos
+    los generadores cumplen esa [[ecuaciones-de-un-subespacio|ecuación]].
+  en: $\begin{vmatrix} x & y & z \\ 1 & 1 & 0 \\ 0 & 1 & 2 \end{vmatrix} = 0$ gives $2x - 2y + z = 0$.
+    All the generators satisfy that [[ecuaciones-de-un-subespacio|equation]].

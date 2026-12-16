@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuaciones-de-un-subespacio
+- dimension
+enunciado:
+  es: ¿Cuál es la dimensión del subespacio de $\mathbb{R}^4$ dado por $x + y = 0$ y $z - u = 0$?
+  en: What is the dimension of the subspace of $\mathbb{R}^4$ given by $x + y = 0$ and $z - u = 0$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Cada ecuación independiente quita una dimensión.
+  en: Each independent equation takes away one dimension.
+explicacion:
+  es: 'Hay $2$ ecuaciones independientes: la dimensión es $4 - 2 = 2$. Es la regla de las [[ecuaciones-de-un-subespacio|ecuaciones
+    de un subespacio]].'
+  en: 'There are $2$ independent equations: the dimension is $4 - 2 = 2$. This is the rule for the [[ecuaciones-de-un-subespacio|equations
+    of a subspace]].'

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- suma-directa
+- interseccion-de-subespacios
+enunciado:
+  es: En $\mathbb{R}^3$, $S = \langle (1, 1, 0), (1, 0, 1) \rangle$ y $T = \langle (0, k, 2) \rangle$.
+    ¿Para qué valor de $k$ es $S \cap T$ distinto de $\{\vec 0\}$?
+  en: In $\mathbb{R}^3$, $S = \langle (1, 1, 0), (1, 0, 1) \rangle$ and $T = \langle (0, k, 2) \rangle$.
+    For which value of $k$ is $S \cap T$ different from $\{\vec 0\}$?
+respuesta:
+  valor: '-2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: El vector de $T$ tiene que estar en $S$.
+  en: The vector of $T$ must be in $S$.
+- es: Los tres vectores tienen que ser dependientes.
+  en: The three vectors must be dependent.
+explicacion:
+  es: 'El determinante de los tres vectores vale cero solo con $k = -2$: $(0, -2, 2) = -2(1, 1, 0) + 2(1,
+    0, 1)$. Con los demás valores, la suma es [[suma-directa|directa]].'
+  en: 'The determinant of the three vectors is zero only when $k = -2$: $(0, -2, 2) = -2(1, 1, 0) + 2(1,
+    0, 1)$. With all other values, the sum is [[suma-directa|direct]].'

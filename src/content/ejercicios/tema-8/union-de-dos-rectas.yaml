@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- subespacio-vectorial
+- suma-de-subespacios
+enunciado:
+  es: $S$ y $T$ son dos rectas distintas de $\mathbb{R}^2$ que pasan por el origen. ¿Es $S \cup T$, la
+    unión, un subespacio?
+  en: $S$ and $T$ are two different lines of $\mathbb{R}^2$ through the origin. Is $S \cup T$, the union,
+    a subspace?
+opciones:
+- texto:
+    es: 'No: al sumar uno de cada una te sales'
+    en: 'No: adding one from each takes us out'
+  correcta: true
+  porque:
+    es: La suma queda entre las dos rectas.
+    en: The sum falls between the two lines.
+- texto:
+    es: 'Sí: las dos son subespacios'
+    en: 'Yes: both are subspaces'
+  porque:
+    es: Eso no basta para la unión.
+    en: That is not enough for the union.
+- texto:
+    es: 'Sí: contiene al vector cero'
+    en: 'Yes: it contains the zero vector'
+  porque:
+    es: Es necesario, pero no basta.
+    en: It is necessary, but not enough.
+- texto:
+    es: 'No: no contiene al vector cero'
+    en: 'No: it does not contain the zero vector'
+  porque:
+    es: Sí lo contiene.
+    en: It does contain it.
+pistas:
+- es: Prueba con los dos ejes y los vectores $(1, 0)$ y $(0, 1)$.
+  en: Try the two axes and the vectors $(1, 0)$ and $(0, 1)$.
+explicacion:
+  es: El subespacio más pequeño que contiene a los dos no es la unión, sino la [[suma-de-subespacios|suma]],
+    que aquí es $\mathbb{R}^2$.
+  en: The smallest subspace that contains both is not the union but the [[suma-de-subespacios|sum]], which
+    here is $\mathbb{R}^2$.

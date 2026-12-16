@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- subespacio-vectorial
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: ¿Por qué las soluciones de $AX = B$ con $B \ne 0$ no son un subespacio?
+  en: Why are the solutions of $AX = B$ with $B \ne 0$ not a subspace?
+opciones:
+- texto:
+    es: Porque $A$ puede no ser cuadrada
+    en: Because $A$ may not be square
+  porque:
+    es: Eso no influye.
+    en: That does not matter.
+- texto:
+    es: Porque $\vec{0}$ no es solución
+    en: Because $\vec{0}$ is not a solution
+  correcta: true
+  porque:
+    es: $A\vec{0} = 0 \ne B$.
+    en: $A\vec{0} = 0 \ne B$.
+- texto:
+    es: Sí lo son, si $|A| \ne 0$
+    en: They are, if $|A| \ne 0$
+  porque:
+    es: Entonces hay una sola solución, y no es $\vec{0}$.
+    en: Then there is just one solution, and it is not $\vec{0}$.
+- texto:
+    es: Porque puede haber infinitas
+    en: Because there may be infinitely many
+  porque:
+    es: Los subespacios también tienen infinitos vectores.
+    en: Subspaces also have infinitely many vectors.
+pistas:
+- es: Sustituye $X = \vec{0}$.
+  en: Substitute $X = \vec{0}$.
+explicacion:
+  es: Un [[subespacio-vectorial|subespacio]] contiene siempre a $\vec{0}$. Solo los sistemas homogéneos
+    dan subespacios.
+  en: A [[subespacio-vectorial|subspace]] always contains $\vec{0}$. Only homogeneous systems give subspaces.

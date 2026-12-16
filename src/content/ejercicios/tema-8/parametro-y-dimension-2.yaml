@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- dimension
+enunciado:
+  es: ¿Para qué valor de $k$ tiene dimensión $1$ el subespacio $\langle (1, 2, k), (2, 4, 6), (0, 0, k
+    - 3) \rangle$?
+  en: For which value of $k$ does the subspace $\langle (1, 2, k), (2, 4, 6), (0, 0, k - 3) \rangle$ have
+    dimension $1$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: La dimensión es el rango de los generadores.
+  en: The dimension is the rank of the generators.
+- es: Comprueba el rango en cada valor que encuentres.
+  en: Check the rank for each value you find.
+explicacion:
+  es: Con $k = 3$ el rango es $1$, y con los demás valores no. Es la [[dimension|dimensión]] del subespacio.
+  en: With $k = 3$ the rank is $1$, and with the other values it is not. It is the [[dimension|dimension]]
+    of the subspace.

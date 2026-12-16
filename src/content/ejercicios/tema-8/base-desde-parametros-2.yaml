@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- base
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: Escribe una base del subespacio formado por los vectores $(3t, t, -2t)$.
+  en: Write a basis of the subspace formed by the vectors $(3t, t, -2t)$.
+respuesta:
+  base:
+  - - '3'
+    - '1'
+    - '-2'
+pistas:
+- es: Separa la parte de cada parámetro.
+  en: Separate the part of each parameter.
+explicacion:
+  es: $(3t, t, -2t) = t(3, 1, -2)$. Una [[base|base]] es $(3, 1, -2)$.
+  en: $(3t, t, -2t) = t(3, 1, -2)$. A [[base|basis]] is $(3, 1, -2)$.

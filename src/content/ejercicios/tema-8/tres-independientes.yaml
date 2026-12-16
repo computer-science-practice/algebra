@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- dimension
+enunciado:
+  es: $S$ tiene dimensión $3$. ¿Cuál de estos conjuntos de vectores de $S$ es seguro una base?
+  en: $S$ has dimension $3$. Which of these sets of vectors of $S$ is certainly a basis?
+opciones:
+- texto:
+    es: Dos vectores independientes
+    en: Two independent vectors
+  porque:
+    es: Faltan.
+    en: There are not enough.
+- texto:
+    es: Tres vectores cualesquiera
+    en: Any three vectors
+  porque:
+    es: Pueden ser dependientes.
+    en: They may be dependent.
+- texto:
+    es: Cuatro vectores que generan $S$
+    en: Four vectors that span $S$
+  porque:
+    es: Sobra uno.
+    en: One is redundant.
+- texto:
+    es: Tres vectores independientes
+    en: Three independent vectors
+  correcta: true
+  porque:
+    es: Con la cantidad justa, ser independientes basta.
+    en: With the right number, being independent is enough.
+pistas:
+- es: Tiene que haber $3$ y cumplir una de las dos condiciones.
+  en: There must be $3$, satisfying one of the two conditions.
+explicacion:
+  es: Si la [[dimension|dimensión]] es $3$, tres vectores independientes de $S$ generan $S$ por fuerza.
+  en: If the [[dimension|dimension]] is $3$, three independent vectors of $S$ necessarily span $S$.

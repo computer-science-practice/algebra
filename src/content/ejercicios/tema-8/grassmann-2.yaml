@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- formula-de-grassmann
+enunciado:
+  es: $\dim S = 3$, $\dim T = 2$ y $\dim(S \cap T) = 1$. ¿Cuánto vale $\dim(S + T)$?
+  en: $\dim S = 3$, $\dim T = 2$ and $\dim(S \cap T) = 1$. What is $\dim(S + T)$?
+respuesta:
+  valor: '4'
+pistas:
+- es: Dimensión de la suma más dimensión de la intersección es igual a la suma de las dos dimensiones.
+  en: Dimension of the sum plus dimension of the intersection equals the sum of the two dimensions.
+explicacion:
+  es: Por la [[formula-de-grassmann|fórmula de Grassmann]], $3 + 2 - 1 = 4$.
+  en: By [[formula-de-grassmann|Grassmann's formula]], $3 + 2 - 1 = 4$.

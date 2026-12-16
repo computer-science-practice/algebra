@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- suma-directa
+enunciado:
+  es: ¿Verdadero o falso? Con $S = \langle (1, 2) \rangle$ y $T = \langle (2, 1) \rangle$, la suma $S
+    + T$ es directa.
+  en: True or false? With $S = \langle (1, 2) \rangle$ and $T = \langle (2, 1) \rangle$, the sum $S +
+    T$ is direct.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Es directa si la intersección es solo el vector cero. Grassmann ayuda.
+  en: It is direct if the intersection is only the zero vector. Grassmann helps.
+explicacion:
+  es: 'El rango de todos los vectores juntos es $2 = 1 + 1$: la intersección tiene dimensión $0$ y la
+    suma es [[suma-directa|directa]].'
+  en: 'The rank of all the vectors together is $2 = 1 + 1$: the intersection has dimension $0$ and the
+    sum is [[suma-directa|direct]].'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- subespacio-vectorial
+enunciado:
+  es: ¿Cuál de estos **no** es un subespacio de $\mathbb{R}^3$?
+  en: Which of these is **not** a subspace of $\mathbb{R}^3$?
+opciones:
+- texto:
+    es: Un plano que pasa por el origen
+    en: A plane through the origin
+  porque:
+    es: Contiene a $\vec{0}$ y no se sale al sumar.
+    en: It contains $\vec{0}$ and adding does not take us out.
+- texto:
+    es: El conjunto que solo tiene a $\vec{0}$
+    en: The set containing only $\vec{0}$
+  porque:
+    es: '$\vec{0} + \vec{0} = \vec{0}$: es el más pequeño.'
+    en: '$\vec{0} + \vec{0} = \vec{0}$: it is the smallest one.'
+- texto:
+    es: El propio $\mathbb{R}^3$
+    en: $\mathbb{R}^3$ itself
+  porque:
+    es: Es el más grande.
+    en: It is the largest one.
+- texto:
+    es: Un plano que no pasa por el origen
+    en: A plane that does not go through the origin
+  correcta: true
+  porque:
+    es: Le falta el vector cero.
+    en: The zero vector is missing.
+pistas:
+- es: ¿Qué vector tiene que estar siempre?
+  en: Which vector must always be there?
+explicacion:
+  es: Todo [[subespacio-vectorial|subespacio]] contiene a $\vec{0}$.
+  en: Every [[subespacio-vectorial|subspace]] contains $\vec{0}$.

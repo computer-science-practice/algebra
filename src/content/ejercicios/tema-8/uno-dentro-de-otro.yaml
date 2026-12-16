@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dimension
+enunciado:
+  es: $S$ está contenido en $T$ y los dos tienen dimensión $2$. ¿Qué se puede asegurar?
+  en: $S$ is contained in $T$ and both have dimension $2$. What can be said for sure?
+opciones:
+- texto:
+    es: Nada más, pueden ser distintos
+    en: Nothing else, they may be different
+  porque:
+    es: No cabe nada entre los dos.
+    en: Nothing fits between them.
+- texto:
+    es: Que $S = T$
+    en: That $S = T$
+  correcta: true
+  porque:
+    es: Una base de $S$ son dos vectores independientes de $T$.
+    en: A basis of $S$ consists of two independent vectors of $T$.
+- texto:
+    es: Que $S \cap T$ es solo $\vec{0}$
+    en: That $S \cap T$ is only $\vec{0}$
+  porque:
+    es: La intersección es $S$.
+    en: The intersection is $S$.
+- texto:
+    es: Que la suma tiene dimensión $4$
+    en: That the sum has dimension $4$
+  porque:
+    es: La suma es $T$.
+    en: The sum is $T$.
+pistas:
+- es: Toma una base de $S$. ¿Qué es en $T$?
+  en: Take a basis of $S$. What is it in $T$?
+explicacion:
+  es: Dos vectores independientes de $T$, que tiene [[dimension|dimensión]] $2$, ya son una base de $T$.
+    Los dos subespacios tienen la misma base.
+  en: Two independent vectors of $T$, which has [[dimension|dimension]] $2$, are already a basis of $T$.
+    Both subspaces have the same basis.

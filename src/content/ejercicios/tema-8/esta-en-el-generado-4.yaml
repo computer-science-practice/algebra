@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- subespacio-generado
+enunciado:
+  es: ¿Verdadero o falso? El vector $(2, 2)$ está en $\langle (1, 3) \rangle$.
+  en: True or false? The vector $(2, 2)$ is in $\langle (1, 3) \rangle$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Busca los coeficientes de la combinación.
+  en: Look for the coefficients of the combination.
+explicacion:
+  es: No es un múltiplo de $(1, 3)$. El [[subespacio-generado|subespacio generado]] son todas las combinaciones
+    lineales.
+  en: It is not a multiple of $(1, 3)$. The [[subespacio-generado|span]] is the set of all the linear
+    combinations.

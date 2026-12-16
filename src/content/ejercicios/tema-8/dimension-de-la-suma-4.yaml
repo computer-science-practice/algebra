@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- suma-de-subespacios
+- dimension
+enunciado:
+  es: $S = \langle (1, 0, 0, 1), (0, 1, 1, 0) \rangle$ y $T = \langle (1, 1, 1, 1), (2, 0, 0, 2) \rangle$.
+    ¿Cuál es la dimensión de $S + T$?
+  en: $S = \langle (1, 0, 0, 1), (0, 1, 1, 0) \rangle$ and $T = \langle (1, 1, 1, 1), (2, 0, 0, 2) \rangle$.
+    What is the dimension of $S + T$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Junta los generadores de los dos.
+  en: Put the generators of both together.
+- es: Calcula el rango de todos.
+  en: Find the rank of them all.
+explicacion:
+  es: 'Los cuatro vectores juntos tienen rango $2$: es la dimensión de la [[suma-de-subespacios|suma]].
+    Por Grassmann, la intersección tiene dimensión $2$.'
+  en: 'The four vectors together have rank $2$: this is the dimension of the [[suma-de-subespacios|sum]].
+    By Grassmann, the intersection has dimension $2$.'

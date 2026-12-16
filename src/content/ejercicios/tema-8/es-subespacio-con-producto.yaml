@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- subespacio-vectorial
+enunciado:
+  es: '¿Es un subespacio de $\mathbb{R}^3$ el conjunto $\{(x, y, z) : xz = 0\}$?'
+  en: 'Is the set $\{(x, y, z) : xz = 0\}$ a subspace of $\mathbb{R}^3$?'
+opciones:
+- texto:
+    es: 'Sí: contiene al vector cero y a los múltiplos de los suyos'
+    en: 'Yes: it contains the zero vector and the multiples of its vectors'
+  porque:
+    es: Es verdad, pero falla la suma.
+    en: True, but the sum fails.
+- texto:
+    es: 'Sí: es un plano por el origen'
+    en: 'Yes: it is a plane through the origin'
+  porque:
+    es: Son dos planos, $x = 0$ y $z = 0$.
+    en: It is two planes, $x = 0$ and $z = 0$.
+- texto:
+    es: 'No: contiene a $(1, 0, 0)$ y $(0, 0, 1)$, pero no a su suma'
+    en: 'No: it contains $(1, 0, 0)$ and $(0, 0, 1)$, but not their sum'
+  correcta: true
+  porque:
+    es: En $(1, 0, 1)$, $xz = 1$.
+    en: In $(1, 0, 1)$, $xz = 1$.
+- texto:
+    es: 'No: no contiene al vector cero'
+    en: 'No: it does not contain the zero vector'
+  porque:
+    es: '$0 \cdot 0 = 0$: sí lo contiene.'
+    en: '$0 \cdot 0 = 0$: it does contain it.'
+pistas:
+- es: Comprueba la suma de dos vectores.
+  en: Check the sum of two vectors.
+explicacion:
+  es: Son dos planos juntos. Un [[subespacio-vectorial|subespacio]] tiene que cumplir las tres condiciones,
+    y la suma falla.
+  en: It is two planes together. A [[subespacio-vectorial|subspace]] must satisfy the three conditions,
+    and the sum fails.

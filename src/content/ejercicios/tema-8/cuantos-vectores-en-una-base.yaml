@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dimension
+enunciado:
+  es: $S$ tiene una base de $2$ vectores. ¿Cuántos tiene cualquier otra base de $S$?
+  en: $S$ has a basis with $2$ vectors. How many does any other basis of $S$ have?
+opciones:
+- texto:
+    es: También $2$
+    en: Also $2$
+  correcta: true
+  porque:
+    es: Todas las bases tienen los mismos.
+    en: All bases have the same number.
+- texto:
+    es: Puede tener $3$
+    en: It may have $3$
+  porque:
+    es: Uno sobraría.
+    en: One would be redundant.
+- texto:
+    es: Depende de los vectores elegidos
+    en: It depends on the vectors chosen
+  porque:
+    es: Cambian los vectores, no cuántos son.
+    en: The vectors change, not how many there are.
+- texto:
+    es: Puede tener $1$
+    en: It may have $1$
+  porque:
+    es: Faltaría uno.
+    en: One would be missing.
+pistas:
+- es: Ese número tiene nombre.
+  en: That number has a name.
+explicacion:
+  es: 'El número de vectores de las bases es siempre el mismo: es la [[dimension|dimensión]].'
+  en: 'The number of vectors in the bases is always the same: it is the [[dimension|dimension]].'

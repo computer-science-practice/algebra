@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- base
+enunciado:
+  es: ¿Verdadero o falso? Los vectores $(1, 0)$, $(0, 1)$ y $(1, 1)$ forman una base de $\mathbb{R}^2$.
+  en: True or false? The vectors $(1, 0)$, $(0, 1)$ and $(1, 1)$ form a basis of $\mathbb{R}^2$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Hacen falta $2$ vectores, y que sean independientes.
+  en: You need $2$ vectors, and they must be independent.
+explicacion:
+  es: Generan $\mathbb{R}^2$, pero sobra uno. No son una [[base|base]].
+  en: They span $\mathbb{R}^2$, but one is redundant. They are not a [[base|basis]].

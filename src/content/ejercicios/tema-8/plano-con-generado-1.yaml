@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- interseccion-de-subespacios
+enunciado:
+  es: En $\mathbb{R}^3$, $S$ está dado por $x + y + z = 0$, y $T = \langle (1, 0, 1), (0, 1, 2) \rangle$.
+    Encuentra una base de $S \cap T$.
+  en: In $\mathbb{R}^3$, $S$ is given by $x + y + z = 0$, and $T = \langle (1, 0, 1), (0, 1, 2) \rangle$.
+    Find a basis of $S \cap T$.
+respuesta:
+  base:
+  - - '3'
+    - '-2'
+    - '-1'
+pistas:
+- es: Escribe un vector cualquiera de $T$ con dos parámetros.
+  en: Write any vector of $T$ with two parameters.
+- es: 'Pide que cumpla la ecuación de $S$: un parámetro queda en función del otro.'
+  en: 'Require it to satisfy the equation of $S$: one parameter is given by the other.'
+explicacion:
+  es: Un vector de $T$ es $(a, b, a + 2b)$. La ecuación de $S$ pide $2a + 3b = 0$, y queda la [[interseccion-de-subespacios|intersección]]
+    $\langle (3, -2, -1) \rangle$.
+  en: A vector of $T$ is $(a, b, a + 2b)$. The equation of $S$ requires $2a + 3b = 0$, which leaves the
+    [[interseccion-de-subespacios|intersection]] $\langle (3, -2, -1) \rangle$.

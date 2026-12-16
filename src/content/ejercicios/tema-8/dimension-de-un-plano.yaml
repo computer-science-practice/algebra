@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dimension
+enunciado:
+  es: Los vectores de un plano de $\mathbb{R}^3$ que pasa por el origen tienen tres coordenadas. ¿Cuál
+    es su dimensión?
+  en: The vectors of a plane of $\mathbb{R}^3$ through the origin have three coordinates. What is its
+    dimension?
+opciones:
+- texto:
+    es: La dimensión es $3$
+    en: The dimension is $3$
+  porque:
+    es: Eso son las coordenadas, no los vectores de una base.
+    en: Those are the coordinates, not the vectors of a basis.
+- texto:
+    es: La dimensión es $1$
+    en: The dimension is $1$
+  porque:
+    es: Eso es una recta.
+    en: That is a line.
+- texto:
+    es: La dimensión es infinita
+    en: The dimension is infinite
+  porque:
+    es: Tiene infinitos vectores, pero bastan dos para generarlos.
+    en: It has infinitely many vectors, but two are enough to span them.
+- texto:
+    es: La dimensión es $2$
+    en: The dimension is $2$
+  correcta: true
+  porque:
+    es: Una base tiene dos vectores.
+    en: A basis has two vectors.
+pistas:
+- es: ¿Cuántos vectores tiene una base del plano?
+  en: How many vectors are in a basis of the plane?
+explicacion:
+  es: La [[dimension|dimensión]] cuenta los vectores de una base, no las coordenadas de cada uno.
+  en: The [[dimension|dimension]] counts the vectors in a basis, not the coordinates of each one.

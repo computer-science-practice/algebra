@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- suma-de-subespacios
+enunciado:
+  es: $S$ es el eje $X$ y $T$, el eje $Y$ de $\mathbb{R}^2$. ¿Está $(3, 4)$ en $S + T$?
+  en: $S$ is the $x$ axis and $T$, the $y$ axis of $\mathbb{R}^2$. Is $(3, 4)$ in $S + T$?
+opciones:
+- texto:
+    es: Sí, porque es $(3, 0) + (0, 4)$
+    en: Yes, because it is $(3, 0) + (0, 4)$
+  correcta: true
+  porque:
+    es: Uno de cada subespacio.
+    en: One from each subspace.
+- texto:
+    es: No, porque no está en ninguno de los dos
+    en: No, because it is in neither of them
+  porque:
+    es: Eso lo diría la unión.
+    en: That would be the union.
+- texto:
+    es: No, porque la suma son los dos ejes
+    en: No, because the sum is the two axes
+  porque:
+    es: Los dos ejes son la unión.
+    en: The two axes are the union.
+- texto:
+    es: Solo si $S \cap T$ lo contiene
+    en: Only if $S \cap T$ contains it
+  porque:
+    es: La intersección es solo $\vec{0}$.
+    en: The intersection is only $\vec{0}$.
+pistas:
+- es: Intenta escribirlo como uno de $S$ más uno de $T$.
+  en: Try to write it as one from $S$ plus one from $T$.
+explicacion:
+  es: La [[suma-de-subespacios|suma]] son los vectores $\vec{s} + \vec{t}$, y aquí es todo $\mathbb{R}^2$.
+  en: The [[suma-de-subespacios|sum]] is the set of vectors $\vec{s} + \vec{t}$, and here it is the whole
+    of $\mathbb{R}^2$.

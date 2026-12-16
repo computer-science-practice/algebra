@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dimension
+enunciado:
+  es: Calcula la dimensión de $\langle (1, -1, 0, 0), (0, 1, -1, 0), (0, 0, 1, -1), (-1, 0, 0, 1) \rangle$.
+  en: Find the dimension of $\langle (1, -1, 0, 0), (0, 1, -1, 0), (0, 0, 1, -1), (-1, 0, 0, 1) \rangle$.
+respuesta:
+  valor: '3'
+pistas:
+- es: Es el rango de los vectores.
+  en: It is the rank of the vectors.
+- es: Escalona la matriz que los tiene como filas.
+  en: Take to echelon form the matrix that has them as rows.
+explicacion:
+  es: 'El rango de la matriz que forman es $3$: es la [[dimension|dimensión]].'
+  en: 'The rank of the matrix they form is $3$: this is the [[dimension|dimension]].'
