@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecuacion-del-plano
+- recta-como-sistema
+enunciado:
+  es: En el espacio, ¿qué es $x + y = 1$?
+  en: In space, what is $x + y = 1$?
+opciones:
+- texto:
+    es: Un punto
+    en: A point
+  porque:
+    es: Harían falta tres ecuaciones.
+    en: Three equations would be needed.
+- texto:
+    es: Un plano
+    en: A plane
+  correcta: true
+  porque:
+    es: Una ecuación deja dos incógnitas libres.
+    en: One equation leaves two unknowns free.
+- texto:
+    es: Una recta paralela al eje $Z$
+    en: A line parallel to the $z$ axis
+  porque:
+    es: Hay muchas de esas rectas en él, pero es más grande.
+    en: It contains many such lines, but it is bigger.
+- texto:
+    es: Una recta
+    en: A line
+  porque:
+    es: Lo es en el plano, con dos coordenadas.
+    en: It is one in the plane, with two coordinates.
+pistas:
+- es: ¿Cuántas incógnitas quedan libres si hay tres y una sola ecuación?
+  en: How many unknowns are left free with three unknowns and a single equation?
+explicacion:
+  es: 'Con $3$ incógnitas y rango $1$ hay dos parámetros: es un [[ecuacion-del-plano|plano]], vertical,
+    porque $z$ puede ser cualquiera.'
+  en: 'With $3$ unknowns and rank $1$ there are two parameters: it is a [[ecuacion-del-plano|plane]],
+    a vertical one, because $z$ can be anything.'

@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- plano-en-parametricas
+enunciado:
+  es: Escribe en paramétricas el plano $y + 4z = 2$, con los parámetros $s$ y $t$.
+  en: Write the plane $y + 4z = 2$ in parametric form, with parameters $s$ and $t$.
+respuesta:
+  parametrica:
+  - s
+  - 2 - 4t
+  - t
+variables:
+- s
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Es una ecuación con tres incógnitas: dos quedan libres.'
+  en: 'It is one equation with three unknowns: two are left free.'
+- es: Puedes tomar $x = s$, $z = t$.
+  en: You can take $x = s$, $z = t$.
+explicacion:
+  es: 'Con $x = s$, $z = t$ se despeja $y$: $(s, 2 - 4t, t)$. Son las [[plano-en-parametricas|paramétricas
+    del plano]].'
+  en: 'With $x = s$, $z = t$ we solve for $y$: $(s, 2 - 4t, t)$. This is the [[plano-en-parametricas|parametric
+    form of the plane]].'

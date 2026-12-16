@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- posicion-de-planos
+enunciado:
+  es: ¿Cómo están los planos $x - y + 3z = 2$ y $-x + y - 3z = 2$?
+  en: How are the planes $x - y + 3z = 2$ and $-x + y - 3z = 2$ placed?
+opciones:
+- texto:
+    es: Se cortan en una recta
+    en: They meet in a line
+  porque:
+    es: Los coeficientes son proporcionales.
+    en: The coefficients are proportional.
+- texto:
+    es: Son paralelos
+    en: They are parallel
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Son el mismo plano
+    en: They are the same plane
+  porque:
+    es: Las ecuaciones no son múltiplos una de otra.
+    en: The equations are not multiples of each other.
+pistas:
+- es: Mira si los coeficientes son proporcionales y, si lo son, los términos independientes.
+  en: Check whether the coefficients are proportional and, if so, the constant terms.
+explicacion:
+  es: Los coeficientes son proporcionales, pero los términos independientes no siguen la misma proporción.
+    Es uno de los casos de la [[posicion-de-planos|posición de dos planos]].
+  en: The coefficients are proportional, but the constant terms do not follow the same ratio. It is one
+    of the cases of the [[posicion-de-planos|position of two planes]].

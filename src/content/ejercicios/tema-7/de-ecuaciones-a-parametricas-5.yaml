@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-como-sistema
+- recta-en-parametricas
+enunciado:
+  es: Escribe en paramétricas, con el parámetro $t$, la recta $\left\{\begin{aligned} x - 3z &= 2 \\ y
+    + 2z &= -1 \end{aligned}\right.$
+  en: Write in parametric form, with parameter $t$, the line $\left\{\begin{aligned} x - 3z &= 2 \\ y
+    + 2z &= -1 \end{aligned}\right.$
+respuesta:
+  parametrica:
+  - 2 + 3t
+  - -1 - 2t
+  - t
+variables:
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Es resolver el sistema: quedará una incógnita libre.'
+  en: 'Solve the system: one unknown will be left free.'
+- es: Puedes tomar $z = t$.
+  en: You can take $z = t$.
+explicacion:
+  es: 'Con $z = t$, la solución del [[recta-como-sistema|sistema]] es $(2 + 3t, -1 - 2t, t)$: pasa por
+    $(2, -1, 0)$ con dirección $(3, -2, 1)$.'
+  en: 'With $z = t$, the solution of the [[recta-como-sistema|system]] is $(2 + 3t, -1 - 2t, t)$: it goes
+    through $(2, -1, 0)$ with direction $(3, -2, 1)$.'

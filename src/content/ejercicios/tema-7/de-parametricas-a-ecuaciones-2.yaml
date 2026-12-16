@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-como-sistema
+enunciado:
+  es: Escribe dos ecuaciones con $x$, $y$, $z$ que den la recta $(2 + t, -1 + 2t, 5t)$. Sepáralas con
+    un punto y coma.
+  en: Write two equations in $x$, $y$, $z$ that give the line $(2 + t, -1 + 2t, 5t)$. Separate them with
+    a semicolon.
+respuesta:
+  ecuaciones:
+  - 2x - y = 5
+  - 5x - z = 10
+variables:
+- x
+- y
+- z
+pistas:
+- es: Despeja $t$ en una de las coordenadas.
+  en: Solve for $t$ in one of the coordinates.
+- es: Sustitúyelo en las otras dos.
+  en: Substitute it in the other two.
+explicacion:
+  es: De la coordenada $x$ sale $t = x - 2$. Al sustituir en las otras, $2x - y = 5$ y $5x - z = 10$.
+    Es la [[recta-como-sistema|recta como sistema]], y hay muchas parejas de planos que también valen.
+  en: Coordinate $x$ gives $t = x - 2$. Substituting in the others, $2x - y = 5$ and $5x - z = 10$. This
+    is the [[recta-como-sistema|line as a system]], and many other pairs of planes also work.

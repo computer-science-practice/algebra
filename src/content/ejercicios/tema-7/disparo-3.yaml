@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- posicion-de-recta-y-plano
+- plano-en-parametricas
+enunciado:
+  es: En un videojuego, un disparo sale de $(3, 0, 1)$ con dirección $(-1, 1, 0)$. El plano de una pared
+    es $A + m\overrightarrow{AB} + n\overrightarrow{AC}$, con $A = (0, 0, 0)$, $B = (2, 2, 0)$ y $C =
+    (0, 2, 2)$. Calcula los valores $(m, n)$ del punto de impacto.
+  en: In a video game, a shot leaves $(3, 0, 1)$ with direction $(-1, 1, 0)$. The plane of a wall is $A
+    + m\overrightarrow{AB} + n\overrightarrow{AC}$, with $A = (0, 0, 0)$, $B = (2, 2, 0)$ and $C = (0,
+    2, 2)$. Find the values $(m, n)$ of the point of impact.
+respuesta:
+  punto:
+  - 1/2
+  - 1/2
+etiqueta:
+  es: $(m, n) =$
+  en: $(m, n) =$
+pistas:
+- es: Primero halla el punto en el que el disparo corta al plano.
+  en: First find the point where the shot meets the plane.
+- es: Después, escribe el vector de $A$ a ese punto como combinación de $\overrightarrow{AB}$ y $\overrightarrow{AC}$.
+  en: Then write the vector from $A$ to that point as a combination of $\overrightarrow{AB}$ and $\overrightarrow{AC}$.
+explicacion:
+  es: 'El plano es $x - y + z = 0$ y el disparo lo [[posicion-de-recta-y-plano|corta]] en $(1, 2, 1)$.
+    Como $(1, 2, 1) = \frac{1}{2} \cdot (2, 2, 0) + \frac{1}{2} \cdot (0, 2, 2)$, sale $(\frac{1}{2},
+    \frac{1}{2})$. Los dos son positivos y suman $1$: el disparo da justo en el lado $BC$ del triángulo.'
+  en: 'The plane is $x - y + z = 0$ and the shot [[posicion-de-recta-y-plano|meets]] it at $(1, 2, 1)$.
+    Since $(1, 2, 1) = \frac{1}{2} \cdot (2, 2, 0) + \frac{1}{2} \cdot (0, 2, 2)$, we get $(\frac{1}{2},
+    \frac{1}{2})$. Both are positive and add up to $1$: the shot hits exactly on side $BC$ of the triangle.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- posicion-de-dos-rectas
+enunciado:
+  es: ¿Para qué valor de $k$ se cortan las rectas $(k + t, 1 + 2t, t)$ y $(2, s, 1 + s)$?
+  en: For which value of $k$ do the lines $(k + t, 1 + 2t, t)$ and $(2, s, 1 + s)$ meet?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Las coordenadas sin $k$ dan $t$ y $s$.
+  en: The coordinates without $k$ give $t$ and $s$.
+- es: La otra igualdad da $k$.
+  en: The other equality gives $k$.
+explicacion:
+  es: Las dos igualdades sin $k$ dan $t = -2$ y $s = -3$. La otra solo se cumple con $k = 4$, y las rectas
+    [[posicion-de-dos-rectas|se cortan]] en $(2, -3, -2)$. Con otro valor se cruzan.
+  en: The two equalities without $k$ give $t = -2$ and $s = -3$. The other one only holds with $k = 4$,
+    and the lines [[posicion-de-dos-rectas|meet]] at $(2, -3, -2)$. With any other value they are skew.

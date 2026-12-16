@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-del-plano
+enunciado:
+  es: Escribe la ecuación del plano que contiene a la recta $(1, 1 + t, 1 + 2t)$ y al punto $(3, 0, 1)$.
+  en: Write the equation of the plane that contains the line $(1, 1 + t, 1 + 2t)$ and the point $(3, 0,
+    1)$.
+respuesta:
+  ecuaciones:
+  - x + 2y - z = 2
+variables:
+- x
+- y
+- z
+pistas:
+- es: Una dirección es la de la recta.
+  en: One direction is that of the line.
+- es: La otra es el vector que va de un punto de la recta al punto dado.
+  en: The other is the vector from a point of the line to the given point.
+explicacion:
+  es: Las direcciones son $(0, 1, 2)$ y $(3, 0, 1) - (1, 1, 1) = (2, -1, 0)$. Con ellas sale $x + 2y -
+    z = 2$. La recta entera cumple esa [[ecuacion-del-plano|ecuación]].
+  en: The directions are $(0, 1, 2)$ and $(3, 0, 1) - (1, 1, 1) = (2, -1, 0)$. They give $x + 2y - z =
+    2$. The whole line satisfies that [[ecuacion-del-plano|equation]].

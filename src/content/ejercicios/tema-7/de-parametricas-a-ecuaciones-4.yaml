@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-como-sistema
+enunciado:
+  es: Escribe dos ecuaciones con $x$, $y$, $z$ que den la recta $(4, 2 + 3t, t)$. Sepáralas con un punto
+    y coma.
+  en: Write two equations in $x$, $y$, $z$ that give the line $(4, 2 + 3t, t)$. Separate them with a semicolon.
+respuesta:
+  ecuaciones:
+  - x = 4
+  - y - 3z = 2
+variables:
+- x
+- y
+- z
+pistas:
+- es: Despeja $t$ en una de las coordenadas.
+  en: Solve for $t$ in one of the coordinates.
+- es: Sustitúyelo en las otras dos.
+  en: Substitute it in the other two.
+explicacion:
+  es: De la coordenada $z$ sale $t = z$. Al sustituir en las otras, $x = 4$ y $y - 3z = 2$. Es la [[recta-como-sistema|recta
+    como sistema]], y hay muchas parejas de planos que también valen.
+  en: Coordinate $z$ gives $t = z$. Substituting in the others, $x = 4$ and $y - 3z = 2$. This is the
+    [[recta-como-sistema|line as a system]], and many other pairs of planes also work.

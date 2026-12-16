@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-del-plano
+enunciado:
+  es: Escribe la ecuación del plano que pasa por $(1, 1, 1)$ con direcciones $(3, 0, 1)$ y $(1, -1, 0)$.
+  en: Write the equation of the plane through $(1, 1, 1)$ with directions $(3, 0, 1)$ and $(1, -1, 0)$.
+respuesta:
+  ecuaciones:
+  - x + y - 3z = -1
+variables:
+- x
+- y
+- z
+pistas:
+- es: Pon en la primera fila de un determinante $x$, $y$, $z$ menos el punto, y en las otras, los vectores.
+  en: Put $x$, $y$, $z$ minus the point in the first row of a determinant, and the vectors in the others.
+- es: Desarrolla por la primera fila e iguala a cero.
+  en: Expand along the first row and set it equal to zero.
+explicacion:
+  es: $\begin{vmatrix} x - 1 & y - 1 & z - 1 \\ 3 & 0 & 1 \\ 1 & -1 & 0 \end{vmatrix} = 0$ da $x + y -
+    3z = -1$. Se comprueba con el punto y con el punto más cada vector. Es la [[ecuacion-del-plano|ecuación
+    del plano]].
+  en: $\begin{vmatrix} x - 1 & y - 1 & z - 1 \\ 3 & 0 & 1 \\ 1 & -1 & 0 \end{vmatrix} = 0$ gives $x +
+    y - 3z = -1$. Check it with the point and with the point plus each vector. It is the [[ecuacion-del-plano|equation
+    of the plane]].

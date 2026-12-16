@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-del-plano
+enunciado:
+  es: ¿En qué punto corta el plano $2x + 3y + 4z = 12$ al eje $Z$?
+  en: At which point does the plane $2x + 3y + 4z = 12$ meet the $z$ axis?
+respuesta:
+  punto:
+  - '0'
+  - '0'
+  - '3'
+pistas:
+- es: En el eje $Z$, las otras dos coordenadas son cero.
+  en: On the $z$ axis, the other two coordinates are zero.
+explicacion:
+  es: 'Con las otras dos a cero queda $4z = 12$: el punto es $(0, 0, 3)$, y cumple la [[ecuacion-del-plano|ecuación]].'
+  en: 'With the other two equal to zero we get $4z = 12$: the point is $(0, 0, 3)$, and it satisfies the
+    [[ecuacion-del-plano|equation]].'

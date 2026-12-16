@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- posicion-de-dos-rectas
+enunciado:
+  es: Dos rectas del espacio no tienen ningún punto en común. ¿Qué se puede asegurar?
+  en: Two lines in space have no point in common. What can be said for sure?
+opciones:
+- texto:
+    es: Que sus directores son proporcionales
+    en: Their directions are proportional
+  porque:
+    es: Si se cruzan, no lo son.
+    en: If they are skew, they are not.
+- texto:
+    es: Que son paralelas
+    en: They are parallel
+  porque:
+    es: Eso solo se puede decir en el plano.
+    en: That can only be said in the plane.
+- texto:
+    es: Que se cruzan
+    en: They are skew
+  porque:
+    es: También pueden ser paralelas.
+    en: They may also be parallel.
+- texto:
+    es: Que son paralelas o se cruzan
+    en: They are parallel or skew
+  correcta: true
+  porque:
+    es: En los otros dos casos comparten puntos.
+    en: In the other two cases they share points.
+pistas:
+- es: Repasa los cuatro casos.
+  en: Go over the four cases.
+explicacion:
+  es: 'De los cuatro casos de la [[posicion-de-dos-rectas|posición de dos rectas]], en dos no hay puntos
+    comunes: paralelas y las que se cruzan.'
+  en: 'Of the four cases of the [[posicion-de-dos-rectas|position of two lines]], two have no common points:
+    parallel and skew.'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-del-plano
+- posicion-de-planos
+enunciado:
+  es: ¿Cuánto tiene que valer $d$ para que el plano $x + 5y - 2z = d$ pase por $(3, 0, -1)$?
+  en: What must $d$ be for the plane $x + 5y - 2z = d$ to go through $(3, 0, -1)$?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $d =$
+  en: $d =$
+pistas:
+- es: El punto tiene que cumplir la ecuación.
+  en: The point must satisfy the equation.
+explicacion:
+  es: Al sustituir el punto en la [[ecuacion-del-plano|ecuación]], $d = 5$.
+  en: Substituting the point in the [[ecuacion-del-plano|equation]], $d = 5$.

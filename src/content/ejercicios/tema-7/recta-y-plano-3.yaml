@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- posicion-de-recta-y-plano
+enunciado:
+  es: ¿Cómo están la recta $(2t, 1, 1 + t)$ y el plano $x + 3y - z = 4$?
+  en: How are the line $(2t, 1, 1 + t)$ and the plane $x + 3y - z = 4$ placed?
+opciones:
+- texto:
+    es: Se cortan en un punto
+    en: They meet at a point
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: La recta está en el plano
+    en: The line is in the plane
+  porque:
+    es: Tendría que salir una igualdad que se cumple siempre.
+    en: An equality that always holds would have to come out.
+- texto:
+    es: Son paralelos
+    en: They are parallel
+  porque:
+    es: Tendría que salir una igualdad imposible.
+    en: An impossible equality would have to come out.
+pistas:
+- es: Sustituye la recta en la ecuación del plano.
+  en: Substitute the line in the equation of the plane.
+- es: Mira si la $t$ desaparece.
+  en: See whether $t$ disappears.
+explicacion:
+  es: 'Al sustituir queda $t = 2$: un solo punto. Es la [[posicion-de-recta-y-plano|posición de recta
+    y plano]].'
+  en: 'Substituting gives $t = 2$: a single point. This is the [[posicion-de-recta-y-plano|position of
+    line and plane]].'

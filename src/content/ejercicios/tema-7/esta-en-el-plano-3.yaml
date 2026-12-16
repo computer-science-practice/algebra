@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecuacion-del-plano
+enunciado:
+  es: ¿Verdadero o falso? El punto $(7, 1, 2)$ está en el plano $y + 2z = 5$.
+  en: True or false? The point $(7, 1, 2)$ is in the plane $y + 2z = 5$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Sustituye las coordenadas en la ecuación.
+  en: Substitute the coordinates in the equation.
+explicacion:
+  es: Al sustituir sale $5$, igual que $5$. Los puntos del plano son los que cumplen su [[ecuacion-del-plano|ecuación]].
+  en: Substituting gives $5$, the same as $5$. The points of the plane are those that satisfy its [[ecuacion-del-plano|equation]].

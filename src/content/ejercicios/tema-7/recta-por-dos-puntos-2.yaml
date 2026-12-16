@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-en-parametricas
+- vector-director
+enunciado:
+  es: Escribe en paramétricas la recta que pasa por $(0, -1, 2)$ y $(2, 2, 1)$, con el parámetro $t$.
+  en: Write in parametric form the line through $(0, -1, 2)$ and $(2, 2, 1)$, with parameter $t$.
+respuesta:
+  parametrica:
+  - 2t
+  - -1 + 3t
+  - 2 - t
+variables:
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Calcula el vector que va de un punto al otro.
+  en: Find the vector from one point to the other.
+- es: Como punto de partida sirve cualquiera de los dos.
+  en: Either of them works as the starting point.
+explicacion:
+  es: El [[vector-director|vector director]] es $(2, 3, -1)$ y la recta, $(2t, -1 + 3t, 2 - t)$. Si empiezas
+    por el otro punto, sale la misma recta escrita de otra forma.
+  en: The [[vector-director|direction vector]] is $(2, 3, -1)$ and the line, $(2t, -1 + 3t, 2 - t)$. Starting
+    from the other point gives the same line written differently.

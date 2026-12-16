@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- plano-en-parametricas
+enunciado:
+  es: Escribe en paramétricas el plano $2x - y + z = 5$, con los parámetros $s$ y $t$.
+  en: Write the plane $2x - y + z = 5$ in parametric form, with parameters $s$ and $t$.
+respuesta:
+  parametrica:
+  - s
+  - t
+  - 5 - 2s + t
+variables:
+- s
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Es una ecuación con tres incógnitas: dos quedan libres.'
+  en: 'It is one equation with three unknowns: two are left free.'
+- es: Puedes tomar $x = s$, $y = t$.
+  en: You can take $x = s$, $y = t$.
+explicacion:
+  es: 'Con $x = s$, $y = t$ se despeja $z$: $(s, t, 5 - 2s + t)$. Son las [[plano-en-parametricas|paramétricas
+    del plano]].'
+  en: 'With $x = s$, $y = t$ we solve for $z$: $(s, t, 5 - 2s + t)$. This is the [[plano-en-parametricas|parametric
+    form of the plane]].'

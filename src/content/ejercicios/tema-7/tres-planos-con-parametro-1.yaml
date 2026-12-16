@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- posicion-de-planos
+enunciado:
+  es: ¿Para qué valor de $k$ los planos $x + y + z = 2$, $x + 2y + kz = 3$ y $2x + 3y + 4z = 5$ tienen
+    una recta en común?
+  en: For which value of $k$ do the planes $x + y + z = 2$, $x + 2y + kz = 3$ and $2x + 3y + 4z = 5$ have
+    a line in common?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: El determinante de los coeficientes tiene que ser cero.
+  en: The determinant of the coefficients must be zero.
+- es: Comprueba después la ampliada.
+  en: Then check the augmented matrix.
+explicacion:
+  es: '$|A| = -(k - 3)$. Con $k = 3$, $\operatorname{rg}(A) = 2$ y $\operatorname{rg}(A \mid B) = 2$:
+    los [[posicion-de-planos|planos]] tienen una recta en común.'
+  en: '$|A| = -(k - 3)$. With $k = 3$, $\operatorname{rg}(A) = 2$ and $\operatorname{rg}(A \mid B) = 2$:
+    the [[posicion-de-planos|planes]] have a line in common.'

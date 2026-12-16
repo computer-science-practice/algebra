@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recta-como-sistema
+enunciado:
+  es: En el plano, ¿qué recta pasa por $(1, 2)$ con dirección $(3, 1)$?
+  en: In the plane, which line goes through $(1, 2)$ with direction $(3, 1)$?
+opciones:
+- texto:
+    es: La recta $x + 2y = 5$
+    en: The line $x + 2y = 5$
+  porque:
+    es: Usa el punto como coeficientes.
+    en: It uses the point as coefficients.
+- texto:
+    es: La recta $3x - y = 1$
+    en: The line $3x - y = 1$
+  porque:
+    es: No la cumple $(4, 3)$.
+    en: $(4, 3)$ does not satisfy it.
+- texto:
+    es: La recta $x - 3y = -5$
+    en: The line $x - 3y = -5$
+  correcta: true
+  porque:
+    es: La cumplen $(1, 2)$ y $(4, 3)$.
+    en: $(1, 2)$ and $(4, 3)$ satisfy it.
+- texto:
+    es: La recta $3x + y = 5$
+    en: The line $3x + y = 5$
+  porque:
+    es: No la cumple $(4, 3)$.
+    en: $(4, 3)$ does not satisfy it.
+pistas:
+- es: 'Busca otro punto de la recta: suma la dirección al punto.'
+  en: 'Find another point of the line: add the direction to the point.'
+explicacion:
+  es: Dos puntos de la recta son $(1, 2)$ y $(1, 2) + (3, 1) = (4, 3)$. La [[recta-como-sistema|ecuación]]
+    tiene que cumplirse en los dos.
+  en: Two points of the line are $(1, 2)$ and $(1, 2) + (3, 1) = (4, 3)$. The [[recta-como-sistema|equation]]
+    must hold at both.

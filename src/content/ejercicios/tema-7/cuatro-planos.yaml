@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- posicion-de-planos
+enunciado:
+  es: ¿Pueden tres planos no tener ningún punto común a los tres sin que haya dos paralelos?
+  en: Can three planes have no point common to all three without any two being parallel?
+opciones:
+- texto:
+    es: 'No: entonces se cortarían en una recta'
+    en: 'No: then they would meet in a line'
+  porque:
+    es: Eso pasa si el tercero contiene a la recta de los otros dos.
+    en: That happens if the third contains the line of the other two.
+- texto:
+    es: Sí, si los tres pasan por el origen
+    en: Yes, if all three go through the origin
+  porque:
+    es: Entonces el origen es común.
+    en: Then the origin is common.
+- texto:
+    es: 'No: tres planos no paralelos siempre tienen un punto común'
+    en: 'No: three non-parallel planes always have a common point'
+  porque:
+    es: El tercero puede ser paralelo a la recta de los otros dos.
+    en: The third may be parallel to the line of the other two.
+- texto:
+    es: Sí, si se cortan de dos en dos en rectas paralelas
+    en: Yes, if they meet two by two in parallel lines
+  correcta: true
+  porque:
+    es: Como las caras de un prisma triangular.
+    en: Like the sides of a triangular prism.
+pistas:
+- es: Piensa en una tienda de campaña.
+  en: Think of a tent.
+explicacion:
+  es: Es el caso $\operatorname{rg}(A) = 2$ y $\operatorname{rg}(A \mid B) = 3$ con filas no proporcionales
+    dos a dos. Está en la tabla de la [[posicion-de-planos|posición de planos]].
+  en: It is the case $\operatorname{rg}(A) = 2$ and $\operatorname{rg}(A \mid B) = 3$ with no two proportional
+    rows. It is in the table of the [[posicion-de-planos|position of planes]].

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- posicion-de-dos-rectas
+enunciado:
+  es: ¿En qué punto se cortan las rectas $(1 + t, 2 + t, 1)$ y $(2, 4 + s, 3 + 2s)$?
+  en: At which point do the lines $(1 + t, 2 + t, 1)$ and $(2, 4 + s, 3 + 2s)$ meet?
+respuesta:
+  punto:
+  - '2'
+  - '3'
+  - '1'
+pistas:
+- es: Iguala las coordenadas, una a una.
+  en: Set the coordinates equal, one by one.
+- es: Con dos igualdades salen $t$ y $s$. La tercera comprueba que se cortan.
+  en: Two equalities give $t$ and $s$. The third checks that they meet.
+explicacion:
+  es: Sale $t = 1$ y $s = -1$, y se cumplen las tres igualdades. Las rectas [[posicion-de-dos-rectas|se
+    cortan]] en $(2, 3, 1)$.
+  en: We get $t = 1$ and $s = -1$, and the three equalities hold. The lines [[posicion-de-dos-rectas|meet]]
+    at $(2, 3, 1)$.

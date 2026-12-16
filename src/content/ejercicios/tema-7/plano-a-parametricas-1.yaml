@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- plano-en-parametricas
+enunciado:
+  es: Escribe en paramétricas el plano $x + 2y - 3z = 4$, con los parámetros $s$ y $t$.
+  en: Write the plane $x + 2y - 3z = 4$ in parametric form, with parameters $s$ and $t$.
+respuesta:
+  parametrica:
+  - 4 - 2s + 3t
+  - s
+  - t
+variables:
+- s
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Es una ecuación con tres incógnitas: dos quedan libres.'
+  en: 'It is one equation with three unknowns: two are left free.'
+- es: Puedes tomar $y = s$, $z = t$.
+  en: You can take $y = s$, $z = t$.
+explicacion:
+  es: 'Con $y = s$, $z = t$ se despeja $x$: $(4 - 2s + 3t, s, t)$. Son las [[plano-en-parametricas|paramétricas
+    del plano]].'
+  en: 'With $y = s$, $z = t$ we solve for $x$: $(4 - 2s + 3t, s, t)$. This is the [[plano-en-parametricas|parametric
+    form of the plane]].'

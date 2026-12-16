@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-del-plano
+- posicion-de-recta-y-plano
+enunciado:
+  es: Escribe la ecuación del plano que pasa por $(0, 2, 1)$ y es paralelo a las rectas $(1 + t, 3, 5
+    - 2t)$ y $(3, 1 + s, 3 + s)$.
+  en: Write the equation of the plane through $(0, 2, 1)$ parallel to the lines $(1 + t, 3, 5 - 2t)$ and
+    $(3, 1 + s, 3 + s)$.
+respuesta:
+  ecuaciones:
+  - 2x - y + z = -1
+variables:
+- x
+- y
+- z
+pistas:
+- es: De las rectas solo interesan las direcciones.
+  en: Only the directions of the lines matter.
+- es: El plano las tiene como direcciones propias.
+  en: The plane has them as its own directions.
+explicacion:
+  es: Con el punto $(0, 2, 1)$ y las direcciones $(1, 0, -2)$ y $(0, 1, 1)$, el determinante da $2x -
+    y + z = -1$. Es la [[ecuacion-del-plano|ecuación del plano]].
+  en: With the point $(0, 2, 1)$ and the directions $(1, 0, -2)$ and $(0, 1, 1)$, the determinant gives
+    $2x - y + z = -1$. It is the [[ecuacion-del-plano|equation of the plane]].

@@ -1,0 +1,56 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-en-parametricas
+enunciado:
+  es: En la figura, la recta pasa por $P$ y lleva la dirección de la flecha. Escríbela en paramétricas,
+    con el parámetro $t$.
+  en: In the figure, the line goes through $P$ and has the direction of the arrow. Write it in parametric
+    form, with parameter $t$.
+figura:
+  grafica:
+    descripcion:
+      es: Una recta que pasa por el punto P, de coordenadas -2 y -1, con una flecha que va de P al punto
+        -1, 1.
+      en: A line through the point P, with coordinates -2 and -1, with an arrow going from P to the point
+        -1, 1.
+    igual: true
+    curvas:
+    - f: (2.0)*x + (3.0)
+    vectores:
+    - desde:
+      - -2.0
+      - -1.0
+      hasta:
+      - -1.0
+      - 1.0
+      color: 2
+    puntos:
+    - x: -2.0
+      y: -1.0
+      etiqueta: P
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 4
+respuesta:
+  parametrica:
+  - -2 + t
+  - -1 + 2t
+variables:
+- t
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Lee las coordenadas de $P$ y de la punta de la flecha.
+  en: Read the coordinates of $P$ and of the tip of the arrow.
+- es: El vector es punta menos principio.
+  en: The vector is tip minus start.
+explicacion:
+  es: $P = (-2, -1)$ y la flecha es $(-1, 1) - (-2, -1) = (1, 2)$. La recta, en [[recta-en-parametricas|paramétricas]],
+    es $(-2 + t, -1 + 2t)$.
+  en: $P = (-2, -1)$ and the arrow is $(-1, 1) - (-2, -1) = (1, 2)$. The line, in [[recta-en-parametricas|parametric
+    form]], is $(-2 + t, -1 + 2t)$.

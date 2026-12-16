@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vector-director
+enunciado:
+  es: Una recta tiene vector director $(2, -4, 6)$. ¿Cuál es otro vector director suyo?
+  en: A line has direction vector $(2, -4, 6)$. Which is another direction vector of it?
+opciones:
+- texto:
+    es: El vector $(-1, 2, -3)$
+    en: The vector $(-1, 2, -3)$
+  correcta: true
+  porque:
+    es: Es el primero por $-\frac{1}{2}$.
+    en: It is the first one times $-\frac{1}{2}$.
+- texto:
+    es: El vector $(0, 0, 0)$
+    en: The vector $(0, 0, 0)$
+  porque:
+    es: El vector cero no tiene dirección.
+    en: The zero vector has no direction.
+- texto:
+    es: El vector $(2, 4, 6)$
+    en: The vector $(2, 4, 6)$
+  porque:
+    es: 'No es proporcional: cambia solo un signo.'
+    en: 'It is not proportional: only one sign changes.'
+- texto:
+    es: El vector $(3, -3, 7)$
+    en: The vector $(3, -3, 7)$
+  porque:
+    es: Sumar $1$ a todo cambia la dirección.
+    en: Adding $1$ to everything changes the direction.
+pistas:
+- es: Busca un múltiplo.
+  en: Look for a multiple.
+explicacion:
+  es: Los [[vector-director|vectores directores]] de una recta son los múltiplos no nulos de uno cualquiera
+    de ellos.
+  en: The [[vector-director|direction vectors]] of a line are the non-zero multiples of any one of them.

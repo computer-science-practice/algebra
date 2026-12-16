@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- posicion-de-dos-rectas
+enunciado:
+  es: ¿Cómo están las rectas $(t, 1 + t, t)$ y $(s, 2s, 2 + s)$?
+  en: How are the lines $(t, 1 + t, t)$ and $(s, 2s, 2 + s)$ placed?
+opciones:
+- texto:
+    es: Se cortan en un punto
+    en: They meet at a point
+  porque:
+    es: Tendrían que tener un punto común y direcciones distintas.
+    en: They would need a common point and different directions.
+- texto:
+    es: Se cruzan
+    en: They are skew
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Son paralelas
+    en: They are parallel
+  porque:
+    es: Los directores tendrían que ser proporcionales y no haber puntos comunes.
+    en: The direction vectors would have to be proportional, with no common points.
+- texto:
+    es: Son la misma recta
+    en: They are the same line
+  porque:
+    es: Tendrían que tener la misma dirección y un punto común.
+    en: They would need the same direction and a common point.
+pistas:
+- es: ¿Son proporcionales los vectores directores?
+  en: Are the direction vectors proportional?
+- es: Añade el vector que une un punto de cada recta y mira el rango.
+  en: Add the vector joining a point of each line and look at the rank.
+explicacion:
+  es: 'Los directores son $(1, 1, 1)$ y $(1, 2, 1)$, de rango $2$. Con $\overrightarrow{PQ} = (0, -1,
+    2)$ el rango es $3$: se cruzan. Es la [[posicion-de-dos-rectas|posición de dos rectas]].'
+  en: 'The direction vectors are $(1, 1, 1)$ and $(1, 2, 1)$, of rank $2$. With $\overrightarrow{PQ} =
+    (0, -1, 2)$ the rank is $3$: they are skew. This is the [[posicion-de-dos-rectas|position of two lines]].'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- posicion-de-recta-y-plano
+enunciado:
+  es: ¿En qué punto corta la recta $(2 + t, t, -1)$ al plano $3x - y + 2z = 8$?
+  en: At which point does the line $(2 + t, t, -1)$ meet the plane $3x - y + 2z = 8$?
+respuesta:
+  punto:
+  - '4'
+  - '2'
+  - '-1'
+pistas:
+- es: Sustituye las coordenadas de la recta en la ecuación del plano.
+  en: Substitute the coordinates of the line in the equation of the plane.
+- es: Queda una ecuación con $t$. No te olvides de volver a la recta para hallar el punto.
+  en: You get an equation in $t$. Do not forget to go back to the line to find the point.
+explicacion:
+  es: Al sustituir queda $2t + 4 = 8$, es decir, $t = 2$. El punto de [[posicion-de-recta-y-plano|corte]]
+    es $(4, 2, -1)$, que está en la recta y en el plano.
+  en: Substituting gives $2t + 4 = 8$, that is, $t = 2$. The [[posicion-de-recta-y-plano|meeting point]]
+    is $(4, 2, -1)$, which is on the line and in the plane.

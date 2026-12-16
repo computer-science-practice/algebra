@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-del-plano
+- plano-en-parametricas
+enunciado:
+  es: Escribe la ecuación del plano que pasa por $(1, 0, 0)$, $(0, 1, 0)$ y $(0, 0, 2)$.
+  en: Write the equation of the plane through $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 2)$.
+respuesta:
+  ecuaciones:
+  - 2x + 2y + z = 2
+variables:
+- x
+- y
+- z
+pistas:
+- es: Las dos direcciones son los vectores de un punto a los otros dos.
+  en: The two directions are the vectors from one point to the other two.
+- es: Son $(-1, 1, 0)$ y $(-1, 0, 2)$.
+  en: They are $(-1, 1, 0)$ and $(-1, 0, 2)$.
+explicacion:
+  es: Con las direcciones $(-1, 1, 0)$ y $(-1, 0, 2)$, el determinante da $2x + 2y + z = 2$. Los tres
+    puntos cumplen esa [[ecuacion-del-plano|ecuación]].
+  en: With directions $(-1, 1, 0)$ and $(-1, 0, 2)$, the determinant gives $2x + 2y + z = 2$. The three
+    points satisfy that [[ecuacion-del-plano|equation]].

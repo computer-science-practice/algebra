@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-del-plano
+enunciado:
+  es: Escribe la ecuación del plano que pasa por $(0, 0, 3)$ con direcciones $(1, 2, 2)$ y $(2, 1, 0)$.
+  en: Write the equation of the plane through $(0, 0, 3)$ with directions $(1, 2, 2)$ and $(2, 1, 0)$.
+respuesta:
+  ecuaciones:
+  - 2x - 4y + 3z = 9
+variables:
+- x
+- y
+- z
+pistas:
+- es: Pon en la primera fila de un determinante $x$, $y$, $z$ menos el punto, y en las otras, los vectores.
+  en: Put $x$, $y$, $z$ minus the point in the first row of a determinant, and the vectors in the others.
+- es: Desarrolla por la primera fila e iguala a cero.
+  en: Expand along the first row and set it equal to zero.
+explicacion:
+  es: $\begin{vmatrix} x & y & z - 3 \\ 1 & 2 & 2 \\ 2 & 1 & 0 \end{vmatrix} = 0$ da $2x - 4y + 3z = 9$.
+    Se comprueba con el punto y con el punto más cada vector. Es la [[ecuacion-del-plano|ecuación del
+    plano]].
+  en: $\begin{vmatrix} x & y & z - 3 \\ 1 & 2 & 2 \\ 2 & 1 & 0 \end{vmatrix} = 0$ gives $2x - 4y + 3z
+    = 9$. Check it with the point and with the point plus each vector. It is the [[ecuacion-del-plano|equation
+    of the plane]].

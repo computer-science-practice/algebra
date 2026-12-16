@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recta-como-sistema
+enunciado:
+  es: ¿Cuántas ecuaciones independientes hacen falta para dar una recta en el espacio?
+  en: How many independent equations are needed to give a line in space?
+opciones:
+- texto:
+    es: Depende de la recta
+    en: It depends on the line
+  porque:
+    es: Es siempre el mismo número.
+    en: It is always the same number.
+- texto:
+    es: Tres
+    en: Three
+  porque:
+    es: Eso es un punto.
+    en: That is a point.
+- texto:
+    es: Una
+    en: One
+  porque:
+    es: Eso es un plano.
+    en: That is a plane.
+- texto:
+    es: Dos
+    en: Two
+  correcta: true
+  porque:
+    es: 'Queda un parámetro: $3 - 2 = 1$.'
+    en: 'One parameter is left: $3 - 2 = 1$.'
+pistas:
+- es: Una recta tiene un parámetro.
+  en: A line has one parameter.
+explicacion:
+  es: Cada ecuación es un plano, y la recta es donde se cortan dos. Es la [[recta-como-sistema|recta como
+    sistema]].
+  en: Each equation is a plane, and the line is where two of them meet. It is the [[recta-como-sistema|line
+    as a system]].

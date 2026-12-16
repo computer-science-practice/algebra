@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecuacion-del-plano
+enunciado:
+  es: ¿Verdadero o falso? El punto $(2, 0, 2)$ está en el plano $x - 3y + 2z = 4$.
+  en: True or false? The point $(2, 0, 2)$ is in the plane $x - 3y + 2z = 4$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Sustituye las coordenadas en la ecuación.
+  en: Substitute the coordinates in the equation.
+explicacion:
+  es: Al sustituir sale $6$, y tendría que salir $4$. Los puntos del plano son los que cumplen su [[ecuacion-del-plano|ecuación]].
+  en: Substituting gives $6$, and it should be $4$. The points of the plane are those that satisfy its
+    [[ecuacion-del-plano|equation]].

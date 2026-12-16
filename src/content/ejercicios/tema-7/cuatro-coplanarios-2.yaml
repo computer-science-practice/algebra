@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- puntos-alineados
+enunciado:
+  es: ¿Para qué valor de $k$ son coplanarios los puntos $(1, 0, 1)$, $(2, 1, 1)$, $(0, 2, 1)$ y $(3, 1,
+    k)$?
+  en: For which value of $k$ are the points $(1, 0, 1)$, $(2, 1, 1)$, $(0, 2, 1)$ and $(3, 1, k)$ coplanar?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Calcula los tres vectores desde el primer punto.
+  en: Find the three vectors from the first point.
+- es: Su determinante tiene que ser cero.
+  en: Their determinant must be zero.
+explicacion:
+  es: 'El determinante de los tres vectores es $3(k - 1)$, que vale cero con $k = 1$: entonces son [[puntos-alineados|coplanarios]].'
+  en: 'The determinant of the three vectors is $3(k - 1)$, which is zero when $k = 1$: then they are [[puntos-alineados|coplanar]].'

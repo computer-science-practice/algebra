@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-del-plano
+- posicion-de-planos
+enunciado:
+  es: ¿Cuánto tiene que valer $d$ para que el plano $3x - y + 2z = d$ pase por $(1, 4, 2)$?
+  en: What must $d$ be for the plane $3x - y + 2z = d$ to go through $(1, 4, 2)$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $d =$
+  en: $d =$
+pistas:
+- es: El punto tiene que cumplir la ecuación.
+  en: The point must satisfy the equation.
+explicacion:
+  es: Al sustituir el punto en la [[ecuacion-del-plano|ecuación]], $d = 3$.
+  en: Substituting the point in the [[ecuacion-del-plano|equation]], $d = 3$.

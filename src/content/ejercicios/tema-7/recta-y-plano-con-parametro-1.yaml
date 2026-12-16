@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- posicion-de-recta-y-plano
+enunciado:
+  es: ¿Para qué valor de $k$ la recta $(1 + t, kt, 2 - t)$ es paralela al plano $2x + y + 3z = 5$?
+  en: For which value of $k$ is the line $(1 + t, kt, 2 - t)$ parallel to the plane $2x + y + 3z = 5$?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Sustituye la recta en el plano y agrupa lo que lleva $t$.
+  en: Substitute the line in the plane and group the terms with $t$.
+- es: Para que no se corten en un punto, la $t$ tiene que desaparecer.
+  en: For them not to meet at a single point, $t$ must disappear.
+explicacion:
+  es: El coeficiente de $t$ es $k - 1$, que vale cero con $k = 1$. El punto $(1, 0, 2)$ no está en el
+    plano. Es un caso de la [[posicion-de-recta-y-plano|posición de recta y plano]].
+  en: The coefficient of $t$ is $k - 1$, which is zero when $k = 1$. The point $(1, 0, 2)$ is not in the
+    plane. It is one of the cases of the [[posicion-de-recta-y-plano|position of line and plane]].

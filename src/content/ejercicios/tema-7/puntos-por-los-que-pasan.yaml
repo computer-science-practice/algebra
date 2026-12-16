@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plano-en-parametricas
+- puntos-alineados
+enunciado:
+  es: ¿Cuántos planos pasan por los puntos $(1, 1, 1)$, $(2, 2, 2)$ y $(3, 3, 3)$?
+  en: How many planes go through the points $(1, 1, 1)$, $(2, 2, 2)$ and $(3, 3, 3)$?
+opciones:
+- texto:
+    es: Ninguno, porque están alineados
+    en: None, because they are collinear
+  porque:
+    es: Cualquier plano que contenga a la recta sirve.
+    en: Any plane containing the line works.
+- texto:
+    es: Infinitos, porque están alineados
+    en: Infinitely many, because they are collinear
+  correcta: true
+  porque:
+    es: Todos los que contienen a la recta $x = y = z$.
+    en: All those that contain the line $x = y = z$.
+- texto:
+    es: Tres, uno por cada pareja
+    en: Three, one for each pair
+  porque:
+    es: Por dos puntos también pasan infinitos.
+    en: Infinitely many also go through two points.
+- texto:
+    es: Uno, porque son tres puntos
+    en: One, because they are three points
+  porque:
+    es: Eso pasa si no están en una recta.
+    en: That happens if they are not on a line.
+pistas:
+- es: Calcula los vectores desde el primero.
+  en: Find the vectors from the first one.
+explicacion:
+  es: 'Los vectores $(1, 1, 1)$ y $(2, 2, 2)$ son proporcionales: los puntos están [[puntos-alineados|alineados]]
+    y no fijan un plano.'
+  en: 'The vectors $(1, 1, 1)$ and $(2, 2, 2)$ are proportional: the points are [[puntos-alineados|collinear]]
+    and do not determine a plane.'

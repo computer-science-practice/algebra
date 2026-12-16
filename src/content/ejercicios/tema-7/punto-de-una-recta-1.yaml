@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-en-parametricas
+enunciado:
+  es: ¿Qué punto de la recta $(1 + 3t, 2 - t, -1 + 2t)$ corresponde a $t = 2$?
+  en: Which point of the line $(1 + 3t, 2 - t, -1 + 2t)$ corresponds to $t = 2$?
+respuesta:
+  punto:
+  - '7'
+  - '0'
+  - '3'
+pistas:
+- es: Sustituye $t$ en las tres coordenadas.
+  en: Substitute $t$ in the three coordinates.
+explicacion:
+  es: Con $t = 2$ sale $(7, 0, 3)$. En una [[recta-en-parametricas|recta en paramétricas]], cada valor
+    de $t$ es un punto.
+  en: With $t = 2$ we get $(7, 0, 3)$. In the [[recta-en-parametricas|parametric form of a line]], each
+    value of $t$ is a point.

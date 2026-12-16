@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecuacion-del-plano
+enunciado:
+  es: ¿Cuál de estos planos pasa por el origen?
+  en: Which of these planes goes through the origin?
+opciones:
+- texto:
+    es: El plano $z = 2$
+    en: The plane $z = 2$
+  porque:
+    es: El origen tiene $z = 0$.
+    en: The origin has $z = 0$.
+- texto:
+    es: El plano $x + y + z = 1$
+    en: The plane $x + y + z = 1$
+  porque:
+    es: Con $(0, 0, 0)$ sale $0 = 1$.
+    en: With $(0, 0, 0)$ we get $0 = 1$.
+- texto:
+    es: El plano $x - 3y + 2z = 0$
+    en: The plane $x - 3y + 2z = 0$
+  correcta: true
+  porque:
+    es: Con $(0, 0, 0)$ sale $0 = 0$.
+    en: With $(0, 0, 0)$ we get $0 = 0$.
+- texto:
+    es: El plano $2x - y = 5$
+    en: The plane $2x - y = 5$
+  porque:
+    es: Con $(0, 0, 0)$ sale $0 = 5$.
+    en: With $(0, 0, 0)$ we get $0 = 5$.
+pistas:
+- es: Sustituye $(0, 0, 0)$.
+  en: Substitute $(0, 0, 0)$.
+explicacion:
+  es: La [[ecuacion-del-plano|ecuación]] $ax + by + cz = d$ se cumple en $(0, 0, 0)$ solo si $d = 0$.
+  en: The [[ecuacion-del-plano|equation]] $ax + by + cz = d$ holds at $(0, 0, 0)$ only if $d = 0$.

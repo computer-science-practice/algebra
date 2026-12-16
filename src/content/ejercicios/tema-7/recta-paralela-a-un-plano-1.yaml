@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- posicion-de-recta-y-plano
+- posicion-de-planos
+enunciado:
+  es: Escribe en paramétricas la recta que pasa por $(1, 0, 2)$, es paralela al plano $x + y + z = 8$
+    y corta a la recta $(s, 1, s)$.
+  en: Write in parametric form the line through $(1, 0, 2)$ that is parallel to the plane $x + y + z =
+    8$ and meets the line $(s, 1, s)$.
+respuesta:
+  parametrica:
+  - '1'
+  - t
+  - 2 - t
+variables:
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Está en el plano paralelo que pasa por el punto.
+  en: It lies in the parallel plane through the point.
+- es: Busca dónde corta la otra recta a ese plano.
+  en: Find where the other line meets that plane.
+explicacion:
+  es: El plano paralelo por $(1, 0, 2)$ es $x + y + z = 3$. La otra recta lo [[posicion-de-recta-y-plano|corta]]
+    en $(1, 1, 1)$. Uniendo los dos puntos, $(1, t, 2 - t)$.
+  en: The parallel plane through $(1, 0, 2)$ is $x + y + z = 3$. The other line [[posicion-de-recta-y-plano|meets]]
+    it at $(1, 1, 1)$. Joining the two points, $(1, t, 2 - t)$.

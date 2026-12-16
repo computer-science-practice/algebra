@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- posicion-de-recta-y-plano
+enunciado:
+  es: ¿En qué punto corta la recta $(t, 2 - t, 1 + 3t)$ al plano $2x + y - z = -3$?
+  en: At which point does the line $(t, 2 - t, 1 + 3t)$ meet the plane $2x + y - z = -3$?
+respuesta:
+  punto:
+  - '2'
+  - '0'
+  - '7'
+pistas:
+- es: Sustituye las coordenadas de la recta en la ecuación del plano.
+  en: Substitute the coordinates of the line in the equation of the plane.
+- es: Queda una ecuación con $t$. No te olvides de volver a la recta para hallar el punto.
+  en: You get an equation in $t$. Do not forget to go back to the line to find the point.
+explicacion:
+  es: Al sustituir queda $-2t + 1 = -3$, es decir, $t = 2$. El punto de [[posicion-de-recta-y-plano|corte]]
+    es $(2, 0, 7)$, que está en la recta y en el plano.
+  en: Substituting gives $-2t + 1 = -3$, that is, $t = 2$. The [[posicion-de-recta-y-plano|meeting point]]
+    is $(2, 0, 7)$, which is on the line and in the plane.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- posicion-de-dos-rectas
+enunciado:
+  es: ¿Cómo están las rectas $(2 + t, 1 - t, 3t)$ y $(4 - 2s, -1 + 2s, 6 - 6s)$?
+  en: How are the lines $(2 + t, 1 - t, 3t)$ and $(4 - 2s, -1 + 2s, 6 - 6s)$ placed?
+opciones:
+- texto:
+    es: Se cortan en un punto
+    en: They meet at a point
+  porque:
+    es: Tendrían que tener un punto común y direcciones distintas.
+    en: They would need a common point and different directions.
+- texto:
+    es: Se cruzan
+    en: They are skew
+  porque:
+    es: Para cruzarse no pueden ser paralelas ni tener puntos comunes.
+    en: To be skew they cannot be parallel or have common points.
+- texto:
+    es: Son paralelas
+    en: They are parallel
+  porque:
+    es: Los directores tendrían que ser proporcionales y no haber puntos comunes.
+    en: The direction vectors would have to be proportional, with no common points.
+- texto:
+    es: Son la misma recta
+    en: They are the same line
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Son proporcionales los vectores directores?
+  en: Are the direction vectors proportional?
+- es: Añade el vector que une un punto de cada recta y mira el rango.
+  en: Add the vector joining a point of each line and look at the rank.
+explicacion:
+  es: 'Los directores son $(1, -1, 3)$ y $(-2, 2, -6)$, de rango $1$. Con $\overrightarrow{PQ} = (2, -2,
+    6)$ el rango es $1$: coinciden. Es la [[posicion-de-dos-rectas|posición de dos rectas]].'
+  en: 'The direction vectors are $(1, -1, 3)$ and $(-2, 2, -6)$, of rank $1$. With $\overrightarrow{PQ}
+    = (2, -2, 6)$ the rank is $1$: they coincide. This is the [[posicion-de-dos-rectas|position of two
+    lines]].'

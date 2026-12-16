@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- posicion-de-dos-rectas
+- posicion-de-recta-y-plano
+enunciado:
+  es: Escribe en paramétricas la recta que pasa por $(1, 0, 0)$ y corta a las rectas $r = (1 + t, 1 +
+    t, 1)$ y $r' = (0, -3 + s, -3 + 2s)$.
+  en: Write in parametric form the line through $(1, 0, 0)$ that meets the lines $r = (1 + t, 1 + t, 1)$
+    and $r' = (0, -3 + s, -3 + 2s)$.
+respuesta:
+  parametrica:
+  - 1 + t
+  - 2t
+  - t
+variables:
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Está en el plano que contiene al punto y a $r$.
+  en: It lies in the plane that contains the point and $r$.
+- es: Busca dónde corta la otra recta a ese plano.
+  en: Find where the other line meets that plane.
+explicacion:
+  es: 'El plano del punto y $r$ es $x - y + z = 1$. La otra recta lo [[posicion-de-recta-y-plano|corta]]
+    en $(0, -2, -1)$. La recta pedida une $(1, 0, 0)$ con ese punto: $(1 + t, 2t, t)$.'
+  en: 'The plane of the point and $r$ is $x - y + z = 1$. The other line [[posicion-de-recta-y-plano|meets]]
+    it at $(0, -2, -1)$. The line we want joins $(1, 0, 0)$ and that point: $(1 + t, 2t, t)$.'

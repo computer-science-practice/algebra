@@ -1,0 +1,60 @@
+tipo: test
+dificultad: media
+conceptos:
+- posicion-de-planos
+enunciado:
+  es: La figura muestra los tres planos de un sistema. ¿Cuánto valen $\operatorname{rg}(A)$ y $\operatorname{rg}(A
+    \mid B)$?
+  en: The figure shows the three planes of a system. What are $\operatorname{rg}(A)$ and $\operatorname{rg}(A
+    \mid B)$?
+figura:
+  escena:
+    descripcion:
+      es: Tres planos perpendiculares, como el suelo y dos paredes, que se cortan en el origen.
+      en: Three perpendicular planes, like the floor and two walls, which meet at the origin.
+    planos:
+    - ecuacion:
+      - 0
+      - 0
+      - 1
+      - 0
+    - ecuacion:
+      - 1
+      - 0
+      - 0
+      - 0
+    - ecuacion:
+      - 0
+      - 1
+      - 0
+      - 0
+opciones:
+- texto:
+    es: Los dos son $2$
+    en: Both are $2$
+  porque:
+    es: Así compartirían una recta.
+    en: They would share a line.
+- texto:
+    es: Son $2$ y $3$
+    en: They are $2$ and $3$
+  porque:
+    es: Así no habría ningún punto común a los tres.
+    en: There would be no point common to the three.
+- texto:
+    es: Los dos son $3$
+    en: Both are $3$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Hay puntos que estén en los tres planos a la vez?
+  en: Are there points in all three planes at once?
+- es: Si los hay, ¿es un punto o una recta?
+  en: If there are, is it a point or a line?
+explicacion:
+  es: 'Los tres se cortan en un punto: solución única, con rango $3$. Es la [[posicion-de-planos|posición
+    de tres planos]].'
+  en: 'The three meet at a single point: a unique solution, with rank $3$. This is the [[posicion-de-planos|position
+    of three planes]].'

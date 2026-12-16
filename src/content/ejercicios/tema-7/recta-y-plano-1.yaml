@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- posicion-de-recta-y-plano
+enunciado:
+  es: ¿Cómo están la recta $(1 + t, 2 + t, -2t)$ y el plano $x + y + z = 3$?
+  en: How are the line $(1 + t, 2 + t, -2t)$ and the plane $x + y + z = 3$ placed?
+opciones:
+- texto:
+    es: Se cortan en un punto
+    en: They meet at a point
+  porque:
+    es: Para cortarse en un punto tiene que salir un valor de $t$.
+    en: To meet at a point, one value of $t$ must come out.
+- texto:
+    es: La recta está en el plano
+    en: The line is in the plane
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Son paralelos
+    en: They are parallel
+  porque:
+    es: Tendría que salir una igualdad imposible.
+    en: An impossible equality would have to come out.
+pistas:
+- es: Sustituye la recta en la ecuación del plano.
+  en: Substitute the line in the equation of the plane.
+- es: Mira si la $t$ desaparece.
+  en: See whether $t$ disappears.
+explicacion:
+  es: 'Al sustituir queda $3 = 3$: se cumple siempre, así que todos los puntos de la recta están en el
+    plano. Es la [[posicion-de-recta-y-plano|posición de recta y plano]].'
+  en: 'Substituting gives $3 = 3$: it always holds, so every point of the line is in the plane. This is
+    the [[posicion-de-recta-y-plano|position of line and plane]].'

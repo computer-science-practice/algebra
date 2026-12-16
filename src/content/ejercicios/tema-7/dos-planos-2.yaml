@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- posicion-de-planos
+enunciado:
+  es: ¿Cómo están los planos $x + 2y - z = 3$ y $x + 2y + z = 3$?
+  en: How are the planes $x + 2y - z = 3$ and $x + 2y + z = 3$ placed?
+opciones:
+- texto:
+    es: Se cortan en una recta
+    en: They meet in a line
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Son paralelos
+    en: They are parallel
+  porque:
+    es: Compara también los términos independientes.
+    en: Compare the constant terms too.
+- texto:
+    es: Son el mismo plano
+    en: They are the same plane
+  porque:
+    es: Las ecuaciones no son múltiplos una de otra.
+    en: The equations are not multiples of each other.
+pistas:
+- es: Mira si los coeficientes son proporcionales y, si lo son, los términos independientes.
+  en: Check whether the coefficients are proportional and, if so, the constant terms.
+explicacion:
+  es: 'Los coeficientes no son proporcionales: el rango es $2$ y el sistema tiene un parámetro. Es uno
+    de los casos de la [[posicion-de-planos|posición de dos planos]].'
+  en: 'The coefficients are not proportional: the rank is $2$ and the system has one parameter. It is
+    one of the cases of the [[posicion-de-planos|position of two planes]].'

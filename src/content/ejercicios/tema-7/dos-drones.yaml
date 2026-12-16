@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- posicion-de-dos-rectas
+- recta-en-parametricas
+enunciado:
+  es: Dos drones salen a la vez. A los $t$ segundos están en $(2t, 1 + t, 2)$ y en $(4, t, -1 + t)$. ¿Qué
+    ocurre?
+  en: Two drones leave at the same time. After $t$ seconds they are at $(2t, 1 + t, 2)$ and $(4, t, -1
+    + t)$. What happens?
+opciones:
+- texto:
+    es: Chocan a los $3$ segundos
+    en: They collide after $3$ seconds
+  porque:
+    es: A los $3$ segundos, el primer dron ya ha pasado.
+    en: After $3$ seconds, the first drone has already gone past.
+- texto:
+    es: Chocan a los $2$ segundos
+    en: They collide after $2$ seconds
+  porque:
+    es: A los $2$ segundos, el segundo dron todavía no ha llegado.
+    en: After $2$ seconds, the second drone has not arrived yet.
+- texto:
+    es: Las trayectorias se cortan, pero no chocan
+    en: Their paths meet, but they do not collide
+  correcta: true
+  porque:
+    es: Pasan por el mismo punto en momentos distintos.
+    en: They go through the same point at different times.
+- texto:
+    es: Las trayectorias se cruzan sin cortarse
+    en: Their paths are skew and never meet
+  porque:
+    es: 'Usa una letra distinta en cada recta: hay un punto común.'
+    en: 'Use a different letter for each line: there is a common point.'
+pistas:
+- es: 'Primero, las trayectorias: usa letras distintas.'
+  en: 'First, the paths: use different letters.'
+- es: Para chocar tienen que estar en el mismo punto en el mismo momento.
+  en: To collide they must be at the same point at the same time.
+explicacion:
+  es: Las [[posicion-de-dos-rectas|rectas se cortan]] en $(4, 3, 2)$, pero el primero llega a los $2$
+    segundos y el segundo, a los $3$.
+  en: The [[posicion-de-dos-rectas|lines meet]] at $(4, 3, 2)$, but the first one gets there after $2$
+    seconds and the second, after $3$.

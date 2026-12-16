@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- posicion-de-planos
+enunciado:
+  es: ¿Dónde se cortan a la vez los planos $x + z = 1$, $2x + 2z = 3$ y $y + z = 2$?
+  en: Where do the planes $x + z = 1$, $2x + 2z = 3$ and $y + z = 2$ meet all at once?
+opciones:
+- texto:
+    es: En un solo punto
+    en: At a single point
+  porque:
+    es: Haría falta rango $3$.
+    en: That would need rank $3$.
+- texto:
+    es: En una recta
+    en: In a line
+  porque:
+    es: Haría falta que los dos rangos fueran $2$.
+    en: Both ranks would need to be $2$.
+- texto:
+    es: En ninguno
+    en: Nowhere
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Es un sistema de tres ecuaciones.
+  en: It is a system of three equations.
+- es: Compara los rangos de la matriz y de la ampliada.
+  en: Compare the ranks of the matrix and the augmented matrix.
+explicacion:
+  es: '$\operatorname{rg}(A) = 2$ y $\operatorname{rg}(A \mid B) = 3$: el sistema es incompatible. Así
+    se estudia la [[posicion-de-planos|posición de los planos]].'
+  en: '$\operatorname{rg}(A) = 2$ and $\operatorname{rg}(A \mid B) = 3$: the system is inconsistent. This
+    is how to study the [[posicion-de-planos|position of planes]].'

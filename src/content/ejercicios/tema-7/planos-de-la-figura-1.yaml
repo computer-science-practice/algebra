@@ -1,0 +1,60 @@
+tipo: test
+dificultad: media
+conceptos:
+- posicion-de-planos
+enunciado:
+  es: La figura muestra los tres planos de un sistema. ¿Cuánto valen $\operatorname{rg}(A)$ y $\operatorname{rg}(A
+    \mid B)$?
+  en: The figure shows the three planes of a system. What are $\operatorname{rg}(A)$ and $\operatorname{rg}(A
+    \mid B)$?
+figura:
+  escena:
+    descripcion:
+      es: Dos planos horizontales, uno encima de otro, y un tercero inclinado que corta a los dos.
+      en: Two horizontal planes, one above the other, and a third, slanted, that cuts both.
+    planos:
+    - ecuacion:
+      - 0
+      - 0
+      - 1
+      - 1.5
+    - ecuacion:
+      - 0
+      - 0
+      - 1
+      - -1.5
+    - ecuacion:
+      - 1
+      - 0
+      - 0.6
+      - 0
+opciones:
+- texto:
+    es: Los dos son $2$
+    en: Both are $2$
+  porque:
+    es: Así compartirían una recta.
+    en: They would share a line.
+- texto:
+    es: Son $2$ y $3$
+    en: They are $2$ and $3$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Los dos son $3$
+    en: Both are $3$
+  porque:
+    es: Así tendrían un solo punto común.
+    en: They would have a single common point.
+pistas:
+- es: ¿Hay puntos que estén en los tres planos a la vez?
+  en: Are there points in all three planes at once?
+- es: Si los hay, ¿es un punto o una recta?
+  en: If there are, is it a point or a line?
+explicacion:
+  es: 'Dos de los planos son paralelos: no hay puntos en los tres a la vez, y el rango de los coeficientes
+    es $2$. Es la [[posicion-de-planos|posición de tres planos]].'
+  en: 'Two of the planes are parallel: no point is in all three, and the rank of the coefficients is $2$.
+    This is the [[posicion-de-planos|position of three planes]].'

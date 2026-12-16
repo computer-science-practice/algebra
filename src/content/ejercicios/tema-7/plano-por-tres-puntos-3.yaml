@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-del-plano
+- plano-en-parametricas
+enunciado:
+  es: Escribe la ecuación del plano que pasa por $(0, 0, 1)$, $(1, 2, 1)$ y $(3, 1, 0)$.
+  en: Write the equation of the plane through $(0, 0, 1)$, $(1, 2, 1)$ and $(3, 1, 0)$.
+respuesta:
+  ecuaciones:
+  - 2x - y + 5z = 5
+variables:
+- x
+- y
+- z
+pistas:
+- es: Las dos direcciones son los vectores de un punto a los otros dos.
+  en: The two directions are the vectors from one point to the other two.
+- es: Son $(1, 2, 0)$ y $(3, 1, -1)$.
+  en: They are $(1, 2, 0)$ and $(3, 1, -1)$.
+explicacion:
+  es: Con las direcciones $(1, 2, 0)$ y $(3, 1, -1)$, el determinante da $2x - y + 5z = 5$. Los tres puntos
+    cumplen esa [[ecuacion-del-plano|ecuación]].
+  en: With directions $(1, 2, 0)$ and $(3, 1, -1)$, the determinant gives $2x - y + 5z = 5$. The three
+    points satisfy that [[ecuacion-del-plano|equation]].

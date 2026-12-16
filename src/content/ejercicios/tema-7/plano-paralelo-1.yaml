@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- posicion-de-planos
+- ecuacion-del-plano
+enunciado:
+  es: Escribe la ecuación del plano paralelo a $2x - y + 3z = 1$ que pasa por $(1, 0, 2)$.
+  en: Write the equation of the plane parallel to $2x - y + 3z = 1$ through $(1, 0, 2)$.
+respuesta:
+  ecuaciones:
+  - 2x - y + 3z = 8
+variables:
+- x
+- y
+- z
+pistas:
+- es: Los planos paralelos tienen los mismos coeficientes, o proporcionales.
+  en: Parallel planes have the same coefficients, or proportional ones.
+- es: Solo cambia el término independiente.
+  en: Only the constant term changes.
+explicacion:
+  es: Tiene que ser $2x - y + 3z = d$, y con el punto, $d = 8$. Los planos son [[posicion-de-planos|paralelos]]
+    porque $d$ cambia y los coeficientes no.
+  en: It must be $2x - y + 3z = d$, and with the point, $d = 8$. The planes are [[posicion-de-planos|parallel]]
+    because $d$ changes and the coefficients do not.

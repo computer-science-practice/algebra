@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- recta-como-sistema
+- posicion-de-recta-y-plano
+enunciado:
+  es: Una recta es paralela a dos planos que se cortan. ¿Qué relación tiene con la recta en la que se
+    cortan?
+  en: A line is parallel to two planes that meet. How is it related to the line where they meet?
+opciones:
+- texto:
+    es: La corta
+    en: It meets it
+  porque:
+    es: Entonces tocaría los planos.
+    en: Then it would touch the planes.
+- texto:
+    es: Es paralela a ella
+    en: It is parallel to it
+  correcta: true
+  porque:
+    es: Su dirección cumple los dos sistemas homogéneos.
+    en: Its direction satisfies both homogeneous equations.
+- texto:
+    es: Se cruza con ella
+    en: It is skew to it
+  porque:
+    es: Tienen la misma dirección.
+    en: They have the same direction.
+- texto:
+    es: Puede ser cualquiera
+    en: It can be anything
+  porque:
+    es: La dirección queda fijada.
+    en: The direction is determined.
+pistas:
+- es: ¿Qué tiene que cumplir la dirección de una recta paralela a un plano?
+  en: What must the direction of a line parallel to a plane satisfy?
+explicacion:
+  es: 'La dirección $(u_1, u_2, u_3)$ cumple las dos ecuaciones con $d = 0$, y ese sistema de rango $2$
+    solo tiene una dirección: la de la [[recta-como-sistema|recta común]].'
+  en: 'The direction $(u_1, u_2, u_3)$ satisfies both equations with $d = 0$, and that system of rank
+    $2$ has only one direction: that of the [[recta-como-sistema|common line]].'

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recta-en-parametricas
+enunciado:
+  es: ¿Verdadero o falso? El punto $(-4, 3, -1)$ está en la recta $(2t, 3, 1 + t)$.
+  en: True or false? The point $(-4, 3, -1)$ is on the line $(2t, 3, 1 + t)$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Busca $t$ con una coordenada y comprueba las otras.
+  en: Find $t$ with one coordinate and check the others.
+explicacion:
+  es: Con $t = -2$ salen todas las coordenadas. En una [[recta-en-parametricas|recta en paramétricas]],
+    el mismo $t$ tiene que servir para todas.
+  en: With $t = -2$ we get all the coordinates. In the [[recta-en-parametricas|parametric form of a line]],
+    the same $t$ must work for all of them.

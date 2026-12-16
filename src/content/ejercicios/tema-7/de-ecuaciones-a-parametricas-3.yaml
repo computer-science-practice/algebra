@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-como-sistema
+- recta-en-parametricas
+enunciado:
+  es: Escribe en paramétricas, con el parámetro $t$, la recta $\left\{\begin{aligned} x + 2y &= 3 \\ y
+    + z &= 2 \end{aligned}\right.$
+  en: Write in parametric form, with parameter $t$, the line $\left\{\begin{aligned} x + 2y &= 3 \\ y
+    + z &= 2 \end{aligned}\right.$
+respuesta:
+  parametrica:
+  - -1 + 2t
+  - 2 - t
+  - t
+variables:
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Es resolver el sistema: quedará una incógnita libre.'
+  en: 'Solve the system: one unknown will be left free.'
+- es: Puedes tomar $z = t$.
+  en: You can take $z = t$.
+explicacion:
+  es: 'Con $z = t$, la solución del [[recta-como-sistema|sistema]] es $(-1 + 2t, 2 - t, t)$: pasa por
+    $(-1, 2, 0)$ con dirección $(2, -1, 1)$.'
+  en: 'With $z = t$, the solution of the [[recta-como-sistema|system]] is $(-1 + 2t, 2 - t, t)$: it goes
+    through $(-1, 2, 0)$ with direction $(2, -1, 1)$.'

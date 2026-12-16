@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- vector-director
+- recta-en-parametricas
+enunciado:
+  es: Escribe un vector director de la recta $(5, 1 + 3t, -t)$.
+  en: Write a direction vector of the line $(5, 1 + 3t, -t)$.
+respuesta:
+  base:
+  - - '0'
+    - '3'
+    - '-1'
+pistas:
+- es: Mira los números que multiplican a $t$. Si es una ecuación continua, los de abajo.
+  en: Look at the numbers multiplying $t$. In symmetric equations, the ones at the bottom.
+explicacion:
+  es: Es $(0, 3, -1)$, y sirve cualquier múltiplo suyo distinto de cero. Todos son [[vector-director|vectores
+    directores]].
+  en: It is $(0, 3, -1)$, and any non-zero multiple of it works. They are all [[vector-director|direction
+    vectors]].

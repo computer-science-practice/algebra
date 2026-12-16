@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-en-parametricas
+enunciado:
+  es: ¿Qué punto de la recta $(4 - 2t, t, 5 - 3t)$ corresponde a $t = -1$?
+  en: Which point of the line $(4 - 2t, t, 5 - 3t)$ corresponds to $t = -1$?
+respuesta:
+  punto:
+  - '6'
+  - '-1'
+  - '8'
+pistas:
+- es: Sustituye $t$ en las tres coordenadas.
+  en: Substitute $t$ in the three coordinates.
+explicacion:
+  es: Con $t = -1$ sale $(6, -1, 8)$. En una [[recta-en-parametricas|recta en paramétricas]], cada valor
+    de $t$ es un punto.
+  en: With $t = -1$ we get $(6, -1, 8)$. In the [[recta-en-parametricas|parametric form of a line]], each
+    value of $t$ is a point.

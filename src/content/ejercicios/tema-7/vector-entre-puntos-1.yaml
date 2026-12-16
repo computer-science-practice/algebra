@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- vector-director
+enunciado:
+  es: Calcula el vector $\overrightarrow{AB}$ con $A = (2, 5)$ y $B = (6, 3)$.
+  en: Find the vector $\overrightarrow{AB}$ with $A = (2, 5)$ and $B = (6, 3)$.
+respuesta:
+  punto:
+  - '4'
+  - '-2'
+etiqueta:
+  es: $\overrightarrow{AB} =$
+  en: $\overrightarrow{AB} =$
+pistas:
+- es: Final menos principio.
+  en: End minus start.
+explicacion:
+  es: $B - A = (4, -2)$. Es un [[vector-director|vector director]] de la recta que pasa por los dos puntos.
+  en: $B - A = (4, -2)$. It is a [[vector-director|direction vector]] of the line through both points.

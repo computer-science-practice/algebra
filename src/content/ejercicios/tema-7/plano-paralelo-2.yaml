@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- posicion-de-planos
+- ecuacion-del-plano
+enunciado:
+  es: Escribe la ecuación del plano paralelo a $x + 4y - 2z = 0$ que pasa por $(3, 1, 1)$.
+  en: Write the equation of the plane parallel to $x + 4y - 2z = 0$ through $(3, 1, 1)$.
+respuesta:
+  ecuaciones:
+  - x + 4y - 2z = 5
+variables:
+- x
+- y
+- z
+pistas:
+- es: Los planos paralelos tienen los mismos coeficientes, o proporcionales.
+  en: Parallel planes have the same coefficients, or proportional ones.
+- es: Solo cambia el término independiente.
+  en: Only the constant term changes.
+explicacion:
+  es: Tiene que ser $x + 4y - 2z = d$, y con el punto, $d = 5$. Los planos son [[posicion-de-planos|paralelos]]
+    porque $d$ cambia y los coeficientes no.
+  en: It must be $x + 4y - 2z = d$, and with the point, $d = 5$. The planes are [[posicion-de-planos|parallel]]
+    because $d$ changes and the coefficients do not.

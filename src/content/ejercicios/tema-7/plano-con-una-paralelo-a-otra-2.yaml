@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-del-plano
+- posicion-de-dos-rectas
+enunciado:
+  es: Las rectas $r = (2t, 1 + t, 0)$ y $(1 + s, 0, 1 + s)$ se cruzan. Escribe la ecuación del plano que
+    contiene a $r$ y es paralelo a la otra.
+  en: The lines $r = (2t, 1 + t, 0)$ and $(1 + s, 0, 1 + s)$ are skew. Write the equation of the plane
+    that contains $r$ and is parallel to the other.
+respuesta:
+  ecuaciones:
+  - x - 2y - z = -2
+variables:
+- x
+- y
+- z
+pistas:
+- es: El plano pasa por un punto de $r$.
+  en: The plane goes through a point of $r$.
+- es: Sus direcciones son los dos vectores directores.
+  en: Its directions are the two direction vectors.
+explicacion:
+  es: 'Pasa por $(0, 1, 0)$ con direcciones $(2, 1, 0)$ y $(1, 0, 1)$: $x - 2y - z = -2$. La otra recta
+    es paralela, porque $(1, 0, 1)$ no cumple la [[ecuacion-del-plano|ecuación]].'
+  en: 'It goes through $(0, 1, 0)$ with directions $(2, 1, 0)$ and $(1, 0, 1)$: $x - 2y - z = -2$. The
+    other line is parallel, because $(1, 0, 1)$ does not satisfy the [[ecuacion-del-plano|equation]].'

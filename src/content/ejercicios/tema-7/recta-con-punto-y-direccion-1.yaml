@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-en-parametricas
+enunciado:
+  es: Escribe en paramétricas, con el parámetro $t$, la recta que pasa por $(2, 0, 1)$ con dirección $(1,
+    3, -2)$.
+  en: Write in parametric form, with parameter $t$, the line through $(2, 0, 1)$ with direction $(1, 3,
+    -2)$.
+respuesta:
+  parametrica:
+  - 2 + t
+  - 3t
+  - 1 - 2t
+variables:
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Suma al punto $t$ veces el vector.
+  en: Add $t$ times the vector to the point.
+explicacion:
+  es: '$(2, 0, 1) + t(1, 3, -2) = (2 + t, 3t, 1 - 2t)$: son las [[recta-en-parametricas|paramétricas]].'
+  en: '$(2, 0, 1) + t(1, 3, -2) = (2 + t, 3t, 1 - 2t)$: this is the [[recta-en-parametricas|parametric
+    form]].'

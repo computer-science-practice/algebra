@@ -1,0 +1,42 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-como-sistema
+enunciado:
+  es: Escribe una ecuación de la recta de la figura.
+  en: Write an equation of the line in the figure.
+figura:
+  grafica:
+    descripcion:
+      es: Una recta que pasa por los puntos 0, 3 y 1, 1, marcados.
+      en: A line through the points 0, 3 and 1, 1, which are marked.
+    igual: true
+    curvas:
+    - f: (-2.0)*x + (3.0)
+    puntos:
+    - x: 0
+      y: 3
+    - x: 1
+      y: 1
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 4
+respuesta:
+  ecuaciones:
+  - 2x + y = 3
+variables:
+- x
+- y
+pistas:
+- es: Lee dos puntos de la recta que estén en la cuadrícula.
+  en: Read two points of the line that are on the grid.
+- es: Calcula un vector director y comprueba que los dos puntos cumplen la ecuación.
+  en: Find a direction vector and check that both points satisfy the equation.
+explicacion:
+  es: 'Pasa por $(0, 3)$ y $(1, 1)$, así que $2x + y = 3$: los dos puntos la cumplen. En el plano basta
+    [[recta-como-sistema|una ecuación]].'
+  en: 'It goes through $(0, 3)$ and $(1, 1)$, so $2x + y = 3$: both points satisfy it. In the plane [[recta-como-sistema|one
+    equation]] is enough.'

@@ -1,0 +1,60 @@
+tipo: test
+dificultad: media
+conceptos:
+- posicion-de-planos
+enunciado:
+  es: La figura muestra los tres planos de un sistema. ¿Cuánto valen $\operatorname{rg}(A)$ y $\operatorname{rg}(A
+    \mid B)$?
+  en: The figure shows the three planes of a system. What are $\operatorname{rg}(A)$ and $\operatorname{rg}(A
+    \mid B)$?
+figura:
+  escena:
+    descripcion:
+      es: Tres planos distintos que pasan por la misma recta, como las hojas de un libro abierto.
+      en: Three different planes that share the same line, like the pages of an open book.
+    planos:
+    - ecuacion:
+      - 0
+      - 0
+      - 1
+      - 0
+    - ecuacion:
+      - 1
+      - 0
+      - 1
+      - 0
+    - ecuacion:
+      - 1
+      - 0
+      - -1
+      - 0
+opciones:
+- texto:
+    es: Los dos son $2$
+    en: Both are $2$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Son $2$ y $3$
+    en: They are $2$ and $3$
+  porque:
+    es: Así no habría ningún punto común a los tres.
+    en: There would be no point common to the three.
+- texto:
+    es: Los dos son $3$
+    en: Both are $3$
+  porque:
+    es: Así tendrían un solo punto común.
+    en: They would have a single common point.
+pistas:
+- es: ¿Hay puntos que estén en los tres planos a la vez?
+  en: Are there points in all three planes at once?
+- es: Si los hay, ¿es un punto o una recta?
+  en: If there are, is it a point or a line?
+explicacion:
+  es: 'Los tres comparten una recta: el sistema tiene infinitas soluciones con un parámetro. Es la [[posicion-de-planos|posición
+    de tres planos]].'
+  en: 'The three share a line: the system has infinitely many solutions with one parameter. This is the
+    [[posicion-de-planos|position of three planes]].'

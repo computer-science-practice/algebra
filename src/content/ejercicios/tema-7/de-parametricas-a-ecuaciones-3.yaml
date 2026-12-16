@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-como-sistema
+enunciado:
+  es: Escribe dos ecuaciones con $x$, $y$, $z$ que den la recta $(-2t, 3 + t, 1 + 4t)$. Sepáralas con
+    un punto y coma.
+  en: Write two equations in $x$, $y$, $z$ that give the line $(-2t, 3 + t, 1 + 4t)$. Separate them with
+    a semicolon.
+respuesta:
+  ecuaciones:
+  - x + 2y = 6
+  - 4y - z = 11
+variables:
+- x
+- y
+- z
+pistas:
+- es: Despeja $t$ en una de las coordenadas.
+  en: Solve for $t$ in one of the coordinates.
+- es: Sustitúyelo en las otras dos.
+  en: Substitute it in the other two.
+explicacion:
+  es: De la coordenada $y$ sale $t = y - 3$. Al sustituir en las otras, $x + 2y = 6$ y $4y - z = 11$.
+    Es la [[recta-como-sistema|recta como sistema]], y hay muchas parejas de planos que también valen.
+  en: Coordinate $y$ gives $t = y - 3$. Substituting in the others, $x + 2y = 6$ and $4y - z = 11$. This
+    is the [[recta-como-sistema|line as a system]], and many other pairs of planes also work.

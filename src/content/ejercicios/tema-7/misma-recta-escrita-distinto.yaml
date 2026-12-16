@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- recta-en-parametricas
+enunciado:
+  es: ¿Cuál de estas es la misma recta que $(1 + t, 2t, 3)$?
+  en: Which of these is the same line as $(1 + t, 2t, 3)$?
+opciones:
+- texto:
+    es: La recta $(1 + s, 2 + 2s, 3)$
+    en: The line $(1 + s, 2 + 2s, 3)$
+  porque:
+    es: $(1, 2, 3)$ no está en la otra.
+    en: $(1, 2, 3)$ is not on the other one.
+- texto:
+    es: La recta $(3 - 2s, 4 - 4s, 3)$
+    en: The line $(3 - 2s, 4 - 4s, 3)$
+  correcta: true
+  porque:
+    es: Pasa por $(3, 4, 3)$, que está en la otra, con dirección proporcional.
+    en: It goes through $(3, 4, 3)$, which is on the other one, with a proportional direction.
+- texto:
+    es: La recta $(1 + 2s, 2s, 3)$
+    en: The line $(1 + 2s, 2s, 3)$
+  porque:
+    es: Su dirección es $(2, 2, 0)$, no proporcional.
+    en: Its direction is $(2, 2, 0)$, not proportional.
+- texto:
+    es: La recta $(1 + s, 2s, 4)$
+    en: The line $(1 + s, 2s, 4)$
+  porque:
+    es: 'Es paralela: tiene $z = 4$.'
+    en: 'It is parallel: it has $z = 4$.'
+pistas:
+- es: Tienen que coincidir la dirección, salvo un múltiplo, y un punto.
+  en: The direction, up to a multiple, and one point must agree.
+explicacion:
+  es: $(-2, -4, 0)$ es $-2 \cdot (1, 2, 0)$, y $(3, 4, 3)$ sale con $t = 2$. Una misma recta tiene muchas
+    [[recta-en-parametricas|paramétricas]].
+  en: $(-2, -4, 0)$ is $-2 \cdot (1, 2, 0)$, and $(3, 4, 3)$ comes from $t = 2$. One line has many [[recta-en-parametricas|parametric
+    forms]].

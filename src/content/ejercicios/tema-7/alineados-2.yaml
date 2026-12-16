@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puntos-alineados
+enunciado:
+  es: ¿Verdadero o falso? Los puntos $(0, 2)$, $(1, 4)$ y $(3, 7)$ están alineados.
+  en: True or false? The points $(0, 2)$, $(1, 4)$ and $(3, 7)$ are collinear.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Calcula los vectores del primer punto a los otros dos.
+  en: Find the vectors from the first point to the other two.
+explicacion:
+  es: 'Los vectores desde el primero son $(1, 2)$ y $(3, 5)$, que no son proporcionales: no están [[puntos-alineados|alineados]].'
+  en: 'The vectors from the first one are $(1, 2)$ and $(3, 5)$, which are not proportional: they are
+    not [[puntos-alineados|collinear]].'

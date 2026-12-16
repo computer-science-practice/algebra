@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-como-sistema
+enunciado:
+  es: Escribe dos ecuaciones con $x$, $y$, $z$ que den la recta $(1 + 2t, 1 - t, -2 + 3t)$. Sepáralas
+    con un punto y coma.
+  en: Write two equations in $x$, $y$, $z$ that give the line $(1 + 2t, 1 - t, -2 + 3t)$. Separate them
+    with a semicolon.
+respuesta:
+  ecuaciones:
+  - x + 2y = 3
+  - 3y + z = 1
+variables:
+- x
+- y
+- z
+pistas:
+- es: Despeja $t$ en una de las coordenadas.
+  en: Solve for $t$ in one of the coordinates.
+- es: Sustitúyelo en las otras dos.
+  en: Substitute it in the other two.
+explicacion:
+  es: De la coordenada $y$ sale $t = 1 - y$. Al sustituir en las otras, $x + 2y = 3$ y $3y + z = 1$. Es
+    la [[recta-como-sistema|recta como sistema]], y hay muchas parejas de planos que también valen.
+  en: Coordinate $y$ gives $t = 1 - y$. Substituting in the others, $x + 2y = 3$ and $3y + z = 1$. This
+    is the [[recta-como-sistema|line as a system]], and many other pairs of planes also work.

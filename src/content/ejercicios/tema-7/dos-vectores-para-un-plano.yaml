@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plano-en-parametricas
+enunciado:
+  es: ¿Qué pareja de vectores **no** sirve para dar la dirección de un plano?
+  en: Which pair of vectors **cannot** give the direction of a plane?
+opciones:
+- texto:
+    es: La pareja $(1, 2, 3)$ y $(3, 2, 1)$
+    en: The pair $(1, 2, 3)$ and $(3, 2, 1)$
+  porque:
+    es: No son proporcionales.
+    en: They are not proportional.
+- texto:
+    es: La pareja $(0, 1, 1)$ y $(0, 1, 2)$
+    en: The pair $(0, 1, 1)$ and $(0, 1, 2)$
+  porque:
+    es: No son proporcionales.
+    en: They are not proportional.
+- texto:
+    es: La pareja $(1, 2, -1)$ y $(-2, -4, 2)$
+    en: The pair $(1, 2, -1)$ and $(-2, -4, 2)$
+  correcta: true
+  porque:
+    es: 'Son proporcionales: solo dan una recta.'
+    en: 'They are proportional: they only give a line.'
+- texto:
+    es: La pareja $(1, 0, 0)$ y $(0, 0, 1)$
+    en: The pair $(1, 0, 0)$ and $(0, 0, 1)$
+  porque:
+    es: No son proporcionales.
+    en: They are not proportional.
+pistas:
+- es: Los dos vectores tienen que ser independientes.
+  en: The two vectors must be independent.
+explicacion:
+  es: Para un [[plano-en-parametricas|plano]] hacen falta dos direcciones distintas. Con dos vectores
+    proporcionales se avanza siempre por la misma recta.
+  en: A [[plano-en-parametricas|plane]] needs two different directions. With two proportional vectors
+    we always move along the same line.

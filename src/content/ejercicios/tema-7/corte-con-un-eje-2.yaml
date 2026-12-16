@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-del-plano
+enunciado:
+  es: ¿En qué punto corta el plano $x - 2y + 5z = 10$ al eje $Y$?
+  en: At which point does the plane $x - 2y + 5z = 10$ meet the $y$ axis?
+respuesta:
+  punto:
+  - '0'
+  - '-5'
+  - '0'
+pistas:
+- es: En el eje $Y$, las otras dos coordenadas son cero.
+  en: On the $y$ axis, the other two coordinates are zero.
+explicacion:
+  es: 'Con las otras dos a cero queda $-2y = 10$: el punto es $(0, -5, 0)$, y cumple la [[ecuacion-del-plano|ecuación]].'
+  en: 'With the other two equal to zero we get $-2y = 10$: the point is $(0, -5, 0)$, and it satisfies
+    the [[ecuacion-del-plano|equation]].'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- posicion-de-planos
+- recta-como-sistema
+enunciado:
+  es: La recta $r$ es donde se cortan $x + y = 1$ y $y - z = 2$. ¿Qué plano contiene también a $r$?
+  en: The line $r$ is where $x + y = 1$ and $y - z = 2$ meet. Which plane also contains $r$?
+opciones:
+- texto:
+    es: El plano $x + z = 1$
+    en: The plane $x + z = 1$
+  porque:
+    es: Al restar las ecuaciones sale $x + z = -1$.
+    en: Subtracting the equations gives $x + z = -1$.
+- texto:
+    es: El plano $x + 2y - z = 1$
+    en: The plane $x + 2y - z = 1$
+  porque:
+    es: Es paralelo al que sale de sumarlas.
+    en: It is parallel to the one we get by adding them.
+- texto:
+    es: El plano $x - y + z = 3$
+    en: The plane $x - y + z = 3$
+  porque:
+    es: Al restar las ecuaciones sale $x + z = -1$.
+    en: Subtracting the equations gives $x + z = -1$.
+- texto:
+    es: El plano $x + 2y - z = 3$
+    en: The plane $x + 2y - z = 3$
+  correcta: true
+  porque:
+    es: Es la suma de las dos ecuaciones.
+    en: It is the sum of the two equations.
+pistas:
+- es: Combina las dos ecuaciones.
+  en: Combine the two equations.
+explicacion:
+  es: Cualquier combinación de las dos ecuaciones se cumple en todos los puntos de $r$. Los [[posicion-de-planos|planos]]
+    que contienen a una recta son justo esos.
+  en: Any combination of the two equations holds at every point of $r$. The [[posicion-de-planos|planes]]
+    that contain a line are exactly those.

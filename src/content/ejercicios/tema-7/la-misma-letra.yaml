@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- posicion-de-dos-rectas
+enunciado:
+  es: Para ver si se cortan $(t, 1, 2t)$ y $(3, t, 2t + 4)$, alguien iguala las coordenadas y obtiene
+    $t = 3$ y $1 = t$, y dice que no se cortan. ¿Está bien?
+  en: To see whether $(t, 1, 2t)$ and $(3, t, 2t + 4)$ meet, someone sets the coordinates equal, gets
+    $t = 3$ and $1 = t$, and says they do not meet. Is that right?
+opciones:
+- texto:
+    es: 'Sí: no puede haber dos valores distintos de $t$'
+    en: 'Yes: there cannot be two different values of $t$'
+  porque:
+    es: Cada recta lleva su propio parámetro.
+    en: Each line has its own parameter.
+- texto:
+    es: 'No: hace falta otra letra, y se cortan en $(3, 1, 6)$'
+    en: 'No: another letter is needed, and they meet at $(3, 1, 6)$'
+  correcta: true
+  porque:
+    es: Con $t = 3$ en una y $s = 1$ en la otra.
+    en: With $t = 3$ in one and $s = 1$ in the other.
+- texto:
+    es: 'No: las rectas son paralelas'
+    en: 'No: the lines are parallel'
+  porque:
+    es: Las direcciones son $(1, 0, 2)$ y $(0, 1, 2)$.
+    en: The directions are $(1, 0, 2)$ and $(0, 1, 2)$.
+- texto:
+    es: 'Sí: las rectas se cruzan'
+    en: 'Yes: the lines are skew'
+  porque:
+    es: Comprueba el punto $(3, 1, 6)$.
+    en: Check the point $(3, 1, 6)$.
+pistas:
+- es: El parámetro de una recta no tiene nada que ver con el de la otra.
+  en: The parameter of one line has nothing to do with that of the other.
+explicacion:
+  es: 'Con $s$ en la segunda: $t = 3$, $1 = s$ y $2t = 2s + 4$, que da $6 = 6$. Al estudiar [[posicion-de-dos-rectas|dos
+    rectas]], cada una necesita su letra.'
+  en: 'With $s$ in the second one: $t = 3$, $1 = s$ and $2t = 2s + 4$, which gives $6 = 6$. When studying
+    [[posicion-de-dos-rectas|two lines]], each one needs its own letter.'

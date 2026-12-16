@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- posicion-de-recta-y-plano
+enunciado:
+  es: ¿Para qué valor de $k$ la recta $(2 + t, 1 - t, kt)$ está contenida en el plano $3x + y + z = 7$?
+  en: For which value of $k$ is the line $(2 + t, 1 - t, kt)$ contained in the plane $3x + y + z = 7$?
+respuesta:
+  valor: '-2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Sustituye la recta en el plano y agrupa lo que lleva $t$.
+  en: Substitute the line in the plane and group the terms with $t$.
+- es: Para que no se corten en un punto, la $t$ tiene que desaparecer.
+  en: For them not to meet at a single point, $t$ must disappear.
+explicacion:
+  es: El coeficiente de $t$ es $k + 2$, que vale cero con $k = -2$. El punto $(2, 1, 0)$ está en el plano.
+    Es un caso de la [[posicion-de-recta-y-plano|posición de recta y plano]].
+  en: The coefficient of $t$ is $k + 2$, which is zero when $k = -2$. The point $(2, 1, 0)$ is in the
+    plane. It is one of the cases of the [[posicion-de-recta-y-plano|position of line and plane]].
