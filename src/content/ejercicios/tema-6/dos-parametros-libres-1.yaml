@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- solucion-con-parametros
+enunciado:
+  es: Escribe todas las soluciones de $\left\{\begin{aligned} x + 2y - z &= 3 \\ 2x + 4y - 2z &= 6 \\
+    -x - 2y + z &= -3 \end{aligned}\right.$ con los parámetros $s$ y $t$.
+  en: Write all the solutions of $\left\{\begin{aligned} x + 2y - z &= 3 \\ 2x + 4y - 2z &= 6 \\ -x -
+    2y + z &= -3 \end{aligned}\right.$ with the parameters $s$ and $t$.
+respuesta:
+  parametrica:
+  - 3 - 2s + t
+  - s
+  - t
+variables:
+- s
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Calcula el rango: ¿cuántas incógnitas quedan libres?'
+  en: 'Find the rank: how many unknowns are free?'
+- es: Llama $s$ y $t$ a las incógnitas sin pivote.
+  en: Call the unknowns without a pivot $s$ and $t$.
+explicacion:
+  es: 'El rango es $1$ y hay $3$ incógnitas: dos [[solucion-con-parametros|parámetros]]. Sale $(3 - 2s
+    + t, s, t)$.'
+  en: 'The rank is $1$ and there are $3$ unknowns: two [[solucion-con-parametros|parameters]]. This gives
+    $(3 - 2s + t, s, t)$.'

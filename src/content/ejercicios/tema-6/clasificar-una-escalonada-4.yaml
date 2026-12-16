@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-sistemas
+enunciado:
+  es: Al escalonar la matriz ampliada de un sistema queda $\left(\begin{array}{rrr|r} 1 & 0 & 2 & 1 \\
+    0 & 0 & 1 & 4 \\ 0 & 0 & 0 & 0 \end{array}\right)$. ¿Cuántas soluciones tiene?
+  en: The augmented matrix of a system in echelon form is $\left(\begin{array}{rrr|r} 1 & 0 & 2 & 1 \\
+    0 & 0 & 1 & 4 \\ 0 & 0 & 0 & 0 \end{array}\right)$. How many solutions does it have?
+opciones:
+- texto:
+    es: Solo una
+    en: Exactly one
+  porque:
+    es: Compara el rango con el número de incógnitas.
+    en: Compare the rank with the number of unknowns.
+- texto:
+    es: Infinitas
+    en: Infinitely many
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: Haría falta una fila $(0 \ \dots \ 0 \mid c)$ con $c \ne 0$.
+    en: That would need a row $(0 \ \dots \ 0 \mid c)$ with $c \ne 0$.
+pistas:
+- es: Mira la última fila que no sea de ceros y cuenta los pivotes.
+  en: Look at the last non-zero row and count the pivots.
+explicacion:
+  es: 'Hay dos pivotes y tres incógnitas: infinitas soluciones. Es uno de los tres [[tipos-de-sistemas|tipos
+    de sistemas]].'
+  en: 'There are two pivots and three unknowns: infinitely many solutions. It is one of the three [[tipos-de-sistemas|types
+    of systems]].'

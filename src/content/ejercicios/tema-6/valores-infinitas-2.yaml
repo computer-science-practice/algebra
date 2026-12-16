@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- discutir-un-sistema
+- teorema-de-rouche-frobenius
+enunciado:
+  es: ¿Para qué valores de $k$ tiene infinitas soluciones el sistema $\left\{\begin{aligned} x + y + kz
+    &= 2 \\ x + ky + z &= 2 \\ 2x + y + z &= 3 \end{aligned}\right.$?
+  en: For which values of $k$ does the system $\left\{\begin{aligned} x + y + kz &= 2 \\ x + ky + z &=
+    2 \\ 2x + y + z &= 3 \end{aligned}\right.$ have infinitely many solutions?
+respuesta:
+  soluciones:
+  - '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Solo puede pasar donde $|A| = 0$.
+  en: It can only happen where $|A| = 0$.
+- es: $|A| = -2k(k - 1)$. Falta mirar la ampliada en cada valor.
+  en: $|A| = -2k(k - 1)$. The augmented matrix must still be checked for each value.
+explicacion:
+  es: '$|A| = -2k(k - 1)$, que se anula en $k = 0$ y $k = 1$. Con $k = 0$, $\operatorname{rg}(A) = 2$
+    y $\operatorname{rg}(A \mid B) = 3$: ninguna solución. Con $k = 1$, $\operatorname{rg}(A) = 2$ y $\operatorname{rg}(A
+    \mid B) = 2$: infinitas soluciones. Es el [[teorema-de-rouche-frobenius|teorema de Rouché-Frobenius]]
+    en cada caso.'
+  en: '$|A| = -2k(k - 1)$, which is zero at $k = 0$ and $k = 1$. With $k = 0$, $\operatorname{rg}(A) =
+    2$ and $\operatorname{rg}(A \mid B) = 3$: no solution. With $k = 1$, $\operatorname{rg}(A) = 2$ and
+    $\operatorname{rg}(A \mid B) = 2$: infinitely many solutions. This is the [[teorema-de-rouche-frobenius|Rouché-Frobenius
+    theorem]] in each case.'

@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- discutir-un-sistema
+enunciado:
+  es: Discute según $k$ el sistema $\left\{\begin{aligned} kx + z &= 1 \\ ky + z &= 1 \\ x + y + z &=
+    2 \end{aligned}\right.$
+  en: Discuss the system $\left\{\begin{aligned} kx + z &= 1 \\ ky + z &= 1 \\ x + y + z &= 2 \end{aligned}\right.$
+    depending on $k$.
+opciones:
+- texto:
+    es: Infinitas soluciones si $k = 0$; ninguna solución si $k = 2$; en los demás casos, una solución
+    en: Infinitely many solutions if $k = 0$; no solution if $k = 2$; otherwise, one solution
+  correcta: true
+  porque:
+    es: Es la discusión completa.
+    en: It is the full discussion.
+- texto:
+    es: Ninguna solución si $k = 0$ o $k = 2$; en los demás casos, una solución
+    en: No solution if $k = 0$ or $k = 2$; otherwise, one solution
+  porque:
+    es: Revisa $k = 0$.
+    en: Check $k = 0$.
+- texto:
+    es: Infinitas soluciones si $k = 0$ o $k = 2$; en los demás casos, una solución
+    en: Infinitely many solutions if $k = 0$ or $k = 2$; otherwise, one solution
+  porque:
+    es: Revisa $k = 2$.
+    en: Check $k = 2$.
+- texto:
+    es: Infinitas soluciones si $k = 2$; ninguna solución si $k = 0$; en los demás casos, una solución
+    en: Infinitely many solutions if $k = 2$; no solution if $k = 0$; otherwise, one solution
+  porque:
+    es: 'Al revés: sustituye cada valor y compara los dos rangos.'
+    en: 'The other way round: substitute each value and compare the two ranks.'
+pistas:
+- es: Resuelve primero $|A| = 0$.
+  en: First solve $|A| = 0$.
+- es: Sustituye cada solución y escalona la ampliada.
+  en: Substitute each solution and take the augmented matrix to echelon form.
+explicacion:
+  es: '$|A| = k(k - 2)$. Si no es cero, hay una solución. Con $k = 0$, $\operatorname{rg}(A) = 2$ y $\operatorname{rg}(A
+    \mid B) = 2$: infinitas soluciones. Con $k = 2$, $\operatorname{rg}(A) = 2$ y $\operatorname{rg}(A
+    \mid B) = 3$: ninguna solución. Así se [[discutir-un-sistema|discute]] con el teorema de Rouché-Frobenius.'
+  en: '$|A| = k(k - 2)$. If it is not zero, there is one solution. With $k = 0$, $\operatorname{rg}(A)
+    = 2$ and $\operatorname{rg}(A \mid B) = 2$: infinitely many solutions. With $k = 2$, $\operatorname{rg}(A)
+    = 2$ and $\operatorname{rg}(A \mid B) = 3$: no solution. This is how to [[discutir-un-sistema|discuss]]
+    a system with the Rouché-Frobenius theorem.'

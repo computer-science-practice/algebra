@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-cramer
+enunciado:
+  es: Calcula solo $x$ por la regla de Cramer en $\left\{\begin{aligned} 2y + z &= 4 \\ x + y &= 1 \\
+    x + 3z &= 2 \end{aligned}\right.$
+  en: Use Cramer's rule to find only $x$ in $\left\{\begin{aligned} 2y + z &= 4 \\ x + y &= 1 \\ x + 3z
+    &= 2 \end{aligned}\right.$
+respuesta:
+  valor: -4/7
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Calcula $|A|$.
+  en: Find $|A|$.
+- es: Cambia la columna de $x$ por los términos independientes.
+  en: Replace the column of $x$ with the constant terms.
+explicacion:
+  es: $|A| = -7$ y $\begin{vmatrix} 4 & 2 & 1 \\ 1 & 1 & 0 \\ 2 & 0 & 3 \end{vmatrix} = 4$. Por la [[regla-de-cramer|regla
+    de Cramer]], $x = -\frac{4}{7}$.
+  en: $|A| = -7$ and $\begin{vmatrix} 4 & 2 & 1 \\ 1 & 1 & 0 \\ 2 & 0 & 3 \end{vmatrix} = 4$. By [[regla-de-cramer|Cramer's
+    rule]], $x = -\frac{4}{7}$.

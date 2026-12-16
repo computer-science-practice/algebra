@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-cramer
+- resolver-por-gauss
+enunciado:
+  es: Un sistema de $3$ ecuaciones y $3$ incógnitas tiene $|A| = 0$ y hay que resolverlo. ¿Qué método
+    sirve?
+  en: A system of $3$ equations and $3$ unknowns has $|A| = 0$ and must be solved. Which method works?
+opciones:
+- texto:
+    es: Ninguno, porque no tiene solución
+    en: None, because it has no solution
+  porque:
+    es: Puede tener infinitas.
+    en: It may have infinitely many.
+- texto:
+    es: Multiplicar por $A^{-1}$
+    en: Multiplying by $A^{-1}$
+  porque:
+    es: Con $|A| = 0$ no hay inversa.
+    en: With $|A| = 0$ there is no inverse.
+- texto:
+    es: La regla de Cramer
+    en: Cramer's rule
+  porque:
+    es: No se puede dividir entre $|A| = 0$.
+    en: We cannot divide by $|A| = 0$.
+- texto:
+    es: El método de Gauss
+    en: Gaussian elimination
+  correcta: true
+  porque:
+    es: Sirve para cualquier sistema.
+    en: It works for any system.
+pistas:
+- es: ¿Qué métodos necesitan que el determinante no sea cero?
+  en: Which methods need a non-zero determinant?
+explicacion:
+  es: Cramer y la inversa necesitan $|A| \ne 0$. [[resolver-por-gauss|Gauss]] sirve siempre, y además
+    dice si hay infinitas soluciones o ninguna.
+  en: Cramer and the inverse need $|A| \ne 0$. [[resolver-por-gauss|Gaussian elimination]] always works,
+    and it also says whether there are infinitely many solutions or none.

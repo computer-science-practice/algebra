@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- resolver-por-gauss
+- sistema-lineal
+enunciado:
+  es: Resuelve el sistema $\left\{\begin{aligned} x + y &= 5 \\ 2x - y &= 4 \end{aligned}\right.$
+  en: Solve the system $\left\{\begin{aligned} x + y &= 5 \\ 2x - y &= 4 \end{aligned}\right.$
+respuesta:
+  punto:
+  - '3'
+  - '2'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Combina las dos ecuaciones para quitar una incógnita.
+  en: Combine the two equations to eliminate one unknown.
+explicacion:
+  es: Al [[resolver-por-gauss|escalonar]], $\left(\begin{array}{rr|r} 1 & 1 & 5 \\ 2 & -1 & 4 \end{array}\right)
+    \xrightarrow{\begin{subarray}{l} F_2 - 2F_1 \end{subarray}} \left(\begin{array}{rr|r} 1 & 1 & 5 \\
+    0 & -3 & -6 \end{array}\right)$. Sale $y = 2$ y, en la primera, $x = 3$.
+  en: In [[resolver-por-gauss|echelon form]], $\left(\begin{array}{rr|r} 1 & 1 & 5 \\ 2 & -1 & 4 \end{array}\right)
+    \xrightarrow{\begin{subarray}{l} F_2 - 2F_1 \end{subarray}} \left(\begin{array}{rr|r} 1 & 1 & 5 \\
+    0 & -3 & -6 \end{array}\right)$. This gives $y = 2$ and, in the first one, $x = 3$.

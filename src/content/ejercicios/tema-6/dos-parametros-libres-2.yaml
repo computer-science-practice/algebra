@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- solucion-con-parametros
+enunciado:
+  es: Escribe todas las soluciones de $\left\{\begin{aligned} x + y + z + u &= 4 \\ x + 2y + 3u &= 5 \end{aligned}\right.$
+    con los parámetros $s$ y $t$.
+  en: Write all the solutions of $\left\{\begin{aligned} x + y + z + u &= 4 \\ x + 2y + 3u &= 5 \end{aligned}\right.$
+    with the parameters $s$ and $t$.
+respuesta:
+  parametrica:
+  - 3 - 2s + t
+  - 1 + s - 2t
+  - s
+  - t
+variables:
+- s
+- t
+etiqueta:
+  es: $(x, y, z, u) =$
+  en: $(x, y, z, u) =$
+pistas:
+- es: 'Calcula el rango: ¿cuántas incógnitas quedan libres?'
+  en: 'Find the rank: how many unknowns are free?'
+- es: Llama $s$ y $t$ a las incógnitas sin pivote.
+  en: Call the unknowns without a pivot $s$ and $t$.
+explicacion:
+  es: 'El rango es $2$ y hay $4$ incógnitas: dos [[solucion-con-parametros|parámetros]]. Sale $(3 - 2s
+    + t, 1 + s - 2t, s, t)$.'
+  en: 'The rank is $2$ and there are $4$ unknowns: two [[solucion-con-parametros|parameters]]. This gives
+    $(3 - 2s + t, 1 + s - 2t, s, t)$.'

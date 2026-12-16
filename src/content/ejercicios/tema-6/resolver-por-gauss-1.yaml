@@ -1,0 +1,39 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- resolver-por-gauss
+enunciado:
+  es: Resuelve por Gauss $\left\{\begin{aligned} x + y + z &= 6 \\ 2x - y + z &= 6 \\ x + 2y - z &= 1
+    \end{aligned}\right.$
+  en: Solve by Gaussian elimination $\left\{\begin{aligned} x + y + z &= 6 \\ 2x - y + z &= 6 \\ x + 2y
+    - z &= 1 \end{aligned}\right.$
+respuesta:
+  punto:
+  - '2'
+  - '1'
+  - '3'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Escribe la matriz ampliada y haz ceros debajo de cada pivote.
+  en: Write the augmented matrix and make zeros below each pivot.
+- es: Cuando esté escalonada, empieza por $z$.
+  en: Once it is in echelon form, start with $z$.
+explicacion:
+  es: 'Por el [[resolver-por-gauss|método de Gauss]]: $\begin{aligned} & \left(\begin{array}{rrr|r} 1
+    & 1 & 1 & 6 \\ 2 & -1 & 1 & 6 \\ 1 & 2 & -1 & 1 \end{array}\right) \xrightarrow{\begin{subarray}{l}
+    F_2 - 2F_1 \\ F_3 - F_1 \end{subarray}} \left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & -3 & -1 &
+    -6 \\ 0 & 1 & -2 & -5 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_{2} \leftrightarrow
+    F_{3} \end{subarray}} \left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & 1 & -2 & -5 \\ 0 & -3 & -1 &
+    -6 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_3 + 3F_2 \end{subarray}} \left(\begin{array}{rrr|r}
+    1 & 1 & 1 & 6 \\ 0 & 1 & -2 & -5 \\ 0 & 0 & -7 & -21 \end{array}\right) \end{aligned}$. De abajo arriba,
+    $z = 3$, $y = 1$ y $x = 2$.'
+  en: 'By [[resolver-por-gauss|Gaussian elimination]]: $\begin{aligned} & \left(\begin{array}{rrr|r} 1
+    & 1 & 1 & 6 \\ 2 & -1 & 1 & 6 \\ 1 & 2 & -1 & 1 \end{array}\right) \xrightarrow{\begin{subarray}{l}
+    F_2 - 2F_1 \\ F_3 - F_1 \end{subarray}} \left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & -3 & -1 &
+    -6 \\ 0 & 1 & -2 & -5 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_{2} \leftrightarrow
+    F_{3} \end{subarray}} \left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & 1 & -2 & -5 \\ 0 & -3 & -1 &
+    -6 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_3 + 3F_2 \end{subarray}} \left(\begin{array}{rrr|r}
+    1 & 1 & 1 & 6 \\ 0 & 1 & -2 & -5 \\ 0 & 0 & -7 & -21 \end{array}\right) \end{aligned}$. From the bottom
+    up, $z = 3$, $y = 1$ and $x = 2$.'

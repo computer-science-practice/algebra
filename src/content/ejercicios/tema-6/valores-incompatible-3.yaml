@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- discutir-un-sistema
+- teorema-de-rouche-frobenius
+enunciado:
+  es: ¿Para qué valores de $k$ no tiene solución el sistema $\left\{\begin{aligned} x - y + z &= 2 \\
+    2x + y + kz &= 1 \\ x + ky + z &= 4 \end{aligned}\right.$?
+  en: For which values of $k$ does the system $\left\{\begin{aligned} x - y + z &= 2 \\ 2x + y + kz &=
+    1 \\ x + ky + z &= 4 \end{aligned}\right.$ have no solution?
+respuesta:
+  soluciones:
+  - '-1'
+  - '2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Solo puede pasar donde $|A| = 0$.
+  en: It can only happen where $|A| = 0$.
+- es: $|A| = -(k + 1)(k - 2)$. Falta mirar la ampliada en cada valor.
+  en: $|A| = -(k + 1)(k - 2)$. The augmented matrix must still be checked for each value.
+explicacion:
+  es: '$|A| = -(k + 1)(k - 2)$, que se anula en $k = -1$ y $k = 2$. Con $k = -1$, $\operatorname{rg}(A)
+    = 2$ y $\operatorname{rg}(A \mid B) = 3$: ninguna solución. Con $k = 2$, $\operatorname{rg}(A) = 2$
+    y $\operatorname{rg}(A \mid B) = 3$: ninguna solución. Es el [[teorema-de-rouche-frobenius|teorema
+    de Rouché-Frobenius]] en cada caso.'
+  en: '$|A| = -(k + 1)(k - 2)$, which is zero at $k = -1$ and $k = 2$. With $k = -1$, $\operatorname{rg}(A)
+    = 2$ and $\operatorname{rg}(A \mid B) = 3$: no solution. With $k = 2$, $\operatorname{rg}(A) = 2$
+    and $\operatorname{rg}(A \mid B) = 3$: no solution. This is the [[teorema-de-rouche-frobenius|Rouché-Frobenius
+    theorem]] in each case.'

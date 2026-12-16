@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- discutir-un-sistema
+enunciado:
+  es: Discute según $k$ el sistema $\left\{\begin{aligned} x + y + 2z &= 1 \\ x + ky + 2z &= 1 \\ 2x +
+    2y + (k + 1)z &= 2 \end{aligned}\right.$
+  en: Discuss the system $\left\{\begin{aligned} x + y + 2z &= 1 \\ x + ky + 2z &= 1 \\ 2x + 2y + (k +
+    1)z &= 2 \end{aligned}\right.$ depending on $k$.
+opciones:
+- texto:
+    es: Infinitas soluciones si $k = 1$ o $k = 3$; en los demás casos, una solución
+    en: Infinitely many solutions if $k = 1$ or $k = 3$; otherwise, one solution
+  correcta: true
+  porque:
+    es: Es la discusión completa.
+    en: It is the full discussion.
+- texto:
+    es: Infinitas soluciones si $k = 3$; ninguna solución si $k = 1$; en los demás casos, una solución
+    en: Infinitely many solutions if $k = 3$; no solution if $k = 1$; otherwise, one solution
+  porque:
+    es: Revisa $k = 1$.
+    en: Check $k = 1$.
+- texto:
+    es: Ninguna solución si $k = 1$ o $k = 3$; en los demás casos, una solución
+    en: No solution if $k = 1$ or $k = 3$; otherwise, one solution
+  porque:
+    es: 'Al revés: sustituye cada valor y compara los dos rangos.'
+    en: 'The other way round: substitute each value and compare the two ranks.'
+- texto:
+    es: Infinitas soluciones si $k = 1$; ninguna solución si $k = 3$; en los demás casos, una solución
+    en: Infinitely many solutions if $k = 1$; no solution if $k = 3$; otherwise, one solution
+  porque:
+    es: Revisa $k = 3$.
+    en: Check $k = 3$.
+pistas:
+- es: Resuelve primero $|A| = 0$.
+  en: First solve $|A| = 0$.
+- es: Sustituye cada solución y escalona la ampliada.
+  en: Substitute each solution and take the augmented matrix to echelon form.
+explicacion:
+  es: '$|A| = (k - 1)(k - 3)$. Si no es cero, hay una solución. Con $k = 1$, $\operatorname{rg}(A) = 2$
+    y $\operatorname{rg}(A \mid B) = 2$: infinitas soluciones. Con $k = 3$, $\operatorname{rg}(A) = 2$
+    y $\operatorname{rg}(A \mid B) = 2$: infinitas soluciones. Así se [[discutir-un-sistema|discute]]
+    con el teorema de Rouché-Frobenius.'
+  en: '$|A| = (k - 1)(k - 3)$. If it is not zero, there is one solution. With $k = 1$, $\operatorname{rg}(A)
+    = 2$ and $\operatorname{rg}(A \mid B) = 2$: infinitely many solutions. With $k = 3$, $\operatorname{rg}(A)
+    = 2$ and $\operatorname{rg}(A \mid B) = 2$: infinitely many solutions. This is how to [[discutir-un-sistema|discuss]]
+    a system with the Rouché-Frobenius theorem.'

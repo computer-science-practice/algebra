@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-homogeneo
+enunciado:
+  es: ¿Para qué valores de $k$ tiene $\left\{\begin{aligned} x + y + z &= 0 \\ 2x + 3y + kz &= 0 \\ x
+    + 2y + 4z &= 0 \end{aligned}\right.$ más soluciones que la trivial?
+  en: For which values of $k$ does $\left\{\begin{aligned} x + y + z &= 0 \\ 2x + 3y + kz &= 0 \\ x +
+    2y + 4z &= 0 \end{aligned}\right.$ have more solutions than the trivial one?
+respuesta:
+  soluciones:
+  - '5'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: 'El sistema es cuadrado: piensa en el determinante.'
+  en: 'The system is square: think of the determinant.'
+- es: $|A| = -(k - 5)$.
+  en: $|A| = -(k - 5)$.
+explicacion:
+  es: Un [[sistema-homogeneo|sistema homogéneo]] cuadrado tiene más soluciones que la trivial solo si
+    $|A| = 0$. Aquí $|A| = -(k - 5)$, que se anula con $k = 5$.
+  en: A square [[sistema-homogeneo|homogeneous system]] has more solutions than the trivial one only if
+    $|A| = 0$. Here $|A| = -(k - 5)$, which is zero when $k = 5$.

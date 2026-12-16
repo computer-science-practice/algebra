@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- discutir-un-sistema
+- tipos-de-sistemas
+enunciado:
+  es: ¿Para qué valor de $k$ tiene solución $\left\{\begin{aligned} x + y &= 3 \\ 2x - y &= 0 \\ x + 3y
+    &= k \end{aligned}\right.$?
+  en: For which value of $k$ does $\left\{\begin{aligned} x + y &= 3 \\ 2x - y &= 0 \\ x + 3y &= k \end{aligned}\right.$
+    have a solution?
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Las dos primeras ecuaciones ya dan $x$ e $y$.
+  en: The first two equations already give $x$ and $y$.
+- es: La tercera tiene que cumplirse con esos valores.
+  en: The third must hold with those values.
+explicacion:
+  es: Las dos primeras ecuaciones dan $(1, 2)$. La tercera solo se cumple si $k = 7$; si no, el sistema
+    es [[tipos-de-sistemas|incompatible]].
+  en: The first two equations give $(1, 2)$. The third holds only if $k = 7$; otherwise the system is
+    [[tipos-de-sistemas|inconsistent]].

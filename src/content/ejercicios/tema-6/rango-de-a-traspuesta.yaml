@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-de-rouche-frobenius
+enunciado:
+  es: $A$ es una matriz $3 \times 4$ de rango $3$. ¿Qué pasa con $AX = B$?
+  en: $A$ is a $3 \times 4$ matrix of rank $3$. What happens with $AX = B$?
+opciones:
+- texto:
+    es: 'Depende de $B$: puede ser incompatible'
+    en: 'It depends on $B$: it may be inconsistent'
+  porque:
+    es: Haría falta que la ampliada tuviera rango $4$.
+    en: The augmented matrix would need rank $4$.
+- texto:
+    es: Tiene una solución para cualquier $B$
+    en: It has one solution for any $B$
+  porque:
+    es: Con cuatro incógnitas y rango $3$ sobra una.
+    en: With four unknowns and rank $3$ there is one to spare.
+- texto:
+    es: Tiene infinitas soluciones para cualquier $B$
+    en: It has infinitely many solutions for any $B$
+  correcta: true
+  porque:
+    es: 'La ampliada tiene tres filas: su rango no puede pasar de $3$.'
+    en: 'The augmented matrix has three rows: its rank cannot be more than $3$.'
+- texto:
+    es: Solo tiene solución si $B = 0$
+    en: It only has a solution if $B = 0$
+  porque:
+    es: El rango de $A$ ya es el máximo.
+    en: The rank of $A$ is already the maximum.
+pistas:
+- es: ¿Cuál es el mayor rango que puede tener la ampliada?
+  en: What is the largest rank the augmented matrix can have?
+explicacion:
+  es: '$\operatorname{rg}(A \mid B)$ no baja de $3$ ni pasa de sus tres filas: es $3$. Por el [[teorema-de-rouche-frobenius|teorema
+    de Rouché-Frobenius]], siempre es compatible, con $4 - 3 = 1$ parámetro.'
+  en: '$\operatorname{rg}(A \mid B)$ is at least $3$ and at most its three rows: it is $3$. By the [[teorema-de-rouche-frobenius|Rouché-Frobenius
+    theorem]], it is always consistent, with $4 - 3 = 1$ parameter.'

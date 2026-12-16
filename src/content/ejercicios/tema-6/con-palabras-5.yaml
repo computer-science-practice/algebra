@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-lineal
+- resolver-por-gauss
+enunciado:
+  es: Tres programas usan los módulos A, B y C. El primero llama una vez a A, dos a B y una a C, y tarda
+    $11$ ms. El segundo, dos a A y una a B, $10$ ms. El tercero, una a B y tres a C, $11$ ms. ¿Cuántos
+    milisegundos tarda cada módulo? Escribe (A, B, C).
+  en: Three programs use modules A, B and C. The first calls A once, B twice and C once, and takes $11$
+    ms. The second calls A twice and B once, $10$ ms. The third calls B once and C three times, $11$ ms.
+    How many milliseconds does each module take? Write (A, B, C).
+respuesta:
+  punto:
+  - '4'
+  - '2'
+  - '3'
+pistas:
+- es: Pon una letra a cada cantidad que buscas.
+  en: Give a letter to each quantity you are looking for.
+- es: Cada frase es una ecuación.
+  en: Each sentence is an equation.
+explicacion:
+  es: El [[sistema-lineal|sistema]] es $\left\{\begin{aligned} x + 2y + z &= 11 \\ 2x + y &= 10 \\ y +
+    3z &= 11 \end{aligned}\right.$ y su solución, $(4, 2, 3)$.
+  en: The [[sistema-lineal|system]] is $\left\{\begin{aligned} x + 2y + z &= 11 \\ 2x + y &= 10 \\ y +
+    3z &= 11 \end{aligned}\right.$ and its solution, $(4, 2, 3)$.

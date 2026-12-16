@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- discutir-un-sistema
+- teorema-de-rouche-frobenius
+enunciado:
+  es: Al escalonar un sistema con parámetro, la última fila es $(0 \ 0 \ k - 2 \mid k^2 - 4)$. ¿Qué pasa
+    con $k = 2$?
+  en: When a system with a parameter is in echelon form, the last row is $(0 \ 0 \ k - 2 \mid k^2 - 4)$.
+    What happens when $k = 2$?
+opciones:
+- texto:
+    es: Que no hay solución
+    en: There is none
+  porque:
+    es: Con $k = 2$, $k^2 - 4$ también es $0$.
+    en: With $k = 2$, $k^2 - 4$ is also $0$.
+- texto:
+    es: Que $z$ vale $4$
+    en: The value of $z$ is $4$
+  porque:
+    es: La fila dice $0z = 0$.
+    en: The row says $0z = 0$.
+- texto:
+    es: Que hay una solución
+    en: There is one solution
+  porque:
+    es: Se pierde el pivote de $z$.
+    en: The pivot of $z$ is lost.
+- texto:
+    es: Que hay infinitas
+    en: There are infinitely many
+  correcta: true
+  porque:
+    es: La fila queda $(0 \ 0 \ 0 \mid 0)$.
+    en: The row becomes $(0 \ 0 \ 0 \mid 0)$.
+pistas:
+- es: Sustituye $k = 2$ en la fila.
+  en: Substitute $k = 2$ in the row.
+explicacion:
+  es: 'Con $k = 2$ la fila es de ceros. Quedan dos pivotes y tres incógnitas: infinitas soluciones. Con
+    cualquier otro valor hay una, con $z = k + 2$. Es una [[discutir-un-sistema|discusión]] completa.'
+  en: 'With $k = 2$ the row is all zeros. Two pivots and three unknowns are left: infinitely many solutions.
+    With any other value there is one, with $z = k + 2$. This is a full [[discutir-un-sistema|discussion]].'

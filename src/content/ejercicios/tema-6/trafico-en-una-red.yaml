@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- solucion-con-parametros
+- tipos-de-sistemas
+enunciado:
+  es: 'Un nodo recibe $100$ paquetes y los reparte por dos cables: $x$ por uno e $y$ por el otro. De los
+    $x$, $40$ salen de la red y $z$ pasan por un tercer cable. Por el último nodo salen $y + z = 60$ paquetes.
+    Ninguna cantidad puede ser negativa. ¿Cuál es el menor valor posible de $x$?'
+  en: 'A node receives $100$ packets and sends them along two cables: $x$ along one and $y$ along the
+    other. Of the $x$, $40$ leave the network and $z$ go along a third cable. $y + z = 60$ packets leave
+    through the last node. No amount can be negative. What is the smallest possible value of $x$?'
+respuesta:
+  valor: '40'
+pistas:
+- es: Escribe una ecuación por nodo. Una de las tres sobra.
+  en: Write one equation per node. One of the three is redundant.
+- es: Toma $z$ como parámetro.
+  en: Take $z$ as the parameter.
+explicacion:
+  es: 'El sistema es $\left\{\begin{aligned} x + y &= 100 \\ x - z &= 40 \\ y + z &= 60 \end{aligned}\right.$,
+    con infinitas soluciones: $(40 + t, 60 - t, t)$, con el [[solucion-con-parametros|parámetro]] $t =
+    z$. Como $t \ge 0$, el menor $x$ es $40$.'
+  en: 'The system is $\left\{\begin{aligned} x + y &= 100 \\ x - z &= 40 \\ y + z &= 60 \end{aligned}\right.$,
+    with infinitely many solutions: $(40 + t, 60 - t, t)$, with the [[solucion-con-parametros|parameter]]
+    $t = z$. Since $t \ge 0$, the smallest $x$ is $40$.'

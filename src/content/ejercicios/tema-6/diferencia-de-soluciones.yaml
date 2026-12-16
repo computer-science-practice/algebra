@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sistema-homogeneo
+enunciado:
+  es: $(1, 2, 0)$ y $(3, 1, 1)$ son soluciones de $AX = B$. ¿Cuál es con seguridad una solución de $AX
+    = 0$?
+  en: $(1, 2, 0)$ and $(3, 1, 1)$ are solutions of $AX = B$. Which one is certainly a solution of $AX
+    = 0$?
+opciones:
+- texto:
+    es: La terna $(2, 4, 0)$
+    en: The triple $(2, 4, 0)$
+  porque:
+    es: 'Es el doble de una: cumple $AX = 2B$.'
+    en: 'It is twice one of them: it satisfies $AX = 2B$.'
+- texto:
+    es: La terna $(4, 3, 1)$
+    en: The triple $(4, 3, 1)$
+  porque:
+    es: 'Es la suma: cumple $AX = 2B$.'
+    en: 'It is the sum: it satisfies $AX = 2B$.'
+- texto:
+    es: La terna $(4, -2, 2)$
+    en: The triple $(4, -2, 2)$
+  correcta: true
+  porque:
+    es: Es el doble de la diferencia.
+    en: It is twice the difference.
+- texto:
+    es: La terna $(2, 1, 1)$
+    en: The triple $(2, 1, 1)$
+  porque:
+    es: La resta de las segundas coordenadas es $-1$.
+    en: The difference of the second coordinates is $-1$.
+pistas:
+- es: Resta las dos soluciones y multiplica por $A$.
+  en: Subtract the two solutions and multiply by $A$.
+explicacion:
+  es: La diferencia, $(2, -1, 1)$, cumple $A(X_2 - X_1) = B - B = 0$, y sus múltiplos también. Es una
+    solución del [[sistema-homogeneo|sistema homogéneo]].
+  en: The difference, $(2, -1, 1)$, satisfies $A(X_2 - X_1) = B - B = 0$, and so do its multiples. It
+    is a solution of the [[sistema-homogeneo|homogeneous system]].

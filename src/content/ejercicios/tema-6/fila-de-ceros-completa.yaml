@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resolver-por-gauss
+enunciado:
+  es: Al escalonar la matriz ampliada sale la fila $(0 \ 0 \ 0 \mid 0)$. ¿Qué significa?
+  en: The row $(0 \ 0 \ 0 \mid 0)$ appears when reaching echelon form. What does it mean?
+opciones:
+- texto:
+    es: Que hay un error de cálculo
+    en: That there is a calculation mistake
+  porque:
+    es: Es un resultado normal.
+    en: It is a normal result.
+- texto:
+    es: Que la solución es $(0, 0, 0)$
+    en: That the solution is $(0, 0, 0)$
+  porque:
+    es: La fila no dice nada de las incógnitas.
+    en: The row says nothing about the unknowns.
+- texto:
+    es: Que una ecuación sobraba
+    en: That one equation was redundant
+  correcta: true
+  porque:
+    es: Dice $0 = 0$, que se cumple siempre.
+    en: It says $0 = 0$, which always holds.
+- texto:
+    es: Que el sistema no tiene solución
+    en: That the system has no solution
+  porque:
+    es: Eso lo diría $0 = c$ con $c \ne 0$.
+    en: That would be $0 = c$ with $c \ne 0$.
+pistas:
+- es: Escribe la ecuación que representa esa fila.
+  en: Write the equation this row stands for.
+explicacion:
+  es: 'La ecuación $0 = 0$ no pide nada: era combinación de las demás. Se puede quitar al resolver por
+    el [[resolver-por-gauss|método de Gauss]].'
+  en: 'The equation $0 = 0$ asks for nothing: it was a combination of the others. It can be removed when
+    solving by [[resolver-por-gauss|Gaussian elimination]].'

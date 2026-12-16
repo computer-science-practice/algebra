@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-sistemas
+enunciado:
+  es: Un sistema lineal tiene al menos dos soluciones distintas. ¿Qué se puede asegurar?
+  en: A linear system has at least two different solutions. What can be said for sure?
+opciones:
+- texto:
+    es: Que tiene exactamente dos
+    en: That it has exactly two
+  porque:
+    es: Eso pasa con ecuaciones de segundo grado, no aquí.
+    en: That happens with quadratic equations, not here.
+- texto:
+    es: Que es homogéneo
+    en: That it is homogeneous
+  porque:
+    es: Los que no son homogéneos también pueden tener infinitas.
+    en: Non-homogeneous ones can also have infinitely many.
+- texto:
+    es: Que tiene infinitas
+    en: That it has infinitely many
+  correcta: true
+  porque:
+    es: Solo puede haber ninguna, una o infinitas.
+    en: There can only be none, one or infinitely many.
+- texto:
+    es: Que tiene tantas como incógnitas
+    en: That it has as many as unknowns
+  porque:
+    es: El número de incógnitas no es el de soluciones.
+    en: The number of unknowns is not the number of solutions.
+pistas:
+- es: Recuerda los tres casos.
+  en: Remember the three cases.
+explicacion:
+  es: 'Un sistema lineal es de uno de los tres [[tipos-de-sistemas|tipos]]: una solución, infinitas o
+    ninguna. Con más de una, son infinitas.'
+  en: 'A linear system is of one of the three [[tipos-de-sistemas|types]]: one solution, infinitely many
+    or none. If there is more than one, there are infinitely many.'

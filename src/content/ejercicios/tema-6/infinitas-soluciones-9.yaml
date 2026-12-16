@@ -1,0 +1,40 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- solucion-con-parametros
+- resolver-por-gauss
+enunciado:
+  es: Escribe todas las soluciones de $\left\{\begin{aligned} x + 2y + z &= 5 \\ 2x + 4y + 3z &= 11 \\
+    x + 2y + 2z &= 6 \end{aligned}\right.$ con el parámetro $t$.
+  en: Write all the solutions of $\left\{\begin{aligned} x + 2y + z &= 5 \\ 2x + 4y + 3z &= 11 \\ x +
+    2y + 2z &= 6 \end{aligned}\right.$ with the parameter $t$.
+respuesta:
+  parametrica:
+  - 4 - 2t
+  - t
+  - '1'
+variables:
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Escalona la matriz ampliada: habrá una incógnita sin pivote.'
+  en: 'Take the augmented matrix to echelon form: one unknown will have no pivot.'
+- es: Puedes tomar $y = t$.
+  en: You can take $y = t$.
+explicacion:
+  es: 'Al escalonar: $\begin{aligned} & \left(\begin{array}{rrr|r} 1 & 2 & 1 & 5 \\ 2 & 4 & 3 & 11 \\
+    1 & 2 & 2 & 6 \end{array}\right) \xrightarrow{\begin{subarray}{l} F_2 - 2F_1 \\ F_3 - F_1 \end{subarray}}
+    \left(\begin{array}{rrr|r} 1 & 2 & 1 & 5 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 1 & 1 \end{array}\right) \\ &
+    \xrightarrow{\begin{subarray}{l} F_3 - F_2 \end{subarray}} \left(\begin{array}{rrr|r} 1 & 2 & 1 &
+    5 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 0 & 0 \end{array}\right) \end{aligned}$. Con $y = t$ se despejan las
+    demás: $(4 - 2t, t, 1)$. Cualquier otra forma de escribir estas [[solucion-con-parametros|soluciones]]
+    vale también.'
+  en: 'In echelon form: $\begin{aligned} & \left(\begin{array}{rrr|r} 1 & 2 & 1 & 5 \\ 2 & 4 & 3 & 11
+    \\ 1 & 2 & 2 & 6 \end{array}\right) \xrightarrow{\begin{subarray}{l} F_2 - 2F_1 \\ F_3 - F_1 \end{subarray}}
+    \left(\begin{array}{rrr|r} 1 & 2 & 1 & 5 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 1 & 1 \end{array}\right) \\ &
+    \xrightarrow{\begin{subarray}{l} F_3 - F_2 \end{subarray}} \left(\begin{array}{rrr|r} 1 & 2 & 1 &
+    5 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 0 & 0 \end{array}\right) \end{aligned}$. With $y = t$ we solve for the
+    others: $(4 - 2t, t, 1)$. Any other way of writing these [[solucion-con-parametros|solutions]] is
+    fine too.'

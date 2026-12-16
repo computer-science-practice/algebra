@@ -1,0 +1,33 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-rouche-frobenius
+enunciado:
+  es: ¿Verdadero o falso? Un sistema con $5$ ecuaciones y $2$ incógnitas no puede tener solución, porque
+    hay demasiadas ecuaciones.
+  en: True or false? A system with $5$ equations and $2$ unknowns cannot have a solution, because there
+    are too many equations.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Algunas ecuaciones pueden ser combinación de otras.
+  en: Some equations may be combinations of others.
+explicacion:
+  es: Solo hace falta que $\operatorname{rg}(A) = \operatorname{rg}(A \mid B)$. Por ejemplo, $x = 1$,
+    $y = 2$ y tres ecuaciones que sean combinación de esas dos. Es el [[teorema-de-rouche-frobenius|teorema
+    de Rouché-Frobenius]].
+  en: All that is needed is $\operatorname{rg}(A) = \operatorname{rg}(A \mid B)$. For example, $x = 1$,
+    $y = 2$ and three equations that are combinations of those two. This is the [[teorema-de-rouche-frobenius|Rouché-Frobenius
+    theorem]].

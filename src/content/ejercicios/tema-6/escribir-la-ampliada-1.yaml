@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz-ampliada
+enunciado:
+  es: Escribe la matriz ampliada del sistema $\left\{\begin{aligned} x + 3z &= 4 \\ 2y - z &= 1 \\ 5x
+    + y &= 0 \end{aligned}\right.$
+  en: Write the augmented matrix of the system $\left\{\begin{aligned} x + 3z &= 4 \\ 2y - z &= 1 \\ 5x
+    + y &= 0 \end{aligned}\right.$
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+    - '3'
+    - '4'
+  - - '0'
+    - '2'
+    - '-1'
+    - '1'
+  - - '5'
+    - '1'
+    - '0'
+    - '0'
+pistas:
+- es: Pasa las incógnitas a la izquierda, en orden, y los números a la derecha. Si falta una incógnita,
+    va un cero.
+  en: Move the unknowns to the left, in order, and the numbers to the right. If an unknown is missing,
+    write a zero.
+explicacion:
+  es: Ordenado, el sistema es $\left\{\begin{aligned} x + 3z &= 4 \\ 2y - z &= 1 \\ 5x + y &= 0 \end{aligned}\right.$
+    y su [[matriz-ampliada|matriz ampliada]], $\left(\begin{array}{rrr|r} 1 & 0 & 3 & 4 \\ 0 & 2 & -1
+    & 1 \\ 5 & 1 & 0 & 0 \end{array}\right)$.
+  en: In order, the system is $\left\{\begin{aligned} x + 3z &= 4 \\ 2y - z &= 1 \\ 5x + y &= 0 \end{aligned}\right.$
+    and its [[matriz-ampliada|augmented matrix]], $\left(\begin{array}{rrr|r} 1 & 0 & 3 & 4 \\ 0 & 2 &
+    -1 & 1 \\ 5 & 1 & 0 & 0 \end{array}\right)$.

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-cramer
+enunciado:
+  es: Calcula por Cramer el valor de $x$ en $\left\{\begin{aligned} 3x + 2y &= 8 \\ x + 4y &= 6 \end{aligned}\right.$
+  en: Use Cramer's rule to find $x$ in $\left\{\begin{aligned} 3x + 2y &= 8 \\ x + 4y &= 6 \end{aligned}\right.$
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Abajo va $|A|$; arriba, el mismo determinante con la columna de $x$ cambiada por los términos independientes.
+  en: $|A|$ goes at the bottom; at the top, the same determinant with the column of $x$ replaced by the
+    constant terms.
+explicacion:
+  es: Por la [[regla-de-cramer|regla de Cramer]], $x = \frac{\begin{vmatrix} 8 & 2 \\ 6 & 4 \end{vmatrix}}{\begin{vmatrix}
+    3 & 2 \\ 1 & 4 \end{vmatrix}} = \frac{20}{10} = 2$.
+  en: By [[regla-de-cramer|Cramer's rule]], $x = \frac{\begin{vmatrix} 8 & 2 \\ 6 & 4 \end{vmatrix}}{\begin{vmatrix}
+    3 & 2 \\ 1 & 4 \end{vmatrix}} = \frac{20}{10} = 2$.

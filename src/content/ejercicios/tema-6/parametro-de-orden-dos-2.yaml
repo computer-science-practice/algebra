@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discutir-un-sistema
+enunciado:
+  es: ¿Para qué valor de $k$ tiene infinitas soluciones $\left\{\begin{aligned} x - 3y &= 4 \\ 2x + ky
+    &= 8 \end{aligned}\right.$?
+  en: For which value of $k$ does $\left\{\begin{aligned} x - 3y &= 4 \\ 2x + ky &= 8 \end{aligned}\right.$
+    have infinitely many solutions?
+respuesta:
+  valor: '-6'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Tiene que ser $|A| = 0$.
+  en: We need $|A| = 0$.
+- es: Sustituye ese valor y mira si las dos ecuaciones dicen lo mismo o se contradicen.
+  en: Substitute that value and see whether the two equations say the same or contradict each other.
+explicacion:
+  es: $|A| = k + 6$. Con $k = -6$ queda $\left\{\begin{aligned} x - 3y &= 4 \\ 2x - 6y &= 8 \end{aligned}\right.$,
+    que tiene infinitas soluciones. Es una [[discutir-un-sistema|discusión]] con dos incógnitas.
+  en: $|A| = k + 6$. With $k = -6$ we get $\left\{\begin{aligned} x - 3y &= 4 \\ 2x - 6y &= 8 \end{aligned}\right.$,
+    which has infinitely many solutions. It is a [[discutir-un-sistema|discussion]] with two unknowns.

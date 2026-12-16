@@ -1,0 +1,37 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-rouche-frobenius
+enunciado:
+  es: Un sistema de $4$ ecuaciones con $3$ incógnitas cumple $\operatorname{rg}(A) = 2$ y $\operatorname{rg}(A
+    \mid B) = 3$. ¿Cuántas soluciones tiene?
+  en: A system of $4$ equations with $3$ unknowns has $\operatorname{rg}(A) = 2$ and $\operatorname{rg}(A
+    \mid B) = 3$. How many solutions does it have?
+opciones:
+- texto:
+    es: Solo una
+    en: Exactly one
+  porque:
+    es: Compara el rango con el número de incógnitas.
+    en: Compare the rank with the number of unknowns.
+- texto:
+    es: Infinitas
+    en: Infinitely many
+  porque:
+    es: Haría falta una incógnita sin pivote y ninguna fila imposible.
+    en: That would need an unknown without a pivot and no impossible row.
+- texto:
+    es: Ninguna
+    en: None
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Primero, ¿son iguales los rangos? Después, compáralos con el número de incógnitas.
+  en: First, are the ranks equal? Then compare them with the number of unknowns.
+explicacion:
+  es: 'Los rangos son distintos: por el [[teorema-de-rouche-frobenius|teorema de Rouché-Frobenius]], no
+    hay solución.'
+  en: 'The ranks are different: by the [[teorema-de-rouche-frobenius|Rouché-Frobenius theorem]], there
+    is no solution.'

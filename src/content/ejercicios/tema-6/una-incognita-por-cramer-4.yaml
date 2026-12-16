@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-cramer
+enunciado:
+  es: Calcula solo $y$ por la regla de Cramer en $\left\{\begin{aligned} x - z &= 3 \\ 2x + y + z &= 0
+    \\ x + y &= 1 \end{aligned}\right.$
+  en: Use Cramer's rule to find only $y$ in $\left\{\begin{aligned} x - z &= 3 \\ 2x + y + z &= 0 \\ x
+    + y &= 1 \end{aligned}\right.$
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Calcula $|A|$.
+  en: Find $|A|$.
+- es: Cambia la columna de $y$ por los términos independientes.
+  en: Replace the column of $y$ with the constant terms.
+explicacion:
+  es: $|A| = -2$ y $\begin{vmatrix} 1 & 3 & -1 \\ 2 & 0 & 1 \\ 1 & 1 & 0 \end{vmatrix} = 0$. Por la [[regla-de-cramer|regla
+    de Cramer]], $y = 0$.
+  en: $|A| = -2$ and $\begin{vmatrix} 1 & 3 & -1 \\ 2 & 0 & 1 \\ 1 & 1 & 0 \end{vmatrix} = 0$. By [[regla-de-cramer|Cramer's
+    rule]], $y = 0$.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-cramer
+enunciado:
+  es: ¿Cuándo se puede usar la regla de Cramer?
+  en: When can Cramer's rule be used?
+opciones:
+- texto:
+    es: Solo con dos incógnitas
+    en: Only with two unknowns
+  porque:
+    es: Vale para cualquier orden.
+    en: It works for any order.
+- texto:
+    es: Si $A$ es cuadrada y $|A| \ne 0$
+    en: If $A$ is square and $|A| \ne 0$
+  correcta: true
+  porque:
+    es: Se divide entre $|A|$.
+    en: We divide by $|A|$.
+- texto:
+    es: Siempre que haya solución
+    en: Whenever there is a solution
+  porque:
+    es: Con infinitas soluciones no sirve tal cual.
+    en: With infinitely many solutions it does not work as it is.
+- texto:
+    es: Siempre que $A$ sea cuadrada
+    en: Whenever $A$ is square
+  porque:
+    es: Con $|A| = 0$ habría que dividir entre cero.
+    en: With $|A| = 0$ we would have to divide by zero.
+pistas:
+- es: Mira qué hay en el denominador de la fórmula.
+  en: Look at the denominator of the formula.
+explicacion:
+  es: 'La [[regla-de-cramer|regla de Cramer]] divide entre $|A|$: hace falta que exista y no sea cero.'
+  en: '[[regla-de-cramer|Cramer''s rule]] divides by $|A|$: it must exist and not be zero.'

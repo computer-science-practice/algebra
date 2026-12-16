@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-homogeneo
+enunciado:
+  es: ¿Verdadero o falso? Un sistema homogéneo puede ser incompatible.
+  en: True or false? A homogeneous system can be inconsistent.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Prueba con todas las incógnitas a cero.
+  en: Try setting all the unknowns to zero.
+explicacion:
+  es: Con todas las incógnitas a $0$ se cumplen todas las ecuaciones. Un [[sistema-homogeneo|sistema homogéneo]]
+    tiene siempre al menos esa solución.
+  en: With all the unknowns equal to $0$, every equation holds. A [[sistema-homogeneo|homogeneous system]]
+    always has at least that solution.

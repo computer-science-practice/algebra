@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-sistemas
+- teorema-de-rouche-frobenius
+enunciado:
+  es: ¿Cuántas soluciones tiene $\left\{\begin{aligned} x + 2y - z &= 3 \\ y + z &= 2 \\ 2x + y + z &=
+    1 \end{aligned}\right.$?
+  en: How many solutions does $\left\{\begin{aligned} x + 2y - z &= 3 \\ y + z &= 2 \\ 2x + y + z &= 1
+    \end{aligned}\right.$ have?
+opciones:
+- texto:
+    es: Solo una
+    en: Exactly one
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Infinitas
+    en: Infinitely many
+  porque:
+    es: Haría falta una incógnita sin pivote y ninguna fila imposible.
+    en: That would need an unknown without a pivot and no impossible row.
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: Haría falta una fila $(0 \ \dots \ 0 \mid c)$ con $c \ne 0$.
+    en: That would need a row $(0 \ \dots \ 0 \mid c)$ with $c \ne 0$.
+pistas:
+- es: Escalona la matriz ampliada.
+  en: Take the augmented matrix to echelon form.
+- es: Busca una fila que diga $0 = c$ y cuenta los pivotes.
+  en: Look for a row that says $0 = c$ and count the pivots.
+explicacion:
+  es: '$\begin{aligned} & \left(\begin{array}{rrr|r} 1 & 2 & -1 & 3 \\ 0 & 1 & 1 & 2 \\ 2 & 1 & 1 & 1
+    \end{array}\right) \xrightarrow{\begin{subarray}{l} F_3 - 2F_1 \end{subarray}} \left(\begin{array}{rrr|r}
+    1 & 2 & -1 & 3 \\ 0 & 1 & 1 & 2 \\ 0 & -3 & 3 & -5 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l}
+    F_3 + 3F_2 \end{subarray}} \left(\begin{array}{rrr|r} 1 & 2 & -1 & 3 \\ 0 & 1 & 1 & 2 \\ 0 & 0 & 6
+    & 1 \end{array}\right) \end{aligned}$. Los dos rangos son $3$, el número de incógnitas: es el [[teorema-de-rouche-frobenius|teorema
+    de Rouché-Frobenius]].'
+  en: '$\begin{aligned} & \left(\begin{array}{rrr|r} 1 & 2 & -1 & 3 \\ 0 & 1 & 1 & 2 \\ 2 & 1 & 1 & 1
+    \end{array}\right) \xrightarrow{\begin{subarray}{l} F_3 - 2F_1 \end{subarray}} \left(\begin{array}{rrr|r}
+    1 & 2 & -1 & 3 \\ 0 & 1 & 1 & 2 \\ 0 & -3 & 3 & -5 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l}
+    F_3 + 3F_2 \end{subarray}} \left(\begin{array}{rrr|r} 1 & 2 & -1 & 3 \\ 0 & 1 & 1 & 2 \\ 0 & 0 & 6
+    & 1 \end{array}\right) \end{aligned}$. Both ranks are $3$, the number of unknowns: this is the [[teorema-de-rouche-frobenius|Rouché-Frobenius
+    theorem]].'

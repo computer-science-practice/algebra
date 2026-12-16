@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- solucion-con-parametros
+enunciado:
+  es: Un sistema compatible de $6$ ecuaciones con $4$ incógnitas tiene rango $2$. ¿Cuántos parámetros
+    lleva su solución?
+  en: A consistent system of $6$ equations with $4$ unknowns has rank $2$. How many parameters does its
+    solution have?
+respuesta:
+  valor: '2'
+pistas:
+- es: Cuenta las incógnitas que se quedan sin pivote.
+  en: Count the unknowns left without a pivot.
+explicacion:
+  es: 'Son tantos como incógnitas menos rango: $4 - 2 = 2$ [[solucion-con-parametros|parámetros]]. El
+    número de ecuaciones no cuenta.'
+  en: 'There are as many as unknowns minus rank: $4 - 2 = 2$ [[solucion-con-parametros|parameters]]. The
+    number of equations does not matter.'

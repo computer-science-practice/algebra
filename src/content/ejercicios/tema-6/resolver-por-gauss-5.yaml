@@ -1,0 +1,34 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- resolver-por-gauss
+enunciado:
+  es: Resuelve por Gauss $\left\{\begin{aligned} x + 2z &= 5 \\ 2x + y &= 0 \\ 3y + z &= 9 \end{aligned}\right.$
+  en: Solve by Gaussian elimination $\left\{\begin{aligned} x + 2z &= 5 \\ 2x + y &= 0 \\ 3y + z &= 9
+    \end{aligned}\right.$
+respuesta:
+  punto:
+  - '-1'
+  - '2'
+  - '3'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Escribe la matriz ampliada y haz ceros debajo de cada pivote.
+  en: Write the augmented matrix and make zeros below each pivot.
+- es: Cuando esté escalonada, empieza por $z$.
+  en: Once it is in echelon form, start with $z$.
+explicacion:
+  es: 'Por el [[resolver-por-gauss|método de Gauss]]: $\begin{aligned} & \left(\begin{array}{rrr|r} 1
+    & 0 & 2 & 5 \\ 2 & 1 & 0 & 0 \\ 0 & 3 & 1 & 9 \end{array}\right) \xrightarrow{\begin{subarray}{l}
+    F_2 - 2F_1 \end{subarray}} \left(\begin{array}{rrr|r} 1 & 0 & 2 & 5 \\ 0 & 1 & -4 & -10 \\ 0 & 3 &
+    1 & 9 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_3 - 3F_2 \end{subarray}} \left(\begin{array}{rrr|r}
+    1 & 0 & 2 & 5 \\ 0 & 1 & -4 & -10 \\ 0 & 0 & 13 & 39 \end{array}\right) \end{aligned}$. De abajo arriba,
+    $z = 3$, $y = 2$ y $x = -1$.'
+  en: 'By [[resolver-por-gauss|Gaussian elimination]]: $\begin{aligned} & \left(\begin{array}{rrr|r} 1
+    & 0 & 2 & 5 \\ 2 & 1 & 0 & 0 \\ 0 & 3 & 1 & 9 \end{array}\right) \xrightarrow{\begin{subarray}{l}
+    F_2 - 2F_1 \end{subarray}} \left(\begin{array}{rrr|r} 1 & 0 & 2 & 5 \\ 0 & 1 & -4 & -10 \\ 0 & 3 &
+    1 & 9 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_3 - 3F_2 \end{subarray}} \left(\begin{array}{rrr|r}
+    1 & 0 & 2 & 5 \\ 0 & 1 & -4 & -10 \\ 0 & 0 & 13 & 39 \end{array}\right) \end{aligned}$. From the bottom
+    up, $z = 3$, $y = 2$ and $x = -1$.'

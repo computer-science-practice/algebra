@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-cramer
+enunciado:
+  es: Calcula por Cramer el valor de $y$ en $\left\{\begin{aligned} 5x + y &= 3 \\ 2x + y &= 9 \end{aligned}\right.$
+  en: Use Cramer's rule to find $y$ in $\left\{\begin{aligned} 5x + y &= 3 \\ 2x + y &= 9 \end{aligned}\right.$
+respuesta:
+  valor: '13'
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Abajo va $|A|$; arriba, el mismo determinante con la columna de $y$ cambiada por los términos independientes.
+  en: $|A|$ goes at the bottom; at the top, the same determinant with the column of $y$ replaced by the
+    constant terms.
+explicacion:
+  es: Por la [[regla-de-cramer|regla de Cramer]], $y = \frac{\begin{vmatrix} 5 & 3 \\ 2 & 9 \end{vmatrix}}{\begin{vmatrix}
+    5 & 1 \\ 2 & 1 \end{vmatrix}} = \frac{39}{3} = 13$.
+  en: By [[regla-de-cramer|Cramer's rule]], $y = \frac{\begin{vmatrix} 5 & 3 \\ 2 & 9 \end{vmatrix}}{\begin{vmatrix}
+    5 & 1 \\ 2 & 1 \end{vmatrix}} = \frac{39}{3} = 13$.

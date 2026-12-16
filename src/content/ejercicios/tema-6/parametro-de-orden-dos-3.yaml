@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discutir-un-sistema
+enunciado:
+  es: ¿Para qué valor de $k$ tiene infinitas soluciones $\left\{\begin{aligned} kx + 4y &= 4 \\ x + ky
+    &= 2 \end{aligned}\right.$?
+  en: For which value of $k$ does $\left\{\begin{aligned} kx + 4y &= 4 \\ x + ky &= 2 \end{aligned}\right.$
+    have infinitely many solutions?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Tiene que ser $|A| = 0$.
+  en: We need $|A| = 0$.
+- es: Sustituye ese valor y mira si las dos ecuaciones dicen lo mismo o se contradicen.
+  en: Substitute that value and see whether the two equations say the same or contradict each other.
+explicacion:
+  es: $|A| = (k + 2)(k - 2)$. Con $k = 2$ queda $\left\{\begin{aligned} 2x + 4y &= 4 \\ x + 2y &= 2 \end{aligned}\right.$,
+    que tiene infinitas soluciones. Con $k = -2$, en cambio, no tiene solución. Es una [[discutir-un-sistema|discusión]]
+    con dos incógnitas.
+  en: $|A| = (k + 2)(k - 2)$. With $k = 2$ we get $\left\{\begin{aligned} 2x + 4y &= 4 \\ x + 2y &= 2
+    \end{aligned}\right.$, which has infinitely many solutions. With $k = -2$, on the other hand, it has
+    no solution. It is a [[discutir-un-sistema|discussion]] with two unknowns.

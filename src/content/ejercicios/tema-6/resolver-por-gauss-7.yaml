@@ -1,0 +1,38 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- resolver-por-gauss
+enunciado:
+  es: Resuelve por Gauss $\left\{\begin{aligned} 3x + 2y + z &= 6 \\ x + y &= 2 \\ 2x - y + 4z &= 5 \end{aligned}\right.$
+  en: Solve by Gaussian elimination $\left\{\begin{aligned} 3x + 2y + z &= 6 \\ x + y &= 2 \\ 2x - y +
+    4z &= 5 \end{aligned}\right.$
+respuesta:
+  punto:
+  - '1'
+  - '1'
+  - '1'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Escribe la matriz ampliada y haz ceros debajo de cada pivote.
+  en: Write the augmented matrix and make zeros below each pivot.
+- es: Cuando esté escalonada, empieza por $z$.
+  en: Once it is in echelon form, start with $z$.
+explicacion:
+  es: 'Por el [[resolver-por-gauss|método de Gauss]]: $\begin{aligned} & \left(\begin{array}{rrr|r} 3
+    & 2 & 1 & 6 \\ 1 & 1 & 0 & 2 \\ 2 & -1 & 4 & 5 \end{array}\right) \xrightarrow{\begin{subarray}{l}
+    F_{1} \leftrightarrow F_{2} \end{subarray}} \left(\begin{array}{rrr|r} 1 & 1 & 0 & 2 \\ 3 & 2 & 1
+    & 6 \\ 2 & -1 & 4 & 5 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_2 - 3F_1 \\ F_3 -
+    2F_1 \end{subarray}} \left(\begin{array}{rrr|r} 1 & 1 & 0 & 2 \\ 0 & -1 & 1 & 0 \\ 0 & -3 & 4 & 1
+    \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_3 - 3F_2 \end{subarray}} \left(\begin{array}{rrr|r}
+    1 & 1 & 0 & 2 \\ 0 & -1 & 1 & 0 \\ 0 & 0 & 1 & 1 \end{array}\right) \end{aligned}$. De abajo arriba,
+    $z = 1$, $y = 1$ y $x = 1$.'
+  en: 'By [[resolver-por-gauss|Gaussian elimination]]: $\begin{aligned} & \left(\begin{array}{rrr|r} 3
+    & 2 & 1 & 6 \\ 1 & 1 & 0 & 2 \\ 2 & -1 & 4 & 5 \end{array}\right) \xrightarrow{\begin{subarray}{l}
+    F_{1} \leftrightarrow F_{2} \end{subarray}} \left(\begin{array}{rrr|r} 1 & 1 & 0 & 2 \\ 3 & 2 & 1
+    & 6 \\ 2 & -1 & 4 & 5 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_2 - 3F_1 \\ F_3 -
+    2F_1 \end{subarray}} \left(\begin{array}{rrr|r} 1 & 1 & 0 & 2 \\ 0 & -1 & 1 & 0 \\ 0 & -3 & 4 & 1
+    \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_3 - 3F_2 \end{subarray}} \left(\begin{array}{rrr|r}
+    1 & 1 & 0 & 2 \\ 0 & -1 & 1 & 0 \\ 0 & 0 & 1 & 1 \end{array}\right) \end{aligned}$. From the bottom
+    up, $z = 1$, $y = 1$ and $x = 1$.'

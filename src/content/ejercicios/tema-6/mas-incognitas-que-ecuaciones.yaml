@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-rouche-frobenius
+enunciado:
+  es: Un sistema tiene $2$ ecuaciones y $3$ incógnitas. ¿Qué caso es imposible?
+  en: A system has $2$ equations and $3$ unknowns. Which case is impossible?
+opciones:
+- texto:
+    es: Que tenga exactamente una solución
+    en: That it has exactly one solution
+  correcta: true
+  porque:
+    es: El rango es $2$ como mucho, y harían falta $3$.
+    en: The rank is at most $2$, and $3$ would be needed.
+- texto:
+    es: Que tenga infinitas soluciones
+    en: That it has infinitely many solutions
+  porque:
+    es: Es lo más habitual.
+    en: It is the most common case.
+- texto:
+    es: Ninguno es imposible
+    en: None is impossible
+  porque:
+    es: Falta rango para uno de ellos.
+    en: There is not enough rank for one of them.
+- texto:
+    es: Que no tenga solución
+    en: That it has no solution
+  porque:
+    es: 'Puede pasar: $x + y + z = 1$ y $x + y + z = 2$.'
+    en: 'It can happen: $x + y + z = 1$ and $x + y + z = 2$.'
+pistas:
+- es: ¿Cuál es el mayor rango posible?
+  en: What is the largest possible rank?
+explicacion:
+  es: Para tener una sola solución, el rango tiene que ser $3$, y con dos filas no pasa de $2$. Lo dice
+    el [[teorema-de-rouche-frobenius|teorema de Rouché-Frobenius]].
+  en: To have just one solution, the rank must be $3$, and with two rows it is at most $2$. This follows
+    from the [[teorema-de-rouche-frobenius|Rouché-Frobenius theorem]].

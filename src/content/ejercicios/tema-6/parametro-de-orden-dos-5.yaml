@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discutir-un-sistema
+enunciado:
+  es: ¿Para qué valor de $k$ no tiene solución $\left\{\begin{aligned} x + ky &= 1 \\ kx + y &= -1 \end{aligned}\right.$?
+  en: For which value of $k$ does $\left\{\begin{aligned} x + ky &= 1 \\ kx + y &= -1 \end{aligned}\right.$
+    have no solution?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Tiene que ser $|A| = 0$.
+  en: We need $|A| = 0$.
+- es: Sustituye ese valor y mira si las dos ecuaciones dicen lo mismo o se contradicen.
+  en: Substitute that value and see whether the two equations say the same or contradict each other.
+explicacion:
+  es: $|A| = -(k + 1)(k - 1)$. Con $k = 1$ queda $\left\{\begin{aligned} x + y &= 1 \\ x + y &= -1 \end{aligned}\right.$,
+    que no tiene solución. Con $k = -1$, en cambio, tiene infinitas soluciones. Es una [[discutir-un-sistema|discusión]]
+    con dos incógnitas.
+  en: $|A| = -(k + 1)(k - 1)$. With $k = 1$ we get $\left\{\begin{aligned} x + y &= 1 \\ x + y &= -1 \end{aligned}\right.$,
+    which has no solution. With $k = -1$, on the other hand, it has infinitely many solutions. It is a
+    [[discutir-un-sistema|discussion]] with two unknowns.

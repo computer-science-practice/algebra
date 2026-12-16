@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- resolver-por-gauss
+enunciado:
+  es: Resuelve por Gauss $\left\{\begin{aligned} x - 2y + z &= -2 \\ 2x - 3y + 4z &= -2 \\ 3x + y - 2z
+    &= 8 \end{aligned}\right.$
+  en: Solve by Gaussian elimination $\left\{\begin{aligned} x - 2y + z &= -2 \\ 2x - 3y + 4z &= -2 \\
+    3x + y - 2z &= 8 \end{aligned}\right.$
+respuesta:
+  punto:
+  - '2'
+  - '2'
+  - '0'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Escribe la matriz ampliada y haz ceros debajo de cada pivote.
+  en: Write the augmented matrix and make zeros below each pivot.
+- es: Cuando esté escalonada, empieza por $z$.
+  en: Once it is in echelon form, start with $z$.
+explicacion:
+  es: 'Por el [[resolver-por-gauss|método de Gauss]]: $\begin{aligned} & \left(\begin{array}{rrr|r} 1
+    & -2 & 1 & -2 \\ 2 & -3 & 4 & -2 \\ 3 & 1 & -2 & 8 \end{array}\right) \xrightarrow{\begin{subarray}{l}
+    F_2 - 2F_1 \\ F_3 - 3F_1 \end{subarray}} \left(\begin{array}{rrr|r} 1 & -2 & 1 & -2 \\ 0 & 1 & 2 &
+    2 \\ 0 & 7 & -5 & 14 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_3 - 7F_2 \end{subarray}}
+    \left(\begin{array}{rrr|r} 1 & -2 & 1 & -2 \\ 0 & 1 & 2 & 2 \\ 0 & 0 & -19 & 0 \end{array}\right)
+    \end{aligned}$. De abajo arriba, $z = 0$, $y = 2$ y $x = 2$.'
+  en: 'By [[resolver-por-gauss|Gaussian elimination]]: $\begin{aligned} & \left(\begin{array}{rrr|r} 1
+    & -2 & 1 & -2 \\ 2 & -3 & 4 & -2 \\ 3 & 1 & -2 & 8 \end{array}\right) \xrightarrow{\begin{subarray}{l}
+    F_2 - 2F_1 \\ F_3 - 3F_1 \end{subarray}} \left(\begin{array}{rrr|r} 1 & -2 & 1 & -2 \\ 0 & 1 & 2 &
+    2 \\ 0 & 7 & -5 & 14 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_3 - 7F_2 \end{subarray}}
+    \left(\begin{array}{rrr|r} 1 & -2 & 1 & -2 \\ 0 & 1 & 2 & 2 \\ 0 & 0 & -19 & 0 \end{array}\right)
+    \end{aligned}$. From the bottom up, $z = 0$, $y = 2$ and $x = 2$.'

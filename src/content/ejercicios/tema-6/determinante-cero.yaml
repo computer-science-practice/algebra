@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- discutir-un-sistema
+enunciado:
+  es: En un sistema cuadrado, $|A| = 0$. ¿Qué se puede asegurar?
+  en: In a square system, $|A| = 0$. What can be said for sure?
+opciones:
+- texto:
+    es: Que no tiene solución
+    en: That it has no solution
+  porque:
+    es: Puede tener infinitas.
+    en: It may have infinitely many.
+- texto:
+    es: Que no tiene solución única
+    en: That it does not have a unique solution
+  correcta: true
+  porque:
+    es: Tiene infinitas o ninguna.
+    en: It has infinitely many or none.
+- texto:
+    es: Que es homogéneo
+    en: That it is homogeneous
+  porque:
+    es: El determinante no depende de los términos independientes.
+    en: The determinant does not depend on the constant terms.
+- texto:
+    es: Que tiene infinitas soluciones
+    en: That it has infinitely many solutions
+  porque:
+    es: Puede no tener ninguna.
+    en: It may have none.
+pistas:
+- es: El determinante solo habla del rango de $A$.
+  en: The determinant only tells us about the rank of $A$.
+explicacion:
+  es: 'Si $|A| = 0$, el rango de $A$ es menor que el número de incógnitas. Para decidir entre infinitas
+    y ninguna hay que mirar la ampliada: es lo que se hace al [[discutir-un-sistema|discutir]].'
+  en: 'If $|A| = 0$, the rank of $A$ is less than the number of unknowns. To choose between infinitely
+    many and none, look at the augmented matrix: that is what we do when [[discutir-un-sistema|discussing]]
+    a system.'

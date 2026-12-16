@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- resolver-por-gauss
+enunciado:
+  es: Resuelve por Gauss $\left\{\begin{aligned} x - y + 2z &= -2 \\ 3x + y + z &= 5 \\ 2x + 2y - 3z &=
+    5 \end{aligned}\right.$
+  en: Solve by Gaussian elimination $\left\{\begin{aligned} x - y + 2z &= -2 \\ 3x + y + z &= 5 \\ 2x
+    + 2y - 3z &= 5 \end{aligned}\right.$
+respuesta:
+  punto:
+  - '0'
+  - '4'
+  - '1'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Escribe la matriz ampliada y haz ceros debajo de cada pivote.
+  en: Write the augmented matrix and make zeros below each pivot.
+- es: Cuando esté escalonada, empieza por $z$.
+  en: Once it is in echelon form, start with $z$.
+explicacion:
+  es: 'Por el [[resolver-por-gauss|método de Gauss]]: $\begin{aligned} & \left(\begin{array}{rrr|r} 1
+    & -1 & 2 & -2 \\ 3 & 1 & 1 & 5 \\ 2 & 2 & -3 & 5 \end{array}\right) \xrightarrow{\begin{subarray}{l}
+    F_2 - 3F_1 \\ F_3 - 2F_1 \end{subarray}} \left(\begin{array}{rrr|r} 1 & -1 & 2 & -2 \\ 0 & 4 & -5
+    & 11 \\ 0 & 4 & -7 & 9 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_3 - F_2 \end{subarray}}
+    \left(\begin{array}{rrr|r} 1 & -1 & 2 & -2 \\ 0 & 4 & -5 & 11 \\ 0 & 0 & -2 & -2 \end{array}\right)
+    \end{aligned}$. De abajo arriba, $z = 1$, $y = 4$ y $x = 0$.'
+  en: 'By [[resolver-por-gauss|Gaussian elimination]]: $\begin{aligned} & \left(\begin{array}{rrr|r} 1
+    & -1 & 2 & -2 \\ 3 & 1 & 1 & 5 \\ 2 & 2 & -3 & 5 \end{array}\right) \xrightarrow{\begin{subarray}{l}
+    F_2 - 3F_1 \\ F_3 - 2F_1 \end{subarray}} \left(\begin{array}{rrr|r} 1 & -1 & 2 & -2 \\ 0 & 4 & -5
+    & 11 \\ 0 & 4 & -7 & 9 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_3 - F_2 \end{subarray}}
+    \left(\begin{array}{rrr|r} 1 & -1 & 2 & -2 \\ 0 & 4 & -5 & 11 \\ 0 & 0 & -2 & -2 \end{array}\right)
+    \end{aligned}$. From the bottom up, $z = 1$, $y = 4$ and $x = 0$.'

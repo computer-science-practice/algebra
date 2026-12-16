@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz-ampliada
+enunciado:
+  es: ¿Qué ecuación representa la fila $(2 \ 0 \ -1 \mid 4)$ de una matriz ampliada, con incógnitas $x$,
+    $y$, $z$?
+  en: Which equation does the row $(2 \ 0 \ -1 \mid 4)$ of an augmented matrix stand for, with unknowns
+    $x$, $y$, $z$?
+opciones:
+- texto:
+    es: La ecuación $2x - z = 4$
+    en: The equation $2x - z = 4$
+  correcta: true
+  porque:
+    es: El $0$ dice que no está $y$.
+    en: The $0$ says that $y$ is missing.
+- texto:
+    es: La ecuación $2x - z + 4 = 0$
+    en: The equation $2x - z + 4 = 0$
+  porque:
+    es: El $4$ está al otro lado del igual.
+    en: The $4$ is on the other side of the equals sign.
+- texto:
+    es: La ecuación $2x - y = 4$
+    en: The equation $2x - y = 4$
+  porque:
+    es: El $-1$ está en la columna de $z$.
+    en: The $-1$ is in the column of $z$.
+- texto:
+    es: La ecuación $2x - z = -4$
+    en: The equation $2x - z = -4$
+  porque:
+    es: El término independiente no cambia de signo.
+    en: The constant term does not change sign.
+pistas:
+- es: Cada columna es una incógnita; la última, el otro lado del igual.
+  en: Each column is an unknown; the last one, the other side of the equals sign.
+explicacion:
+  es: $2x + 0y - z = 4$. En la [[matriz-ampliada|matriz ampliada]], la raya hace de signo igual.
+  en: $2x + 0y - z = 4$. In the [[matriz-ampliada|augmented matrix]], the bar acts as the equals sign.

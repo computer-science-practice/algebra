@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-rouche-frobenius
+- discutir-un-sistema
+enunciado:
+  es: ¿Qué valores $(a, b)$ hacen que $\left\{\begin{aligned} 2x - y + z &= 3 \\ x + y + az &= b \\ x
+    - 2y + 3z &= 1 \end{aligned}\right.$ tenga infinitas soluciones?
+  en: Which values $(a, b)$ give $\left\{\begin{aligned} 2x - y + z &= 3 \\ x + y + az &= b \\ x - 2y
+    + 3z &= 1 \end{aligned}\right.$ infinitely many solutions?
+respuesta:
+  punto:
+  - '-2'
+  - '2'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Los dos rangos tienen que ser iguales y menores que el número de incógnitas.
+  en: Both ranks must be equal and less than the number of unknowns.
+- es: Primero busca $a$ para que $|A| = 0$. Después, $b$ para que la ampliada no tenga más rango.
+  en: First find $a$ so that $|A| = 0$. Then $b$ so that the augmented matrix has no more rank.
+explicacion:
+  es: $|A| = 0$ da $a = -2$. Con ese valor, una fila de $A$ es combinación de las otras, y la misma combinación
+    en los términos independientes da $b = 2$. Así los dos rangos son iguales, como pide el [[teorema-de-rouche-frobenius|teorema
+    de Rouché-Frobenius]].
+  en: $|A| = 0$ gives $a = -2$. With that value, one row of $A$ is a combination of the others, and the
+    same combination in the constant terms gives $b = 2$. Then both ranks are equal, as the [[teorema-de-rouche-frobenius|Rouché-Frobenius
+    theorem]] requires.

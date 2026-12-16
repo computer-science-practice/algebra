@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-rouche-frobenius
+- matriz-ampliada
+enunciado:
+  es: Si $\operatorname{rg}(A) = 2$, ¿cuánto puede valer $\operatorname{rg}(A \mid B)$?
+  en: If $\operatorname{rg}(A) = 2$, what can $\operatorname{rg}(A \mid B)$ be?
+opciones:
+- texto:
+    es: Solo $1$ o $2$
+    en: Only $1$ or $2$
+  porque:
+    es: Al añadir una columna, el rango no puede bajar.
+    en: Adding a column cannot lower the rank.
+- texto:
+    es: Solo $2$
+    en: Only $2$
+  porque:
+    es: Sería así si el sistema fuera compatible.
+    en: That would be so if the system were consistent.
+- texto:
+    es: Solo $2$ o $3$
+    en: Only $2$ or $3$
+  correcta: true
+  porque:
+    es: Una columna más añade como mucho uno.
+    en: One more column adds at most one.
+- texto:
+    es: Cualquier número
+    en: Any number
+  porque:
+    es: Solo se añade una columna.
+    en: Only one column is added.
+pistas:
+- es: ¿Cuántas columnas más tiene la ampliada?
+  en: How many more columns does the augmented matrix have?
+explicacion:
+  es: 'La [[matriz-ampliada|matriz ampliada]] tiene una columna más: su rango es el de $A$ o uno más.
+    Si es uno más, el sistema es incompatible.'
+  en: 'The [[matriz-ampliada|augmented matrix]] has one more column: its rank is that of $A$ or one more.
+    If it is one more, the system is inconsistent.'

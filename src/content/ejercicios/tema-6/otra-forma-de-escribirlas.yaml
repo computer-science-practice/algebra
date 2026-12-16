@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- solucion-con-parametros
+enunciado:
+  es: Las soluciones de un sistema son $(1 + 2t, t)$. ¿Cuál es otra forma de escribir las mismas?
+  en: The solutions of a system are $(1 + 2t, t)$. Which is another way of writing the same ones?
+opciones:
+- texto:
+    es: La forma $(t, 1 + 2t)$
+    en: The form $(t, 1 + 2t)$
+  porque:
+    es: Las coordenadas están cambiadas.
+    en: The coordinates are swapped.
+- texto:
+    es: La forma $(2t, t)$
+    en: The form $(2t, t)$
+  porque:
+    es: Con $t = 0$ da $(0, 0)$, que no es solución.
+    en: With $t = 0$ it gives $(0, 0)$, which is not a solution.
+- texto:
+    es: La forma $(1 + 2t, 2t)$
+    en: The form $(1 + 2t, 2t)$
+  porque:
+    es: Con $t = 1$ da $(3, 2)$, que no es solución.
+    en: With $t = 1$ it gives $(3, 2)$, which is not a solution.
+- texto:
+    es: La forma $(3 - 2s, 1 - s)$
+    en: The form $(3 - 2s, 1 - s)$
+  correcta: true
+  porque:
+    es: Es $t = 1 - s$.
+    en: It is $t = 1 - s$.
+pistas:
+- es: Todas cumplen $x = 1 + 2y$.
+  en: They all satisfy $x = 1 + 2y$.
+explicacion:
+  es: 'En las dos se cumple $x = 1 + 2y$ con $y$ cualquiera: $1 + 2(1 - s) = 3 - 2s$. Los [[solucion-con-parametros|parámetros]]
+    se pueden elegir de muchas maneras.'
+  en: 'Both satisfy $x = 1 + 2y$ with any $y$: $1 + 2(1 - s) = 3 - 2s$. The [[solucion-con-parametros|parameters]]
+    can be chosen in many ways.'

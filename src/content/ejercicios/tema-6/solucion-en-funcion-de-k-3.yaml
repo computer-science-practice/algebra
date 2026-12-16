@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-cramer
+- discutir-un-sistema
+enunciado:
+  es: Cuando $\left\{\begin{aligned} x + y &= 1 \\ y + z &= 2 \\ x + kz &= 3 \end{aligned}\right.$ tiene
+    solución única, ¿cuánto vale $z$ en función de $k$?
+  en: When $\left\{\begin{aligned} x + y &= 1 \\ y + z &= 2 \\ x + kz &= 3 \end{aligned}\right.$ has a
+    unique solution, what is $z$ in terms of $k$?
+respuesta:
+  valor: 4/(k + 1)
+variables:
+- k
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Usa la regla de Cramer.
+  en: Use Cramer's rule.
+- es: $|A| = k + 1$.
+  en: $|A| = k + 1$.
+explicacion:
+  es: Por la [[regla-de-cramer|regla de Cramer]], con $|A| = k + 1$, sale $z = \frac{4}{k + 1}$.
+  en: By [[regla-de-cramer|Cramer's rule]], with $|A| = k + 1$, we get $z = \frac{4}{k + 1}$.

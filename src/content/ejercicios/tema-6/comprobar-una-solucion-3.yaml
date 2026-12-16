@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-lineal
+enunciado:
+  es: ¿Verdadero o falso? $(x, y) = (2, 1)$ es una solución de $\left\{\begin{aligned} x + 2y &= 4 \\
+    3x - y &= 5 \\ 2x + 2y &= 6 \end{aligned}\right.$
+  en: True or false? $(x, y) = (2, 1)$ is a solution of $\left\{\begin{aligned} x + 2y &= 4 \\ 3x - y
+    &= 5 \\ 2x + 2y &= 6 \end{aligned}\right.$
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Sustituye en todas las ecuaciones.
+  en: Substitute in all the equations.
+explicacion:
+  es: 'Los lados izquierdos valen $4$, $5$ y $6$, justo los términos independientes: es una solución del
+    [[sistema-lineal|sistema]].'
+  en: 'The left-hand sides are $4$, $5$ and $6$, exactly the constant terms: it is a solution of the [[sistema-lineal|system]].'

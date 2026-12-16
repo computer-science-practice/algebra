@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- solucion-con-parametros
+enunciado:
+  es: Un sistema compatible de $2$ ecuaciones con $3$ incógnitas tiene rango $2$. ¿Cuántos parámetros
+    lleva su solución?
+  en: A consistent system of $2$ equations with $3$ unknowns has rank $2$. How many parameters does its
+    solution have?
+respuesta:
+  valor: '1'
+pistas:
+- es: Cuenta las incógnitas que se quedan sin pivote.
+  en: Count the unknowns left without a pivot.
+explicacion:
+  es: 'Son tantos como incógnitas menos rango: $3 - 2 = 1$ [[solucion-con-parametros|parámetro]]. El número
+    de ecuaciones no cuenta.'
+  en: 'There are as many as unknowns minus rank: $3 - 2 = 1$ [[solucion-con-parametros|parameter]]. The
+    number of equations does not matter.'

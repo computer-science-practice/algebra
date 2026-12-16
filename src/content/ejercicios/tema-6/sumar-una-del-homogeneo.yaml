@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistema-homogeneo
+enunciado:
+  es: $X_1$ es una solución de $AX = B$, y $X_0$, una de $AX = 0$. ¿Qué sistema resuelve $X_1 + X_0$?
+  en: $X_1$ is a solution of $AX = B$, and $X_0$, one of $AX = 0$. Which system does $X_1 + X_0$ solve?
+opciones:
+- texto:
+    es: Ninguno de ellos
+    en: None of them
+  porque:
+    es: Haz el producto $A(X_1 + X_0)$.
+    en: Work out $A(X_1 + X_0)$.
+- texto:
+    es: El sistema $AX = B$
+    en: The system $AX = B$
+  correcta: true
+  porque:
+    es: $A(X_1 + X_0) = B + 0$.
+    en: $A(X_1 + X_0) = B + 0$.
+- texto:
+    es: El sistema $AX = 2B$
+    en: The system $AX = 2B$
+  porque:
+    es: Solo uno de los dos da $B$.
+    en: Only one of them gives $B$.
+- texto:
+    es: El sistema $AX = 0$
+    en: The system $AX = 0$
+  porque:
+    es: $AX_1$ es $B$, no cero.
+    en: $AX_1$ is $B$, not zero.
+pistas:
+- es: Multiplica $A(X_1 + X_0)$.
+  en: Multiply $A(X_1 + X_0)$.
+explicacion:
+  es: $A(X_1 + X_0) = AX_1 + AX_0 = B + 0 = B$. Por eso, con una solución y las del [[sistema-homogeneo|homogéneo]]
+    salen todas.
+  en: $A(X_1 + X_0) = AX_1 + AX_0 = B + 0 = B$. That is why one solution plus those of the [[sistema-homogeneo|homogeneous
+    system]] give all of them.

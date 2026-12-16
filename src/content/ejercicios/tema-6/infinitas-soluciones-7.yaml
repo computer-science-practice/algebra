@@ -1,0 +1,41 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- solucion-con-parametros
+- resolver-por-gauss
+enunciado:
+  es: Escribe todas las soluciones de $\left\{\begin{aligned} x + z + 2u &= 3 \\ y - z + u &= 1 \\ x +
+    y + z + 4u &= 5 \end{aligned}\right.$ con el parámetro $t$.
+  en: Write all the solutions of $\left\{\begin{aligned} x + z + 2u &= 3 \\ y - z + u &= 1 \\ x + y +
+    z + 4u &= 5 \end{aligned}\right.$ with the parameter $t$.
+respuesta:
+  parametrica:
+  - 2 - t
+  - 2 - 2t
+  - 1 - t
+  - t
+variables:
+- t
+etiqueta:
+  es: $(x, y, z, u) =$
+  en: $(x, y, z, u) =$
+pistas:
+- es: 'Escalona la matriz ampliada: habrá una incógnita sin pivote.'
+  en: 'Take the augmented matrix to echelon form: one unknown will have no pivot.'
+- es: Puedes tomar $u = t$.
+  en: You can take $u = t$.
+explicacion:
+  es: 'Al escalonar: $\begin{aligned} & \left(\begin{array}{rrrr|r} 1 & 0 & 1 & 2 & 3 \\ 0 & 1 & -1 &
+    1 & 1 \\ 1 & 1 & 1 & 4 & 5 \end{array}\right) \xrightarrow{\begin{subarray}{l} F_3 - F_1 \end{subarray}}
+    \left(\begin{array}{rrrr|r} 1 & 0 & 1 & 2 & 3 \\ 0 & 1 & -1 & 1 & 1 \\ 0 & 1 & 0 & 2 & 2 \end{array}\right)
+    \\ & \xrightarrow{\begin{subarray}{l} F_3 - F_2 \end{subarray}} \left(\begin{array}{rrrr|r} 1 & 0
+    & 1 & 2 & 3 \\ 0 & 1 & -1 & 1 & 1 \\ 0 & 0 & 1 & 1 & 1 \end{array}\right) \end{aligned}$. Con $u =
+    t$ se despejan las demás: $(2 - t, 2 - 2t, 1 - t, t)$. Cualquier otra forma de escribir estas [[solucion-con-parametros|soluciones]]
+    vale también.'
+  en: 'In echelon form: $\begin{aligned} & \left(\begin{array}{rrrr|r} 1 & 0 & 1 & 2 & 3 \\ 0 & 1 & -1
+    & 1 & 1 \\ 1 & 1 & 1 & 4 & 5 \end{array}\right) \xrightarrow{\begin{subarray}{l} F_3 - F_1 \end{subarray}}
+    \left(\begin{array}{rrrr|r} 1 & 0 & 1 & 2 & 3 \\ 0 & 1 & -1 & 1 & 1 \\ 0 & 1 & 0 & 2 & 2 \end{array}\right)
+    \\ & \xrightarrow{\begin{subarray}{l} F_3 - F_2 \end{subarray}} \left(\begin{array}{rrrr|r} 1 & 0
+    & 1 & 2 & 3 \\ 0 & 1 & -1 & 1 & 1 \\ 0 & 0 & 1 & 1 & 1 \end{array}\right) \end{aligned}$. With $u
+    = t$ we solve for the others: $(2 - t, 2 - 2t, 1 - t, t)$. Any other way of writing these [[solucion-con-parametros|solutions]]
+    is fine too.'

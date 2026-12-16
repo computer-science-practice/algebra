@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sistema-homogeneo
+- solucion-con-parametros
+enunciado:
+  es: Escribe todas las soluciones $(x, y)$ de $2x + 5y = 0$, con el parámetro $t$.
+  en: Write all the solutions $(x, y)$ of $2x + 5y = 0$, with the parameter $t$.
+respuesta:
+  parametrica:
+  - -5t
+  - 2t
+variables:
+- t
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Da a una incógnita el valor de un parámetro y despeja la otra.
+  en: Give one unknown the value of a parameter and solve for the other.
+explicacion:
+  es: 'Una solución es $(-5, 2)$, y las demás son sus múltiplos: $(-5t, 2t)$. Con $t = 0$ sale la trivial,
+    que tiene todo [[sistema-homogeneo|sistema homogéneo]].'
+  en: 'One solution is $(-5, 2)$, and the others are its multiples: $(-5t, 2t)$. With $t = 0$ we get the
+    trivial one, which every [[sistema-homogeneo|homogeneous system]] has.'

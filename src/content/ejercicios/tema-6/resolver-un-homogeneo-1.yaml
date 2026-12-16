@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-homogeneo
+- solucion-con-parametros
+enunciado:
+  es: Escribe todas las soluciones de $\left\{\begin{aligned} x + y + z &= 0 \\ x + 2y + 3z &= 0 \end{aligned}\right.$
+    con el parámetro $t$.
+  en: Write all the solutions of $\left\{\begin{aligned} x + y + z &= 0 \\ x + 2y + 3z &= 0 \end{aligned}\right.$
+    with the parameter $t$.
+respuesta:
+  parametrica:
+  - t
+  - -2t
+  - t
+variables:
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: 'Además de la trivial hay más: el rango es menor que el número de incógnitas.'
+  en: 'There are more besides the trivial one: the rank is less than the number of unknowns.'
+- es: Escalona los coeficientes y da a una incógnita el valor $t$.
+  en: Take the coefficients to echelon form and give one unknown the value $t$.
+explicacion:
+  es: 'El rango es $2$ y hay $3$ incógnitas: un parámetro. Una solución es $(1, -2, 1)$ y todas las del
+    [[sistema-homogeneo|sistema homogéneo]] son sus múltiplos, $(t, -2t, t)$.'
+  en: 'The rank is $2$ and there are $3$ unknowns: one parameter. One solution is $(1, -2, 1)$ and all
+    those of the [[sistema-homogeneo|homogeneous system]] are its multiples, $(t, -2t, t)$.'

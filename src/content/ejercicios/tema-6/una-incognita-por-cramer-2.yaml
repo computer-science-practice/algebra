@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-cramer
+enunciado:
+  es: Calcula solo $x$ por la regla de Cramer en $\left\{\begin{aligned} 2x + y &= 1 \\ x + z &= 5 \\
+    3y + z &= 2 \end{aligned}\right.$
+  en: Use Cramer's rule to find only $x$ in $\left\{\begin{aligned} 2x + y &= 1 \\ x + z &= 5 \\ 3y +
+    z &= 2 \end{aligned}\right.$
+respuesta:
+  valor: 6/7
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Calcula $|A|$.
+  en: Find $|A|$.
+- es: Cambia la columna de $x$ por los términos independientes.
+  en: Replace the column of $x$ with the constant terms.
+explicacion:
+  es: $|A| = -7$ y $\begin{vmatrix} 1 & 1 & 0 \\ 5 & 0 & 1 \\ 2 & 3 & 1 \end{vmatrix} = -6$. Por la [[regla-de-cramer|regla
+    de Cramer]], $x = \frac{6}{7}$.
+  en: $|A| = -7$ and $\begin{vmatrix} 1 & 1 & 0 \\ 5 & 0 & 1 \\ 2 & 3 & 1 \end{vmatrix} = -6$. By [[regla-de-cramer|Cramer's
+    rule]], $x = \frac{6}{7}$.

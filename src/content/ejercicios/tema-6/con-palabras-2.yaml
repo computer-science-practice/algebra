@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-lineal
+- resolver-por-gauss
+enunciado:
+  es: Entre tres servidores suman $24$ núcleos. El primero tiene $4$ más que el segundo, y el segundo,
+    el doble que el tercero. ¿Cuántos núcleos tiene cada uno, en orden?
+  en: Three servers have $24$ cores in total. The first has $4$ more than the second, and the second has
+    twice as many as the third. How many cores does each one have, in order?
+respuesta:
+  punto:
+  - '12'
+  - '8'
+  - '4'
+pistas:
+- es: Pon una letra a cada cantidad que buscas.
+  en: Give a letter to each quantity you are looking for.
+- es: Cada frase es una ecuación.
+  en: Each sentence is an equation.
+explicacion:
+  es: El [[sistema-lineal|sistema]] es $\left\{\begin{aligned} x + y + z &= 24 \\ x - y &= 4 \\ y - 2z
+    &= 0 \end{aligned}\right.$ y su solución, $(12, 8, 4)$.
+  en: The [[sistema-lineal|system]] is $\left\{\begin{aligned} x + y + z &= 24 \\ x - y &= 4 \\ y - 2z
+    &= 0 \end{aligned}\right.$ and its solution, $(12, 8, 4)$.

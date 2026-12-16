@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- resolver-por-gauss
+enunciado:
+  es: Resuelve el sistema $\left\{\begin{aligned} 2x + y &= 4 \\ 3y + z &= 5 \\ 4z &= -4 \end{aligned}\right.$
+  en: Solve the system $\left\{\begin{aligned} 2x + y &= 4 \\ 3y + z &= 5 \\ 4z &= -4 \end{aligned}\right.$
+respuesta:
+  punto:
+  - '1'
+  - '2'
+  - '-1'
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Empieza por la última ecuación y ve subiendo.
+  en: Start with the last equation and work upwards.
+explicacion:
+  es: 'De abajo arriba: $z = -1$, después $y = 2$ y, por último, $x = 1$. El sistema ya estaba escalonado,
+    como al final del [[resolver-por-gauss|método de Gauss]].'
+  en: 'From the bottom up: $z = -1$, then $y = 2$ and finally $x = 1$. The system was already in echelon
+    form, as at the end of [[resolver-por-gauss|Gaussian elimination]].'

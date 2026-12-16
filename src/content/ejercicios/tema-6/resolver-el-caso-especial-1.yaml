@@ -1,0 +1,41 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- discutir-un-sistema
+- solucion-con-parametros
+enunciado:
+  es: Encuentra todas las soluciones de $\left\{\begin{aligned} kx + y + z &= k \\ x + ky + z &= 1 \\
+    x + y + kz &= 1 \end{aligned}\right.$ cuando $k = -2$, con el parámetro $t$.
+  en: Find all the solutions of $\left\{\begin{aligned} kx + y + z &= k \\ x + ky + z &= 1 \\ x + y +
+    kz &= 1 \end{aligned}\right.$ when $k = -2$, with the parameter $t$.
+respuesta:
+  parametrica:
+  - 1 + t
+  - t
+  - t
+variables:
+- t
+etiqueta:
+  es: $(x, y, z) =$
+  en: $(x, y, z) =$
+pistas:
+- es: Sustituye $k$ y escalona.
+  en: Substitute $k$ and take it to echelon form.
+- es: 'Sale una fila de ceros: hay un parámetro.'
+  en: 'A row of zeros appears: there is one parameter.'
+explicacion:
+  es: 'Con $k = -2$: $\begin{aligned} & \left(\begin{array}{rrr|r} -2 & 1 & 1 & -2 \\ 1 & -2 & 1 & 1 \\
+    1 & 1 & -2 & 1 \end{array}\right) \xrightarrow{\begin{subarray}{l} F_{1} \leftrightarrow F_{2} \end{subarray}}
+    \left(\begin{array}{rrr|r} 1 & -2 & 1 & 1 \\ -2 & 1 & 1 & -2 \\ 1 & 1 & -2 & 1 \end{array}\right)
+    \\ & \xrightarrow{\begin{subarray}{l} F_2 + 2F_1 \\ F_3 - F_1 \end{subarray}} \left(\begin{array}{rrr|r}
+    1 & -2 & 1 & 1 \\ 0 & -3 & 3 & 0 \\ 0 & 3 & -3 & 0 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l}
+    F_3 + F_2 \end{subarray}} \left(\begin{array}{rrr|r} 1 & -2 & 1 & 1 \\ 0 & -3 & 3 & 0 \\ 0 & 0 & 0
+    & 0 \end{array}\right) \end{aligned}$. Las [[solucion-con-parametros|soluciones]] son $(1 + t, t,
+    t)$.'
+  en: 'With $k = -2$: $\begin{aligned} & \left(\begin{array}{rrr|r} -2 & 1 & 1 & -2 \\ 1 & -2 & 1 & 1
+    \\ 1 & 1 & -2 & 1 \end{array}\right) \xrightarrow{\begin{subarray}{l} F_{1} \leftrightarrow F_{2}
+    \end{subarray}} \left(\begin{array}{rrr|r} 1 & -2 & 1 & 1 \\ -2 & 1 & 1 & -2 \\ 1 & 1 & -2 & 1 \end{array}\right)
+    \\ & \xrightarrow{\begin{subarray}{l} F_2 + 2F_1 \\ F_3 - F_1 \end{subarray}} \left(\begin{array}{rrr|r}
+    1 & -2 & 1 & 1 \\ 0 & -3 & 3 & 0 \\ 0 & 3 & -3 & 0 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l}
+    F_3 + F_2 \end{subarray}} \left(\begin{array}{rrr|r} 1 & -2 & 1 & 1 \\ 0 & -3 & 3 & 0 \\ 0 & 0 & 0
+    & 0 \end{array}\right) \end{aligned}$. The [[solucion-con-parametros|solutions]] are $(1 + t, t, t)$.'

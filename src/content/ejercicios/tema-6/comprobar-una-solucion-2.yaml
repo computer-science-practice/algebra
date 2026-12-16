@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-lineal
+enunciado:
+  es: ¿Verdadero o falso? $(x, y, z) = (1, 2, 3)$ es una solución de $\left\{\begin{aligned} x + y + z
+    &= 6 \\ 2x - y + z &= 3 \\ x + 3z &= 9 \end{aligned}\right.$
+  en: True or false? $(x, y, z) = (1, 2, 3)$ is a solution of $\left\{\begin{aligned} x + y + z &= 6 \\
+    2x - y + z &= 3 \\ x + 3z &= 9 \end{aligned}\right.$
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Sustituye en todas las ecuaciones.
+  en: Substitute in all the equations.
+explicacion:
+  es: En la ecuación 3 sale $10$ y tendría que salir $9$. Una solución del [[sistema-lineal|sistema]]
+    tiene que cumplir todas las ecuaciones.
+  en: Equation 3 gives $10$ and it should give $9$. A solution of the [[sistema-lineal|system]] must satisfy
+    all the equations.

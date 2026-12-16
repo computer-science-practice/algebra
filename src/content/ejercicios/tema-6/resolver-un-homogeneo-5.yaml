@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-homogeneo
+- solucion-con-parametros
+enunciado:
+  es: Escribe todas las soluciones de $\left\{\begin{aligned} x + z - u &= 0 \\ y + 2z + u &= 0 \\ x +
+    y + z + 2u &= 0 \end{aligned}\right.$ con el parámetro $t$.
+  en: Write all the solutions of $\left\{\begin{aligned} x + z - u &= 0 \\ y + 2z + u &= 0 \\ x + y +
+    z + 2u &= 0 \end{aligned}\right.$ with the parameter $t$.
+respuesta:
+  parametrica:
+  - '0'
+  - 3t
+  - -t
+  - -t
+variables:
+- t
+etiqueta:
+  es: $(x, y, z, u) =$
+  en: $(x, y, z, u) =$
+pistas:
+- es: 'Además de la trivial hay más: el rango es menor que el número de incógnitas.'
+  en: 'There are more besides the trivial one: the rank is less than the number of unknowns.'
+- es: Escalona los coeficientes y da a una incógnita el valor $t$.
+  en: Take the coefficients to echelon form and give one unknown the value $t$.
+explicacion:
+  es: 'El rango es $3$ y hay $4$ incógnitas: un parámetro. Una solución es $(0, 3, -1, -1)$ y todas las
+    del [[sistema-homogeneo|sistema homogéneo]] son sus múltiplos, $(0, 3t, -t, -t)$.'
+  en: 'The rank is $3$ and there are $4$ unknowns: one parameter. One solution is $(0, 3, -1, -1)$ and
+    all those of the [[sistema-homogeneo|homogeneous system]] are its multiples, $(0, 3t, -t, -t)$.'

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-lineal
+enunciado:
+  es: ¿Verdadero o falso? $(x, y, z) = (1, 1, 0)$ es una solución de $\left\{\begin{aligned} x - y + z
+    &= 0 \\ 2x + y &= 3 \end{aligned}\right.$
+  en: True or false? $(x, y, z) = (1, 1, 0)$ is a solution of $\left\{\begin{aligned} x - y + z &= 0 \\
+    2x + y &= 3 \end{aligned}\right.$
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Sustituye en todas las ecuaciones.
+  en: Substitute in all the equations.
+explicacion:
+  es: 'Los lados izquierdos valen $0$ y $3$, justo los términos independientes: es una solución del [[sistema-lineal|sistema]].'
+  en: 'The left-hand sides are $0$ and $3$, exactly the constant terms: it is a solution of the [[sistema-lineal|system]].'

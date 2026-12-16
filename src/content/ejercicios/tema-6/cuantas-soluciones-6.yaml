@@ -1,0 +1,50 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-sistemas
+- teorema-de-rouche-frobenius
+enunciado:
+  es: ¿Cuántas soluciones tiene $\left\{\begin{aligned} x + 2y &= 3 \\ 2x + y &= 3 \\ x + y &= 1 \end{aligned}\right.$?
+  en: How many solutions does $\left\{\begin{aligned} x + 2y &= 3 \\ 2x + y &= 3 \\ x + y &= 1 \end{aligned}\right.$
+    have?
+opciones:
+- texto:
+    es: Solo una
+    en: Exactly one
+  porque:
+    es: Compara el rango con el número de incógnitas.
+    en: Compare the rank with the number of unknowns.
+- texto:
+    es: Infinitas
+    en: Infinitely many
+  porque:
+    es: Haría falta una incógnita sin pivote y ninguna fila imposible.
+    en: That would need an unknown without a pivot and no impossible row.
+- texto:
+    es: Ninguna
+    en: None
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Escalona la matriz ampliada.
+  en: Take the augmented matrix to echelon form.
+- es: Busca una fila que diga $0 = c$ y cuenta los pivotes.
+  en: Look for a row that says $0 = c$ and count the pivots.
+explicacion:
+  es: '$\begin{aligned} & \left(\begin{array}{rr|r} 1 & 2 & 3 \\ 2 & 1 & 3 \\ 1 & 1 & 1 \end{array}\right)
+    \xrightarrow{\begin{subarray}{l} F_2 - 2F_1 \\ F_3 - F_1 \end{subarray}} \left(\begin{array}{rr|r}
+    1 & 2 & 3 \\ 0 & -3 & -3 \\ 0 & -1 & -2 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_{2}
+    \leftrightarrow F_{3} \end{subarray}} \left(\begin{array}{rr|r} 1 & 2 & 3 \\ 0 & -1 & -2 \\ 0 & -3
+    & -3 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_3 - 3F_2 \end{subarray}} \left(\begin{array}{rr|r}
+    1 & 2 & 3 \\ 0 & -1 & -2 \\ 0 & 0 & 3 \end{array}\right) \end{aligned}$. $\operatorname{rg}(A) = 2$
+    y $\operatorname{rg}(A \mid B) = 3$: es el [[teorema-de-rouche-frobenius|teorema de Rouché-Frobenius]].'
+  en: '$\begin{aligned} & \left(\begin{array}{rr|r} 1 & 2 & 3 \\ 2 & 1 & 3 \\ 1 & 1 & 1 \end{array}\right)
+    \xrightarrow{\begin{subarray}{l} F_2 - 2F_1 \\ F_3 - F_1 \end{subarray}} \left(\begin{array}{rr|r}
+    1 & 2 & 3 \\ 0 & -3 & -3 \\ 0 & -1 & -2 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_{2}
+    \leftrightarrow F_{3} \end{subarray}} \left(\begin{array}{rr|r} 1 & 2 & 3 \\ 0 & -1 & -2 \\ 0 & -3
+    & -3 \end{array}\right) \\ & \xrightarrow{\begin{subarray}{l} F_3 - 3F_2 \end{subarray}} \left(\begin{array}{rr|r}
+    1 & 2 & 3 \\ 0 & -1 & -2 \\ 0 & 0 & 3 \end{array}\right) \end{aligned}$. $\operatorname{rg}(A) = 2$
+    and $\operatorname{rg}(A \mid B) = 3$: this is the [[teorema-de-rouche-frobenius|Rouché-Frobenius
+    theorem]].'

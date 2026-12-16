@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- solucion-con-parametros
+enunciado:
+  es: Un sistema compatible de $4$ ecuaciones con $5$ incógnitas tiene rango $3$. ¿Cuántos parámetros
+    lleva su solución?
+  en: A consistent system of $4$ equations with $5$ unknowns has rank $3$. How many parameters does its
+    solution have?
+respuesta:
+  valor: '2'
+pistas:
+- es: Cuenta las incógnitas que se quedan sin pivote.
+  en: Count the unknowns left without a pivot.
+explicacion:
+  es: 'Son tantos como incógnitas menos rango: $5 - 3 = 2$ [[solucion-con-parametros|parámetros]]. El
+    número de ecuaciones no cuenta.'
+  en: 'There are as many as unknowns minus rank: $5 - 3 = 2$ [[solucion-con-parametros|parameters]]. The
+    number of equations does not matter.'

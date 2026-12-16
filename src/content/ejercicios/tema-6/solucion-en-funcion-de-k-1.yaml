@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-cramer
+- discutir-un-sistema
+enunciado:
+  es: Cuando $\left\{\begin{aligned} x + ky &= 1 \\ kx + y &= 0 \end{aligned}\right.$ tiene solución única,
+    ¿cuánto vale $x$ en función de $k$?
+  en: When $\left\{\begin{aligned} x + ky &= 1 \\ kx + y &= 0 \end{aligned}\right.$ has a unique solution,
+    what is $x$ in terms of $k$?
+respuesta:
+  valor: 1/(1 - k^2)
+variables:
+- k
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Usa la regla de Cramer.
+  en: Use Cramer's rule.
+- es: $|A| = -(k - 1)(k + 1)$.
+  en: $|A| = -(k - 1)(k + 1)$.
+explicacion:
+  es: Por la [[regla-de-cramer|regla de Cramer]], con $|A| = -(k - 1)(k + 1)$, sale $x = \frac{1}{1 -
+    k^2}$.
+  en: By [[regla-de-cramer|Cramer's rule]], with $|A| = -(k - 1)(k + 1)$, we get $x = \frac{1}{1 - k^2}$.
