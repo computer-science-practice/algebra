@@ -18,6 +18,12 @@ that transform them.
 - **Exercises**: easy, intermediate and hard, with hints and instant checking. Some are multiple
   choice and in others you write the result yourself: a number, a matrix, a basis or the equation of a
   plane. Each topic also has an exam.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for when you have a
+  moment. You choose the topics and the level, and stop whenever you want.
+- **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
+  choose, without knowing which topic each one comes from.
+- **[Resources](recursos/)**: videos, open notes and tools to check calculations and see what a
+  matrix does.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
 If it has been a while since you worked with fractions, powers or equations, start with
@@ -49,3 +55,6 @@ If it has been a while since you worked with fractions, powers or equations, sta
 11. [Linear maps](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)
 12. [Eigenvalues and diagonalisation](temario/tema-12/) · [summary](resumen/tema-12/) · [exercises](ejercicios/tema-12/) · [exam](ejercicios/tema-12/examen/)
 13. [Geometric transformations](temario/tema-13/) · [summary](resumen/tema-13/) · [exercises](ejercicios/tema-13/) · [exam](ejercicios/tema-13/examen/)
+
+Once you have finished the topics in your exam, take the [final exam](examen-final/): tick those
+topics and check whether you can recognise what each question asks for.

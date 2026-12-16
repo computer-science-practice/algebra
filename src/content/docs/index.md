@@ -18,6 +18,12 @@ los vectores y las aplicaciones que los transforman.
 - **Ejercicios**: de nivel fácil, medio y difícil, con pistas y corrección al momento. Unos son de
   tipo test y en otros escribes tú el resultado: un número, una matriz, una base o la ecuación de un
   plano. Cada tema tiene además un examen.
+- **[Práctica rápida](practica-rapida/)**: ejercicios al azar de uno en uno, para un rato suelto.
+  Eliges los temas y el nivel, y lo dejas cuando quieras.
+- **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
+  elijas, sin saber de cuál es cada una.
+- **[Recursos](recursos/)**: vídeos, apuntes abiertos y herramientas para comprobar cuentas y ver qué
+  hace una matriz.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
 Si hace tiempo que no operas con fracciones, potencias o ecuaciones, empieza por
@@ -49,3 +55,6 @@ Si hace tiempo que no operas con fracciones, potencias o ecuaciones, empieza por
 11. [Aplicaciones lineales](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
 12. [Valores propios y diagonalización](temario/tema-12/) · [resumen](resumen/tema-12/) · [ejercicios](ejercicios/tema-12/) · [examen](ejercicios/tema-12/examen/)
 13. [Transformaciones geométricas](temario/tema-13/) · [resumen](resumen/tema-13/) · [ejercicios](ejercicios/tema-13/) · [examen](ejercicios/tema-13/examen/)
+
+Cuando hayas terminado los temas que entran en tu examen, haz el [examen final](examen-final/):
+marca esos temas y comprueba si sabes reconocer qué pide cada pregunta.
