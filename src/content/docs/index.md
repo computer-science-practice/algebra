@@ -33,7 +33,7 @@ ecuaciones, empieza por
 
 4. [Matrices y determinantes](temario/tema-4/) · [resumen](resumen/tema-4/) · [ejercicios](ejercicios/tema-4/) · [examen](ejercicios/tema-4/examen/)
 5. [Rango de una matriz](temario/tema-5/) · [resumen](resumen/tema-5/) · [ejercicios](ejercicios/tema-5/) · [examen](ejercicios/tema-5/examen/)
-6. Sistemas de ecuaciones lineales
+6. [Sistemas de ecuaciones lineales](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/) · [examen](ejercicios/tema-6/examen/)
 7. Rectas y planos
 
 ### Espacios vectoriales

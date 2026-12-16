@@ -33,7 +33,7 @@ fractions, powers or equations, start with
 
 4. [Matrices and determinants](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/) · [exam](ejercicios/tema-4/examen/)
 5. [Rank of a matrix](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/) · [exam](ejercicios/tema-5/examen/)
-6. Systems of linear equations
+6. [Systems of linear equations](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/) · [exam](ejercicios/tema-6/examen/)
 7. Lines and planes
 
 ### Vector spaces
