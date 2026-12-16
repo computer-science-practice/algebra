@@ -12,3 +12,4 @@ you write the result, which is checked by its value and not by how you write it.
 ## Numbers
 
 1. [Proof by induction](tema-1/) · [exam](tema-1/examen/)
+2. [Complex numbers](tema-2/) · [exam](tema-2/examen/)

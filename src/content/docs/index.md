@@ -26,7 +26,7 @@ ecuaciones, empieza por
 ### Números
 
 1. [Demostrar por inducción](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
-2. Números complejos
+2. [Números complejos](temario/tema-2/) · [resumen](resumen/tema-2/) · [ejercicios](ejercicios/tema-2/) · [examen](ejercicios/tema-2/examen/)
 3. Forma polar y raíces
 
 ### Matrices y sistemas
