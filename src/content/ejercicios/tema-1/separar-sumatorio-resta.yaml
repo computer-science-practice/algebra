@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumatorio
+enunciado:
+  es: Se sabe que $\displaystyle\sum_{k=1}^{8} a_k = 20$ y $\displaystyle\sum_{k=1}^{8} b_k = 9$. Calcula
+    $\displaystyle\sum_{k=1}^{8} (2a_k - 3b_k + 1)$.
+  en: We know that $\displaystyle\sum_{k=1}^{8} a_k = 20$ and $\displaystyle\sum_{k=1}^{8} b_k = 9$. Work
+    out $\displaystyle\sum_{k=1}^{8} (2a_k - 3b_k + 1)$.
+respuesta:
+  valor: '21'
+pistas:
+- es: Separa la suma en tres y saca fuera los números que multiplican.
+  en: Split the sum into three and take out the numbers that multiply.
+- es: El número $1$ se suma o se resta una vez por cada valor de $k$.
+  en: The number $1$ is added or subtracted once for each value of $k$.
+explicacion:
+  es: 'El [[sumatorio|sumatorio]] se separa en tres, y el término constante aparece $8$ veces: $2 \cdot
+    20 - 3 \cdot 9 + 8 \cdot 1 = 21$.'
+  en: 'The [[sumatorio|summation]] splits into three, and the constant term appears $8$ times: $2 \cdot
+    20 - 3 \cdot 9 + 8 \cdot 1 = 21$.'

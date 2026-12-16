@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- principio-de-induccion
+- caso-base
+enunciado:
+  es: Se comprueba que $P(4)$ es verdadera y se demuestra que, para todo $k \ge 4$, si $P(k)$ es verdadera,
+    $P(k + 1)$ también. ¿Para qué enteros queda demostrada la propiedad?
+  en: We check that $P(4)$ is true and prove that, for every $k \ge 4$, if $P(k)$ is true, so is $P(k
+    + 1)$. For which integers is the property proved?
+opciones:
+- texto:
+    es: Para todos los enteros desde el $5$, porque el $4$ solo se comprueba
+    en: For all the integers from $5$ onwards, because $4$ is only checked
+  porque:
+    es: Comprobar $P(4)$ también es demostrarla.
+    en: Checking $P(4)$ also proves it.
+- texto:
+    es: Para todos los enteros desde el $4$, incluido
+    en: For all the integers from $4$ onwards, $4$ included
+  correcta: true
+  porque:
+    es: El caso base es $4$, y desde ahí se llega a todos los siguientes.
+    en: The base case is $4$, and from there all the following ones are reached.
+- texto:
+    es: Solo para los enteros $4$ y $5$
+    en: Only for the integers $4$ and $5$
+  porque:
+    es: 'El paso se puede repetir: de $5$ a $6$, de $6$ a $7$…'
+    en: 'The step can be repeated: from $5$ to $6$, from $6$ to $7$…'
+- texto:
+    es: Para todos los enteros positivos, sin excepción
+    en: For all the positive integers, with no exception
+  porque:
+    es: De $1$, $2$ y $3$ no se sabe nada.
+    en: Nothing is known about $1$, $2$ and $3$.
+pistas:
+- es: ¿Qué ficha cae primero?
+  en: Which domino falls first?
+explicacion:
+  es: Con $n_0 = 4$, el [[principio-de-induccion|principio de inducción]] da la propiedad para todo $n
+    \ge 4$. Para $1$, $2$ y $3$ puede cumplirse o no.
+  en: With $n_0 = 4$, the [[principio-de-induccion|principle of induction]] gives the property for every
+    $n \ge 4$. For $1$, $2$ and $3$ it may or may not hold.

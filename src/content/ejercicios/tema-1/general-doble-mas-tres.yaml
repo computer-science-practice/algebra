@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sucesion-recurrente
+enunciado:
+  es: Encuentra el término general de la sucesión $a_1 = 1$, $a_{n+1} = 2a_n + 3$.
+  en: Find the general term of the sequence $a_1 = 1$, $a_{n+1} = 2a_n + 3$.
+respuesta:
+  valor: 2^(n+1) - 3
+variables:
+- n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+pistas:
+- es: Calcula los cuatro o cinco primeros términos y busca un patrón.
+  en: Work out the first four or five terms and look for a pattern.
+- es: Suma $3$ a cada término y mira qué números salen.
+  en: Add $3$ to each term and see which numbers appear.
+explicacion:
+  es: 'Los primeros términos son $1, 5, 13, 29, 61, \dots$, y el candidato es $a_n = 2^{n+1} - 3$. Se
+    cumple para $n = 1$, y el paso inductivo sale con la regla de la [[sucesion-recurrente|sucesión]]:
+    $2^{k+2} - 3 = 2(2^{k+1} - 3) + 3$.'
+  en: 'The first terms are $1, 5, 13, 29, 61, \dots$, and the candidate is $a_n = 2^{n+1} - 3$. It holds
+    for $n = 1$, and the inductive step follows from the rule of the [[sucesion-recurrente|sequence]]:
+    $2^{k+2} - 3 = 2(2^{k+1} - 3) + 3$.'

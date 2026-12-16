@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- paso-inductivo
+enunciado:
+  es: En una demostración por inducción aparece la expresión $n(n + 3)$. Escríbela para $n = k + 1$, desarrollada
+    y reducida.
+  en: The expression $n(n + 3)$ appears in a proof by induction. Write it for $n = k + 1$, expanded and
+    simplified.
+respuesta:
+  valor: k^2 + 5k + 4
+forma: expandida
+variables:
+- k
+pistas:
+- es: Pon $k + 1$ entre paréntesis en el lugar de cada $n$ y después opera.
+  en: Put $k + 1$, in parentheses, in place of each $n$ and then simplify.
+explicacion:
+  es: Al sustituir queda $(k + 1)(k + 4)$, y al operar, $k^2 + 5k + 4$. Es lo primero que se hace en el
+    [[paso-inductivo|paso inductivo]] para escribir la meta.
+  en: Substituting gives $(k + 1)(k + 4)$, and simplifying, $k^2 + 5k + 4$. It is the first thing to do
+    in the [[paso-inductivo|inductive step]] to write the goal.

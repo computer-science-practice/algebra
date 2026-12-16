@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- paso-inductivo
+enunciado:
+  es: En una demostración por inducción aparece la expresión $5 - 2n$. Escríbela para $n = k + 1$, desarrollada
+    y reducida.
+  en: The expression $5 - 2n$ appears in a proof by induction. Write it for $n = k + 1$, expanded and
+    simplified.
+respuesta:
+  valor: 3 - 2k
+forma: expandida
+variables:
+- k
+pistas:
+- es: Pon $k + 1$ entre paréntesis en el lugar de cada $n$ y después opera.
+  en: Put $k + 1$, in parentheses, in place of each $n$ and then simplify.
+explicacion:
+  es: Al sustituir queda $5 - 2(k + 1)$, y al operar, $3 - 2k$. Es lo primero que se hace en el [[paso-inductivo|paso
+    inductivo]] para escribir la meta.
+  en: Substituting gives $5 - 2(k + 1)$, and simplifying, $3 - 2k$. It is the first thing to do in the
+    [[paso-inductivo|inductive step]] to write the goal.

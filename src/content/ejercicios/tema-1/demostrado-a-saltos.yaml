@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- principio-de-induccion
+- induccion-completa
+enunciado:
+  es: Se comprueba que $P(1)$ es verdadera y se demuestra que, para todo $k \ge 1$, si $P(k)$ es verdadera,
+    $P(k + 2)$ también. ¿Qué hay que añadir para que $P(n)$ quede demostrada para todo $n \ge 1$?
+  en: We check that $P(1)$ is true and prove that, for every $k \ge 1$, if $P(k)$ is true, so is $P(k
+    + 2)$. What must be added so that $P(n)$ is proved for every $n \ge 1$?
+opciones:
+- texto:
+    es: Comprobar que $P(2)$ también es verdadera
+    en: Checking that $P(2)$ is true as well
+  correcta: true
+  porque:
+    es: Desde $1$ se llega a los impares y desde $2$, a los pares.
+    en: From $1$ we reach the odd numbers and from $2$, the even ones.
+- texto:
+    es: 'Nada lo arregla: el paso tiene que ser siempre de $k$ a $k + 1$'
+    en: 'Nothing fixes it: the step must always go from $k$ to $k + 1$'
+  porque:
+    es: Se puede avanzar de dos en dos si hay dos casos base.
+    en: You can move two by two if there are two base cases.
+- texto:
+    es: 'Nada: con lo hecho ya se llega a todos los enteros'
+    en: 'Nothing: what has been done already reaches all the integers'
+  porque:
+    es: Desde $1$, de dos en dos, solo se llega a los impares.
+    en: From $1$, two by two, only the odd numbers are reached.
+- texto:
+    es: Comprobar que $P(3)$ también es verdadera
+    en: Checking that $P(3)$ is true as well
+  porque:
+    es: 'Ya se sabe: sale de $P(1)$.'
+    en: 'We already know it: it follows from $P(1)$.'
+pistas:
+- es: ¿A qué enteros se llega saliendo de $1$ y avanzando de dos en dos?
+  en: Which integers are reached from $1$, moving two by two?
+explicacion:
+  es: 'Con $P(1)$ y pasos de dos en dos se demuestran los impares: $1, 3, 5, \dots$ Al añadir $P(2)$ se
+    demuestran los pares. Es un caso de [[induccion-completa|inducción completa]] con dos casos base:
+    para $k + 1$ se usa $k - 1$.'
+  en: 'With $P(1)$ and steps of two, the odd numbers are proved: $1, 3, 5, \dots$ Adding $P(2)$ proves
+    the even ones. It is a case of [[induccion-completa|strong induction]] with two base cases: for $k
+    + 1$, the case $k - 1$ is used.'

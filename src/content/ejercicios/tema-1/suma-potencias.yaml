@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumatorio
+enunciado:
+  es: Calcula $\displaystyle \sum_{k=0}^{4} 2^k$.
+  en: Work out $\displaystyle \sum_{k=0}^{4} 2^k$.
+respuesta:
+  valor: '31'
+pistas:
+- es: Escribe los sumandos uno a uno, desde $k = 0$ hasta $k = 4$.
+  en: Write the terms one by one, from $k = 0$ to $k = 4$.
+explicacion:
+  es: Al dar a $k$ los valores de $0$ a $4$, el [[sumatorio|sumatorio]] es $1 + 2 + 4 + 8 + 16 = 31$.
+  en: Giving $k$ the values from $0$ to $4$, the [[sumatorio|summation]] is $1 + 2 + 4 + 8 + 16 = 31$.

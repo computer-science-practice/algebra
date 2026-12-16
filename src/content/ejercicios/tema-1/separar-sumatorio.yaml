@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumatorio
+enunciado:
+  es: Se sabe que $\displaystyle\sum_{k=1}^{5} a_k = 12$ y $\displaystyle\sum_{k=1}^{5} b_k = 7$. Calcula
+    $\displaystyle\sum_{k=1}^{5} (3a_k + b_k + 2)$.
+  en: We know that $\displaystyle\sum_{k=1}^{5} a_k = 12$ and $\displaystyle\sum_{k=1}^{5} b_k = 7$. Work
+    out $\displaystyle\sum_{k=1}^{5} (3a_k + b_k + 2)$.
+respuesta:
+  valor: '53'
+pistas:
+- es: Separa la suma en tres y saca fuera los números que multiplican.
+  en: Split the sum into three and take out the numbers that multiply.
+- es: El número $2$ se suma o se resta una vez por cada valor de $k$.
+  en: The number $2$ is added or subtracted once for each value of $k$.
+explicacion:
+  es: 'El [[sumatorio|sumatorio]] se separa en tres, y el término constante aparece $5$ veces: $3 \cdot
+    12 + 7 + 5 \cdot 2 = 53$.'
+  en: 'The [[sumatorio|summation]] splits into three, and the constant term appears $5$ times: $3 \cdot
+    12 + 7 + 5 \cdot 2 = 53$.'

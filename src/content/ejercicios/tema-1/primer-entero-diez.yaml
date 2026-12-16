@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- caso-base
+enunciado:
+  es: La desigualdad $2^n > 10n$ se cumple para todo entero $n$ a partir de uno, $n_0 \ge 1$. ¿Cuál es
+    el menor $n_0$ posible?
+  en: The inequality $2^n > 10n$ holds for every integer $n$ from a certain one onwards, $n_0 \ge 1$.
+    What is the smallest possible $n_0$?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $n_0 =$
+  en: $n_0 =$
+pistas:
+- es: Calcula los dos lados para $n = 1, 2, 3, \dots$ y fíjate en el último valor que falla.
+  en: Work out both sides for $n = 1, 2, 3, \dots$ and look at the last value that fails.
+explicacion:
+  es: 'El último valor que falla es $n = 5$, porque $32 < 50$. Para $n = 6$ ya se cumple: $64 > 60$. Ese
+    es el [[caso-base|caso base]], y a partir de ahí se demuestra por inducción.'
+  en: 'The last value that fails is $n = 5$, because $32 < 50$. For $n = 6$ it already holds: $64 > 60$.
+    That is the [[caso-base|base case]], and from there on it is proved by induction.'

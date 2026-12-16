@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- paso-inductivo
+enunciado:
+  es: 'Para el paso inductivo de $1 + 2 + \dots + n = \frac{n(n + 1)}{2}$, alguien escribe: "Como $1 +
+    2 + \dots + (k + 1) = \frac{(k + 1)(k + 2)}{2}$, la fórmula se cumple para $k + 1$". ¿Qué error hay?'
+  en: 'For the inductive step of $1 + 2 + \dots + n = \frac{n(n + 1)}{2}$, someone writes: "Since $1 +
+    2 + \dots + (k + 1) = \frac{(k + 1)(k + 2)}{2}$, the formula holds for $k + 1$". What is the mistake?'
+opciones:
+- texto:
+    es: Da por cierto lo que tenía que demostrar
+    en: It takes for granted what had to be proved
+  correcta: true
+  porque:
+    es: La igualdad que usa es justo la meta.
+    en: The equality it uses is exactly the goal.
+- texto:
+    es: Le falta comprobar la fórmula para $k + 2$
+    en: It still has to check the formula for $k + 2$
+  porque:
+    es: El paso inductivo solo tiene que llegar a $k + 1$.
+    en: The inductive step only has to reach $k + 1$.
+- texto:
+    es: Ha sustituido mal $n$ por $k + 1$
+    en: It has replaced $n$ with $k + 1$ incorrectly
+  porque:
+    es: 'La sustitución está bien: $(k + 1) + 1 = k + 2$.'
+    en: 'The substitution is right: $(k + 1) + 1 = k + 2$.'
+- texto:
+    es: La fórmula no es cierta para todos los enteros
+    en: The formula is not true for all the integers
+  porque:
+    es: Sí lo es para todo $n \ge 1$.
+    en: It is true for every $n \ge 1$.
+pistas:
+- es: Compara la frase con la hipótesis y con la meta.
+  en: Compare the sentence with the hypothesis and with the goal.
+explicacion:
+  es: En el [[paso-inductivo|paso inductivo]] hay que partir de la hipótesis, $1 + \dots + k = \frac{k(k
+    + 1)}{2}$, y llegar a la meta. Aquí la meta se usa como si ya se supiera.
+  en: In the [[paso-inductivo|inductive step]] you must start from the hypothesis, $1 + \dots + k = \frac{k(k
+    + 1)}{2}$, and reach the goal. Here the goal is used as if it were already known.

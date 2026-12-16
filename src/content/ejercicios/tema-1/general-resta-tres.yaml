@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sucesion-recurrente
+enunciado:
+  es: Encuentra el término general de la sucesión $a_1 = 10$, $a_{n+1} = a_n - 3$.
+  en: Find the general term of the sequence $a_1 = 10$, $a_{n+1} = a_n - 3$.
+respuesta:
+  valor: 13 - 3n
+variables:
+- n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+pistas:
+- es: Calcula los cuatro o cinco primeros términos y busca un patrón.
+  en: Work out the first four or five terms and look for a pattern.
+- es: 'Cada término resta $3$ al anterior: prueba con $-3n$ más algo.'
+  en: 'Each term subtracts $3$ from the previous one: try $-3n$ plus something.'
+explicacion:
+  es: 'Los primeros términos son $10, 7, 4, 1, -2, \dots$, y el candidato es $a_n = 13 - 3n$. Se cumple
+    para $n = 1$, y el paso inductivo sale con la regla de la [[sucesion-recurrente|sucesión]]: $13 -
+    3(k + 1) = (13 - 3k) - 3$.'
+  en: 'The first terms are $10, 7, 4, 1, -2, \dots$, and the candidate is $a_n = 13 - 3n$. It holds for
+    $n = 1$, and the inductive step follows from the rule of the [[sucesion-recurrente|sequence]]: $13
+    - 3(k + 1) = (13 - 3k) - 3$.'

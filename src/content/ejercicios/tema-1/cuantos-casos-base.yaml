@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- induccion-completa
+- sucesion-recurrente
+enunciado:
+  es: Una sucesión cumple $a_{n} = 2a_{n-1} + a_{n-3}$ para $n \ge 4$, y se quiere demostrar por inducción
+    completa una fórmula para $a_n$, con $n \ge 1$. ¿Cuántos casos base hay que comprobar?
+  en: A sequence satisfies $a_{n} = 2a_{n-1} + a_{n-3}$ for $n \ge 4$, and we want to prove a formula
+    for $a_n$, with $n \ge 1$, by strong induction. How many base cases must be checked?
+opciones:
+- texto:
+    es: 'Dos: los de los dos términos que aparecen en la regla'
+    en: 'Two: one for each term that appears in the rule'
+  porque:
+    es: No cuentan los términos que aparecen, sino hasta dónde llega la regla hacia atrás.
+    en: What counts is not how many terms appear, but how far back the rule goes.
+- texto:
+    es: 'Uno: basta con el de $n = 1$, como siempre'
+    en: 'One: the one for $n = 1$ is enough, as always'
+  porque:
+    es: Para $n = 2$ la regla pediría $a_1$ y $a_{-1}$, que no existe.
+    en: For $n = 2$ the rule would need $a_1$ and $a_{-1}$, which does not exist.
+- texto:
+    es: 'Cuatro: los de $n = 1$ hasta $n = 4$, donde empieza la regla'
+    en: 'Four: those from $n = 1$ to $n = 4$, where the rule starts'
+  porque:
+    es: 'Para $n = 4$ ya sirve la regla: usa $a_3$ y $a_1$.'
+    en: 'For $n = 4$ the rule already works: it uses $a_3$ and $a_1$.'
+- texto:
+    es: 'Tres: los de $n = 1$, $n = 2$ y $n = 3$'
+    en: 'Three: those of $n = 1$, $n = 2$ and $n = 3$'
+  correcta: true
+  porque:
+    es: La regla no sirve para ninguno de los tres.
+    en: The rule cannot be used for any of the three.
+pistas:
+- es: ¿Para qué valores de $n$ no se puede usar la regla?
+  en: For which values of $n$ can the rule not be used?
+explicacion:
+  es: La regla solo da $a_n$ desde $n = 4$. Los tres primeros términos hay que comprobarlos a mano antes
+    del paso de la [[induccion-completa|inducción completa]].
+  en: The rule only gives $a_n$ from $n = 4$. The first three terms must be checked directly before the
+    step of [[induccion-completa|strong induction]].

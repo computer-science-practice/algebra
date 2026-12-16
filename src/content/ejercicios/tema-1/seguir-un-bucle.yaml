@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- invariante-de-un-bucle
+- sucesion-recurrente
+enunciado:
+  es: ¿Qué devuelve $f(5)$?
+  en: What does $f(5)$ return?
+figura:
+  codigo:
+    es: "función f(n)\n    x ← 1\n    i ← 0\n    mientras i < n\n        x ← 2 · x + 1\n        i ← i\
+      \ + 1\n    devolver x"
+    en: "function f(n)\n    x ← 1\n    i ← 0\n    while i < n\n        x ← 2 · x + 1\n        i ← i +\
+      \ 1\n    return x"
+respuesta:
+  valor: '63'
+pistas:
+- es: Haz una tabla con los valores de $x$ e $i$ después de cada vuelta.
+  en: Make a table with the values of $x$ and $i$ after each iteration.
+explicacion:
+  es: Después de cada vuelta, $x$ vale $3, 7, 15, 31$ y $63$. En todas se cumple el [[invariante-de-un-bucle|invariante]]
+    $x = 2^{i+1} - 1$, y con $i = 5$ sale $2^6 - 1 = 63$.
+  en: After each iteration, $x$ is $3, 7, 15, 31$ and $63$. The [[invariante-de-un-bucle|invariant]] $x
+    = 2^{i+1} - 1$ holds in all of them, and with $i = 5$ it gives $2^6 - 1 = 63$.

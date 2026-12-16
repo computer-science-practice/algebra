@@ -1,0 +1,50 @@
+tipo: test
+dificultad: media
+conceptos:
+- invariante-de-un-bucle
+enunciado:
+  es: ¿Cuál es un invariante de este bucle que sirve para demostrar que el algoritmo devuelve $1 + 2 +
+    \dots + n$?
+  en: Which is an invariant of this loop that can be used to prove that the algorithm returns $1 + 2 +
+    \dots + n$?
+figura:
+  codigo:
+    es: "función suma(n)\n    s ← 0\n    i ← 0\n    mientras i < n\n        i ← i + 1\n        s ← s +\
+      \ i\n    devolver s"
+    en: "function sum(n)\n    s ← 0\n    i ← 0\n    while i < n\n        i ← i + 1\n        s ← s + i\n\
+      \    return s"
+opciones:
+- texto:
+    es: La desigualdad $i \ge 0$, que se cumple en todas las vueltas
+    en: The inequality $i \ge 0$, which holds in every iteration
+  porque:
+    es: Es un invariante, pero no dice nada de $s$.
+    en: It is an invariant, but it says nothing about $s$.
+- texto:
+    es: La igualdad $s = 1 + 2 + \dots + i$ (para $i = 0$, $s = 0$)
+    en: The equality $s = 1 + 2 + \dots + i$ (for $i = 0$, $s = 0$)
+  correcta: true
+  porque:
+    es: Se cumple antes de empezar, se mantiene en cada vuelta y, al acabar con $i = n$, da el resultado.
+    en: It holds before the loop, it is kept in each iteration and, at the end, with $i = n$, it gives
+      the result.
+- texto:
+    es: La igualdad $s = i$ entre las dos variables del bucle
+    en: The equality $s = i$ between the two loop variables
+  porque:
+    es: 'Deja de cumplirse tras la segunda vuelta: $s = 3$ e $i = 2$.'
+    en: 'It stops holding after the second iteration: $s = 3$ and $i = 2$.'
+- texto:
+    es: La igualdad $s = 1 + 2 + \dots + n$, con todos los sumandos
+    en: The equality $s = 1 + 2 + \dots + n$, with all the terms
+  porque:
+    es: Solo se cumple al final, no antes de empezar.
+    en: It only holds at the end, not before the loop.
+pistas:
+- es: Escribe los valores de $s$ e $i$ tras cada vuelta y busca qué relación se repite.
+  en: Write the values of $s$ and $i$ after each iteration and look for the relation that repeats.
+explicacion:
+  es: Tras cada vuelta, $s$ lleva la suma de los $i$ primeros enteros. Ese [[invariante-de-un-bucle|invariante]],
+    con $i = n$ al acabar, da $s = 1 + 2 + \dots + n$.
+  en: After each iteration, $s$ holds the sum of the first $i$ integers. That [[invariante-de-un-bucle|invariant]],
+    with $i = n$ at the end, gives $s = 1 + 2 + \dots + n$.

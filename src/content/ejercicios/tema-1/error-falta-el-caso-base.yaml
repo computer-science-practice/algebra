@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- caso-base
+- principio-de-induccion
+enunciado:
+  es: 'Alguien afirma que $1 + 2 + \dots + n = \frac{n(n + 1)}{2} + 3$ para todo $n \ge 1$, y lo razona
+    así: "Si se cumple para $k$, al sumar $k + 1$ queda $\frac{k(k + 1)}{2} + 3 + (k + 1) = \frac{(k +
+    1)(k + 2)}{2} + 3$, así que se cumple para $k + 1$". ¿Qué falla?'
+  en: 'Someone claims that $1 + 2 + \dots + n = \frac{n(n + 1)}{2} + 3$ for every $n \ge 1$, and argues:
+    "If it holds for $k$, adding $k + 1$ gives $\frac{k(k + 1)}{2} + 3 + (k + 1) = \frac{(k + 1)(k + 2)}{2}
+    + 3$, so it holds for $k + 1$". What is wrong?'
+opciones:
+- texto:
+    es: El paso inductivo no usa la hipótesis de inducción
+    en: The inductive step does not use the induction hypothesis
+  porque:
+    es: Sí la usa, al cambiar la suma hasta $k$ por la fórmula.
+    en: It does, when the sum up to $k$ is replaced with the formula.
+- texto:
+    es: Falta demostrar también el paso de $k + 1$ a $k + 2$
+    en: The step from $k + 1$ to $k + 2$ must be proved as well
+  porque:
+    es: Es el mismo paso con otro valor de $k$.
+    en: It is the same step with another value of $k$.
+- texto:
+    es: Falta el caso base, y para $n = 1$ no se cumple
+    en: The base case is missing, and for $n = 1$ it fails
+  correcta: true
+  porque:
+    es: A la izquierda sale $1$ y a la derecha, $4$.
+    en: The left-hand side is $1$ and the right-hand side is $4$.
+- texto:
+    es: El paso inductivo tiene un error en las cuentas
+    en: The inductive step has a calculation mistake
+  porque:
+    es: 'Las cuentas están bien: se saca factor común $k + 1$.'
+    en: 'The calculations are right: $k + 1$ is taken out as a common factor.'
+pistas:
+- es: Comprueba la fórmula con $n = 1$.
+  en: Check the formula with $n = 1$.
+explicacion:
+  es: El paso inductivo es correcto, pero solo dice que cada caso arrastra al siguiente. Como el [[caso-base|caso
+    base]] falla, no queda demostrado nada, y la fórmula es falsa para todos los enteros positivos.
+  en: The inductive step is right, but it only says that each case carries the next one with it. Since
+    the [[caso-base|base case]] fails, nothing is proved, and the formula is false for every positive
+    integer.

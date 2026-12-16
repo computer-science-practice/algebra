@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumatorio
+enunciado:
+  es: Calcula $\displaystyle \sum_{k=0}^{10} 4$.
+  en: Work out $\displaystyle \sum_{k=0}^{10} 4$.
+respuesta:
+  valor: '44'
+pistas:
+- es: ¿Cuántos valores toma $k$? Cuenta también los dos extremos.
+  en: How many values does $k$ take? Count both ends too.
+explicacion:
+  es: 'El término no depende de $k$: se suma $4$ una vez por cada valor. De $0$ a $10$ hay $10 - 0 + 1
+    = 11$ valores, así que la suma es $11 \cdot 4 = 44$.'
+  en: 'The term does not depend on $k$: $4$ is added once for each value. From $0$ to $10$ there are $10
+    - 0 + 1 = 11$ values, so the sum is $11 \cdot 4 = 44$.'

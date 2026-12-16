@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- principio-de-induccion
+enunciado:
+  es: Para demostrar que una propiedad $P(n)$ se cumple para todo $n \ge 1$, ¿qué hay que probar?
+  en: To prove that a property $P(n)$ holds for every $n \ge 1$, what must be shown?
+opciones:
+- texto:
+    es: Solo que, si $P(k)$ es verdadera, entonces $P(k + 1)$ también lo es
+    en: Only that, if $P(k)$ is true, then $P(k + 1)$ is true as well
+  porque:
+    es: 'Falta el caso base: sin él no hay por dónde empezar.'
+    en: 'The base case is missing: without it there is nowhere to start.'
+- texto:
+    es: Solo que $P(k)$ y $P(k + 1)$ son verdaderas para algún entero $k$
+    en: Only that $P(k)$ and $P(k + 1)$ are true for some integer $k$
+  porque:
+    es: Serían dos casos sueltos, no todos.
+    en: Those would be two single cases, not all of them.
+- texto:
+    es: Que $P(1)$, $P(2)$ y $P(3)$ son verdaderas, y que el patrón se repite
+    en: That $P(1)$, $P(2)$ and $P(3)$ are true, and that the pattern repeats
+  porque:
+    es: Unos cuantos casos no demuestran los demás.
+    en: A few cases do not prove the rest.
+- texto:
+    es: Que $P(1)$ es verdadera y que, si $P(k)$ lo es, $P(k + 1)$ también
+    en: That $P(1)$ is true and that, if $P(k)$ is, so is $P(k + 1)$
+  correcta: true
+  porque:
+    es: Son el caso base y el paso inductivo.
+    en: They are the base case and the inductive step.
+pistas:
+- es: Piensa en la fila de fichas de dominó.
+  en: Think of the row of dominoes.
+explicacion:
+  es: 'El [[principio-de-induccion|principio de inducción]] necesita los dos pasos: que se cumpla el primer
+    caso y que cada caso lleve al siguiente.'
+  en: 'The [[principio-de-induccion|principle of induction]] needs both steps: that the first case holds
+    and that each case leads to the next.'

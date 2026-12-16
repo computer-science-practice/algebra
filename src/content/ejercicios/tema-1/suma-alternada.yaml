@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumatorio
+enunciado:
+  es: Calcula $\displaystyle \sum_{k=1}^{5} (-1)^k k$.
+  en: Work out $\displaystyle \sum_{k=1}^{5} (-1)^k k$.
+respuesta:
+  valor: '-3'
+pistas:
+- es: Escribe los sumandos uno a uno, desde $k = 1$ hasta $k = 5$.
+  en: Write the terms one by one, from $k = 1$ to $k = 5$.
+explicacion:
+  es: Al dar a $k$ los valores de $1$ a $5$, el [[sumatorio|sumatorio]] es $-1 + 2 - 3 + 4 - 5 = -3$.
+  en: Giving $k$ the values from $1$ to $5$, the [[sumatorio|summation]] is $-1 + 2 - 3 + 4 - 5 = -3$.

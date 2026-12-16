@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumatorio
+enunciado:
+  es: Calcula $\displaystyle \sum_{k=1}^{4} k(k - 1)$.
+  en: Work out $\displaystyle \sum_{k=1}^{4} k(k - 1)$.
+respuesta:
+  valor: '20'
+pistas:
+- es: Escribe los sumandos uno a uno, desde $k = 1$ hasta $k = 4$.
+  en: Write the terms one by one, from $k = 1$ to $k = 4$.
+explicacion:
+  es: Al dar a $k$ los valores de $1$ a $4$, el [[sumatorio|sumatorio]] es $0 + 2 + 6 + 12 = 20$.
+  en: Giving $k$ the values from $1$ to $4$, the [[sumatorio|summation]] is $0 + 2 + 6 + 12 = 20$.

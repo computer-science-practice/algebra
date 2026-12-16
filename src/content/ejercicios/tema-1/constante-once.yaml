@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- principio-de-induccion
+- caso-base
+- paso-inductivo
+enunciado:
+  es: ¿Cuál es el menor entero positivo $c$ con el que $11^n + c$ es múltiplo de $10$ para todo $n \ge
+    1$?
+  en: What is the smallest positive integer $c$ for which $11^n + c$ is a multiple of $10$ for every $n
+    \ge 1$?
+respuesta:
+  valor: '9'
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: El caso $n = 1$ ya deja pocas posibilidades para $c$.
+  en: The case $n = 1$ already leaves few options for $c$.
+- es: Para el paso inductivo, $11^{k+1} + c = 10 \cdot 11^k + (11^k + c)$.
+  en: For the inductive step, $11^{k+1} + c = 10 \cdot 11^k + (11^k + c)$.
+explicacion:
+  es: 'Para $n = 1$, $11 + c$ tiene que ser múltiplo de $10$, y el menor $c$ positivo es $9$. Con él se
+    cumple siempre, por el [[principio-de-induccion|principio de inducción]]: $11^{k+1} + 9 = 10 \cdot
+    11^k + (11^k + 9)$ es suma de dos múltiplos de $10$.'
+  en: 'For $n = 1$, $11 + c$ must be a multiple of $10$, and the smallest positive $c$ is $9$. With it
+    the property always holds, by the [[principio-de-induccion|principle of induction]]: $11^{k+1} + 9
+    = 10 \cdot 11^k + (11^k + 9)$ is a sum of two multiples of $10$.'

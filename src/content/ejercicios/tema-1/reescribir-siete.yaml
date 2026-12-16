@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- paso-inductivo
+enunciado:
+  es: Para demostrar por inducción que $7^n + 5$ es múltiplo de $6$, se escribe $7^{k+1} + 5 = m \cdot
+    7^k + (7^k + 5)$. ¿Cuánto vale $m$?
+  en: To prove by induction that $7^n + 5$ is a multiple of $6$, we write $7^{k+1} + 5 = m \cdot 7^k +
+    (7^k + 5)$. What is $m$?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $m =$
+  en: $m =$
+pistas:
+- es: $7^{k+1} = 7 \cdot 7^k$. ¿Cuántas veces queda $7^k$ si se aparta una?
+  en: $7^{k+1} = 7 \cdot 7^k$. How many times is $7^k$ left if one is set aside?
+explicacion:
+  es: Como $7^{k+1} = 7 \cdot 7^k = 6 \cdot 7^k + 7^k$, es $m = 6$. El primer sumando es múltiplo de $6$,
+    y el paréntesis también, por la hipótesis del [[paso-inductivo|paso inductivo]].
+  en: Since $7^{k+1} = 7 \cdot 7^k = 6 \cdot 7^k + 7^k$, we get $m = 6$. The first term is a multiple
+    of $6$, and so is the parenthesis, by the hypothesis of the [[paso-inductivo|inductive step]].

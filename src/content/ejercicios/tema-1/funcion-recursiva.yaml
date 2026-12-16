@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- correccion-de-un-algoritmo
+- sucesion-recurrente
+enunciado:
+  es: Para un entero $n \ge 1$, ¿qué devuelve $f(n)$? Da una fórmula con $n$.
+  en: For an integer $n \ge 1$, what does $f(n)$ return? Give a formula in $n$.
+figura:
+  codigo:
+    es: "función f(n)\n    si n = 1 entonces\n        devolver 2\n    devolver f(n − 1) + 2 · n"
+    en: "function f(n)\n    if n = 1 then\n        return 2\n    return f(n − 1) + 2 · n"
+respuesta:
+  valor: n(n + 1)
+variables:
+- n
+etiqueta:
+  es: $f(n) =$
+  en: $f(n) =$
+pistas:
+- es: Sigue el algoritmo con varios valores pequeños de $n$ y busca un patrón.
+  en: Run the algorithm with several small values of $n$ and look for a pattern.
+- es: Comprueba que la fórmula se mantiene al pasar de un caso al siguiente.
+  en: Check that the formula is kept when moving from one case to the next.
+explicacion:
+  es: 'Devuelve $n(n + 1)$. Los primeros valores son $2, 6, 12, 20$, y el candidato es $n(n + 1)$. Como
+    la función se llama a sí misma, se demuestra por inducción: $k(k + 1) + 2(k + 1) = (k + 1)(k + 2)$.'
+  en: 'It returns $n(n + 1)$. The first values are $2, 6, 12, 20$, and the candidate is $n(n + 1)$. Since
+    the function calls itself, it is proved by induction: $k(k + 1) + 2(k + 1) = (k + 1)(k + 2)$.'

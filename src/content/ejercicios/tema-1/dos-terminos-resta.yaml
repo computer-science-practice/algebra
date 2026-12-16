@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- induccion-completa
+- sucesion-recurrente
+enunciado:
+  es: Encuentra el término general de la sucesión $a_1 = 1$, $a_2 = 5$, $a_n = 5a_{n-1} - 6a_{n-2}$ para
+    $n \ge 3$.
+  en: Find the general term of the sequence $a_1 = 1$, $a_2 = 5$, $a_n = 5a_{n-1} - 6a_{n-2}$ for $n \ge
+    3$.
+respuesta:
+  valor: 3^n - 2^n
+variables:
+- n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+pistas:
+- es: Calcula cinco términos antes de buscar el patrón.
+  en: Work out five terms before looking for the pattern.
+- es: Escribe al lado las potencias de $2$ y las de $3$, y combínalas.
+  en: Write the powers of $2$ and those of $3$ next to them, and combine them.
+explicacion:
+  es: 'Los primeros términos son $1, 5, 19, 65, 211, \dots$, y el candidato es $a_n = 3^n - 2^n$. Coincide
+    en los **dos** casos base. Por [[induccion-completa|inducción completa]], si se cumple hasta $k$:
+    $a_{k+1} = 5(3^k - 2^k) - 6(3^{k-1} - 2^{k-1}) = (15 - 6) \cdot 3^{k-1} - (10 - 6) \cdot 2^{k-1} =
+    3^{k+1} - 2^{k+1}$.'
+  en: 'The first terms are $1, 5, 19, 65, 211, \dots$, and the candidate is $a_n = 3^n - 2^n$. It agrees
+    in **both** base cases. By [[induccion-completa|strong induction]], if it holds up to $k$: $a_{k+1}
+    = 5(3^k - 2^k) - 6(3^{k-1} - 2^{k-1}) = (15 - 6) \cdot 3^{k-1} - (10 - 6) \cdot 2^{k-1} = 3^{k+1}
+    - 2^{k+1}$.'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumatorio
+enunciado:
+  es: Calcula $\displaystyle \sum_{k=3}^{9} 5$.
+  en: Work out $\displaystyle \sum_{k=3}^{9} 5$.
+respuesta:
+  valor: '35'
+pistas:
+- es: ¿Cuántos valores toma $k$? Cuenta también los dos extremos.
+  en: How many values does $k$ take? Count both ends too.
+explicacion:
+  es: 'El término no depende de $k$: se suma $5$ una vez por cada valor. De $3$ a $9$ hay $9 - 3 + 1 =
+    7$ valores, así que la suma es $7 \cdot 5 = 35$.'
+  en: 'The term does not depend on $k$: $5$ is added once for each value. From $3$ to $9$ there are $9
+    - 3 + 1 = 7$ values, so the sum is $7 \cdot 5 = 35$.'

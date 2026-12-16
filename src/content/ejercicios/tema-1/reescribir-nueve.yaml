@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- paso-inductivo
+enunciado:
+  es: Para demostrar por inducción que $9^n + 7$ es múltiplo de $8$, se escribe $9^{k+1} + 7 = m \cdot
+    9^k + (9^k + 7)$. ¿Cuánto vale $m$?
+  en: To prove by induction that $9^n + 7$ is a multiple of $8$, we write $9^{k+1} + 7 = m \cdot 9^k +
+    (9^k + 7)$. What is $m$?
+respuesta:
+  valor: '8'
+etiqueta:
+  es: $m =$
+  en: $m =$
+pistas:
+- es: $9^{k+1} = 9 \cdot 9^k$. ¿Cuántas veces queda $9^k$ si se aparta una?
+  en: $9^{k+1} = 9 \cdot 9^k$. How many times is $9^k$ left if one is set aside?
+explicacion:
+  es: Como $9^{k+1} = 9 \cdot 9^k = 8 \cdot 9^k + 9^k$, es $m = 8$. El primer sumando es múltiplo de $8$,
+    y el paréntesis también, por la hipótesis del [[paso-inductivo|paso inductivo]].
+  en: Since $9^{k+1} = 9 \cdot 9^k = 8 \cdot 9^k + 9^k$, we get $m = 8$. The first term is a multiple
+    of $8$, and so is the parenthesis, by the hypothesis of the [[paso-inductivo|inductive step]].

@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- paso-inductivo
+enunciado:
+  es: Se quiere demostrar por inducción que $P(n) = n^3 - n$ es múltiplo de $6$. Calcula $P(k + 1) - P(k)$,
+    desarrollado y reducido.
+  en: We want to prove by induction that $P(n) = n^3 - n$ is a multiple of $6$. Work out $P(k + 1) - P(k)$,
+    expanded and simplified.
+respuesta:
+  valor: 3k^2 + 3k
+forma: expandida
+variables:
+- k
+pistas:
+- es: $(k + 1)^3 = k^3 + 3k^2 + 3k + 1$.
+  en: $(k + 1)^3 = k^3 + 3k^2 + 3k + 1$.
+- es: Al restar $P(k)$ se van los términos con $k^3$.
+  en: Subtracting $P(k)$ cancels the terms with $k^3$.
+explicacion:
+  es: 'La diferencia es $3k^2 + 3k$, es decir, $3k(k + 1)$, y $k(k + 1)$ es par: es múltiplo de $6$. Como
+    $P(k)$ también lo es por hipótesis, su suma, $P(k + 1)$, lo es, y con eso acaba el [[paso-inductivo|paso
+    inductivo]].'
+  en: 'The difference is $3k^2 + 3k$, that is, $3k(k + 1)$, and $k(k + 1)$ is even: it is a multiple of
+    $6$. Since $P(k)$ is one too by hypothesis, so is their sum, $P(k + 1)$, and that completes the [[paso-inductivo|inductive
+    step]].'

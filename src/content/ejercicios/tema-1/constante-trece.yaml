@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- principio-de-induccion
+- caso-base
+- paso-inductivo
+enunciado:
+  es: ¿Cuál es el menor entero positivo $c$ con el que $13^n + c$ es múltiplo de $12$ para todo $n \ge
+    1$?
+  en: What is the smallest positive integer $c$ for which $13^n + c$ is a multiple of $12$ for every $n
+    \ge 1$?
+respuesta:
+  valor: '11'
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: El caso $n = 1$ ya deja pocas posibilidades para $c$.
+  en: The case $n = 1$ already leaves few options for $c$.
+- es: Para el paso inductivo, $13^{k+1} + c = 12 \cdot 13^k + (13^k + c)$.
+  en: For the inductive step, $13^{k+1} + c = 12 \cdot 13^k + (13^k + c)$.
+explicacion:
+  es: 'Para $n = 1$, $13 + c$ tiene que ser múltiplo de $12$, y el menor $c$ positivo es $11$. Con él
+    se cumple siempre, por el [[principio-de-induccion|principio de inducción]]: $13^{k+1} + 11 = 12 \cdot
+    13^k + (13^k + 11)$ es suma de dos múltiplos de $12$.'
+  en: 'For $n = 1$, $13 + c$ must be a multiple of $12$, and the smallest positive $c$ is $11$. With it
+    the property always holds, by the [[principio-de-induccion|principle of induction]]: $13^{k+1} + 11
+    = 12 \cdot 13^k + (13^k + 11)$ is a sum of two multiples of $12$.'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesion-recurrente
+enunciado:
+  es: Una sucesión cumple $a_1 = 3$ y $a_{n+1} = 2a_n - 1$ para $n \ge 1$. Calcula $a_4$.
+  en: A sequence satisfies $a_1 = 3$ and $a_{n+1} = 2a_n - 1$ for $n \ge 1$. Find $a_4$.
+respuesta:
+  valor: '17'
+etiqueta:
+  es: $a_4 =$
+  en: $a_4 =$
+pistas:
+- es: 'Aplica la regla paso a paso: primero $a_2$, después $a_3$…'
+  en: 'Apply the rule step by step: first $a_2$, then $a_3$…'
+explicacion:
+  es: 'La [[sucesion-recurrente|regla]] da cada término a partir del anterior: $a_1 = 3, a_2 = 5, a_3
+    = 9, a_4 = 17$.'
+  en: 'The [[sucesion-recurrente|rule]] gives each term from the previous one: $a_1 = 3, a_2 = 5, a_3
+    = 9, a_4 = 17$.'

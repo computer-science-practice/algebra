@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- paso-inductivo
+enunciado:
+  es: En el paso inductivo, ¿qué es la hipótesis de inducción?
+  en: In the inductive step, what is the induction hypothesis?
+opciones:
+- texto:
+    es: Comprobar la propiedad para el primer entero
+    en: Checking the property for the first integer
+  porque:
+    es: Eso es el caso base.
+    en: That is the base case.
+- texto:
+    es: Suponer que la propiedad se cumple para todos los enteros
+    en: Assuming that the property holds for all the integers
+  porque:
+    es: Entonces no habría nada que demostrar.
+    en: Then there would be nothing to prove.
+- texto:
+    es: Suponer que la propiedad se cumple para el entero $k + 1$
+    en: Assuming that the property holds for the integer $k + 1$
+  porque:
+    es: 'Esa es la meta: lo que hay que demostrar.'
+    en: 'That is the goal: what must be proved.'
+- texto:
+    es: Suponer que la propiedad se cumple para un entero $k$ cualquiera
+    en: Assuming that the property holds for an arbitrary integer $k$
+  correcta: true
+  porque:
+    es: Con ella hay que llegar a $k + 1$.
+    en: With it you must reach $k + 1$.
+pistas:
+- es: Es lo que se supone, no lo que se quiere demostrar.
+  en: It is what is assumed, not what we want to prove.
+explicacion:
+  es: En el [[paso-inductivo|paso inductivo]] se supone la propiedad para $k$ (la hipótesis) y se demuestra
+    para $k + 1$ (la meta).
+  en: In the [[paso-inductivo|inductive step]] the property is assumed for $k$ (the hypothesis) and proved
+    for $k + 1$ (the goal).

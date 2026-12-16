@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumatorio
+enunciado:
+  es: Calcula $\displaystyle \sum_{k=2}^{4} k^2$.
+  en: Work out $\displaystyle \sum_{k=2}^{4} k^2$.
+respuesta:
+  valor: '29'
+pistas:
+- es: Escribe los sumandos uno a uno, desde $k = 2$ hasta $k = 4$.
+  en: Write the terms one by one, from $k = 2$ to $k = 4$.
+explicacion:
+  es: Al dar a $k$ los valores de $2$ a $4$, el [[sumatorio|sumatorio]] es $4 + 9 + 16 = 29$.
+  en: Giving $k$ the values from $2$ to $4$, the [[sumatorio|summation]] is $4 + 9 + 16 = 29$.

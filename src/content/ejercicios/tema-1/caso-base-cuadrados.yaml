@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- caso-base
+enunciado:
+  es: Se quiere demostrar por inducción que $1^2 + 2^2 + \dots + n^2 = \frac{n(n + 1)(2n + 1)}{6}$ para
+    todo $n \ge 1$. ¿Cuánto vale el lado derecho en el caso base?
+  en: We want to prove by induction that $1^2 + 2^2 + \dots + n^2 = \frac{n(n + 1)(2n + 1)}{6}$ for every
+    $n \ge 1$. What is the value of the right-hand side in the base case?
+respuesta:
+  valor: '1'
+pistas:
+- es: El caso base es el primer valor de $n$ para el que se afirma la propiedad.
+  en: The base case is the first value of $n$ for which the property is claimed.
+explicacion:
+  es: El [[caso-base|caso base]] es $n = 1$, y el lado derecho vale $\frac{1 \cdot 2 \cdot 3}{6} = 1$.
+  en: The [[caso-base|base case]] is $n = 1$, and the right-hand side equals $\frac{1 \cdot 2 \cdot 3}{6}
+    = 1$.

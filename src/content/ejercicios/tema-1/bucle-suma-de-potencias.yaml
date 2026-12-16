@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- invariante-de-un-bucle
+- sumatorio
+enunciado:
+  es: Para un entero $n \ge 0$, ¿qué devuelve $f(n)$? Da una fórmula con $n$.
+  en: For an integer $n \ge 0$, what does $f(n)$ return? Give a formula in $n$.
+figura:
+  codigo:
+    es: "función f(n)\n    x ← 1\n    y ← 1\n    i ← 0\n    mientras i < n\n        y ← 3 · y\n      \
+      \  x ← x + y\n        i ← i + 1\n    devolver x"
+    en: "function f(n)\n    x ← 1\n    y ← 1\n    i ← 0\n    while i < n\n        y ← 3 · y\n        x\
+      \ ← x + y\n        i ← i + 1\n    return x"
+respuesta:
+  valor: (3^(n+1) - 1)/2
+variables:
+- n
+etiqueta:
+  es: $f(n) =$
+  en: $f(n) =$
+pistas:
+- es: Sigue el algoritmo con varios valores pequeños de $n$ y busca un patrón.
+  en: Run the algorithm with several small values of $n$ and look for a pattern.
+- es: Comprueba que la fórmula se mantiene al pasar de un caso al siguiente.
+  en: Check that the formula is kept when moving from one case to the next.
+explicacion:
+  es: Devuelve $\frac{3^{n+1} - 1}{2}$. Los [[invariante-de-un-bucle|invariantes]] son $y = 3^i$ y $x
+    = 1 + 3 + \dots + 3^i = \frac{3^{i+1} - 1}{2}$. En cada vuelta, $\frac{3^{i+1} - 1}{2} + 3^{i+1} =
+    \frac{3^{i+2} - 1}{2}$. Al acabar, $i = n$.
+  en: It returns $\frac{3^{n+1} - 1}{2}$. The [[invariante-de-un-bucle|invariants]] are $y = 3^i$ and
+    $x = 1 + 3 + \dots + 3^i = \frac{3^{i+1} - 1}{2}$. In each iteration, $\frac{3^{i+1} - 1}{2} + 3^{i+1}
+    = \frac{3^{i+2} - 1}{2}$. At the end, $i = n$.

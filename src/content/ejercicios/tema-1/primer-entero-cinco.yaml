@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- caso-base
+enunciado:
+  es: La desigualdad $2^n > 5n$ se cumple para todo entero $n$ a partir de uno, $n_0 \ge 1$. ¿Cuál es
+    el menor $n_0$ posible?
+  en: The inequality $2^n > 5n$ holds for every integer $n$ from a certain one onwards, $n_0 \ge 1$. What
+    is the smallest possible $n_0$?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $n_0 =$
+  en: $n_0 =$
+pistas:
+- es: Calcula los dos lados para $n = 1, 2, 3, \dots$ y fíjate en el último valor que falla.
+  en: Work out both sides for $n = 1, 2, 3, \dots$ and look at the last value that fails.
+explicacion:
+  es: 'El último valor que falla es $n = 4$, porque $16 < 20$. Para $n = 5$ ya se cumple: $32 > 25$. Ese
+    es el [[caso-base|caso base]], y a partir de ahí se demuestra por inducción.'
+  en: 'The last value that fails is $n = 4$, because $16 < 20$. For $n = 5$ it already holds: $32 > 25$.
+    That is the [[caso-base|base case]], and from there on it is proved by induction.'

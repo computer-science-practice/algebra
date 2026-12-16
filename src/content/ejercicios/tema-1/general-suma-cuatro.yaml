@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sucesion-recurrente
+enunciado:
+  es: Encuentra el término general de la sucesión $a_1 = 5$, $a_{n+1} = a_n + 4$.
+  en: Find the general term of the sequence $a_1 = 5$, $a_{n+1} = a_n + 4$.
+respuesta:
+  valor: 4n + 1
+variables:
+- n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+pistas:
+- es: Calcula los cuatro o cinco primeros términos y busca un patrón.
+  en: Work out the first four or five terms and look for a pattern.
+- es: 'Cada término suma $4$ al anterior: prueba con $4n$ más algo.'
+  en: 'Each term adds $4$ to the previous one: try $4n$ plus something.'
+explicacion:
+  es: 'Los primeros términos son $5, 9, 13, 17, 21, \dots$, y el candidato es $a_n = 4n + 1$. Se cumple
+    para $n = 1$, y el paso inductivo sale con la regla de la [[sucesion-recurrente|sucesión]]: $4(k +
+    1) + 1 = (4k + 1) + 4$.'
+  en: 'The first terms are $5, 9, 13, 17, 21, \dots$, and the candidate is $a_n = 4n + 1$. It holds for
+    $n = 1$, and the inductive step follows from the rule of the [[sucesion-recurrente|sequence]]: $4(k
+    + 1) + 1 = (4k + 1) + 4$.'

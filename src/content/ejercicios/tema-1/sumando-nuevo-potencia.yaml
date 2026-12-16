@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- paso-inductivo
+- sumatorio
+enunciado:
+  es: Se quiere demostrar por inducción una fórmula para $1 + 3 + 9 + \dots + 3^{n-1}$. ¿Qué sumando hay
+    que añadir a la suma de $n = k$ para tener la de $n = k + 1$?
+  en: We want to prove by induction a formula for $1 + 3 + 9 + \dots + 3^{n-1}$. Which term must be added
+    to the sum for $n = k$ to get the one for $n = k + 1$?
+respuesta:
+  valor: 3^k
+variables:
+- k
+pistas:
+- es: El término general es el último sumando escrito con $n$.
+  en: The general term is the last one, written with $n$.
+- es: Sustituye $n$ por $k + 1$, entre paréntesis, en ese término.
+  en: Replace $n$ with $k + 1$, in parentheses, in that term.
+explicacion:
+  es: 'El sumando que ocupa el puesto $i$ es $3^{i-1}$. El nuevo es el del puesto $k + 1$: al sustituir
+    queda $3^{(k+1)-1} = 3^k$. Así se separa el último término del [[sumatorio|sumatorio]].'
+  en: 'The term in position $i$ is $3^{i-1}$. The new one is the one in position $k + 1$: substituting
+    gives $3^{(k+1)-1} = 3^k$. This is how the last term of the [[sumatorio|summation]] is split off.'

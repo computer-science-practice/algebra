@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- correccion-de-un-algoritmo
+enunciado:
+  es: Un programa da el resultado esperado con mil entradas distintas, elegidas al azar entre infinitas
+    posibles. ¿Se puede asegurar que es correcto?
+  en: A program gives the expected result for a thousand different inputs, chosen at random among infinitely
+    many. Can we be sure that it is correct?
+opciones:
+- texto:
+    es: Sí, porque las entradas se han elegido al azar
+    en: Yes, because the inputs were chosen at random
+  porque:
+    es: Elegirlas al azar no cubre las que faltan.
+    en: Choosing at random does not cover the missing ones.
+- texto:
+    es: 'No: puede fallar con una entrada que no se ha probado'
+    en: 'No: it may fail with an input that has not been tried'
+  correcta: true
+  porque:
+    es: Las pruebas encuentran fallos, pero no demuestran que no los haya.
+    en: Tests find bugs, but they do not prove that there are none.
+- texto:
+    es: 'Sí: mil entradas son bastantes para estar seguro'
+    en: 'Yes: a thousand inputs are enough to be sure'
+  porque:
+    es: Quedan infinitas sin mirar.
+    en: Infinitely many are left unchecked.
+- texto:
+    es: 'No: un programa nunca se puede demostrar correcto'
+    en: 'No: a program can never be proved correct'
+  porque:
+    es: Sí se puede, por ejemplo con inducción.
+    en: It can, for example by induction.
+pistas:
+- es: ¿Qué pasa con las entradas que no se han probado?
+  en: What about the inputs that have not been tried?
+explicacion:
+  es: Un algoritmo es [[correccion-de-un-algoritmo|correcto]] si acierta con cualquier entrada válida.
+    Para asegurarlo hace falta una demostración.
+  en: An algorithm is [[correccion-de-un-algoritmo|correct]] if it is right for every valid input. A proof
+    is needed to be sure.

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- principio-de-induccion
+- caso-base
+- paso-inductivo
+enunciado:
+  es: ¿Cuál es el mayor entero que divide a $9^n - 1$ para todo $n \ge 1$?
+  en: What is the largest integer that divides $9^n - 1$ for every $n \ge 1$?
+respuesta:
+  valor: '8'
+pistas:
+- es: Tiene que dividir al valor de $n = 1$, que es $8$, y al de $n = 2$, que es $80$.
+  en: It must divide the value for $n = 1$, which is $8$, and the one for $n = 2$, which is $80$.
+- es: Con el candidato, comprueba el paso de $k$ a $k + 1$.
+  en: With your candidate, check the step from $k$ to $k + 1$.
+explicacion:
+  es: 'Los valores de $n = 1$ y $n = 2$ son $8$ y $80$, y su mayor divisor común es $8$: más grande no
+    puede ser. Y $8$ sirve siempre, por el [[principio-de-induccion|principio de inducción]]: divide al
+    primero, y $9^{k+1} - 1 = 8 \cdot 9^k + (9^k - 1)$ es suma de dos múltiplos de $8$ si el paréntesis
+    lo es.'
+  en: 'The values for $n = 1$ and $n = 2$ are $8$ and $80$, and their greatest common divisor is $8$:
+    it cannot be larger. And $8$ always works, by the [[principio-de-induccion|principle of induction]]:
+    it divides the first one, and $9^{k+1} - 1 = 8 \cdot 9^k + (9^k - 1)$ is a sum of two multiples of
+    $8$ if the parenthesis is one.'

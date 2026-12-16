@@ -1,0 +1,50 @@
+tipo: test
+dificultad: alta
+conceptos:
+- paso-inductivo
+- principio-de-induccion
+enunciado:
+  es: '"Todos los coches son del mismo color". Se razona por inducción sobre el tamaño $n$ del grupo.
+    Para $n = 1$ es evidente. Si se cumple para grupos de $k$ coches, en uno de $k + 1$ se aparta el primero
+    y los otros $k$ son iguales; después se aparta el último y los otros $k$ también son iguales. Como
+    los dos grupos comparten coches, todos son del mismo color. ¿En qué paso falla el razonamiento?'
+  en: '"All cars are the same colour". The argument is by induction on the size $n$ of the group. For
+    $n = 1$ it is obvious. If it holds for groups of $k$ cars, in a group of $k + 1$ set the first one
+    aside and the other $k$ match; then set the last one aside and the other $k$ match too. Since the
+    two groups share cars, all of them are the same colour. At which step does the argument fail?'
+opciones:
+- texto:
+    es: Al pasar de dos coches a tres, porque los dos grupos comparten solo uno
+    en: When going from two cars to three, because the two groups share only one
+  porque:
+    es: 'Con uno en común basta: si fuera cierto para dos, lo sería para tres.'
+    en: 'One in common is enough: if it were true for two, it would be true for three.'
+- texto:
+    es: En todos los pasos, porque no se puede usar la inducción con objetos
+    en: At every step, because induction cannot be used with objects
+  porque:
+    es: La inducción es sobre el número de coches, que es un entero.
+    en: The induction is on the number of cars, which is an integer.
+- texto:
+    es: En el caso base, porque un solo coche no forma un grupo
+    en: In the base case, because a single car does not form a group
+  porque:
+    es: 'Un coche tiene el mismo color que él mismo: el caso base está bien.'
+    en: 'A car has the same colour as itself: the base case is fine.'
+- texto:
+    es: Al pasar de un coche a dos, porque los dos grupos no comparten ninguno
+    en: When going from one car to two, because the two groups share none
+  correcta: true
+  porque:
+    es: Con dos coches, cada grupo tiene uno solo, y son distintos.
+    en: With two cars, each group has just one, and they are different.
+pistas:
+- es: Escribe los dos grupos cuando hay $2$ coches y cuando hay $3$.
+  en: Write down the two groups when there are $2$ cars and when there are $3$.
+explicacion:
+  es: 'El [[paso-inductivo|paso inductivo]] tiene que valer para todo $k \ge 1$, y falla para $k = 1$:
+    con dos coches, los grupos $\{2\}$ y $\{1\}$ no tienen ninguno en común. Basta con que una ficha no
+    tire a la siguiente para que el razonamiento se caiga.'
+  en: 'The [[paso-inductivo|inductive step]] must hold for every $k \ge 1$, and it fails for $k = 1$:
+    with two cars, the groups $\{2\}$ and $\{1\}$ have none in common. One domino that does not knock
+    over the next is enough to ruin the argument.'

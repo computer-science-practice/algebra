@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- principio-de-induccion
+- caso-base
+- paso-inductivo
+enunciado:
+  es: ¿Cuál es el mayor entero que divide a $4^n + 5$ para todo $n \ge 1$?
+  en: What is the largest integer that divides $4^n + 5$ for every $n \ge 1$?
+respuesta:
+  valor: '3'
+pistas:
+- es: Tiene que dividir al valor de $n = 1$, que es $9$, y al de $n = 2$, que es $21$.
+  en: It must divide the value for $n = 1$, which is $9$, and the one for $n = 2$, which is $21$.
+- es: Con el candidato, comprueba el paso de $k$ a $k + 1$.
+  en: With your candidate, check the step from $k$ to $k + 1$.
+explicacion:
+  es: 'Los valores de $n = 1$ y $n = 2$ son $9$ y $21$, y su mayor divisor común es $3$: más grande no
+    puede ser. Y $3$ sirve siempre, por el [[principio-de-induccion|principio de inducción]]: divide al
+    primero, y $4^{k+1} + 5 = 3 \cdot 4^k + (4^k + 5)$ es suma de dos múltiplos de $3$ si el paréntesis
+    lo es.'
+  en: 'The values for $n = 1$ and $n = 2$ are $9$ and $21$, and their greatest common divisor is $3$:
+    it cannot be larger. And $3$ always works, by the [[principio-de-induccion|principle of induction]]:
+    it divides the first one, and $4^{k+1} + 5 = 3 \cdot 4^k + (4^k + 5)$ is a sum of two multiples of
+    $3$ if the parenthesis is one.'

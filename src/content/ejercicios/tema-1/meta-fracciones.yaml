@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- paso-inductivo
+enunciado:
+  es: Se quiere demostrar por inducción que $\frac{1}{1 \cdot 2} + \frac{1}{2 \cdot 3} + \dots + \frac{1}{n(n
+    + 1)} = \frac{n}{n + 1}$. En el paso inductivo, ¿a qué expresión con $k$ hay que llegar en el lado
+    derecho?
+  en: We want to prove by induction that $\frac{1}{1 \cdot 2} + \frac{1}{2 \cdot 3} + \dots + \frac{1}{n(n
+    + 1)} = \frac{n}{n + 1}$. In the inductive step, which expression in $k$ must be reached on the right-hand
+    side?
+respuesta:
+  valor: (k+1)/(k+2)
+variables:
+- k
+pistas:
+- es: La meta es la misma igualdad escrita para $n = k + 1$.
+  en: The goal is the same equality written for $n = k + 1$.
+explicacion:
+  es: 'La meta del [[paso-inductivo|paso inductivo]] se obtiene poniendo $k + 1$ en lugar de $n$: el lado
+    derecho es $\frac{k + 1}{k + 2}$.'
+  en: 'The goal of the [[paso-inductivo|inductive step]] comes from putting $k + 1$ in place of $n$: the
+    right-hand side is $\frac{k + 1}{k + 2}$.'

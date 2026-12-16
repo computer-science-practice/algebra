@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- caso-base
+enunciado:
+  es: Se quiere demostrar por inducción que $3^n > n^3$ para todo $n \ge 4$. ¿Cuánto vale el lado izquierdo
+    en el caso base?
+  en: We want to prove by induction that $3^n > n^3$ for every $n \ge 4$. What is the value of the left-hand
+    side in the base case?
+respuesta:
+  valor: '81'
+pistas:
+- es: El caso base es el primer valor de $n$ para el que se afirma la propiedad.
+  en: The base case is the first value of $n$ for which the property is claimed.
+explicacion:
+  es: El [[caso-base|caso base]] es $n = 4$, y el lado izquierdo vale $3^4 = 81$.
+  en: The [[caso-base|base case]] is $n = 4$, and the left-hand side equals $3^4 = 81$.

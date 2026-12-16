@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sumatorio
+- principio-de-induccion
+enunciado:
+  es: Encuentra una fórmula, sin sumatorio, para $\displaystyle \sum_{i=1}^{n} (5 - 2i)$.
+  en: Find a formula, with no summation sign, for $\displaystyle \sum_{i=1}^{n} (5 - 2i)$.
+respuesta:
+  valor: n(4 - n)
+variables:
+- n
+pistas:
+- es: 'Separa la suma en dos: una con $i$ y otra con el número solo.'
+  en: 'Split the sum into two: one with $i$ and one with the number on its own.'
+- es: Usa que $1 + 2 + \dots + n = \frac{n(n + 1)}{2}$.
+  en: Use that $1 + 2 + \dots + n = \frac{n(n + 1)}{2}$.
+explicacion:
+  es: Al separar el [[sumatorio|sumatorio]] y usar la suma de los $n$ primeros enteros queda $5n - 2 \cdot
+    \frac{n(n + 1)}{2} = 4n - n^2 = n(4 - n)$. También se puede adivinar con unos cuantos valores y demostrar
+    por [[principio-de-induccion|inducción]].
+  en: Splitting the [[sumatorio|summation]] and using the sum of the first $n$ integers gives $5n - 2
+    \cdot \frac{n(n + 1)}{2} = 4n - n^2 = n(4 - n)$. You can also guess it from a few values and prove
+    it by [[principio-de-induccion|induction]].
