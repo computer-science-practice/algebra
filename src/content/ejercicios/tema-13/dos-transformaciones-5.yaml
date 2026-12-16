@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- componer-transformaciones
+enunciado:
+  es: Escribe la matriz $2 \times 2$ de girar $-90°$ y después aplicar el cizallamiento $\begin{pmatrix}
+    1 & 2 \\ 0 & 1 \end{pmatrix}$.
+  en: Write the $2 \times 2$ matrix that will rotate by $-90°$ and then apply the shear $\begin{pmatrix}
+    1 & 2 \\ 0 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '-2'
+    - '1'
+  - - '-1'
+    - '0'
+pistas:
+- es: La primera transformación va a la derecha.
+  en: The first transformation goes on the right.
+explicacion:
+  es: $\begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} = \begin{pmatrix}
+    -2 & 1 \\ -1 & 0 \end{pmatrix}$, con la [[componer-transformaciones|primera]] a la derecha.
+  en: $\begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} = \begin{pmatrix}
+    -2 & 1 \\ -1 & 0 \end{pmatrix}$, with the [[componer-transformaciones|first one]] on the right.

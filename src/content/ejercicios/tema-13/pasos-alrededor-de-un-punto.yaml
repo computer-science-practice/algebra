@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- transformacion-respecto-de-un-punto
+enunciado:
+  es: Para girar una figura alrededor de un punto $P$, ¿qué se hace primero?
+  en: To rotate a shape about a point $P$, what is done first?
+opciones:
+- texto:
+    es: Trasladarla el vector $P$, para alejarla del origen
+    en: Translate it by the vector $P$, away from the origin
+  porque:
+    es: Ese es el último paso.
+    en: That is the last step.
+- texto:
+    es: Trasladarla para que $P$ quede en el origen
+    en: Translate it so that $P$ is at the origin
+  correcta: true
+  porque:
+    es: Es la traslación de vector $-P$.
+    en: It is the translation by the vector $-P$.
+- texto:
+    es: Girarla alrededor del origen
+    en: Rotate it about the origin
+  porque:
+    es: Ese es el segundo paso.
+    en: That is the second step.
+- texto:
+    es: Reflejarla en la recta que pasa por $P$
+    en: Reflect it in the line through $P$
+  porque:
+    es: No hace falta ninguna reflexión.
+    en: No reflection is needed.
+pistas:
+- es: La matriz de un giro usa como centro el origen.
+  en: The matrix of a rotation uses the origin as its centre.
+explicacion:
+  es: 'Se lleva $P$ al origen, se gira y se vuelve: $T_P \, R \, T_{-P}$. Es la receta para [[transformacion-respecto-de-un-punto|cualquier
+    centro]].'
+  en: 'Take $P$ to the origin, rotate and go back: $T_P \, R \, T_{-P}$. It is the recipe for [[transformacion-respecto-de-un-punto|any
+    centre]].'

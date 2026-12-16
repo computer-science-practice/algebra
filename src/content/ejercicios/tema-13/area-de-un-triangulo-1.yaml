@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-y-orientacion
+enunciado:
+  es: Un triángulo tiene vértices $(0, 0)$, $(4, 0)$ y $(1, 3)$. ¿Qué área tiene su imagen por $\begin{pmatrix}
+    2 & 1 \\ 0 & 3 \end{pmatrix}$?
+  en: A triangle has vertices $(0, 0)$, $(4, 0)$ and $(1, 3)$. What is the area of its image under $\begin{pmatrix}
+    2 & 1 \\ 0 & 3 \end{pmatrix}$?
+respuesta:
+  valor: '36'
+pistas:
+- es: 'No hace falta transformar los vértices: calcula el área del triángulo y el determinante.'
+  en: 'There is no need to transform the vertices: find the area of the triangle and the determinant.'
+explicacion:
+  es: El área de partida es $6$ y el determinante, $6$. El [[area-y-orientacion|área]] final es $6 \cdot
+    6 = 36$.
+  en: The initial area is $6$ and the determinant, $6$. The final [[area-y-orientacion|area]] is $6 \cdot
+    6 = 36$.

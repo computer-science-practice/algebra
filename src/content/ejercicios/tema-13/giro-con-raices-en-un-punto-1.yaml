@@ -1,0 +1,32 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- transformacion-respecto-de-un-punto
+- rotacion
+enunciado:
+  es: Escribe la matriz $3 \times 3$, en coordenadas homogéneas, del giro de $60°$ alrededor de $(2, 0)$.
+  en: Write the $3 \times 3$ matrix, in homogeneous coordinates, of the $60°$ rotation about $(2, 0)$.
+respuesta:
+  matriz:
+  - - 1/2
+    - -raiz(3)/2
+    - '1'
+  - - raiz(3)/2
+    - 1/2
+    - -raiz(3)
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: La parte lineal es el giro de siempre.
+  en: The linear part is the usual rotation.
+- es: La última columna es $P - RP$, para que $P$ no se mueva.
+  en: The last column is $P - RP$, so that $P$ does not move.
+explicacion:
+  es: $T_P \, R \, T_{-P} = \begin{pmatrix} \frac{1}{2} & -\frac{\sqrt{3}}{2} & 1 \\ \frac{\sqrt{3}}{2}
+    & \frac{1}{2} & -\sqrt{3} \\ 0 & 0 & 1 \end{pmatrix}$. La parte lineal es el giro de $60°$, y la última
+    columna es $(2, 0) - R(2, 0)$, que deja quieto el [[transformacion-respecto-de-un-punto|centro]].
+  en: $T_P \, R \, T_{-P} = \begin{pmatrix} \frac{1}{2} & -\frac{\sqrt{3}}{2} & 1 \\ \frac{\sqrt{3}}{2}
+    & \frac{1}{2} & -\sqrt{3} \\ 0 & 0 & 1 \end{pmatrix}$. The linear part is the $60°$ rotation, and
+    the last column is $(2, 0) - R(2, 0)$, which keeps the [[transformacion-respecto-de-un-punto|centre]]
+    fixed.

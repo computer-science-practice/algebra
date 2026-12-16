@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- componer-transformaciones
+enunciado:
+  es: El punto $(2, 1)$ se escala por $3$ desde el origen, se gira $90°$ alrededor del origen y se traslada
+    el vector $(5, -2)$. ¿Dónde acaba?
+  en: The point $(2, 1)$ is scaled by $3$ from the origin, rotated by $90°$ about the origin and translated
+    by the vector $(5, -2)$. Where does it end up?
+respuesta:
+  punto:
+  - '2'
+  - '4'
+pistas:
+- es: Ve paso a paso.
+  en: Go step by step.
+explicacion:
+  es: $(2, 1) \to (6, 3) \to (-3, 6) \to (2, 4)$. La matriz de la [[componer-transformaciones|cadena]]
+    es $T \, R \, E$.
+  en: $(2, 1) \to (6, 3) \to (-3, 6) \to (2, 4)$. The matrix of the [[componer-transformaciones|chain]]
+    is $T \, R \, E$.

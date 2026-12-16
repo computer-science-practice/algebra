@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- coordenadas-homogeneas
+- componer-transformaciones
+enunciado:
+  es: ¿Qué hace $\begin{pmatrix} 3 & 0 & 2 \\ 0 & 3 & 1 \\ 0 & 0 & 1 \end{pmatrix}$?
+  en: What does $\begin{pmatrix} 3 & 0 & 2 \\ 0 & 3 & 1 \\ 0 & 0 & 1 \end{pmatrix}$ do?
+opciones:
+- texto:
+    es: Escala por $3$ y luego traslada $(2, 1)$
+    en: It scales by $3$ and then translates by $(2, 1)$
+  correcta: true
+  porque:
+    es: El origen va a $(2, 1)$.
+    en: The origin goes to $(2, 1)$.
+- texto:
+    es: Traslada $(3, 3)$ y escala por $2$ y $1$
+    en: It translates by $(3, 3)$ and scales by $2$ and $1$
+  porque:
+    es: Los factores están en la diagonal, y el vector, en la última columna.
+    en: The factors are on the diagonal, and the vector, in the last column.
+- texto:
+    es: Escala por $3$ dejando quieto $(2, 1)$
+    en: It scales by $3$ leaving $(2, 1)$ fixed
+  porque:
+    es: $(2, 1)$ va a $(8, 4)$.
+    en: $(2, 1)$ goes to $(8, 4)$.
+- texto:
+    es: Traslada $(2, 1)$ y luego escala por $3$
+    en: It translates by $(2, 1)$ and then scales by $3$
+  porque:
+    es: El origen iría a $(6, 3)$.
+    en: The origin would go to $(6, 3)$.
+pistas:
+- es: Aplica la matriz al origen.
+  en: Apply the matrix to the origin.
+explicacion:
+  es: Una matriz [[coordenadas-homogeneas|homogénea]] se lee como la parte lineal seguida de la traslación
+    de la última columna.
+  en: A [[coordenadas-homogeneas|homogeneous]] matrix is read as the linear part followed by the translation
+    in the last column.

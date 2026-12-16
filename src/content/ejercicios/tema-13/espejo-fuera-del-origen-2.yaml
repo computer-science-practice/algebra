@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformacion-respecto-de-un-punto
+- reflexion
+enunciado:
+  es: Escribe en coordenadas homogéneas la matriz de la reflexión en la recta $y = 2$.
+  en: Write in homogeneous coordinates the matrix of the reflection in the line $y = 2$.
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+    - '0'
+  - - '0'
+    - '-1'
+    - '4'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: Traslada la recta hasta el eje $X$, refleja y vuelve.
+  en: Translate the line to the $X$ axis, reflect and go back.
+explicacion:
+  es: $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & 0 \\ 0
+    & -1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & -2 \\ 0 & 0 & 1 \end{pmatrix}
+    = \begin{pmatrix} 1 & 0 & 0 \\ 0 & -1 & 4 \\ 0 & 0 & 1 \end{pmatrix}$. Un punto del espejo, como $(0,
+    2)$, [[transformacion-respecto-de-un-punto|no se mueve]].
+  en: $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & 0 \\ 0
+    & -1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & -2 \\ 0 & 0 & 1 \end{pmatrix}
+    = \begin{pmatrix} 1 & 0 & 0 \\ 0 & -1 & 4 \\ 0 & 0 & 1 \end{pmatrix}$. A point on the mirror, such
+    as $(0, 2)$, [[transformacion-respecto-de-un-punto|does not move]].

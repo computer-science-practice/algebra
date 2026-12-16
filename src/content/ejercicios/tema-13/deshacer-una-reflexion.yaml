@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- transformacion-inversa
+- reflexion
+enunciado:
+  es: ¿Verdadero o falso? La inversa de una reflexión es ella misma.
+  en: True or false? The inverse of a reflection is itself.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Refleja dos veces seguidas.
+  en: Reflect twice in a row.
+explicacion:
+  es: El reflejo del reflejo es la figura de partida, así que $A^2 = I$ y la [[transformacion-inversa|inversa]]
+    es $A$.
+  en: The reflection of the reflection is the original shape, so $A^2 = I$ and the [[transformacion-inversa|inverse]]
+    is $A$.

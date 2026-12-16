@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- componer-transformaciones
+enunciado:
+  es: Primero se escala con $E$ y después se gira con $R$. ¿Qué producto lo hace todo?
+  en: First we scale with $E$ and then rotate with $R$. Which product does it all?
+opciones:
+- texto:
+    es: Da igual el orden
+    en: The order does not matter
+  porque:
+    es: En general cambia el resultado.
+    en: In general it changes the result.
+- texto:
+    es: La suma $R + E$
+    en: The sum $R + E$
+  porque:
+    es: Encadenar es multiplicar.
+    en: Chaining is multiplying.
+- texto:
+    es: El producto $ER$
+    en: The product $ER$
+  porque:
+    es: Ese gira primero.
+    en: That one rotates first.
+- texto:
+    es: El producto $RE$
+    en: The product $RE$
+  correcta: true
+  porque:
+    es: La primera que actúa va a la derecha.
+    en: The first one to act goes on the right.
+pistas:
+- es: El punto está a la derecha del producto.
+  en: The point is on the right of the product.
+explicacion:
+  es: '$R(E\vec{x}) = (RE)\vec{x}$: la primera [[componer-transformaciones|transformación]] es la que
+    toca al punto.'
+  en: '$R(E\vec{x}) = (RE)\vec{x}$: the first [[componer-transformaciones|transformation]] is the one
+    next to the point.'

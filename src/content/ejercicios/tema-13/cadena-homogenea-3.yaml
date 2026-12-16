@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- componer-transformaciones
+- coordenadas-homogeneas
+enunciado:
+  es: Escribe la matriz $3 \times 3$, en coordenadas homogéneas, de trasladar el vector $(3, 2)$ y después
+    reflejar en el eje $X$.
+  en: Write the $3 \times 3$ matrix, in homogeneous coordinates, that will translate by the vector $(3,
+    2)$ and then reflect in the $X$ axis.
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+    - '3'
+  - - '0'
+    - '-1'
+    - '-2'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: La última columna dice adónde va el origen.
+  en: The last column says where the origin goes.
+explicacion:
+  es: $\begin{pmatrix} 1 & 0 & 0 \\ 0 & -1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & 3 \\
+    0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & 0 & 3 \\ 0 & -1 & -2 \\ 0 & 0 & 1 \end{pmatrix}$.
+  en: $\begin{pmatrix} 1 & 0 & 0 \\ 0 & -1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & 3 \\
+    0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & 0 & 3 \\ 0 & -1 & -2 \\ 0 & 0 & 1 \end{pmatrix}$.

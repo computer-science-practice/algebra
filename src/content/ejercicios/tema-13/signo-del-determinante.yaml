@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- area-y-orientacion
+enunciado:
+  es: Una transformación del plano tiene determinante $-1$. ¿Qué hace con las figuras?
+  en: A transformation of the plane has determinant $-1$. What does it do to shapes?
+opciones:
+- texto:
+    es: Las aplasta en una recta
+    en: It flattens them onto a line
+  porque:
+    es: Eso pasa con determinante $0$.
+    en: That happens with determinant $0$.
+- texto:
+    es: Conserva el área y la orientación
+    en: It preserves the area and the orientation
+  porque:
+    es: Para eso el determinante sería $1$.
+    en: For that, the determinant would be $1$.
+- texto:
+    es: Conserva el área y les da la vuelta
+    en: It preserves the area and flips them
+  correcta: true
+  porque:
+    es: El valor absoluto es $1$ y el signo, negativo.
+    en: The absolute value is $1$ and the sign, negative.
+- texto:
+    es: Las hace más pequeñas
+    en: It makes them smaller
+  porque:
+    es: El área se multiplica por $|-1| = 1$.
+    en: The area is multiplied by $|-1| = 1$.
+pistas:
+- es: Separa el valor absoluto del signo.
+  en: Separate the absolute value from the sign.
+explicacion:
+  es: El valor absoluto dice cuánto cambia el área, y el signo, si cambia la [[area-y-orientacion|orientación]].
+    Es el caso de las reflexiones.
+  en: The absolute value says how much the area changes, and the sign, whether the [[area-y-orientacion|orientation]]
+    changes. This is the case of reflections.

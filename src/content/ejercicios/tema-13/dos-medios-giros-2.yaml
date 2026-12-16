@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- componer-transformaciones
+- transformacion-respecto-de-un-punto
+enunciado:
+  es: Girar $180°$ alrededor de $(0, 3)$ y después $180°$ alrededor de $(5, 1)$ equivale a una traslación.
+    ¿De qué vector?
+  en: Rotating by $180°$ about $(0, 3)$ and then by $180°$ about $(5, 1)$ is equivalent to a translation.
+    By what vector?
+respuesta:
+  punto:
+  - '10'
+  - '-4'
+pistas:
+- es: Sigue un punto cualquiera, por ejemplo el primer centro.
+  en: Follow any point, for example the first centre.
+explicacion:
+  es: '$(0, 3)$ no se mueve con el primer giro, y el segundo lo lleva a $2(5, 1) - (0, 3) = (10, -1)$.
+    Se ha movido $(10, -4)$, el doble del vector entre los centros. Las partes lineales se anulan: $(-I)(-I)
+    = I$. Es una [[componer-transformaciones|cadena]] de giros sin giro.'
+  en: '$(0, 3)$ does not move in the first rotation, and the second one takes it to $2(5, 1) - (0, 3)
+    = (10, -1)$. It has moved by $(10, -4)$, twice the vector between the centres. The linear parts cancel
+    out: $(-I)(-I) = I$. It is a [[componer-transformaciones|chain]] of rotations with no rotation.'

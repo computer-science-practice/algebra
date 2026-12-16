@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rotacion
+enunciado:
+  es: Escribe la matriz $2 \times 2$ del giro de $90°$ alrededor del origen.
+  en: Write the $2 \times 2$ matrix of the $90°$ rotation about the origin.
+respuesta:
+  matriz:
+  - - '0'
+    - '-1'
+  - - '1'
+    - '0'
+pistas:
+- es: En las columnas van las imágenes de $(1, 0)$ y $(0, 1)$.
+  en: The columns are the images of $(1, 0)$ and $(0, 1)$.
+explicacion:
+  es: $\cos 90° = 0$ y $\operatorname{sen} 90° = 1$, así que la matriz de la [[rotacion|rotación]] es
+    $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$.
+  en: $\cos 90° = 0$ and $\operatorname{sen} 90° = 1$, so the matrix of the [[rotacion|rotation]] is $\begin{pmatrix}
+    0 & -1 \\ 1 & 0 \end{pmatrix}$.

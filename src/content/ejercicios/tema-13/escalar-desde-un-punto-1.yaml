@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformacion-respecto-de-un-punto
+- escalado
+enunciado:
+  es: Escribe en coordenadas homogéneas la matriz del escalado de factor $2$ que deja quieto el punto
+    $(3, 2)$.
+  en: Write in homogeneous coordinates the matrix of the scaling by a factor of $2$ that leaves the point
+    $(3, 2)$ fixed.
+respuesta:
+  matriz:
+  - - '2'
+    - '0'
+    - '-3'
+  - - '0'
+    - '2'
+    - '-2'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: La parte lineal ya la conoces; busca la última columna para que el punto no se mueva.
+  en: You already know the linear part; find the last column so that the point does not move.
+explicacion:
+  es: '$\begin{pmatrix} 1 & 0 & 3 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 2 & 0 & 0 \\
+    0 & 2 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & -3 \\ 0 & 1 & -2 \\ 0 & 0 & 1 \end{pmatrix}
+    = \begin{pmatrix} 2 & 0 & -3 \\ 0 & 2 & -2 \\ 0 & 0 & 1 \end{pmatrix}$: el [[transformacion-respecto-de-un-punto|centro]]
+    va a $(3, 2)$, él mismo.'
+  en: '$\begin{pmatrix} 1 & 0 & 3 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 2 & 0 & 0 \\
+    0 & 2 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & -3 \\ 0 & 1 & -2 \\ 0 & 0 & 1 \end{pmatrix}
+    = \begin{pmatrix} 2 & 0 & -3 \\ 0 & 2 & -2 \\ 0 & 0 & 1 \end{pmatrix}$: the [[transformacion-respecto-de-un-punto|centre]]
+    goes to $(3, 2)$, itself.'

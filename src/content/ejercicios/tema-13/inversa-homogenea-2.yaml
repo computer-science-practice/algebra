@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformacion-inversa
+- coordenadas-homogeneas
+enunciado:
+  es: Escribe la inversa de $\begin{pmatrix} 2 & 0 & 4 \\ 0 & 2 & -6 \\ 0 & 0 & 1 \end{pmatrix}$.
+  en: Write the inverse of $\begin{pmatrix} 2 & 0 & 4 \\ 0 & 2 & -6 \\ 0 & 0 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - 1/2
+    - '0'
+    - '-2'
+  - - '0'
+    - 1/2
+    - '3'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: Lee la matriz como dos pasos y deshazlos, empezando por el último.
+  en: Read the matrix as two steps and undo them, starting with the last one.
+explicacion:
+  es: 'La matriz escala por $2$ y después traslada $(4, -6)$. La [[transformacion-inversa|inversa]] traslada
+    $(-4, 6)$ y luego escala por $\frac{1}{2}$: $\begin{pmatrix} \frac{1}{2} & 0 & -2 \\ 0 & \frac{1}{2}
+    & 3 \\ 0 & 0 & 1 \end{pmatrix}$.'
+  en: 'The matrix scales by $2$ and then translates by $(4, -6)$. The [[transformacion-inversa|inverse]]
+    translates by $(-4, 6)$ and then scales by $\frac{1}{2}$: $\begin{pmatrix} \frac{1}{2} & 0 & -2 \\
+    0 & \frac{1}{2} & 3 \\ 0 & 0 & 1 \end{pmatrix}$.'

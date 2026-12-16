@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- rotacion-en-el-espacio
+- vector-propio
+enunciado:
+  es: Girar $90°$ alrededor del eje $X$ y después $90°$ alrededor del eje $Z$ es también un giro alrededor
+    de una recta. Escribe un vector director del eje.
+  en: Rotating by $90°$ about the $X$ axis and then by $90°$ about the $Z$ axis is also a rotation about
+    a line. Write a direction vector of the axis.
+respuesta:
+  base:
+  - - '1'
+    - '1'
+    - '1'
+pistas:
+- es: Los puntos del eje no se mueven.
+  en: The points on the axis do not move.
+- es: Calcula el producto y busca los vectores propios de valor propio $1$.
+  en: Work out the product and find the eigenvectors with eigenvalue $1$.
+explicacion:
+  es: 'El producto es $\begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}$. Los vectores
+    con $R\vec{x} = \vec{x}$ son los múltiplos de $(1, 1, 1)$: ese es el eje de la [[rotacion-en-el-espacio|rotación]],
+    que es de $120°$.'
+  en: 'The product is $\begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}$. The vectors
+    with $R\vec{x} = \vec{x}$ are the multiples of $(1, 1, 1)$: that is the axis of the [[rotacion-en-el-espacio|rotation]],
+    which is by $120°$.'

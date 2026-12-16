@@ -1,0 +1,56 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- componer-transformaciones
+enunciado:
+  es: La figura a trazos se transforma en la otra con una matriz $2 \times 2$. ¿Cuál?
+  en: The dashed shape is transformed into the other one by a $2 \times 2$ matrix. Which one?
+figura:
+  grafica:
+    descripcion:
+      es: Una figura a trazos con vértices (0, 0), (2, 0) y (2, 1), y su imagen, con vértices (0, 0),
+        (0, 4) y (-2, 4).
+      en: A dashed shape with vertices (0, 0), (2, 0) and (2, 1), and its image, with vertices (0, 0),
+        (0, 4) and (-2, 4).
+    igual: true
+    x:
+    - -3
+    - 3
+    y:
+    - -1
+    - 5
+    poligonos:
+    - vertices:
+      - - 0.0
+        - 0.0
+      - - 2.0
+        - 0.0
+      - - 2.0
+        - 1.0
+      color: 3
+      discontinuo: true
+    - vertices:
+      - - 0.0
+        - 0.0
+      - - 0.0
+        - 4.0
+      - - -2.0
+        - 4.0
+      color: 1
+respuesta:
+  matriz:
+  - - '0'
+    - '-2'
+  - - '2'
+    - '0'
+etiqueta:
+  es: $A =$
+  en: $A =$
+pistas:
+- es: Busca dos vértices de partida y sus imágenes.
+  en: Find two original vertices and their images.
+explicacion:
+  es: '$(2, 0)$ va a $(0, 4)$ y $(2, 1)$, a $(-2, 4)$: gira $90°$ y [[escalado|escala]] por $2$. La matriz
+    es $\begin{pmatrix} 0 & -2 \\ 2 & 0 \end{pmatrix}$.'
+  en: '$(2, 0)$ goes to $(0, 4)$ and $(2, 1)$, to $(-2, 4)$: it rotates by $90°$ and [[escalado|scales]]
+    by $2$. The matrix is $\begin{pmatrix} 0 & -2 \\ 2 & 0 \end{pmatrix}$.'

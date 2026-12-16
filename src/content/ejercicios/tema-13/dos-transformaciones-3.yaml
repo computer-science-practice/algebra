@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- componer-transformaciones
+enunciado:
+  es: Escribe la matriz $2 \times 2$ de reflejar en el eje $X$ y después girar $90°$.
+  en: Write the $2 \times 2$ matrix that will reflect in the $X$ axis and then rotate by $90°$.
+respuesta:
+  matriz:
+  - - '0'
+    - '1'
+  - - '1'
+    - '0'
+pistas:
+- es: La primera transformación va a la derecha.
+  en: The first transformation goes on the right.
+explicacion:
+  es: $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} = \begin{pmatrix}
+    0 & 1 \\ 1 & 0 \end{pmatrix}$, con la [[componer-transformaciones|primera]] a la derecha.
+  en: $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} = \begin{pmatrix}
+    0 & 1 \\ 1 & 0 \end{pmatrix}$, with the [[componer-transformaciones|first one]] on the right.

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- componer-transformaciones
+- traslacion
+enunciado:
+  es: $R$ es el giro de $90°$ alrededor del origen y $T$, una traslación de vector $\vec{d}$. ¿Cuándo
+    se cumple $RT = TR$?
+  en: $R$ is the $90°$ rotation about the origin and $T$, a translation by the vector $\vec{d}$. When
+    does $RT = TR$ hold?
+opciones:
+- texto:
+    es: Si $\vec{d}$ está en el eje $X$
+    en: If $\vec{d}$ is on the $X$ axis
+  porque:
+    es: El giro lleva el eje $X$ al eje $Y$.
+    en: The rotation takes the $X$ axis to the $Y$ axis.
+- texto:
+    es: Si $\vec{d}$ mide $1$
+    en: If $\vec{d}$ has length $1$
+  porque:
+    es: La longitud no influye.
+    en: The length has no influence.
+- texto:
+    es: Solo si $\vec{d} = \vec{0}$
+    en: Only if $\vec{d} = \vec{0}$
+  correcta: true
+  porque:
+    es: Haría falta que $R\vec{d} = \vec{d}$.
+    en: We would need $R\vec{d} = \vec{d}$.
+- texto:
+    es: Siempre
+    en: Always
+  porque:
+    es: El origen va a $R\vec{d}$ o a $\vec{d}$, según el orden.
+    en: The origin goes to $R\vec{d}$ or to $\vec{d}$, depending on the order.
+pistas:
+- es: Mira adónde va el origen con cada orden.
+  en: See where the origin goes in each order.
+explicacion:
+  es: $TR$ lleva $\vec{x}$ a $R\vec{x} + \vec{d}$, y $RT$, a $R\vec{x} + R\vec{d}$. Son iguales si $R\vec{d}
+    = \vec{d}$, y con $90°$ eso solo lo cumple $\vec{0}$. El [[componer-transformaciones|orden]] importa
+    siempre que haya una traslación de verdad.
+  en: $TR$ takes $\vec{x}$ to $R\vec{x} + \vec{d}$, and $RT$, to $R\vec{x} + R\vec{d}$. They are equal
+    if $R\vec{d} = \vec{d}$, and with $90°$ only $\vec{0}$ satisfies that. The [[componer-transformaciones|order]]
+    matters whenever there is a real translation.

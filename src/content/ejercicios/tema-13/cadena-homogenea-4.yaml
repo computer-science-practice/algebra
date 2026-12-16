@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- componer-transformaciones
+- coordenadas-homogeneas
+enunciado:
+  es: Escribe la matriz $3 \times 3$, en coordenadas homogéneas, de girar $180°$ y después trasladar el
+    vector $(-1, 6)$.
+  en: Write the $3 \times 3$ matrix, in homogeneous coordinates, that will rotate by $180°$ and then translate
+    by the vector $(-1, 6)$.
+respuesta:
+  matriz:
+  - - '-1'
+    - '0'
+    - '-1'
+  - - '0'
+    - '-1'
+    - '6'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: La última columna dice adónde va el origen.
+  en: The last column says where the origin goes.
+explicacion:
+  es: $\begin{pmatrix} 1 & 0 & -1 \\ 0 & 1 & 6 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} -1 & 0 & 0 \\
+    0 & -1 & 0 \\ 0 & 0 & 1 \end{pmatrix} = \begin{pmatrix} -1 & 0 & -1 \\ 0 & -1 & 6 \\ 0 & 0 & 1 \end{pmatrix}$.
+  en: $\begin{pmatrix} 1 & 0 & -1 \\ 0 & 1 & 6 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} -1 & 0 & 0 \\
+    0 & -1 & 0 \\ 0 & 0 & 1 \end{pmatrix} = \begin{pmatrix} -1 & 0 & -1 \\ 0 & -1 & 6 \\ 0 & 0 & 1 \end{pmatrix}$.

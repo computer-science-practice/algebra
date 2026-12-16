@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- transformacion-inversa
+enunciado:
+  es: Un punto se escala por $2$, se gira $90°$ alrededor del origen y se traslada $(3, 2)$. Acaba en
+    $(-1, 8)$. ¿Dónde empezó?
+  en: A point is scaled by $2$, rotated by $90°$ about the origin and translated by $(3, 2)$. It ends
+    at $(-1, 8)$. Where did it start?
+respuesta:
+  punto:
+  - '3'
+  - '2'
+pistas:
+- es: Deshaz los pasos, empezando por el último.
+  en: Undo the steps, starting with the last one.
+explicacion:
+  es: '$(-1, 8) \to (-4, 6) \to (6, 4) \to (3, 2)$: se quita la traslación, se gira $-90°$ y se divide
+    entre $2$. Es la [[transformacion-inversa|inversa]] de la cadena.'
+  en: '$(-1, 8) \to (-4, 6) \to (6, 4) \to (3, 2)$: remove the translation, rotate by $-90°$ and divide
+    by $2$. It is the [[transformacion-inversa|inverse]] of the chain.'

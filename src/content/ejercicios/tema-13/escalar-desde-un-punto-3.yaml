@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformacion-respecto-de-un-punto
+- escalado
+enunciado:
+  es: Escribe en coordenadas homogéneas la matriz del escalado de factores $3$ (horizontal) y $1$ (vertical)
+    que deja quieto el punto $(2, 5)$.
+  en: Write in homogeneous coordinates the matrix of the scaling by factors $3$ (horizontal) and $1$ (vertical)
+    that leaves the point $(2, 5)$ fixed.
+respuesta:
+  matriz:
+  - - '3'
+    - '0'
+    - '-4'
+  - - '0'
+    - '1'
+    - '0'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: La parte lineal ya la conoces; busca la última columna para que el punto no se mueva.
+  en: You already know the linear part; find the last column so that the point does not move.
+explicacion:
+  es: '$\begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & 5 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 3 & 0 & 0 \\
+    0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & -2 \\ 0 & 1 & -5 \\ 0 & 0 & 1 \end{pmatrix}
+    = \begin{pmatrix} 3 & 0 & -4 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}$: el [[transformacion-respecto-de-un-punto|centro]]
+    va a $(2, 5)$, él mismo.'
+  en: '$\begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & 5 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 3 & 0 & 0 \\
+    0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & -2 \\ 0 & 1 & -5 \\ 0 & 0 & 1 \end{pmatrix}
+    = \begin{pmatrix} 3 & 0 & -4 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}$: the [[transformacion-respecto-de-un-punto|centre]]
+    goes to $(2, 5)$, itself.'

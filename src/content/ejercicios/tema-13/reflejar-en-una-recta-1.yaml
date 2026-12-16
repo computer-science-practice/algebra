@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reflexion
+- proyeccion-ortogonal
+enunciado:
+  es: Escribe la matriz $2 \times 2$ de la reflexión en la recta $y = 2x$.
+  en: Write the $2 \times 2$ matrix of the reflection in the line $y = 2x$.
+respuesta:
+  matriz:
+  - - -3/5
+    - 4/5
+  - - 4/5
+    - 3/5
+pistas:
+- es: El punto medio entre un vector y su reflejo es su proyección sobre la recta.
+  en: The midpoint between a vector and its reflection is its projection onto the line.
+- es: 'Refleja $(1, 0)$ y $(0, 1)$: $2 \operatorname{proy}_{\vec{u}}(\vec{x}) - \vec{x}$, con $\vec{u}
+    = (1, 2)$.'
+  en: 'Reflect $(1, 0)$ and $(0, 1)$: $2 \operatorname{proy}_{\vec{u}}(\vec{x}) - \vec{x}$, with $\vec{u}
+    = (1, 2)$.'
+explicacion:
+  es: Con $\vec{u} = (1, 2)$, $(1, 0)$ se proyecta en $(\frac{1}{5}, \frac{2}{5})$ y se [[reflexion|refleja]]
+    en $(-\frac{3}{5}, \frac{4}{5})$; $(0, 1)$, en $(\frac{2}{5}, \frac{4}{5})$ y $(\frac{4}{5}, \frac{3}{5})$.
+    La matriz es $\begin{pmatrix} -\frac{3}{5} & \frac{4}{5} \\ \frac{4}{5} & \frac{3}{5} \end{pmatrix}$.
+  en: With $\vec{u} = (1, 2)$, $(1, 0)$ projects onto $(\frac{1}{5}, \frac{2}{5})$ and [[reflexion|reflects]]
+    to $(-\frac{3}{5}, \frac{4}{5})$; $(0, 1)$, onto $(\frac{2}{5}, \frac{4}{5})$ and $(\frac{4}{5}, \frac{3}{5})$.
+    The matrix is $\begin{pmatrix} -\frac{3}{5} & \frac{4}{5} \\ \frac{4}{5} & \frac{3}{5} \end{pmatrix}$.

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coordenadas-homogeneas
+enunciado:
+  es: En coordenadas homogéneas, ¿adónde lleva $\begin{pmatrix} 2 & 0 & -1 \\ 0 & 3 & 4 \\ 0 & 0 & 1 \end{pmatrix}$
+    el punto $(2, -1)$? Escribe el punto del plano.
+  en: In homogeneous coordinates, where does $\begin{pmatrix} 2 & 0 & -1 \\ 0 & 3 & 4 \\ 0 & 0 & 1 \end{pmatrix}$
+    take the point $(2, -1)$? Write the point of the plane.
+respuesta:
+  punto:
+  - '3'
+  - '1'
+pistas:
+- es: Multiplica por $(2, -1, 1)$ en columna.
+  en: Multiply by $(2, -1, 1)$ as a column.
+explicacion:
+  es: '$\begin{pmatrix} 2 & 0 & -1 \\ 0 & 3 & 4 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 2 \\ -1 \\ 1
+    \end{pmatrix} = \begin{pmatrix} 3 \\ 1 \\ 1 \end{pmatrix}$: el punto es $(3, 1)$.'
+  en: '$\begin{pmatrix} 2 & 0 & -1 \\ 0 & 3 & 4 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 2 \\ -1 \\ 1
+    \end{pmatrix} = \begin{pmatrix} 3 \\ 1 \\ 1 \end{pmatrix}$: the point is $(3, 1)$.'

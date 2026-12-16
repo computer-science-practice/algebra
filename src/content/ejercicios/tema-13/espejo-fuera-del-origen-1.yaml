@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformacion-respecto-de-un-punto
+- reflexion
+enunciado:
+  es: Escribe en coordenadas homogéneas la matriz de la reflexión en la recta $x = 3$.
+  en: Write in homogeneous coordinates the matrix of the reflection in the line $x = 3$.
+respuesta:
+  matriz:
+  - - '-1'
+    - '0'
+    - '6'
+  - - '0'
+    - '1'
+    - '0'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: Traslada la recta hasta el eje $Y$, refleja y vuelve.
+  en: Translate the line to the $Y$ axis, reflect and go back.
+explicacion:
+  es: $\begin{pmatrix} 1 & 0 & 3 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} -1 & 0 & 0 \\
+    0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & -3 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}
+    = \begin{pmatrix} -1 & 0 & 6 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}$. Un punto del espejo, como $(3,
+    0)$, [[transformacion-respecto-de-un-punto|no se mueve]].
+  en: $\begin{pmatrix} 1 & 0 & 3 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} -1 & 0 & 0 \\
+    0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & -3 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}
+    = \begin{pmatrix} -1 & 0 & 6 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}$. A point on the mirror, such
+    as $(3, 0)$, [[transformacion-respecto-de-un-punto|does not move]].

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-y-orientacion
+- componer-transformaciones
+enunciado:
+  es: Una figura se escala con factores $3$ y $2$, se gira $40°$ y se refleja en el eje $X$. ¿Por cuánto
+    se multiplica su área?
+  en: A shape is scaled by factors $3$ and $2$, rotated by $40°$ and reflected in the $X$ axis. By how
+    much is its area multiplied?
+respuesta:
+  valor: '6'
+pistas:
+- es: El determinante de un producto es el producto de los determinantes.
+  en: The determinant of a product is the product of the determinants.
+explicacion:
+  es: 'Los determinantes son $6$, $1$ y $-1$: el de la cadena es $-6$. El [[area-y-orientacion|área]]
+    se multiplica por $|-6| = 6$ y la figura queda del revés.'
+  en: 'The determinants are $6$, $1$ and $-1$: that of the chain is $-6$. The [[area-y-orientacion|area]]
+    is multiplied by $|-6| = 6$ and the shape is flipped.'

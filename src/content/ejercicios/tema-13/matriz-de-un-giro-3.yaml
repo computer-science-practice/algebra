@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rotacion
+enunciado:
+  es: Escribe la matriz $2 \times 2$ del giro de $60°$ alrededor del origen.
+  en: Write the $2 \times 2$ matrix of the $60°$ rotation about the origin.
+respuesta:
+  matriz:
+  - - 1/2
+    - -raiz(3)/2
+  - - raiz(3)/2
+    - 1/2
+pistas:
+- es: En las columnas van las imágenes de $(1, 0)$ y $(0, 1)$.
+  en: The columns are the images of $(1, 0)$ and $(0, 1)$.
+explicacion:
+  es: $\cos 60° = \frac{1}{2}$ y $\operatorname{sen} 60° = \frac{\sqrt{3}}{2}$, así que la matriz de la
+    [[rotacion|rotación]] es $\begin{pmatrix} \frac{1}{2} & -\frac{\sqrt{3}}{2} \\ \frac{\sqrt{3}}{2}
+    & \frac{1}{2} \end{pmatrix}$.
+  en: $\cos 60° = \frac{1}{2}$ and $\operatorname{sen} 60° = \frac{\sqrt{3}}{2}$, so the matrix of the
+    [[rotacion|rotation]] is $\begin{pmatrix} \frac{1}{2} & -\frac{\sqrt{3}}{2} \\ \frac{\sqrt{3}}{2}
+    & \frac{1}{2} \end{pmatrix}$.

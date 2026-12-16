@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- area-y-orientacion
+enunciado:
+  es: ¿Para qué valores de $k$ convierte $\begin{pmatrix} k & 2 \\ 3 & k \end{pmatrix}$ una figura de
+    área $2$ en una de área $6$ y le da la vuelta?
+  en: For which values of $k$ does $\begin{pmatrix} k & 2 \\ 3 & k \end{pmatrix}$ turn a shape of area
+    $2$ into one of area $6$ and flip it?
+respuesta:
+  soluciones:
+  - raiz(3)
+  - -raiz(3)
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: El área dice el valor absoluto del determinante, y la vuelta, su signo.
+  en: The area gives the absolute value of the determinant, and the flip, its sign.
+explicacion:
+  es: 'El área se multiplica por $3$ y la [[area-y-orientacion|orientación]] cambia, así que el determinante
+    es $-3$: $k^2 - 6 = -3$, y $k = \pm\sqrt{3}$. Con determinante $3$ saldría $k = \pm 3$, pero la figura
+    no se daría la vuelta.'
+  en: 'The area is multiplied by $3$ and the [[area-y-orientacion|orientation]] changes, so the determinant
+    is $-3$: $k^2 - 6 = -3$, and $k = \pm\sqrt{3}$. With determinant $3$ we would get $k = \pm 3$, but
+    the shape would not be flipped.'

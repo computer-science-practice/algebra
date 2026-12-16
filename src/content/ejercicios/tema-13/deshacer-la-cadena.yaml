@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- transformacion-inversa
+enunciado:
+  es: Se ha girado con $R$, después escalado con $E$ y al final trasladado con $T$. ¿Qué lo deshace?
+  en: We have rotated with $R$, then scaled with $E$ and finally translated with $T$. What undoes it?
+opciones:
+- texto:
+    es: El producto $(RET)^{-1}$
+    en: The product $(RET)^{-1}$
+  porque:
+    es: La cadena es $TER$, no $RET$.
+    en: The chain is $TER$, not $RET$.
+- texto:
+    es: El producto $T^{-1}E^{-1}R^{-1}$
+    en: The product $T^{-1}E^{-1}R^{-1}$
+  porque:
+    es: Ese deshace primero el giro, que fue el primer paso.
+    en: That one undoes the rotation first, which was the first step.
+- texto:
+    es: El producto $R^{-1}E^{-1}T^{-1}$
+    en: The product $R^{-1}E^{-1}T^{-1}$
+  correcta: true
+  porque:
+    es: Primero deshace la traslación.
+    en: It undoes the translation first.
+- texto:
+    es: El producto $TER$
+    en: The product $TER$
+  porque:
+    es: Esa es la propia cadena.
+    en: That is the chain itself.
+pistas:
+- es: Escribe la cadena y calcula su inversa.
+  en: Write the chain and find its inverse.
+explicacion:
+  es: 'La cadena es $TER$, y $(TER)^{-1} = R^{-1}E^{-1}T^{-1}$: se [[transformacion-inversa|deshace]]
+    primero lo último.'
+  en: 'The chain is $TER$, and $(TER)^{-1} = R^{-1}E^{-1}T^{-1}$: the last step is [[transformacion-inversa|undone]]
+    first.'

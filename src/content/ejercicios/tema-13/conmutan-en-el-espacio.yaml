@@ -1,0 +1,33 @@
+tipo: test
+dificultad: media
+conceptos:
+- rotacion-en-el-espacio
+enunciado:
+  es: ¿Verdadero o falso? En el espacio, girar $90°$ alrededor del eje $X$ y después $90°$ alrededor del
+    eje $Z$ es lo mismo que hacerlo al revés.
+  en: True or false? In space, rotating by $90°$ about the $X$ axis and then by $90°$ about the $Z$ axis
+    is the same as doing it the other way round.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Sigue el vector $(0, 1, 0)$ por los dos caminos.
+  en: Follow the vector $(0, 1, 0)$ along both paths.
+explicacion:
+  es: De una forma, $(0, 1, 0) \to (0, 0, 1) \to (0, 0, 1)$; de la otra, $(0, 1, 0) \to (-1, 0, 0) \to
+    (-1, 0, 0)$. Los [[rotacion-en-el-espacio|giros en el espacio]] con ejes distintos, en general, no
+    se pueden intercambiar.
+  en: One way, $(0, 1, 0) \to (0, 0, 1) \to (0, 0, 1)$; the other, $(0, 1, 0) \to (-1, 0, 0) \to (-1,
+    0, 0)$. [[rotacion-en-el-espacio|Rotations in space]] about different axes, in general, cannot be
+    swapped.

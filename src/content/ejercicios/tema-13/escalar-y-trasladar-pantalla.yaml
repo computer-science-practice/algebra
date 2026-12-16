@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- componer-transformaciones
+- coordenadas-homogeneas
+enunciado:
+  es: Una pantalla mide $800 \times 600$ píxeles, con el origen en la esquina superior izquierda y la
+    $y$ hacia abajo. Escribe la matriz homogénea que lleva el origen del plano al centro de la pantalla,
+    con $100$ píxeles por unidad y la $y$ del plano hacia arriba.
+  en: A screen measures $800 \times 600$ pixels, with the origin at the top left corner and $y$ pointing
+    down. Write the homogeneous matrix that takes the origin of the plane to the centre of the screen,
+    with $100$ pixels per unit and the plane's $y$ pointing up.
+respuesta:
+  matriz:
+  - - '100'
+    - '0'
+    - '400'
+  - - '0'
+    - '-100'
+    - '300'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: La última columna es adónde va el origen; para dar la vuelta a la $y$ hace falta un factor negativo.
+  en: The last column is where the origin goes; flipping $y$ needs a negative factor.
+explicacion:
+  es: 'El origen va a $(400, 300)$; $(1, 0)$, a $(500, 300)$, y $(0, 1)$, que está más arriba, a $(400,
+    200)$. La matriz es $\begin{pmatrix} 100 & 0 & 400 \\ 0 & -100 & 300 \\ 0 & 0 & 1 \end{pmatrix}$:
+    un escalado y después una traslación. Es una [[componer-transformaciones|cadena]] que hacen todos
+    los programas que dibujan.'
+  en: 'The origin goes to $(400, 300)$; $(1, 0)$, to $(500, 300)$, and $(0, 1)$, which is higher up, to
+    $(400, 200)$. The matrix is $\begin{pmatrix} 100 & 0 & 400 \\ 0 & -100 & 300 \\ 0 & 0 & 1 \end{pmatrix}$:
+    a scaling and then a translation. It is a [[componer-transformaciones|chain]] that every drawing program
+    uses.'

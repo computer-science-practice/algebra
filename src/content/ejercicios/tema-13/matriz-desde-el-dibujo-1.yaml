@@ -1,0 +1,56 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reflexion
+enunciado:
+  es: La figura a trazos se transforma en la otra con una matriz $2 \times 2$. ¿Cuál?
+  en: The dashed shape is transformed into the other one by a $2 \times 2$ matrix. Which one?
+figura:
+  grafica:
+    descripcion:
+      es: Una figura a trazos con vértices (1, 0), (3, 0) y (3, 1), y su imagen, con vértices (0, -1),
+        (0, -3) y (-1, -3).
+      en: A dashed shape with vertices (1, 0), (3, 0) and (3, 1), and its image, with vertices (0, -1),
+        (0, -3) and (-1, -3).
+    igual: true
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 2
+    poligonos:
+    - vertices:
+      - - 1.0
+        - 0.0
+      - - 3.0
+        - 0.0
+      - - 3.0
+        - 1.0
+      color: 3
+      discontinuo: true
+    - vertices:
+      - - 0.0
+        - -1.0
+      - - 0.0
+        - -3.0
+      - - -1.0
+        - -3.0
+      color: 1
+respuesta:
+  matriz:
+  - - '0'
+    - '-1'
+  - - '-1'
+    - '0'
+etiqueta:
+  es: $A =$
+  en: $A =$
+pistas:
+- es: Busca dos vértices de partida y sus imágenes.
+  en: Find two original vertices and their images.
+explicacion:
+  es: 'Lleva $(1, 0)$ a $(0, -1)$ y $(3, 1)$ a $(-1, -3)$: es una [[reflexion|reflexión]] en la recta
+    $y = -x$. La matriz es $\begin{pmatrix} 0 & -1 \\ -1 & 0 \end{pmatrix}$.'
+  en: 'It takes $(1, 0)$ to $(0, -1)$ and $(3, 1)$ to $(-1, -3)$: it is a [[reflexion|reflection]] in
+    the line $y = -x$. The matrix is $\begin{pmatrix} 0 & -1 \\ -1 & 0 \end{pmatrix}$.'

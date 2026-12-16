@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-y-orientacion
+enunciado:
+  es: Un triángulo tiene vértices $(1, 1)$, $(3, 1)$ y $(1, 5)$. ¿Qué área tiene su imagen por $\begin{pmatrix}
+    1 & 4 \\ 2 & 3 \end{pmatrix}$?
+  en: A triangle has vertices $(1, 1)$, $(3, 1)$ and $(1, 5)$. What is the area of its image under $\begin{pmatrix}
+    1 & 4 \\ 2 & 3 \end{pmatrix}$?
+respuesta:
+  valor: '20'
+pistas:
+- es: 'No hace falta transformar los vértices: calcula el área del triángulo y el determinante.'
+  en: 'There is no need to transform the vertices: find the area of the triangle and the determinant.'
+explicacion:
+  es: El área de partida es $4$ y el determinante, $-5$. El [[area-y-orientacion|área]] final es $5 \cdot
+    4 = 20$.
+  en: The initial area is $4$ and the determinant, $-5$. The final [[area-y-orientacion|area]] is $5 \cdot
+    4 = 20$.

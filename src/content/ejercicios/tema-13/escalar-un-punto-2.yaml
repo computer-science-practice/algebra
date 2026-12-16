@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- escalado
+enunciado:
+  es: Aplica el escalado $\begin{pmatrix} \frac{1}{2} & 0 \\ 0 & 4 \end{pmatrix}$ al punto $(6, 3)$.
+  en: Apply the scaling $\begin{pmatrix} \frac{1}{2} & 0 \\ 0 & 4 \end{pmatrix}$ to the point $(6, 3)$.
+respuesta:
+  punto:
+  - '3'
+  - '12'
+pistas:
+- es: Cada coordenada tiene su factor.
+  en: Each coordinate has its own factor.
+explicacion:
+  es: 'La $x$ se multiplica por $\frac{1}{2}$ y la $y$, por $4$: $(3, 12)$.'
+  en: '$x$ is multiplied by $\frac{1}{2}$ and $y$, by $4$: $(3, 12)$.'

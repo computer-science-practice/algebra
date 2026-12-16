@@ -1,0 +1,91 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rotacion
+enunciado:
+  es: La figura a trazos se transforma en la otra. ¿Con qué transformación?
+  en: The dashed shape is transformed into the other one. By which transformation?
+figura:
+  grafica:
+    descripcion:
+      es: Una figura a trazos con vértices (1, 0), (3, 0), (3, 1), (2, 1), (2, 3) y (1, 3), y su imagen,
+        con vértices (0, -1), (0, -3), (1, -3), (1, -2), (3, -2) y (3, -1).
+      en: A dashed shape with vertices (1, 0), (3, 0), (3, 1), (2, 1), (2, 3) and (1, 3), and its image,
+        with vertices (0, -1), (0, -3), (1, -3), (1, -2), (3, -2) and (3, -1).
+    igual: true
+    x:
+    - -1
+    - 4
+    y:
+    - -4
+    - 4
+    poligonos:
+    - vertices:
+      - - 1.0
+        - 0.0
+      - - 3.0
+        - 0.0
+      - - 3.0
+        - 1.0
+      - - 2.0
+        - 1.0
+      - - 2.0
+        - 3.0
+      - - 1.0
+        - 3.0
+      color: 3
+      discontinuo: true
+    - vertices:
+      - - 0.0
+        - -1.0
+      - - 0.0
+        - -3.0
+      - - 1.0
+        - -3.0
+      - - 1.0
+        - -2.0
+      - - 3.0
+        - -2.0
+      - - 3.0
+        - -1.0
+      color: 1
+opciones:
+- texto:
+    es: Un escalado
+    en: A scaling
+  porque:
+    es: Cambiaría el tamaño desde el origen.
+    en: It would change the size from the origin.
+- texto:
+    es: Un giro
+    en: A rotation
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Una reflexión
+    en: A reflection
+  porque:
+    es: La imagen se vería como en un espejo.
+    en: The image would look as if seen in a mirror.
+- texto:
+    es: Un cizallamiento
+    en: A shear
+  porque:
+    es: La figura quedaría inclinada.
+    en: The shape would be slanted.
+- texto:
+    es: Una traslación
+    en: A translation
+  porque:
+    es: La figura solo cambiaría de sitio.
+    en: The shape would only change its place.
+pistas:
+- es: Fíjate en el tamaño, la forma y la orientación.
+  en: Look at the size, the shape and the orientation.
+explicacion:
+  es: 'La L mantiene el tamaño y la forma, y no está vista en un espejo: ha hecho una [[rotacion|rotación]]
+    de $-90°$ alrededor del origen.'
+  en: 'The L keeps its size and shape, and it is not seen in a mirror: it has made a [[rotacion|rotation]]
+    of $-90°$ about the origin.'

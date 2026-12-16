@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rotacion
+enunciado:
+  es: Escribe la matriz $2 \times 2$ del giro de $180°$ alrededor del origen.
+  en: Write the $2 \times 2$ matrix of the $180°$ rotation about the origin.
+respuesta:
+  matriz:
+  - - '-1'
+    - '0'
+  - - '0'
+    - '-1'
+pistas:
+- es: En las columnas van las imágenes de $(1, 0)$ y $(0, 1)$.
+  en: The columns are the images of $(1, 0)$ and $(0, 1)$.
+explicacion:
+  es: $\cos 180° = -1$ y $\operatorname{sen} 180° = 0$, así que la matriz de la [[rotacion|rotación]]
+    es $\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}$.
+  en: $\cos 180° = -1$ and $\operatorname{sen} 180° = 0$, so the matrix of the [[rotacion|rotation]] is
+    $\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}$.

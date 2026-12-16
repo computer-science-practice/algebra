@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- escalado
+enunciado:
+  es: Aplica el escalado $\begin{pmatrix} 3 & 0 \\ 0 & 2 \end{pmatrix}$ al punto $(2, -1)$.
+  en: Apply the scaling $\begin{pmatrix} 3 & 0 \\ 0 & 2 \end{pmatrix}$ to the point $(2, -1)$.
+respuesta:
+  punto:
+  - '6'
+  - '-2'
+pistas:
+- es: Cada coordenada tiene su factor.
+  en: Each coordinate has its own factor.
+explicacion:
+  es: 'La $x$ se multiplica por $3$ y la $y$, por $2$: $(6, -2)$.'
+  en: '$x$ is multiplied by $3$ and $y$, by $2$: $(6, -2)$.'

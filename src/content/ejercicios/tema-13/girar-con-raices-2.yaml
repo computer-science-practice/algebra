@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rotacion
+enunciado:
+  es: ¿Adónde va $(3, 1)$ al girarlo $45°$ alrededor del origen?
+  en: Where does $(3, 1)$ go when rotated by $45°$ about the origin?
+respuesta:
+  punto:
+  - raiz(2)
+  - 2raiz(2)
+pistas:
+- es: $\cos 45° = \frac{\sqrt{2}}{2}$ y $\operatorname{sen} 45° = \frac{\sqrt{2}}{2}$.
+  en: $\cos 45° = \frac{\sqrt{2}}{2}$ and $\operatorname{sen} 45° = \frac{\sqrt{2}}{2}$.
+explicacion:
+  es: $\begin{pmatrix} \frac{\sqrt{2}}{2} & -\frac{\sqrt{2}}{2} \\ \frac{\sqrt{2}}{2} & \frac{\sqrt{2}}{2}
+    \end{pmatrix}\begin{pmatrix} 3 \\ 1 \end{pmatrix} = \begin{pmatrix} \sqrt{2} \\ 2\sqrt{2} \end{pmatrix}$.
+    La [[rotacion|rotación]] no cambia la distancia al origen.
+  en: $\begin{pmatrix} \frac{\sqrt{2}}{2} & -\frac{\sqrt{2}}{2} \\ \frac{\sqrt{2}}{2} & \frac{\sqrt{2}}{2}
+    \end{pmatrix}\begin{pmatrix} 3 \\ 1 \end{pmatrix} = \begin{pmatrix} \sqrt{2} \\ 2\sqrt{2} \end{pmatrix}$.
+    The [[rotacion|rotation]] does not change the distance to the origin.

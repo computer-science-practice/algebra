@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- componer-transformaciones
+enunciado:
+  es: Un modelo tiene un millón de puntos, y a cada uno se le aplican diez transformaciones. ¿Cómo se
+    hacen menos cuentas?
+  en: A model has a million points, and ten transformations are applied to each one. How can we do fewer
+    calculations?
+opciones:
+- texto:
+    es: Sumando antes las diez matrices
+    en: By adding the ten matrices first
+  porque:
+    es: La suma no encadena transformaciones.
+    en: The sum does not chain transformations.
+- texto:
+    es: Aplicando las matrices una a una a cada punto
+    en: By applying the matrices one by one to each point
+  porque:
+    es: Son diez productos por punto.
+    en: That is ten products per point.
+- texto:
+    es: Multiplicando antes las diez matrices
+    en: By multiplying the ten matrices first
+  correcta: true
+  porque:
+    es: Después, cada punto necesita un solo producto.
+    en: After that, each point needs a single product.
+- texto:
+    es: Cambiando el orden de las matrices
+    en: By changing the order of the matrices
+  porque:
+    es: Cambiaría el resultado.
+    en: It would change the result.
+pistas:
+- es: El producto de matrices es asociativo.
+  en: The matrix product is associative.
+explicacion:
+  es: '$M = M_{10} \cdots M_1$ se calcula una vez y se usa con todos los puntos: un millón de productos
+    en lugar de diez millones. Es la ventaja de [[componer-transformaciones|encadenar]] con matrices.'
+  en: '$M = M_{10} \cdots M_1$ is computed once and used with every point: one million products instead
+    of ten million. That is the advantage of [[componer-transformaciones|chaining]] with matrices.'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- reflexion
+enunciado:
+  es: ¿Adónde va $(-1, 6)$ al reflejarlo en la recta $y = x$?
+  en: Where does $(-1, 6)$ go when reflected in the line $y = x$?
+respuesta:
+  punto:
+  - '6'
+  - '-1'
+pistas:
+- es: 'Imagina el espejo: los puntos que están en él no se mueven.'
+  en: 'Picture the mirror: the points on it do not move.'
+explicacion:
+  es: La [[reflexion|reflexión]] en la recta $y = x$ tiene matriz $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$,
+    y la imagen es $(6, -1)$.
+  en: The [[reflexion|reflection]] in the line $y = x$ has matrix $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$,
+    and the image is $(6, -1)$.

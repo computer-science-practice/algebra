@@ -1,0 +1,32 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformacion-respecto-de-un-punto
+- coordenadas-homogeneas
+enunciado:
+  es: Escribe la matriz $3 \times 3$, en coordenadas homogéneas, del giro de $180°$ alrededor de $(3,
+    -2)$.
+  en: Write the $3 \times 3$ matrix, in homogeneous coordinates, of the $180°$ rotation about $(3, -2)$.
+respuesta:
+  matriz:
+  - - '-1'
+    - '0'
+    - '6'
+  - - '0'
+    - '-1'
+    - '-4'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: Lleva el centro al origen, gira y vuelve.
+  en: Take the centre to the origin, rotate and go back.
+explicacion:
+  es: '$\begin{pmatrix} 1 & 0 & 3 \\ 0 & 1 & -2 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} -1 & 0 & 0 \\
+    0 & -1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & -3 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}
+    = \begin{pmatrix} -1 & 0 & 6 \\ 0 & -1 & -4 \\ 0 & 0 & 1 \end{pmatrix}$. Comprobación: el [[transformacion-respecto-de-un-punto|centro]]
+    $(3, -2)$ no se mueve.'
+  en: '$\begin{pmatrix} 1 & 0 & 3 \\ 0 & 1 & -2 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} -1 & 0 & 0 \\
+    0 & -1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & -3 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}
+    = \begin{pmatrix} -1 & 0 & 6 \\ 0 & -1 & -4 \\ 0 & 0 & 1 \end{pmatrix}$. Check: the [[transformacion-respecto-de-un-punto|centre]]
+    $(3, -2)$ does not move.'

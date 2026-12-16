@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- traslacion
+- aplicacion-lineal
+enunciado:
+  es: ¿Por qué una traslación no tiene matriz $2 \times 2$?
+  en: Why does a translation have no $2 \times 2$ matrix?
+opciones:
+- texto:
+    es: Porque cambia las longitudes
+    en: Because it changes lengths
+  porque:
+    es: No las cambia.
+    en: It does not change them.
+- texto:
+    es: Porque mueve el origen
+    en: Because it moves the origin
+  correcta: true
+  porque:
+    es: $A\vec{0}$ siempre es $\vec{0}$.
+    en: $A\vec{0}$ is always $\vec{0}$.
+- texto:
+    es: Porque no tiene inversa
+    en: Because it has no inverse
+  porque:
+    es: 'Sí la tiene: la traslación del vector opuesto.'
+    en: 'It does: the translation by the opposite vector.'
+- texto:
+    es: Porque cambia la orientación
+    en: Because it changes the orientation
+  porque:
+    es: La figura solo se mueve de sitio.
+    en: The shape only changes its place.
+pistas:
+- es: ¿Qué le pasa a $(0, 0)$ al multiplicarlo por una matriz?
+  en: What happens to $(0, 0)$ when multiplied by a matrix?
+explicacion:
+  es: Una matriz $2 \times 2$ deja el origen quieto, y una [[traslacion|traslación]] lo mueve. Por eso
+    se añade una coordenada.
+  en: A $2 \times 2$ matrix leaves the origin still, and a [[traslacion|translation]] moves it. That is
+    why a coordinate is added.

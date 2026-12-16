@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- cizallamiento
+enunciado:
+  es: ¿Adónde lleva el cizallamiento $\begin{pmatrix} 1 & 0 \\ -2 & 1 \end{pmatrix}$ al punto $(3, 1)$?
+  en: Where does the shear $\begin{pmatrix} 1 & 0 \\ -2 & 1 \end{pmatrix}$ take the point $(3, 1)$?
+respuesta:
+  punto:
+  - '3'
+  - '-5'
+pistas:
+- es: Solo cambia una de las dos coordenadas.
+  en: Only one of the two coordinates changes.
+explicacion:
+  es: 'El [[cizallamiento|cizallamiento]] deja igual la $x$, y a la otra le suma $-2$ veces esa: $(3,
+    -5)$.'
+  en: 'The [[cizallamiento|shear]] leaves $x$ unchanged and adds $-2$ times it to the other one: $(3,
+    -5)$.'

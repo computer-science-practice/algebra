@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rotacion-en-el-espacio
+enunciado:
+  es: ¿Adónde va $(4, 1, 0)$ al girarlo $90°$ alrededor del eje $X$?
+  en: Where does $(4, 1, 0)$ go when rotated by $90°$ about the $X$ axis?
+respuesta:
+  punto:
+  - '4'
+  - '0'
+  - '1'
+pistas:
+- es: La coordenada $x$ no cambia.
+  en: The $x$ coordinate does not change.
+explicacion:
+  es: 'Las otras dos giran como en el plano: $(1, 0)$ pasa a $(0, 1)$, y la [[rotacion-en-el-espacio|imagen]]
+    es $(4, 0, 1)$.'
+  en: 'The other two rotate as in the plane: $(1, 0)$ goes to $(0, 1)$, and the [[rotacion-en-el-espacio|image]]
+    is $(4, 0, 1)$.'

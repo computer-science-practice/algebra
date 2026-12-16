@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- componer-transformaciones
+- reflexion
+enunciado:
+  es: El punto $(3, -1)$ se refleja en la recta $y = x$ y después se traslada el vector $(2, 2)$. ¿Dónde
+    acaba?
+  en: The point $(3, -1)$ is reflected in the line $y = x$ and then translated by the vector $(2, 2)$.
+    Where does it end up?
+respuesta:
+  punto:
+  - '1'
+  - '5'
+pistas:
+- es: La reflexión en $y = x$ intercambia las coordenadas.
+  en: Reflection in $y = x$ swaps the coordinates.
+explicacion:
+  es: $(3, -1) \to (-1, 3) \to (1, 5)$. Primero la [[reflexion|reflexión]] y después la traslación.
+  en: $(3, -1) \to (-1, 3) \to (1, 5)$. First the [[reflexion|reflection]] and then the translation.

@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformacion-inversa
+- coordenadas-homogeneas
+enunciado:
+  es: Escribe la inversa de $\begin{pmatrix} 1 & 0 & 5 \\ 0 & -1 & 2 \\ 0 & 0 & 1 \end{pmatrix}$.
+  en: Write the inverse of $\begin{pmatrix} 1 & 0 & 5 \\ 0 & -1 & 2 \\ 0 & 0 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+    - '-5'
+  - - '0'
+    - '-1'
+    - '2'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: Lee la matriz como dos pasos y deshazlos, empezando por el último.
+  en: Read the matrix as two steps and undo them, starting with the last one.
+explicacion:
+  es: 'La matriz refleja en el eje $X$ y después traslada $(5, 2)$. La [[transformacion-inversa|inversa]]
+    traslada $(-5, -2)$ y luego vuelve a reflejar: $\begin{pmatrix} 1 & 0 & -5 \\ 0 & -1 & 2 \\ 0 & 0
+    & 1 \end{pmatrix}$.'
+  en: 'The matrix reflects in the $X$ axis and then translates by $(5, 2)$. The [[transformacion-inversa|inverse]]
+    translates by $(-5, -2)$ and then reflects again: $\begin{pmatrix} 1 & 0 & -5 \\ 0 & -1 & 2 \\ 0 &
+    0 & 1 \end{pmatrix}$.'

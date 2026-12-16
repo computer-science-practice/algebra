@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rotacion-en-el-espacio
+- componer-transformaciones
+enunciado:
+  es: El punto $(2, 0, 5)$ se gira $90°$ alrededor del eje $X$ y después $90°$ alrededor del eje $Y$.
+    ¿Dónde acaba?
+  en: The point $(2, 0, 5)$ is rotated by $90°$ about the $X$ axis and then by $90°$ about the $Y$ axis.
+    Where does it end up?
+respuesta:
+  punto:
+  - '0'
+  - '-5'
+  - '-2'
+pistas:
+- es: En cada giro hay una coordenada que no cambia.
+  en: In each rotation there is one coordinate that does not change.
+explicacion:
+  es: '$(2, 0, 5) \to (2, -5, 0) \to (0, -5, -2)$: primero no cambia la $x$ y luego, la $y$. Son dos [[rotacion-en-el-espacio|rotaciones
+    en el espacio]].'
+  en: '$(2, 0, 5) \to (2, -5, 0) \to (0, -5, -2)$: first $x$ does not change and then, $y$. They are two
+    [[rotacion-en-el-espacio|rotations in space]].'

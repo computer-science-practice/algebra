@@ -1,0 +1,32 @@
+tipo: test
+dificultad: media
+conceptos:
+- rotacion
+- vector-propio
+enunciado:
+  es: ¿Verdadero o falso? Un giro de $90°$ alrededor del origen tiene algún vector propio real.
+  en: True or false? A $90°$ rotation about the origin has some real eigenvector.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Qué vector se queda en su misma recta al girar $90°$?
+  en: Which vector stays on its own line when rotated by $90°$?
+explicacion:
+  es: 'Ninguno: todos cambian de dirección. El polinomio característico es $\lambda^2 + 1$, que no tiene
+    raíces reales. Para una [[rotacion|rotación]] del plano solo hay vectores propios reales con $0°$
+    y $180°$.'
+  en: 'None: they all change direction. The characteristic polynomial is $\lambda^2 + 1$, which has no
+    real roots. For a [[rotacion|rotation]] of the plane there are real eigenvectors only with $0°$ and
+    $180°$.'

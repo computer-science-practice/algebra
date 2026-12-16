@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- reflexion
+- componer-transformaciones
+enunciado:
+  es: 'Reflejar en el eje $X$ y después en el eje $Y$ es lo mismo que:'
+  en: 'Reflecting in the $X$ axis and then in the $Y$ axis is the same as:'
+opciones:
+- texto:
+    es: Reflejar en la recta $y = x$
+    en: Reflecting in the line $y = x$
+  porque:
+    es: Dos reflexiones conservan la orientación.
+    en: Two reflections preserve the orientation.
+- texto:
+    es: Girar $90°$ alrededor del origen
+    en: Rotating by $90°$ about the origin
+  porque:
+    es: Los espejos forman $90°$, pero el giro es del doble.
+    en: The mirrors are $90°$ apart, but the rotation is twice that.
+- texto:
+    es: No hacer nada
+    en: Doing nothing
+  porque:
+    es: $(1, 1)$ acaba en $(-1, -1)$.
+    en: $(1, 1)$ ends at $(-1, -1)$.
+- texto:
+    es: Girar $180°$ alrededor del origen
+    en: Rotating by $180°$ about the origin
+  correcta: true
+  porque:
+    es: Cambian de signo las dos coordenadas.
+    en: Both coordinates change sign.
+pistas:
+- es: Sigue el punto $(1, 2)$.
+  en: Follow the point $(1, 2)$.
+explicacion:
+  es: '$(x, y) \to (x, -y) \to (-x, -y)$. Dos [[reflexion|reflexiones]] seguidas dan siempre un giro:
+    el determinante es $(-1)(-1) = 1$.'
+  en: '$(x, y) \to (x, -y) \to (-x, -y)$. Two [[reflexion|reflections]] in a row always give a rotation:
+    the determinant is $(-1)(-1) = 1$.'

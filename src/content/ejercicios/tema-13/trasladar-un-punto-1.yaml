@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- traslacion
+enunciado:
+  es: ¿Adónde va $(4, -1)$ con la traslación de vector $(-2, 5)$?
+  en: Where does $(4, -1)$ go under the translation by the vector $(-2, 5)$?
+respuesta:
+  punto:
+  - '2'
+  - '4'
+pistas:
+- es: Suma el vector al punto.
+  en: Add the vector to the point.
+explicacion:
+  es: $(4, -1) + (-2, 5) = (2, 4)$.
+  en: $(4, -1) + (-2, 5) = (2, 4)$.

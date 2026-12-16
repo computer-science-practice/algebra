@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- componer-transformaciones
+- rotacion
+- producto-en-forma-polar
+enunciado:
+  es: Con giros, escalados uniformes y traslaciones se lleva $(1, 1)$ a $(2, 0)$ y $(3, 1)$ a $(2, 6)$.
+    Escribe la matriz homogénea.
+  en: Using rotations, uniform scalings and translations, $(1, 1)$ is taken to $(2, 0)$ and $(3, 1)$ to
+    $(2, 6)$. Write the homogeneous matrix.
+respuesta:
+  matriz:
+  - - '0'
+    - '-3'
+    - '5'
+  - - '3'
+    - '0'
+    - '-3'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: La parte lineal es $\begin{pmatrix} a & -b \\ b & a \end{pmatrix}$.
+  en: The linear part is $\begin{pmatrix} a & -b \\ b & a \end{pmatrix}$.
+- es: Mira cómo cambia el vector que une los dos puntos.
+  en: See how the vector between the two points changes.
+explicacion:
+  es: 'El vector $(2, 0)$ pasa a $(0, 6)$: con la forma $\begin{pmatrix} a & -b \\ b & a \end{pmatrix}$
+    de un giro por un [[escalado|escalado]], la parte lineal es $\begin{pmatrix} 0 & -3 \\ 3 & 0 \end{pmatrix}$.
+    Para que $(1, 1)$ vaya a $(2, 0)$, la matriz es $\begin{pmatrix} 0 & -3 & 5 \\ 3 & 0 & -3 \\ 0 & 0
+    & 1 \end{pmatrix}$.'
+  en: 'The vector $(2, 0)$ goes to $(0, 6)$: with the form $\begin{pmatrix} a & -b \\ b & a \end{pmatrix}$
+    of a rotation times a [[escalado|scaling]], the linear part is $\begin{pmatrix} 0 & -3 \\ 3 & 0 \end{pmatrix}$.
+    For $(1, 1)$ to go to $(2, 0)$, the matrix is $\begin{pmatrix} 0 & -3 & 5 \\ 3 & 0 & -3 \\ 0 & 0 &
+    1 \end{pmatrix}$.'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- reflexion
+enunciado:
+  es: ¿Adónde va $(2, -5)$ al reflejarlo en el eje $Y$?
+  en: Where does $(2, -5)$ go when reflected in the $Y$ axis?
+respuesta:
+  punto:
+  - '-2'
+  - '-5'
+pistas:
+- es: 'Imagina el espejo: los puntos que están en él no se mueven.'
+  en: 'Picture the mirror: the points on it do not move.'
+explicacion:
+  es: La [[reflexion|reflexión]] en el eje $Y$ tiene matriz $\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}$,
+    y la imagen es $(-2, -5)$.
+  en: The [[reflexion|reflection]] in the $Y$ axis has matrix $\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}$,
+    and the image is $(-2, -5)$.

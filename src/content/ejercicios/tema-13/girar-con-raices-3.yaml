@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rotacion
+enunciado:
+  es: ¿Adónde va $(2, 0)$ al girarlo $120°$ alrededor del origen?
+  en: Where does $(2, 0)$ go when rotated by $120°$ about the origin?
+respuesta:
+  punto:
+  - '-1'
+  - raiz(3)
+pistas:
+- es: $\cos 120° = -\frac{1}{2}$ y $\operatorname{sen} 120° = \frac{\sqrt{3}}{2}$.
+  en: $\cos 120° = -\frac{1}{2}$ and $\operatorname{sen} 120° = \frac{\sqrt{3}}{2}$.
+explicacion:
+  es: $\begin{pmatrix} -\frac{1}{2} & -\frac{\sqrt{3}}{2} \\ \frac{\sqrt{3}}{2} & -\frac{1}{2} \end{pmatrix}\begin{pmatrix}
+    2 \\ 0 \end{pmatrix} = \begin{pmatrix} -1 \\ \sqrt{3} \end{pmatrix}$. La [[rotacion|rotación]] no
+    cambia la distancia al origen.
+  en: $\begin{pmatrix} -\frac{1}{2} & -\frac{\sqrt{3}}{2} \\ \frac{\sqrt{3}}{2} & -\frac{1}{2} \end{pmatrix}\begin{pmatrix}
+    2 \\ 0 \end{pmatrix} = \begin{pmatrix} -1 \\ \sqrt{3} \end{pmatrix}$. The [[rotacion|rotation]] does
+    not change the distance to the origin.

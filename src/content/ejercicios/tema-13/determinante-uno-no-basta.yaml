@@ -1,0 +1,30 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rotacion
+- area-y-orientacion
+enunciado:
+  es: ¿Verdadero o falso? Si una transformación lineal del plano tiene determinante $1$, es un giro.
+  en: True or false? If a linear transformation of the plane has determinant $1$, it is a rotation.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Busca una transformación que conserve el área pero no la forma.
+  en: Look for a transformation that preserves area but not shape.
+explicacion:
+  es: Un cizallamiento o un escalado de factores $2$ y $\frac{1}{2}$ tienen determinante $1$. Para ser
+    una [[rotacion|rotación]], la matriz tiene que ser además ortogonal.
+  en: A shear or a scaling by factors $2$ and $\frac{1}{2}$ have determinant $1$. To be a [[rotacion|rotation]],
+    the matrix must also be orthogonal.

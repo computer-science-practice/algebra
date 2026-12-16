@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rotacion
+enunciado:
+  es: $\begin{pmatrix} -\frac{\sqrt{2}}{2} & -\frac{\sqrt{2}}{2} \\ \frac{\sqrt{2}}{2} & -\frac{\sqrt{2}}{2}
+    \end{pmatrix}$ es la matriz de un giro. ¿De qué ángulo, entre $0°$ y $360°$?
+  en: $\begin{pmatrix} -\frac{\sqrt{2}}{2} & -\frac{\sqrt{2}}{2} \\ \frac{\sqrt{2}}{2} & -\frac{\sqrt{2}}{2}
+    \end{pmatrix}$ is the matrix of a rotation. By what angle, between $0°$ and $360°$?
+respuesta:
+  valor: 3pi/4
+angulo: true
+etiqueta:
+  es: $\theta =$
+  en: $\theta =$
+pistas:
+- es: La primera columna es $(\cos \theta, \operatorname{sen} \theta)$.
+  en: The first column is $(\cos \theta, \operatorname{sen} \theta)$.
+explicacion:
+  es: '$\cos \theta = -\frac{\sqrt{2}}{2}$ y $\operatorname{sen} \theta = \frac{\sqrt{2}}{2}$: es una
+    [[rotacion|rotación]] de $135°$.'
+  en: '$\cos \theta = -\frac{\sqrt{2}}{2}$ and $\operatorname{sen} \theta = \frac{\sqrt{2}}{2}$: it is
+    a [[rotacion|rotation]] by $135°$.'

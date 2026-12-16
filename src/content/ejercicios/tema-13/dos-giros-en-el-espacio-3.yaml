@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rotacion-en-el-espacio
+- componer-transformaciones
+enunciado:
+  es: El punto $(4, 1, -1)$ se gira $90°$ alrededor del eje $Y$ y después $90°$ alrededor del eje $Z$.
+    ¿Dónde acaba?
+  en: The point $(4, 1, -1)$ is rotated by $90°$ about the $Y$ axis and then by $90°$ about the $Z$ axis.
+    Where does it end up?
+respuesta:
+  punto:
+  - '-1'
+  - '-1'
+  - '-4'
+pistas:
+- es: En cada giro hay una coordenada que no cambia.
+  en: In each rotation there is one coordinate that does not change.
+explicacion:
+  es: '$(4, 1, -1) \to (-1, 1, -4) \to (-1, -1, -4)$: primero no cambia la $y$ y luego, la $z$. Son dos
+    [[rotacion-en-el-espacio|rotaciones en el espacio]].'
+  en: '$(4, 1, -1) \to (-1, 1, -4) \to (-1, -1, -4)$: first $y$ does not change and then, $z$. They are
+    two [[rotacion-en-el-espacio|rotations in space]].'

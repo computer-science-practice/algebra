@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rotacion-en-el-espacio
+enunciado:
+  es: Escribe la matriz $3 \times 3$ del giro de $180°$ alrededor del eje $Y$.
+  en: Write the $3 \times 3$ matrix of the $180°$ rotation about the $Y$ axis.
+respuesta:
+  matriz:
+  - - '-1'
+    - '0'
+    - '0'
+  - - '0'
+    - '1'
+    - '0'
+  - - '0'
+    - '0'
+    - '-1'
+pistas:
+- es: ¿Qué les pasa a $(1, 0, 0)$, $(0, 1, 0)$ y $(0, 0, 1)$?
+  en: What happens to $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 1)$?
+explicacion:
+  es: 'Con $180°$, $\cos \theta = -1$ y $\operatorname{sen} \theta = 0$: la $x$ y la $z$ cambian de signo,
+    y la $y$ no. La matriz es $\begin{pmatrix} -1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & -1 \end{pmatrix}$. Es
+    una [[rotacion-en-el-espacio|rotación]] y su determinante es $1$.'
+  en: 'With $180°$, $\cos \theta = -1$ and $\operatorname{sen} \theta = 0$: $x$ and $z$ change sign, and
+    $y$ does not. The matrix is $\begin{pmatrix} -1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & -1 \end{pmatrix}$.
+    It is a [[rotacion-en-el-espacio|rotation]] and its determinant is $1$.'

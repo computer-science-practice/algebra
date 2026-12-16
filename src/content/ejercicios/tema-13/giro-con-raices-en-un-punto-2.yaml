@@ -1,0 +1,32 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- transformacion-respecto-de-un-punto
+- rotacion
+enunciado:
+  es: Escribe la matriz $3 \times 3$, en coordenadas homogéneas, del giro de $45°$ alrededor de $(4, 2)$.
+  en: Write the $3 \times 3$ matrix, in homogeneous coordinates, of the $45°$ rotation about $(4, 2)$.
+respuesta:
+  matriz:
+  - - raiz(2)/2
+    - -raiz(2)/2
+    - 4 - raiz(2)
+  - - raiz(2)/2
+    - raiz(2)/2
+    - 2 - 3raiz(2)
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: La parte lineal es el giro de siempre.
+  en: The linear part is the usual rotation.
+- es: La última columna es $P - RP$, para que $P$ no se mueva.
+  en: The last column is $P - RP$, so that $P$ does not move.
+explicacion:
+  es: $T_P \, R \, T_{-P} = \begin{pmatrix} \frac{\sqrt{2}}{2} & -\frac{\sqrt{2}}{2} & 4 - \sqrt{2} \\
+    \frac{\sqrt{2}}{2} & \frac{\sqrt{2}}{2} & 2 - 3\sqrt{2} \\ 0 & 0 & 1 \end{pmatrix}$. La parte lineal
+    es el giro de $45°$, y la última columna es $(4, 2) - R(4, 2)$, que deja quieto el [[transformacion-respecto-de-un-punto|centro]].
+  en: $T_P \, R \, T_{-P} = \begin{pmatrix} \frac{\sqrt{2}}{2} & -\frac{\sqrt{2}}{2} & 4 - \sqrt{2} \\
+    \frac{\sqrt{2}}{2} & \frac{\sqrt{2}}{2} & 2 - 3\sqrt{2} \\ 0 & 0 & 1 \end{pmatrix}$. The linear part
+    is the $45°$ rotation, and the last column is $(4, 2) - R(4, 2)$, which keeps the [[transformacion-respecto-de-un-punto|centre]]
+    fixed.

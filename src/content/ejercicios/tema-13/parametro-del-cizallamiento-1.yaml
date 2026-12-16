@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cizallamiento
+enunciado:
+  es: ¿Para qué valor de $k$ lleva $\begin{pmatrix} 1 & k \\ 0 & 1 \end{pmatrix}$ el punto $(2, 3)$ a
+    $(14, 3)$?
+  en: For which value of $k$ does $\begin{pmatrix} 1 & k \\ 0 & 1 \end{pmatrix}$ take the point $(2, 3)$
+    to $(14, 3)$?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Escribe la primera coordenada de la imagen con $k$.
+  en: Write the first coordinate of the image in terms of $k$.
+explicacion:
+  es: $2 + 3k = 14$, y $k = 4$. El [[cizallamiento|cizallamiento]] no cambia la $y$.
+  en: $2 + 3k = 14$, and $k = 4$. The [[cizallamiento|shear]] does not change $y$.

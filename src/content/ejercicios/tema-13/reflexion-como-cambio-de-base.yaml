@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reflexion
+- matriz-en-otras-bases
+enunciado:
+  es: $S$ es la reflexión en la recta que forma un ángulo $\alpha$ con el eje $X$; $R$, el giro de ángulo
+    $\alpha$, y $E = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$. ¿Qué igualdad es correcta?
+  en: $S$ is the reflection in the line at an angle $\alpha$ to the $X$ axis; $R$, the rotation by $\alpha$,
+    and $E = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$. Which equality is correct?
+opciones:
+- texto:
+    es: La igualdad $S = RER^{-1}$
+    en: The equality $S = RER^{-1}$
+  correcta: true
+  porque:
+    es: Lleva la recta al eje $X$, refleja y vuelve.
+    en: It takes the line to the $X$ axis, reflects and goes back.
+- texto:
+    es: La igualdad $S = R^{-1}ER$
+    en: The equality $S = R^{-1}ER$
+  porque:
+    es: Esa es la reflexión en la recta de ángulo $-\alpha$.
+    en: That is the reflection in the line at $-\alpha$.
+- texto:
+    es: La igualdad $S = RE$
+    en: The equality $S = RE$
+  porque:
+    es: Esa es la reflexión en la recta de ángulo $\frac{\alpha}{2}$.
+    en: That is the reflection in the line at $\frac{\alpha}{2}$.
+- texto:
+    es: La igualdad $S = ER$
+    en: The equality $S = ER$
+  porque:
+    es: Esa es la reflexión en la recta de ángulo $-\frac{\alpha}{2}$.
+    en: That is the reflection in the line at $-\frac{\alpha}{2}$.
+pistas:
+- es: ¿Qué giro pone el espejo sobre el eje $X$? Ese actúa primero.
+  en: Which rotation puts the mirror on the $X$ axis? That one acts first.
+explicacion:
+  es: $R^{-1}$ gira $-\alpha$ y deja el espejo sobre el eje $X$; $E$ refleja, y $R$ vuelve. Es la misma
+    idea que el cambio de base, y al multiplicar sale la matriz general de la [[reflexion|reflexión]].
+  en: $R^{-1}$ rotates by $-\alpha$ and puts the mirror on the $X$ axis; $E$ reflects, and $R$ goes back.
+    It is the same idea as the change of basis, and multiplying gives the general matrix of the [[reflexion|reflection]].

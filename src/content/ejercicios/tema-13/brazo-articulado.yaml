@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- componer-transformaciones
+- rotacion
+enunciado:
+  es: Un brazo robótico tiene dos tramos de longitudes $4$ y $2$. El primero sale del origen y forma $30°$
+    con el eje $X$; el segundo forma $60°$ con el primero, en sentido positivo. ¿Dónde está la punta?
+  en: A robotic arm has two segments of lengths $4$ and $2$. The first starts at the origin and makes
+    $30°$ with the $X$ axis; the second makes $60°$ with the first, in the positive direction. Where is
+    the tip?
+respuesta:
+  punto:
+  - 2raiz(3)
+  - '4'
+pistas:
+- es: ¿Qué ángulo forma el segundo tramo con el eje $X$?
+  en: What angle does the second segment make with the $X$ axis?
+- es: Suma los dos tramos como vectores.
+  en: Add the two segments as vectors.
+explicacion:
+  es: 'El primer tramo es $4(\cos 30°, \operatorname{sen} 30°) = (2\sqrt{3}, 2)$. El segundo lleva los
+    dos giros [[componer-transformaciones|encadenados]], $30° + 60° = 90°$: es $(0, 2)$. La punta está
+    en $(2\sqrt{3}, 4)$.'
+  en: 'The first segment is $4(\cos 30°, \operatorname{sen} 30°) = (2\sqrt{3}, 2)$. The second one has
+    both rotations [[componer-transformaciones|chained]], $30° + 60° = 90°$: it is $(0, 2)$. The tip is
+    at $(2\sqrt{3}, 4)$.'

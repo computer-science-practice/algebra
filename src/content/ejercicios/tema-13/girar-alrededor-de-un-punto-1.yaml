@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformacion-respecto-de-un-punto
+enunciado:
+  es: ¿Adónde va $(6, 2)$ al girarlo $90°$ alrededor de $(4, 1)$?
+  en: Where does $(6, 2)$ go when rotated by $90°$ about $(4, 1)$?
+respuesta:
+  punto:
+  - '3'
+  - '3'
+pistas:
+- es: Gira el vector que va del centro al punto.
+  en: Rotate the vector from the centre to the point.
+explicacion:
+  es: El vector del centro al punto es $(2, 1)$, y girado es $(-1, 2)$. Al sumarlo al [[transformacion-respecto-de-un-punto|centro]]
+    sale $(3, 3)$.
+  en: The vector from the centre to the point is $(2, 1)$, which rotates to $(-1, 2)$. Adding it to the
+    [[transformacion-respecto-de-un-punto|centre]] gives $(3, 3)$.

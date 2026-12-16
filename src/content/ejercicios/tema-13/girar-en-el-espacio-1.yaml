@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rotacion-en-el-espacio
+enunciado:
+  es: ¿Adónde va $(3, 0, 2)$ al girarlo $90°$ alrededor del eje $Z$?
+  en: Where does $(3, 0, 2)$ go when rotated by $90°$ about the $Z$ axis?
+respuesta:
+  punto:
+  - '0'
+  - '3'
+  - '2'
+pistas:
+- es: La coordenada $z$ no cambia.
+  en: The $z$ coordinate does not change.
+explicacion:
+  es: 'Las otras dos giran como en el plano: $(3, 0)$ pasa a $(0, 3)$, y la [[rotacion-en-el-espacio|imagen]]
+    es $(0, 3, 2)$.'
+  en: 'The other two rotate as in the plane: $(3, 0)$ goes to $(0, 3)$, and the [[rotacion-en-el-espacio|image]]
+    is $(0, 3, 2)$.'

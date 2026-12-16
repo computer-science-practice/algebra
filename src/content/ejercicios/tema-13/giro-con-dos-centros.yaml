@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- transformacion-respecto-de-un-punto
+enunciado:
+  es: Se gira $90°$ alrededor de un punto y después $90°$ alrededor de otro distinto. ¿Qué sale?
+  en: We rotate by $90°$ about one point and then by $90°$ about a different one. What do we get?
+opciones:
+- texto:
+    es: Un giro de $180°$ alrededor del primer punto
+    en: A $180°$ rotation about the first point
+  porque:
+    es: El segundo giro lo mueve.
+    en: The second rotation moves it.
+- texto:
+    es: Una reflexión
+    en: A reflection
+  porque:
+    es: El determinante es $1 \cdot 1 = 1$.
+    en: The determinant is $1 \cdot 1 = 1$.
+- texto:
+    es: Una traslación
+    en: A translation
+  porque:
+    es: Para eso los ángulos tendrían que sumar $0°$ o $360°$.
+    en: For that, the angles would have to add up to $0°$ or $360°$.
+- texto:
+    es: Un giro de $180°$ alrededor de un tercer punto
+    en: A $180°$ rotation about a third point
+  correcta: true
+  porque:
+    es: Los ángulos se suman y el centro cambia.
+    en: The angles add up and the centre changes.
+pistas:
+- es: Multiplica las partes lineales.
+  en: Multiply the linear parts.
+explicacion:
+  es: 'La parte lineal es $R(90°)R(90°) = R(180°) = -I$. Hay un único punto con $-\vec{x} + \vec{d} =
+    \vec{x}$, que es $\frac{1}{2}\vec{d}$: el nuevo [[transformacion-respecto-de-un-punto|centro]]. No
+    es el primero, porque el segundo giro lo mueve, ni el segundo.'
+  en: 'The linear part is $R(90°)R(90°) = R(180°) = -I$. There is a single point with $-\vec{x} + \vec{d}
+    = \vec{x}$, which is $\frac{1}{2}\vec{d}$: the new [[transformacion-respecto-de-un-punto|centre]].
+    It is not the first one, because the second rotation moves it, nor the second.'

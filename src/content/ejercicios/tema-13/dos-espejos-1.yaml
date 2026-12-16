@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- reflexion
+- componer-transformaciones
+enunciado:
+  es: Reflejar en el eje $X$ y después en la recta $y = x$ es lo mismo que girar alrededor del origen.
+    ¿Qué ángulo, entre $0°$ y $360°$?
+  en: Reflecting in the $X$ axis and then in the line $y = x$ is the same as rotating about the origin.
+    By what angle, between $0°$ and $360°$?
+respuesta:
+  valor: pi/2
+angulo: true
+pistas:
+- es: 'Sigue un punto del primer espejo: la primera reflexión no lo mueve.'
+  en: 'Follow a point on the first mirror: the first reflection does not move it.'
+explicacion:
+  es: 'Un punto del primer espejo solo se mueve con el segundo, que está a $45°$: pasa al otro lado, otros
+    $45°$ más allá. Dos [[reflexion|reflexiones]] dan un giro del doble del ángulo entre los espejos,
+    $90°$.'
+  en: 'A point on the first mirror is only moved by the second one, which is $45°$ away: it goes to the
+    other side, another $45°$ further. Two [[reflexion|reflections]] give a rotation by twice the angle
+    between the mirrors, $90°$.'

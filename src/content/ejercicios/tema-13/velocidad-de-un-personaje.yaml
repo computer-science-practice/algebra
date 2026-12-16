@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas-homogeneas
+enunciado:
+  es: En un juego, $\begin{pmatrix} 0 & -1 & 4 \\ 1 & 0 & 1 \\ 0 & 0 & 1 \end{pmatrix}$ lleva cada objeto
+    de su plano al de la escena. Un personaje tiene velocidad $(3, 2)$ en su plano. ¿Qué velocidad tiene
+    en la escena?
+  en: In a game, $\begin{pmatrix} 0 & -1 & 4 \\ 1 & 0 & 1 \\ 0 & 0 & 1 \end{pmatrix}$ takes each object
+    from its own plane to the scene. A character has velocity $(3, 2)$ in its plane. What is its velocity
+    in the scene?
+respuesta:
+  punto:
+  - '-2'
+  - '3'
+pistas:
+- es: La velocidad es un vector, no un punto.
+  en: Velocity is a vector, not a point.
+explicacion:
+  es: 'Un vector lleva un $0$ en [[coordenadas-homogeneas|coordenadas homogéneas]]: $\begin{pmatrix} 0
+    & -1 & 4 \\ 1 & 0 & 1 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 3 \\ 2 \\ 0 \end{pmatrix} = \begin{pmatrix}
+    -2 \\ 3 \\ 0 \end{pmatrix}$. La velocidad gira, pero no se traslada.'
+  en: 'A vector carries a $0$ in [[coordenadas-homogeneas|homogeneous coordinates]]: $\begin{pmatrix}
+    0 & -1 & 4 \\ 1 & 0 & 1 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 3 \\ 2 \\ 0 \end{pmatrix} = \begin{pmatrix}
+    -2 \\ 3 \\ 0 \end{pmatrix}$. The velocity is rotated, but not translated.'

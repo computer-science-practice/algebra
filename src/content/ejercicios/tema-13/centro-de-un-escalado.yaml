@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- transformacion-respecto-de-un-punto
+- escalado
+enunciado:
+  es: Un escalado uniforme desde un punto $P$ lleva $(1, 2)$ a $(-1, 4)$ y $(4, 3)$ a $(8, 7)$. Calcula
+    $P$.
+  en: A uniform scaling from a point $P$ takes $(1, 2)$ to $(-1, 4)$ and $(4, 3)$ to $(8, 7)$. Find $P$.
+respuesta:
+  punto:
+  - '2'
+  - '1'
+pistas:
+- es: 'El vector entre los dos puntos también se escala: así sale el factor.'
+  en: 'The vector between the two points is scaled too: that gives the factor.'
+- es: Después, busca el punto que no se mueve.
+  en: Then look for the point that does not move.
+explicacion:
+  es: 'El vector $(3, 1)$ pasa a $(9, 3)$: el factor es $3$. La transformación es $3\vec{x} + \vec{d}$,
+    y de $(1, 2) \to (-1, 4)$ sale $\vec{d} = (-4, -2)$. El [[transformacion-respecto-de-un-punto|centro]]
+    cumple $3\vec{x} + \vec{d} = \vec{x}$, es decir, $\vec{x} = -\frac{1}{2}\vec{d} = (2, 1)$.'
+  en: 'The vector $(3, 1)$ goes to $(9, 3)$: the factor is $3$. The transformation is $3\vec{x} + \vec{d}$,
+    and from $(1, 2) \to (-1, 4)$ we get $\vec{d} = (-4, -2)$. The [[transformacion-respecto-de-un-punto|centre]]
+    satisfies $3\vec{x} + \vec{d} = \vec{x}$, that is, $\vec{x} = -\frac{1}{2}\vec{d} = (2, 1)$.'

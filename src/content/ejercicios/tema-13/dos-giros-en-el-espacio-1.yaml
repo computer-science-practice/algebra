@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rotacion-en-el-espacio
+- componer-transformaciones
+enunciado:
+  es: El punto $(1, 2, 3)$ se gira $90°$ alrededor del eje $Z$ y después $90°$ alrededor del eje $X$.
+    ¿Dónde acaba?
+  en: The point $(1, 2, 3)$ is rotated by $90°$ about the $Z$ axis and then by $90°$ about the $X$ axis.
+    Where does it end up?
+respuesta:
+  punto:
+  - '-2'
+  - '-3'
+  - '1'
+pistas:
+- es: En cada giro hay una coordenada que no cambia.
+  en: In each rotation there is one coordinate that does not change.
+explicacion:
+  es: '$(1, 2, 3) \to (-2, 1, 3) \to (-2, -3, 1)$: primero no cambia la $z$ y luego, la $x$. Son dos [[rotacion-en-el-espacio|rotaciones
+    en el espacio]].'
+  en: '$(1, 2, 3) \to (-2, 1, 3) \to (-2, -3, 1)$: first $z$ does not change and then, $x$. They are two
+    [[rotacion-en-el-espacio|rotations in space]].'

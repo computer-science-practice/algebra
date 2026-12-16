@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coordenadas-homogeneas
+enunciado:
+  es: En coordenadas homogéneas del plano, ¿qué representa $(3, 5, 0)$?
+  en: In homogeneous coordinates of the plane, what does $(3, 5, 0)$ represent?
+opciones:
+- texto:
+    es: El origen
+    en: The origin
+  porque:
+    es: Es $(0, 0, 1)$.
+    en: That is $(0, 0, 1)$.
+- texto:
+    es: El punto $(3, 5)$
+    en: The point $(3, 5)$
+  porque:
+    es: Sería $(3, 5, 1)$.
+    en: That would be $(3, 5, 1)$.
+- texto:
+    es: El vector $(3, 5)$
+    en: The vector $(3, 5)$
+  correcta: true
+  porque:
+    es: Termina en $0$.
+    en: It ends in $0$.
+- texto:
+    es: Un punto del espacio
+    en: A point in space
+  porque:
+    es: Son coordenadas homogéneas del plano.
+    en: They are homogeneous coordinates of the plane.
+pistas:
+- es: Mira la última coordenada.
+  en: Look at the last coordinate.
+explicacion:
+  es: 'Los puntos acaban en $1$ y los vectores, en $0$: así una traslación mueve los puntos y no cambia
+    los vectores. Son las [[coordenadas-homogeneas|coordenadas homogéneas]].'
+  en: 'Points end in $1$ and vectors, in $0$: this way a translation moves points and does not change
+    vectors. These are [[coordenadas-homogeneas|homogeneous coordinates]].'

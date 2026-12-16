@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- rotacion
+- reflexion
+enunciado:
+  es: $\begin{pmatrix} 0{,}6 & 0{,}8 \\ 0{,}8 & -0{,}6 \end{pmatrix}$ conserva las longitudes. ¿Qué es?
+  en: $\begin{pmatrix} 0{,}6 & 0{,}8 \\ 0{,}8 & -0{,}6 \end{pmatrix}$ preserves lengths. What is it?
+opciones:
+- texto:
+    es: Un giro
+    en: A rotation
+  porque:
+    es: Tendría determinante $1$.
+    en: It would have determinant $1$.
+- texto:
+    es: Un escalado
+    en: A scaling
+  porque:
+    es: La matriz no es diagonal.
+    en: The matrix is not diagonal.
+- texto:
+    es: Un cizallamiento
+    en: A shear
+  porque:
+    es: Un cizallamiento cambia longitudes.
+    en: A shear changes lengths.
+- texto:
+    es: Una reflexión
+    en: A reflection
+  correcta: true
+  porque:
+    es: El determinante es $-1$.
+    en: The determinant is $-1$.
+pistas:
+- es: Calcula el determinante.
+  en: Work out the determinant.
+explicacion:
+  es: $-0{,}36 - 0{,}64 = -1$. Una matriz ortogonal del plano es un giro si el determinante es $1$ y una
+    [[reflexion|reflexión]] si es $-1$.
+  en: $-0{,}36 - 0{,}64 = -1$. An orthogonal matrix of the plane is a rotation if its determinant is $1$
+    and a [[reflexion|reflection]] if it is $-1$.

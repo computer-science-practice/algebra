@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cizallamiento
+- potencia-de-una-matriz
+enunciado:
+  es: Calcula $\begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}^n$.
+  en: Find $\begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}^n$.
+respuesta:
+  matriz:
+  - - '1'
+    - 2n
+  - - '0'
+    - '1'
+variables:
+- n
+pistas:
+- es: 'No es diagonalizable, pero sabes lo que hace: ¿y si se repite?'
+  en: 'It is not diagonalizable, but you know what it does: what if it is repeated?'
+explicacion:
+  es: Cada vez se suma a la $x$ el doble de la $y$, que no cambia. Tras $n$ veces se ha sumado $2ny$,
+    así que es el [[cizallamiento|cizallamiento]] $\begin{pmatrix} 1 & 2n \\ 0 & 1 \end{pmatrix}$.
+  en: Each time, twice $y$ is added to $x$, and $y$ does not change. After $n$ times $2ny$ has been added,
+    so it is the [[cizallamiento|shear]] $\begin{pmatrix} 1 & 2n \\ 0 & 1 \end{pmatrix}$.

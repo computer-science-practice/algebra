@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cizallamiento
+- area-y-orientacion
+enunciado:
+  es: ¿Verdadero o falso? Un cizallamiento cambia el área de las figuras.
+  en: True or false? A shear changes the area of shapes.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Calcula el determinante de $\begin{pmatrix} 1 & k \\ 0 & 1 \end{pmatrix}$.
+  en: Work out the determinant of $\begin{pmatrix} 1 & k \\ 0 & 1 \end{pmatrix}$.
+explicacion:
+  es: 'El determinante es $1$ para cualquier $k$. Un [[cizallamiento|cizallamiento]] es como empujar de
+    lado un mazo de cartas: se inclina, pero ocupa lo mismo.'
+  en: 'The determinant is $1$ for any $k$. A [[cizallamiento|shear]] is like pushing a deck of cards sideways:
+    it slants, but takes up the same space.'

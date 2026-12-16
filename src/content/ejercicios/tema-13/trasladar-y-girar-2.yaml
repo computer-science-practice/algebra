@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- componer-transformaciones
+- traslacion
+enunciado:
+  es: El punto $(4, 0)$ se traslada el vector $(-1, 2)$ y después se gira $180°$ alrededor del origen.
+    ¿Dónde acaba?
+  en: The point $(4, 0)$ is translated by the vector $(-1, 2)$ and then rotated by $180°$ about the origin.
+    Where does it end up?
+respuesta:
+  punto:
+  - '-3'
+  - '-2'
+pistas:
+- es: Haz los pasos en orden.
+  en: Do the steps in order.
+explicacion:
+  es: '$(4, 0) \to (3, 2) \to (-3, -2)$. Al revés saldría $(-5, 2)$: el [[componer-transformaciones|orden]]
+    importa.'
+  en: '$(4, 0) \to (3, 2) \to (-3, -2)$. The other way round would give $(-5, 2)$: the [[componer-transformaciones|order]]
+    matters.'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rotacion
+enunciado:
+  es: ¿Adónde va el punto $(-3, 2)$ al girarlo $90°$ alrededor del origen?
+  en: Where does the point $(-3, 2)$ go when rotated by $90°$ about the origin?
+respuesta:
+  punto:
+  - '-2'
+  - '-3'
+pistas:
+- es: El giro de $90°$ lleva $(1, 0)$ a $(0, 1)$ y $(0, 1)$ a $(-1, 0)$.
+  en: The $90°$ rotation takes $(1, 0)$ to $(0, 1)$ and $(0, 1)$ to $(-1, 0)$.
+explicacion:
+  es: La matriz de la [[rotacion|rotación]] es $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, y $\begin{pmatrix}
+    0 & -1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} -3 \\ 2 \end{pmatrix} = \begin{pmatrix} -2 \\ -3 \end{pmatrix}$.
+  en: The matrix of the [[rotacion|rotation]] is $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, and
+    $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} -3 \\ 2 \end{pmatrix} = \begin{pmatrix}
+    -2 \\ -3 \end{pmatrix}$.

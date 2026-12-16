@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-y-orientacion
+enunciado:
+  es: Una figura tiene área $5$. ¿Qué área tiene su imagen por $\begin{pmatrix} 3 & 0 \\ 0 & 2 \end{pmatrix}$?
+  en: A shape has area $5$. What is the area of its image under $\begin{pmatrix} 3 & 0 \\ 0 & 2 \end{pmatrix}$?
+respuesta:
+  valor: '30'
+pistas:
+- es: Calcula el determinante.
+  en: Work out the determinant.
+explicacion:
+  es: 'El determinante es $6$, y el [[area-y-orientacion|área]] se multiplica por él: $6 \cdot 5 = 30$.'
+  en: 'The determinant is $6$, and the [[area-y-orientacion|area]] is multiplied by it: $6 \cdot 5 = 30$.'

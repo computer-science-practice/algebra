@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- rotacion-en-el-espacio
+- transformacion-respecto-de-un-punto
+enunciado:
+  es: Una recta paralela al eje $Z$ pasa por $(1, 2, 0)$. ¿Adónde va $(4, 2, 7)$ al girarlo $90°$ alrededor
+    de esa recta, visto desde arriba en sentido contrario a las agujas del reloj?
+  en: A line parallel to the $Z$ axis passes through $(1, 2, 0)$. Where does $(4, 2, 7)$ go when rotated
+    by $90°$ about that line, anticlockwise as seen from above?
+respuesta:
+  punto:
+  - '1'
+  - '5'
+  - '7'
+pistas:
+- es: 'La altura no cambia: es un giro del plano alrededor de un punto.'
+  en: 'The height does not change: it is a rotation of the plane about a point.'
+explicacion:
+  es: En el plano, el vector del [[transformacion-respecto-de-un-punto|centro]] al punto es $(3, 0)$ y
+    girado, $(0, 3)$. Sumando el centro y la misma altura, $(1, 5, 7)$.
+  en: In the plane, the vector from the [[transformacion-respecto-de-un-punto|centre]] to the point is
+    $(3, 0)$ and, rotated, $(0, 3)$. Adding the centre and the same height, $(1, 5, 7)$.

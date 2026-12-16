@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coordenadas-homogeneas
+enunciado:
+  es: En coordenadas homogéneas, ¿adónde lleva $\begin{pmatrix} 0 & -1 & 2 \\ 1 & 0 & 5 \\ 0 & 0 & 1 \end{pmatrix}$
+    el punto $(1, 3)$? Escribe el punto del plano.
+  en: In homogeneous coordinates, where does $\begin{pmatrix} 0 & -1 & 2 \\ 1 & 0 & 5 \\ 0 & 0 & 1 \end{pmatrix}$
+    take the point $(1, 3)$? Write the point of the plane.
+respuesta:
+  punto:
+  - '-1'
+  - '6'
+pistas:
+- es: Multiplica por $(1, 3, 1)$ en columna.
+  en: Multiply by $(1, 3, 1)$ as a column.
+explicacion:
+  es: '$\begin{pmatrix} 0 & -1 & 2 \\ 1 & 0 & 5 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 \\ 3 \\ 1
+    \end{pmatrix} = \begin{pmatrix} -1 \\ 6 \\ 1 \end{pmatrix}$: el punto es $(-1, 6)$.'
+  en: '$\begin{pmatrix} 0 & -1 & 2 \\ 1 & 0 & 5 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 \\ 3 \\ 1
+    \end{pmatrix} = \begin{pmatrix} -1 \\ 6 \\ 1 \end{pmatrix}$: the point is $(-1, 6)$.'

@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coordenadas-homogeneas
+- traslacion
+enunciado:
+  es: Escribe la matriz $3 \times 3$, en coordenadas homogéneas, de la traslación de vector $(3, -4)$.
+  en: Write the $3 \times 3$ matrix, in homogeneous coordinates, of the translation by the vector $(3,
+    -4)$.
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+    - '3'
+  - - '0'
+    - '1'
+    - '-4'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: La parte lineal es la identidad.
+  en: The linear part is the identity.
+explicacion:
+  es: 'En [[coordenadas-homogeneas|coordenadas homogéneas]] el vector va en la última columna: $\begin{pmatrix}
+    1 & 0 & 3 \\ 0 & 1 & -4 \\ 0 & 0 & 1 \end{pmatrix}$.'
+  en: 'In [[coordenadas-homogeneas|homogeneous coordinates]] the vector goes in the last column: $\begin{pmatrix}
+    1 & 0 & 3 \\ 0 & 1 & -4 \\ 0 & 0 & 1 \end{pmatrix}$.'

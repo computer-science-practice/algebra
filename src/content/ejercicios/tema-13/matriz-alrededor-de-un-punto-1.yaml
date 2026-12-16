@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformacion-respecto-de-un-punto
+- coordenadas-homogeneas
+enunciado:
+  es: Escribe la matriz $3 \times 3$, en coordenadas homogéneas, del giro de $90°$ alrededor de $(2, 1)$.
+  en: Write the $3 \times 3$ matrix, in homogeneous coordinates, of the $90°$ rotation about $(2, 1)$.
+respuesta:
+  matriz:
+  - - '0'
+    - '-1'
+    - '3'
+  - - '1'
+    - '0'
+    - '-1'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: Lleva el centro al origen, gira y vuelve.
+  en: Take the centre to the origin, rotate and go back.
+explicacion:
+  es: '$\begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & 1 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 0 & -1 & 0 \\
+    1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & -2 \\ 0 & 1 & -1 \\ 0 & 0 & 1 \end{pmatrix}
+    = \begin{pmatrix} 0 & -1 & 3 \\ 1 & 0 & -1 \\ 0 & 0 & 1 \end{pmatrix}$. Comprobación: el [[transformacion-respecto-de-un-punto|centro]]
+    $(2, 1)$ no se mueve.'
+  en: '$\begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & 1 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 0 & -1 & 0 \\
+    1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 0 & -2 \\ 0 & 1 & -1 \\ 0 & 0 & 1 \end{pmatrix}
+    = \begin{pmatrix} 0 & -1 & 3 \\ 1 & 0 & -1 \\ 0 & 0 & 1 \end{pmatrix}$. Check: the [[transformacion-respecto-de-un-punto|centre]]
+    $(2, 1)$ does not move.'

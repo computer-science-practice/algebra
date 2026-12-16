@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- traslacion
+enunciado:
+  es: ¿Adónde va $(-3, 2)$ con la traslación de vector $(3, 3)$?
+  en: Where does $(-3, 2)$ go under the translation by the vector $(3, 3)$?
+respuesta:
+  punto:
+  - '0'
+  - '5'
+pistas:
+- es: Suma el vector al punto.
+  en: Add the vector to the point.
+explicacion:
+  es: $(-3, 2) + (3, 3) = (0, 5)$.
+  en: $(-3, 2) + (3, 3) = (0, 5)$.

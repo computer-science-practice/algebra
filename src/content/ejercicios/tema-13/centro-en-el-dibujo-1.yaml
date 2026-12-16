@@ -1,0 +1,80 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- transformacion-respecto-de-un-punto
+enunciado:
+  es: El triángulo $ABC$ gira $90°$ y se convierte en $A'B'C'$. ¿Alrededor de qué punto?
+  en: The triangle $ABC$ is rotated by $90°$ and becomes $A'B'C'$. About which point?
+figura:
+  grafica:
+    descripcion:
+      es: Triángulo a trazos con vértices A = (2, 0), B = (4, 0) y C = (4, 1), y su imagen, con vértices
+        A' = (3, 3), B' = (3, 5) y C' = (2, 5).
+      en: Dashed triangle with vertices A = (2, 0), B = (4, 0) and C = (4, 1), and its image, with vertices
+        A' = (3, 3), B' = (3, 5) and C' = (2, 5).
+    igual: true
+    x:
+    - -1
+    - 5
+    y:
+    - -1
+    - 6
+    poligonos:
+    - vertices:
+      - - 2.0
+        - 0.0
+      - - 4.0
+        - 0.0
+      - - 4.0
+        - 1.0
+      color: 3
+      discontinuo: true
+    - vertices:
+      - - 3.0
+        - 3.0
+      - - 3.0
+        - 5.0
+      - - 2.0
+        - 5.0
+      color: 1
+    puntos:
+    - x: 2.0
+      y: 0.0
+      etiqueta: A
+      lado: so
+    - x: 4.0
+      y: 0.0
+      etiqueta: B
+      lado: se
+    - x: 4.0
+      y: 1.0
+      etiqueta: C
+      lado: ne
+    - x: 3.0
+      y: 3.0
+      etiqueta: A'
+      lado: so
+    - x: 3.0
+      y: 5.0
+      etiqueta: B'
+      lado: ne
+    - x: 2.0
+      y: 5.0
+      etiqueta: C'
+      lado: 'no'
+respuesta:
+  punto:
+  - '1'
+  - '2'
+pistas:
+- es: El centro está a la misma distancia de $A$ que de $A'$.
+  en: The centre is the same distance from $A$ as from $A'$.
+- es: Escribe el giro como $R\vec{x} + \vec{d}$, calcula $\vec{d}$ con un vértice y busca el punto que
+    no se mueve.
+  en: Write the rotation as $R\vec{x} + \vec{d}$, find $\vec{d}$ with a vertex and look for the point
+    that does not move.
+explicacion:
+  es: $A = (2, 0)$ va a $A' = (3, 3)$, y $RA = (0, 2)$, así que $\vec{d} = (3, 1)$. El punto con $R\vec{x}
+    + \vec{d} = \vec{x}$ es $(1, 2)$, el [[transformacion-respecto-de-un-punto|centro]].
+  en: $A = (2, 0)$ goes to $A' = (3, 3)$, and $RA = (0, 2)$, so $\vec{d} = (3, 1)$. The point with $R\vec{x}
+    + \vec{d} = \vec{x}$ is $(1, 2)$, the [[transformacion-respecto-de-un-punto|centre]].

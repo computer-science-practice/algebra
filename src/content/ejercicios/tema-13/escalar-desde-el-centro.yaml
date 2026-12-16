@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformacion-respecto-de-un-punto
+- escalado
+enunciado:
+  es: Un cuadrado tiene vértices $(2, 2)$, $(6, 2)$, $(6, 6)$ y $(2, 6)$. Se escala por $\frac{1}{2}$
+    desde su centro. ¿Adónde va $(6, 2)$?
+  en: A square has vertices $(2, 2)$, $(6, 2)$, $(6, 6)$ and $(2, 6)$. It is scaled by $\frac{1}{2}$ from
+    its centre. Where does $(6, 2)$ go?
+respuesta:
+  punto:
+  - '5'
+  - '3'
+pistas:
+- es: El centro es $(4, 4)$.
+  en: The centre is $(4, 4)$.
+explicacion:
+  es: 'El vector del [[transformacion-respecto-de-un-punto|centro]] al vértice es $(2, -2)$, y su mitad,
+    $(1, -1)$: el vértice va a $(4, 4) + (1, -1) = (5, 3)$. Desde el origen habría ido a $(3, 1)$.'
+  en: 'The vector from the [[transformacion-respecto-de-un-punto|centre]] to the vertex is $(2, -2)$,
+    and half of it, $(1, -1)$: the vertex goes to $(4, 4) + (1, -1) = (5, 3)$. From the origin it would
+    have gone to $(3, 1)$.'

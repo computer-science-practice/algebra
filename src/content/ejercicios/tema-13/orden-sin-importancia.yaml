@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- componer-transformaciones
+enunciado:
+  es: ¿Con qué pareja da igual el orden, sean cuales sean los valores?
+  en: With which pair does the order never matter, whatever the values?
+opciones:
+- texto:
+    es: Un giro y una traslación
+    en: A rotation and a translation
+  porque:
+    es: El giro también movería el vector de la traslación.
+    en: The rotation would also move the translation vector.
+- texto:
+    es: Una traslación y un escalado
+    en: A translation and a scaling
+  porque:
+    es: El escalado también agrandaría la traslación.
+    en: The scaling would also enlarge the translation.
+- texto:
+    es: Dos giros alrededor del origen
+    en: Two rotations about the origin
+  correcta: true
+  porque:
+    es: Los ángulos se suman.
+    en: The angles add up.
+- texto:
+    es: Un giro y una reflexión
+    en: A rotation and a reflection
+  porque:
+    es: Girar $90°$ y reflejar en el eje $X$ cambia según el orden.
+    en: Rotating by $90°$ and reflecting in the $X$ axis depends on the order.
+pistas:
+- es: Busca la pareja en la que los efectos solo se suman.
+  en: Look for the pair whose effects simply add up.
+explicacion:
+  es: '$R(\alpha)R(\beta) = R(\alpha + \beta) = R(\beta)R(\alpha)$. Es una excepción: en general, el [[componer-transformaciones|orden]]
+    importa.'
+  en: '$R(\alpha)R(\beta) = R(\alpha + \beta) = R(\beta)R(\alpha)$. It is an exception: in general, the
+    [[componer-transformaciones|order]] matters.'

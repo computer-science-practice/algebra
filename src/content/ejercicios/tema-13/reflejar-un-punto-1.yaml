@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- reflexion
+enunciado:
+  es: ¿Adónde va $(3, 4)$ al reflejarlo en el eje $X$?
+  en: Where does $(3, 4)$ go when reflected in the $X$ axis?
+respuesta:
+  punto:
+  - '3'
+  - '-4'
+pistas:
+- es: 'Imagina el espejo: los puntos que están en él no se mueven.'
+  en: 'Picture the mirror: the points on it do not move.'
+explicacion:
+  es: La [[reflexion|reflexión]] en el eje $X$ tiene matriz $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$,
+    y la imagen es $(3, -4)$.
+  en: The [[reflexion|reflection]] in the $X$ axis has matrix $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$,
+    and the image is $(3, -4)$.

@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cizallamiento
+- rotacion
+- componer-transformaciones
+enunciado:
+  es: 'Un giro de $90°$ se puede hacer con tres cizallamientos: $\begin{pmatrix} 1 & a \\ 0 & 1 \end{pmatrix}
+    \begin{pmatrix} 1 & 0 \\ b & 1 \end{pmatrix} \begin{pmatrix} 1 & a \\ 0 & 1 \end{pmatrix} = \begin{pmatrix}
+    0 & -1 \\ 1 & 0 \end{pmatrix}$. Escribe $(a, b)$.'
+  en: 'A $90°$ rotation can be made with three shears: $\begin{pmatrix} 1 & a \\ 0 & 1 \end{pmatrix} \begin{pmatrix}
+    1 & 0 \\ b & 1 \end{pmatrix} \begin{pmatrix} 1 & a \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 0 & -1
+    \\ 1 & 0 \end{pmatrix}$. Write $(a, b)$.'
+respuesta:
+  punto:
+  - '-1'
+  - '1'
+pistas:
+- es: Multiplica y empieza por el elemento de abajo a la izquierda.
+  en: Multiply and start with the bottom left entry.
+explicacion:
+  es: 'El producto es $\begin{pmatrix} 1 + ab & 2a + a^2b \\ b & 1 + ab \end{pmatrix}$. De $b = 1$ y $1
+    + ab = 0$ sale $a = -1$, y entonces $2a + a^2b = -1$, como debe ser. Es un truco para girar imágenes:
+    cada [[cizallamiento|cizallamiento]] solo desliza filas o columnas de píxeles.'
+  en: 'The product is $\begin{pmatrix} 1 + ab & 2a + a^2b \\ b & 1 + ab \end{pmatrix}$. From $b = 1$ and
+    $1 + ab = 0$ we get $a = -1$, and then $2a + a^2b = -1$, as it should be. It is a trick for rotating
+    images: each [[cizallamiento|shear]] only slides rows or columns of pixels.'

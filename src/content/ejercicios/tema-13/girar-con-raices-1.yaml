@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- rotacion
+enunciado:
+  es: ¿Adónde va $(2, 4)$ al girarlo $30°$ alrededor del origen?
+  en: Where does $(2, 4)$ go when rotated by $30°$ about the origin?
+respuesta:
+  punto:
+  - -2 + raiz(3)
+  - 1 + 2raiz(3)
+pistas:
+- es: $\cos 30° = \frac{\sqrt{3}}{2}$ y $\operatorname{sen} 30° = \frac{1}{2}$.
+  en: $\cos 30° = \frac{\sqrt{3}}{2}$ and $\operatorname{sen} 30° = \frac{1}{2}$.
+explicacion:
+  es: $\begin{pmatrix} \frac{\sqrt{3}}{2} & -\frac{1}{2} \\ \frac{1}{2} & \frac{\sqrt{3}}{2} \end{pmatrix}\begin{pmatrix}
+    2 \\ 4 \end{pmatrix} = \begin{pmatrix} -2 + \sqrt{3} \\ 1 + 2\sqrt{3} \end{pmatrix}$. La [[rotacion|rotación]]
+    no cambia la distancia al origen.
+  en: $\begin{pmatrix} \frac{\sqrt{3}}{2} & -\frac{1}{2} \\ \frac{1}{2} & \frac{\sqrt{3}}{2} \end{pmatrix}\begin{pmatrix}
+    2 \\ 4 \end{pmatrix} = \begin{pmatrix} -2 + \sqrt{3} \\ 1 + 2\sqrt{3} \end{pmatrix}$. The [[rotacion|rotation]]
+    does not change the distance to the origin.

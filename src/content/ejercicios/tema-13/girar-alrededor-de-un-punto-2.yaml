@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformacion-respecto-de-un-punto
+enunciado:
+  es: ¿Adónde va $(1, 5)$ al girarlo $180°$ alrededor de $(2, 2)$?
+  en: Where does $(1, 5)$ go when rotated by $180°$ about $(2, 2)$?
+respuesta:
+  punto:
+  - '3'
+  - '-1'
+pistas:
+- es: Gira el vector que va del centro al punto.
+  en: Rotate the vector from the centre to the point.
+explicacion:
+  es: El vector del centro al punto es $(-1, 3)$, y girado es $(1, -3)$. Al sumarlo al [[transformacion-respecto-de-un-punto|centro]]
+    sale $(3, -1)$.
+  en: The vector from the centre to the point is $(-1, 3)$, which rotates to $(1, -3)$. Adding it to the
+    [[transformacion-respecto-de-un-punto|centre]] gives $(3, -1)$.

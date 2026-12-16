@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- rotacion-en-el-espacio
+- coordenadas-homogeneas
+enunciado:
+  es: Escribe la matriz $4 \times 4$, en coordenadas homogéneas del espacio, de girar $90°$ alrededor
+    del eje $Z$ y después trasladar el vector $(2, 0, 5)$.
+  en: Write the $4 \times 4$ matrix, in homogeneous coordinates of space, of rotating by $90°$ about the
+    $Z$ axis and then translating by the vector $(2, 0, 5)$.
+respuesta:
+  matriz:
+  - - '0'
+    - '-1'
+    - '0'
+    - '2'
+  - - '1'
+    - '0'
+    - '0'
+    - '0'
+  - - '0'
+    - '0'
+    - '1'
+    - '5'
+  - - '0'
+    - '0'
+    - '0'
+    - '1'
+pistas:
+- es: 'Es como en el plano: parte lineal $3 \times 3$ y la traslación en la última columna.'
+  en: 'It is as in the plane: a $3 \times 3$ linear part and the translation in the last column.'
+explicacion:
+  es: 'La parte lineal es la [[rotacion-en-el-espacio|rotación]] y la última columna, adónde va el origen:
+    $\begin{pmatrix} 0 & -1 & 0 & 2 \\ 1 & 0 & 0 & 0 \\ 0 & 0 & 1 & 5 \\ 0 & 0 & 0 & 1 \end{pmatrix}$.'
+  en: 'The linear part is the [[rotacion-en-el-espacio|rotation]] and the last column, where the origin
+    goes: $\begin{pmatrix} 0 & -1 & 0 & 2 \\ 1 & 0 & 0 & 0 \\ 0 & 0 & 1 & 5 \\ 0 & 0 & 0 & 1 \end{pmatrix}$.'

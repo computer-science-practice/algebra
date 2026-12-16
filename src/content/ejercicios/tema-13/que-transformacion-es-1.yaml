@@ -1,0 +1,91 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reflexion
+enunciado:
+  es: La figura a trazos se transforma en la otra. ¿Con qué transformación?
+  en: The dashed shape is transformed into the other one. By which transformation?
+figura:
+  grafica:
+    descripcion:
+      es: Una figura a trazos con vértices (1, 0), (3, 0), (3, 1), (2, 1), (2, 3) y (1, 3), y su imagen,
+        con vértices (-1, 0), (-3, 0), (-3, 1), (-2, 1), (-2, 3) y (-1, 3).
+      en: A dashed shape with vertices (1, 0), (3, 0), (3, 1), (2, 1), (2, 3) and (1, 3), and its image,
+        with vertices (-1, 0), (-3, 0), (-3, 1), (-2, 1), (-2, 3) and (-1, 3).
+    igual: true
+    x:
+    - -4
+    - 4
+    y:
+    - -1
+    - 4
+    poligonos:
+    - vertices:
+      - - 1.0
+        - 0.0
+      - - 3.0
+        - 0.0
+      - - 3.0
+        - 1.0
+      - - 2.0
+        - 1.0
+      - - 2.0
+        - 3.0
+      - - 1.0
+        - 3.0
+      color: 3
+      discontinuo: true
+    - vertices:
+      - - -1.0
+        - 0.0
+      - - -3.0
+        - 0.0
+      - - -3.0
+        - 1.0
+      - - -2.0
+        - 1.0
+      - - -2.0
+        - 3.0
+      - - -1.0
+        - 3.0
+      color: 1
+opciones:
+- texto:
+    es: Un escalado
+    en: A scaling
+  porque:
+    es: Cambiaría el tamaño desde el origen.
+    en: It would change the size from the origin.
+- texto:
+    es: Un giro
+    en: A rotation
+  porque:
+    es: Giraría la figura sin darle la vuelta.
+    en: It would turn the shape without flipping it.
+- texto:
+    es: Una reflexión
+    en: A reflection
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Un cizallamiento
+    en: A shear
+  porque:
+    es: La figura quedaría inclinada.
+    en: The shape would be slanted.
+- texto:
+    es: Una traslación
+    en: A translation
+  porque:
+    es: La figura solo cambiaría de sitio.
+    en: The shape would only change its place.
+pistas:
+- es: Fíjate en el tamaño, la forma y la orientación.
+  en: Look at the size, the shape and the orientation.
+explicacion:
+  es: 'La imagen es la que daría un espejo en el eje $Y$: es una [[reflexion|reflexión]], y por eso la
+    L queda al revés.'
+  en: 'The image is the one given by a mirror on the $Y$ axis: it is a [[reflexion|reflection]], which
+    is why the L is flipped.'

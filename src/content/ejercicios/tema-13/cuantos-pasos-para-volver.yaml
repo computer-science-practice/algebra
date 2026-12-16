@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- rotacion
+enunciado:
+  es: Un dibujo se gira $50°$ alrededor del origen una y otra vez. ¿Tras cuántos giros vuelve por primera
+    vez a su posición inicial?
+  en: A drawing is rotated by $50°$ about the origin again and again. After how many rotations does it
+    first return to its initial position?
+respuesta:
+  valor: '36'
+pistas:
+- es: Busca el primer múltiplo de $50$ que también lo sea de $360$.
+  en: Find the first multiple of $50$ that is also a multiple of $360$.
+explicacion:
+  es: '$R(50°)^n = R(50n°)$, que es la identidad cuando $50n$ es múltiplo de $360$. El primero es $1800$,
+    con $n = 36$: cinco vueltas completas de la [[rotacion|rotación]].'
+  en: '$R(50°)^n = R(50n°)$, which is the identity when $50n$ is a multiple of $360$. The first one is
+    $1800$, with $n = 36$: five full turns of the [[rotacion|rotation]].'

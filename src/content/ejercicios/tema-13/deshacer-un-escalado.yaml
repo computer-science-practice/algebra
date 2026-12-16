@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- transformacion-inversa
+- escalado
+enunciado:
+  es: Escribe la inversa del escalado $\begin{pmatrix} 2 & 0 \\ 0 & 5 \end{pmatrix}$.
+  en: Write the inverse of the scaling $\begin{pmatrix} 2 & 0 \\ 0 & 5 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - 1/2
+    - '0'
+  - - '0'
+    - 1/5
+pistas:
+- es: Si una coordenada se ha multiplicado por $2$, ¿cómo se recupera?
+  en: If a coordinate has been multiplied by $2$, how is it recovered?
+explicacion:
+  es: 'Se divide cada coordenada entre su factor: la [[transformacion-inversa|inversa]] es el [[escalado|escalado]]
+    $\begin{pmatrix} \frac{1}{2} & 0 \\ 0 & \frac{1}{5} \end{pmatrix}$.'
+  en: 'Divide each coordinate by its factor: the [[transformacion-inversa|inverse]] is the [[escalado|scaling]]
+    $\begin{pmatrix} \frac{1}{2} & 0 \\ 0 & \frac{1}{5} \end{pmatrix}$.'

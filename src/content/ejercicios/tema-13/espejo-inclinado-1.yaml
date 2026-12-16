@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- reflexion
+- transformacion-respecto-de-un-punto
+enunciado:
+  es: Escribe en coordenadas homogéneas la matriz de la reflexión en la recta $y = x + 2$.
+  en: Write in homogeneous coordinates the matrix of the reflection in the line $y = x + 2$.
+respuesta:
+  matriz:
+  - - '0'
+    - '1'
+    - '-2'
+  - - '1'
+    - '0'
+    - '2'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: 'La recta pasa por $(0, 2)$: lleva ese punto al origen.'
+  en: 'The line passes through $(0, 2)$: take that point to the origin.'
+- es: La parte lineal es la reflexión en la recta paralela que pasa por el origen.
+  en: The linear part is the reflection in the parallel line through the origin.
+explicacion:
+  es: La reflexión en la paralela por el origen tiene matriz $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$.
+    Con $P = (0, 2)$, $T_P \, A \, T_{-P} = \begin{pmatrix} 0 & 1 & -2 \\ 1 & 0 & 2 \\ 0 & 0 & 1 \end{pmatrix}$.
+    Los puntos de la recta no se mueven, como en toda [[reflexion|reflexión]].
+  en: The reflection in the parallel line through the origin has matrix $\begin{pmatrix} 0 & 1 \\ 1 &
+    0 \end{pmatrix}$. With $P = (0, 2)$, $T_P \, A \, T_{-P} = \begin{pmatrix} 0 & 1 & -2 \\ 1 & 0 & 2
+    \\ 0 & 0 & 1 \end{pmatrix}$. The points on the line do not move, as in any [[reflexion|reflection]].

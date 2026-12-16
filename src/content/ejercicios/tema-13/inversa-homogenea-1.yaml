@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformacion-inversa
+- coordenadas-homogeneas
+enunciado:
+  es: Escribe la inversa de $\begin{pmatrix} 0 & -1 & 3 \\ 1 & 0 & 1 \\ 0 & 0 & 1 \end{pmatrix}$.
+  en: Write the inverse of $\begin{pmatrix} 0 & -1 & 3 \\ 1 & 0 & 1 \\ 0 & 0 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '0'
+    - '1'
+    - '-1'
+  - - '-1'
+    - '0'
+    - '3'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: Lee la matriz como dos pasos y deshazlos, empezando por el último.
+  en: Read the matrix as two steps and undo them, starting with the last one.
+explicacion:
+  es: 'La matriz gira $90°$ y después traslada $(3, 1)$. La [[transformacion-inversa|inversa]] traslada
+    $(-3, -1)$ y luego gira $-90°$: $\begin{pmatrix} 0 & 1 & -1 \\ -1 & 0 & 3 \\ 0 & 0 & 1 \end{pmatrix}$.'
+  en: 'The matrix rotates by $90°$ and then translates by $(3, 1)$. The [[transformacion-inversa|inverse]]
+    translates by $(-3, -1)$ and then rotates by $-90°$: $\begin{pmatrix} 0 & 1 & -1 \\ -1 & 0 & 3 \\
+    0 & 0 & 1 \end{pmatrix}$.'

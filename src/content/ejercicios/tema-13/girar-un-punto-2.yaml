@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- rotacion
+enunciado:
+  es: ¿Adónde va el punto $(3, -2)$ al girarlo $180°$ alrededor del origen?
+  en: Where does the point $(3, -2)$ go when rotated by $180°$ about the origin?
+respuesta:
+  punto:
+  - '-3'
+  - '2'
+pistas:
+- es: Medio giro lleva cada punto al lado opuesto del origen.
+  en: Half a turn takes each point to the opposite side of the origin.
+explicacion:
+  es: La matriz de la [[rotacion|rotación]] es $\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}$, y $\begin{pmatrix}
+    -1 & 0 \\ 0 & -1 \end{pmatrix}\begin{pmatrix} 3 \\ -2 \end{pmatrix} = \begin{pmatrix} -3 \\ 2 \end{pmatrix}$.
+  en: The matrix of the [[rotacion|rotation]] is $\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}$, and
+    $\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}\begin{pmatrix} 3 \\ -2 \end{pmatrix} = \begin{pmatrix}
+    -3 \\ 2 \end{pmatrix}$.

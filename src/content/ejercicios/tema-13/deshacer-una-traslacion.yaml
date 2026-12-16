@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- transformacion-inversa
+enunciado:
+  es: Escribe la inversa de $\begin{pmatrix} 1 & 0 & 7 \\ 0 & 1 & -2 \\ 0 & 0 & 1 \end{pmatrix}$.
+  en: Write the inverse of $\begin{pmatrix} 1 & 0 & 7 \\ 0 & 1 & -2 \\ 0 & 0 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+    - '-7'
+  - - '0'
+    - '1'
+    - '2'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: 'No hace falta calcular: ¿qué movimiento la deshace?'
+  en: 'No need to calculate: which movement undoes it?'
+explicacion:
+  es: 'La [[transformacion-inversa|inversa]] traslada el vector opuesto, $(-7, 2)$: $\begin{pmatrix} 1
+    & 0 & -7 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}$.'
+  en: 'The [[transformacion-inversa|inverse]] translates by the opposite vector, $(-7, 2)$: $\begin{pmatrix}
+    1 & 0 & -7 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}$.'

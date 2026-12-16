@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rotacion-en-el-espacio
+enunciado:
+  es: La matriz $\begin{pmatrix} 0 & 0 & 1 \\ 0 & 1 & 0 \\ -1 & 0 & 0 \end{pmatrix}$ es un giro de $90°$.
+    ¿Alrededor de qué eje?
+  en: The matrix $\begin{pmatrix} 0 & 0 & 1 \\ 0 & 1 & 0 \\ -1 & 0 & 0 \end{pmatrix}$ is a $90°$ rotation.
+    About which axis?
+opciones:
+- texto:
+    es: El eje $Y$
+    en: The $Y$ axis
+  correcta: true
+  porque:
+    es: $(0, 1, 0)$ se queda igual.
+    en: $(0, 1, 0)$ stays the same.
+- texto:
+    es: El eje $X$
+    en: The $X$ axis
+  porque:
+    es: $(1, 0, 0)$ va a $(0, 0, -1)$.
+    en: $(1, 0, 0)$ goes to $(0, 0, -1)$.
+- texto:
+    es: El eje $Z$
+    en: The $Z$ axis
+  porque:
+    es: $(0, 0, 1)$ va a $(1, 0, 0)$.
+    en: $(0, 0, 1)$ goes to $(1, 0, 0)$.
+- texto:
+    es: La recta $x = y = z$
+    en: The line $x = y = z$
+  porque:
+    es: $(1, 1, 1)$ va a $(1, 1, -1)$.
+    en: $(1, 1, 1)$ goes to $(1, 1, -1)$.
+pistas:
+- es: Busca el vector que no cambia.
+  en: Find the vector that does not change.
+explicacion:
+  es: 'La segunda columna es $(0, 1, 0)$: el eje $Y$ no se mueve. En una [[rotacion-en-el-espacio|rotación
+    en el espacio]], el eje está formado por los puntos que se quedan quietos.'
+  en: 'The second column is $(0, 1, 0)$: the $Y$ axis does not move. In a [[rotacion-en-el-espacio|rotation
+    in space]], the axis is made up of the points that stay still.'
