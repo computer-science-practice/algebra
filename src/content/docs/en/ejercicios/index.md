@@ -25,3 +25,4 @@ you write the result, which is checked by its value and not by how you write it.
 ## Vector spaces
 
 8. [Subspaces, bases and dimension](tema-8/) · [exam](tema-8/examen/)
+9. [Coordinates and change of basis](tema-9/) · [exam](tema-9/examen/)
