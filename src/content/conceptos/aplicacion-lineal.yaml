@@ -1,0 +1,14 @@
+nombre: { es: "Aplicación lineal", en: "Linear map" }
+tipo: definicion
+definicion:
+  es: 'Función entre espacios vectoriales que respeta la suma y el producto por números: da igual operar antes o después de aplicarla.'
+  en: 'A function between vector spaces that respects addition and multiplication by numbers: it makes no difference whether you operate before or after applying it.'
+formula: '$f(a\vec{u} + b\vec{v}) = a f(\vec{u}) + b f(\vec{v})$'
+ejemplo:
+  es: '$f(x, y) = (2x - y, 3y)$ es lineal, y $g(x, y) = (x + 1, y)$ no, porque $g(0, 0) \ne (0, 0)$.'
+  en: '$f(x, y) = (2x - y, 3y)$ is linear, and $g(x, y) = (x + 1, y)$ is not, because $g(0, 0) \ne (0, 0)$.'
+alias: { es: ["transformación lineal", "endomorfismo", "función lineal"], en: ["linear transformation", "endomorphism", "linear function"] }
+relacionados: [matriz-de-una-aplicacion, nucleo, imagen, espacio-vectorial]
+errores:
+  - es: 'Pensar que basta con que $f(\vec{0}) = \vec{0}$: $f(x) = x^2$ lo cumple y no es lineal.'
+    en: 'Thinking that $f(\vec{0}) = \vec{0}$ is enough: $f(x) = x^2$ satisfies it and is not linear.'

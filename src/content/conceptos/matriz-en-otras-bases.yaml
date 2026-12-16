@@ -1,0 +1,14 @@
+nombre: { es: "Matriz de una aplicación en otras bases", en: "Matrix of a map in other bases" }
+tipo: regla
+definicion:
+  es: 'Matriz que recibe las coordenadas en una base $B$ y da las del resultado en otra $B''$. Sus columnas son las imágenes de los vectores de $B$, escritas en $B''$.'
+  en: 'The matrix that takes the coordinates in a basis $B$ and gives those of the result in another basis $B''$. Its columns are the images of the vectors of $B$, written in $B''$.'
+formula: '$M_{B \to B''}(f) = M_{C \to B''} \, A \, M_{B \to C}$'
+ejemplo:
+  es: 'Si $f(\vec{v}_1) = 2\vec{v}_1$ y $f(\vec{v}_2) = \vec{v}_1 + 3\vec{v}_2$, su matriz en la base $\{\vec{v}_1, \vec{v}_2\}$ es $\begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$.'
+  en: 'If $f(\vec{v}_1) = 2\vec{v}_1$ and $f(\vec{v}_2) = \vec{v}_1 + 3\vec{v}_2$, its matrix in the basis $\{\vec{v}_1, \vec{v}_2\}$ is $\begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$.'
+alias: { es: ["matriz respecto de una base", "cambio de base de una aplicación"], en: ["matrix with respect to a basis", "change of basis of a map"] }
+relacionados: [matriz-de-una-aplicacion, matriz-de-cambio-de-base, matrices-semejantes]
+errores:
+  - es: 'Dejar las imágenes en la canónica sin pasarlas a la base de llegada.'
+    en: 'Leaving the images in the standard basis without taking them to the target basis.'

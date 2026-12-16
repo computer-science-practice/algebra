@@ -1,0 +1,14 @@
+nombre: { es: "Matrices semejantes", en: "Similar matrices" }
+tipo: definicion
+definicion:
+  es: 'Dos matrices cuadradas que representan la misma aplicación en bases distintas. Tienen el mismo determinante y el mismo rango.'
+  en: 'Two square matrices that represent the same map in different bases. They have the same determinant and the same rank.'
+formula: '$D = P^{-1} A P$'
+ejemplo:
+  es: '$\begin{pmatrix} 3 & -1 \\ 1 & 1 \end{pmatrix}$ y $\begin{pmatrix} 2 & -1 \\ 0 & 2 \end{pmatrix}$, con $P = \begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}$.'
+  en: '$\begin{pmatrix} 3 & -1 \\ 1 & 1 \end{pmatrix}$ and $\begin{pmatrix} 2 & -1 \\ 0 & 2 \end{pmatrix}$, with $P = \begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}$.'
+alias: { es: ["semejanza de matrices"], en: ["matrix similarity"] }
+relacionados: [matriz-en-otras-bases, matriz-inversa]
+errores:
+  - es: 'Creer que tener el mismo determinante basta para ser semejantes.'
+    en: 'Believing that having the same determinant is enough to be similar.'

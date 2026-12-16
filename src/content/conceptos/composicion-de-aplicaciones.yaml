@@ -1,0 +1,14 @@
+nombre: { es: "Composición de aplicaciones", en: "Composition of maps" }
+tipo: regla
+definicion:
+  es: 'Aplicar una detrás de otra equivale a multiplicar sus matrices; la primera en actuar va a la derecha. La aplicación inversa tiene la matriz inversa.'
+  en: 'Applying one after another is the same as multiplying their matrices; the first to act goes on the right. The inverse map has the inverse matrix.'
+formula: '$(g \circ f)(\vec{x}) = g(f(\vec{x})) = M_g M_f \, \vec{x}$, $M_{f^{-1}} = (M_f)^{-1}$'
+ejemplo:
+  es: 'Con $f(x, y) = (y, x)$ y $g(x, y) = (2x, y)$, $(g \circ f)(x, y) = (2y, x)$.'
+  en: 'With $f(x, y) = (y, x)$ and $g(x, y) = (2x, y)$, $(g \circ f)(x, y) = (2y, x)$.'
+alias: { es: ["aplicación inversa", "encadenar transformaciones"], en: ["inverse map", "chaining transformations"] }
+relacionados: [producto-de-matrices, matriz-inversa, matriz-de-una-aplicacion]
+errores:
+  - es: 'Multiplicar las matrices en el orden en que se aplican, de izquierda a derecha.'
+    en: 'Multiplying the matrices in the order in which they are applied, from left to right.'

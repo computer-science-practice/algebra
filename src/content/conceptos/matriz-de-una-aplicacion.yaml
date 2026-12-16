@@ -1,0 +1,14 @@
+nombre: { es: "Matriz de una aplicación lineal", en: "Matrix of a linear map" }
+tipo: definicion
+definicion:
+  es: 'Matriz que calcula la aplicación con un producto. Sus columnas son las imágenes de los vectores de la base canónica.'
+  en: 'The matrix that computes the map with a product. Its columns are the images of the vectors of the standard basis.'
+formula: '$f(\vec{x}) = A\vec{x}$, $A = \big( f(\vec{e}_1) \mid \dots \mid f(\vec{e}_n) \big)$'
+ejemplo:
+  es: 'La de $f(x, y, z) = (x - z, 2y + z)$ es $\begin{pmatrix} 1 & 0 & -1 \\ 0 & 2 & 1 \end{pmatrix}$.'
+  en: 'That of $f(x, y, z) = (x - z, 2y + z)$ is $\begin{pmatrix} 1 & 0 & -1 \\ 0 & 2 & 1 \end{pmatrix}$.'
+alias: { es: ["matriz asociada", "matriz de una transformación"], en: ["associated matrix", "matrix of a transformation"] }
+relacionados: [aplicacion-lineal, matriz-en-otras-bases, producto-de-matrices]
+errores:
+  - es: 'Poner las imágenes por filas.'
+    en: 'Writing the images as rows.'

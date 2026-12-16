@@ -1,0 +1,14 @@
+nombre: { es: "Inyectiva, sobreyectiva y biyectiva", en: "Injective, surjective and bijective" }
+tipo: regla
+definicion:
+  es: 'Una aplicación lineal es inyectiva si el núcleo es $\{\vec{0}\}$, sobreyectiva si la imagen es todo el espacio de llegada, y biyectiva si cumple las dos cosas.'
+  en: 'A linear map is injective if its kernel is $\{\vec{0}\}$, surjective if its image is the whole target space, and bijective if both hold.'
+formula: '$\operatorname{Ker}(f) = \{\vec{0}\} \iff \operatorname{rg}(A) = n$, $\operatorname{Im}(f) = \mathbb{R}^m \iff \operatorname{rg}(A) = m$'
+ejemplo:
+  es: '$f(x, y) = (x, y, x + y)$ es inyectiva, porque su rango es $2$, y no sobreyectiva, porque no es $3$.'
+  en: '$f(x, y) = (x, y, x + y)$ is injective, because its rank is $2$, and not surjective, because it is not $3$.'
+alias: { es: ["inyectiva", "sobreyectiva", "biyectiva", "suprayectiva", "exhaustiva", "isomorfismo"], en: ["injective", "surjective", "bijective", "one-to-one", "onto", "isomorphism"] }
+relacionados: [nucleo, imagen, teorema-de-la-dimension]
+errores:
+  - es: 'Mirar solo si la matriz es cuadrada: también tiene que tener determinante distinto de cero.'
+    en: 'Only checking whether the matrix is square: its determinant must also be non-zero.'

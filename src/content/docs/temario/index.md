@@ -29,6 +29,6 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 
 ## Aplicaciones lineales
 
-11. Aplicaciones lineales
+11. [Aplicaciones lineales](tema-11/)
 12. Valores propios y diagonalización
 13. Transformaciones geométricas

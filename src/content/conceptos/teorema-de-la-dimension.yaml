@@ -1,0 +1,14 @@
+nombre: { es: "Teorema de la dimensión", en: "Dimension theorem" }
+tipo: teorema
+definicion:
+  es: 'Las dimensiones del núcleo y de la imagen suman la del espacio de partida.'
+  en: 'The dimensions of the kernel and the image add up to that of the starting space.'
+formula: '$\dim \operatorname{Ker}(f) + \dim \operatorname{Im}(f) = n$, $f : \mathbb{R}^n \to \mathbb{R}^m$'
+ejemplo:
+  es: 'Si $f : \mathbb{R}^5 \to \mathbb{R}^3$ tiene rango $3$, su núcleo tiene dimensión $2$.'
+  en: 'If $f : \mathbb{R}^5 \to \mathbb{R}^3$ has rank $3$, its kernel has dimension $2$.'
+alias: { es: ["teorema del rango", "teorema del núcleo y la imagen"], en: ["rank-nullity theorem"] }
+relacionados: [nucleo, imagen, dimension]
+errores:
+  - es: 'Igualar la suma a la dimensión del espacio de llegada.'
+    en: 'Setting the sum equal to the dimension of the target space.'

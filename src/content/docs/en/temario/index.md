@@ -29,6 +29,6 @@ A full explanation of each topic of the subject. Topics are published block by b
 
 ## Linear maps
 
-11. Linear maps
+11. [Linear maps](tema-11/)
 12. Eigenvalues and diagonalisation
 13. Geometric transformations

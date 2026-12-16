@@ -1,0 +1,14 @@
+nombre: { es: "Núcleo", en: "Kernel" }
+tipo: definicion
+definicion:
+  es: 'Conjunto de vectores cuya imagen es el vector cero. Es un subespacio del espacio de partida: las soluciones del sistema homogéneo $A\vec{x} = \vec{0}$.'
+  en: 'The set of vectors whose image is the zero vector. It is a subspace of the starting space: the solutions of the homogeneous system $A\vec{x} = \vec{0}$.'
+formula: '$\operatorname{Ker}(f) = \{\vec{x} : f(\vec{x}) = \vec{0}\}$'
+ejemplo:
+  es: 'El núcleo de $f(x, y) = (x - y, 2x - 2y)$ es $\langle (1, 1) \rangle$.'
+  en: 'The kernel of $f(x, y) = (x - y, 2x - 2y)$ is $\langle (1, 1) \rangle$.'
+alias: { es: ["ker", "espacio nulo"], en: ["ker", "null space"] }
+relacionados: [imagen, teorema-de-la-dimension, sistema-homogeneo, tipos-de-aplicaciones]
+errores:
+  - es: 'Buscarlo en el espacio de llegada.'
+    en: 'Looking for it in the target space.'

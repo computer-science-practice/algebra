@@ -1,0 +1,14 @@
+nombre: { es: "Imagen", en: "Image" }
+tipo: definicion
+definicion:
+  es: 'Conjunto de todos los resultados de la aplicación. Es el subespacio del espacio de llegada que generan las columnas de la matriz, y su dimensión es el rango.'
+  en: 'The set of all the results of the map. It is the subspace of the target space spanned by the columns of the matrix, and its dimension is the rank.'
+formula: '$\operatorname{Im}(f) = \langle f(\vec{e}_1), \dots, f(\vec{e}_n) \rangle$, $\dim \operatorname{Im}(f) = \operatorname{rg}(A)$'
+ejemplo:
+  es: 'La imagen de $f(x, y) = (x - y, 2x - 2y)$ es $\langle (1, 2) \rangle$.'
+  en: 'The image of $f(x, y) = (x - y, 2x - 2y)$ is $\langle (1, 2) \rangle$.'
+alias: { es: ["rango de una aplicación", "recorrido", "espacio de columnas"], en: ["range", "rank of a map", "column space"] }
+relacionados: [nucleo, rango, teorema-de-la-dimension, subespacio-generado]
+errores:
+  - es: 'Tomar como base columnas de la matriz ya escalonada, en lugar de las de la matriz original.'
+    en: 'Taking as a basis columns of the echelon matrix instead of those of the original matrix.'
