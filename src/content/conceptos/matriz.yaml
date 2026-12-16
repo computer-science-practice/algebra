@@ -1,0 +1,14 @@
+nombre: { es: "Matriz", en: "Matrix" }
+tipo: definicion
+definicion:
+  es: 'Tabla rectangular de números, ordenados en filas y columnas. Una matriz $m \times n$ tiene $m$ filas y $n$ columnas, y $a_{ij}$ es el elemento de la fila $i$ y la columna $j$.'
+  en: 'A rectangular table of numbers, arranged in rows and columns. An $m \times n$ matrix has $m$ rows and $n$ columns, and $a_{ij}$ is the entry in row $i$ and column $j$.'
+formula: '$A = (a_{ij})$'
+ejemplo:
+  es: '$A = \begin{pmatrix} 1 & 0 & 4 \\ 2 & 5 & -3 \end{pmatrix}$ es una matriz $2 \times 3$, y $a_{21} = 2$.'
+  en: '$A = \begin{pmatrix} 1 & 0 & 4 \\ 2 & 5 & -3 \end{pmatrix}$ is a $2 \times 3$ matrix, and $a_{21} = 2$.'
+alias: { es: ["matrices", "elemento de una matriz"], en: ["matrices", "entry of a matrix"] }
+relacionados: [matriz-cuadrada, suma-de-matrices, producto-de-matrices]
+errores:
+  - es: 'Cambiar el orden de los índices: en $a_{21}$, el $2$ es la fila y el $1$, la columna.'
+    en: 'Swapping the order of the indices: in $a_{21}$, the $2$ is the row and the $1$, the column.'

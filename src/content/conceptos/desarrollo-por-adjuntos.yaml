@@ -1,0 +1,11 @@
+nombre: { es: "Desarrollo por adjuntos", en: "Cofactor expansion" }
+tipo: metodo
+definicion:
+  es: 'El determinante de una matriz cuadrada es la suma de los elementos de una fila cualquiera, cada uno por su adjunto. También vale con una columna.'
+  en: 'The determinant of a square matrix is the sum of the entries of any row, each multiplied by its cofactor. It also works with a column.'
+formula: '$|A| = a_{i1}A_{i1} + a_{i2}A_{i2} + \dots + a_{in}A_{in}$'
+ejemplo:
+  es: 'Por la primera fila, $\begin{vmatrix} 2 & 0 & 0 \\ 5 & 1 & 4 \\ 3 & 2 & 9 \end{vmatrix} = 2 \cdot \begin{vmatrix} 1 & 4 \\ 2 & 9 \end{vmatrix} = 2$.'
+  en: 'Along the first row, $\begin{vmatrix} 2 & 0 & 0 \\ 5 & 1 & 4 \\ 3 & 2 & 9 \end{vmatrix} = 2 \cdot \begin{vmatrix} 1 & 4 \\ 2 & 9 \end{vmatrix} = 2$.'
+alias: { es: ["desarrollo de Laplace"], en: ["Laplace expansion"] }
+relacionados: [adjunto, determinante, propiedades-de-los-determinantes]

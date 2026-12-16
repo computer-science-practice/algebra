@@ -1,0 +1,10 @@
+nombre: { es: "Ecuación matricial", en: "Matrix equation" }
+tipo: metodo
+definicion:
+  es: 'Ecuación cuya incógnita es una matriz. Si $A$ tiene inversa, la solución de $A \cdot X = B$ es $X = A^{-1} \cdot B$, y la de $X \cdot A = B$, $X = B \cdot A^{-1}$.'
+  en: 'An equation whose unknown is a matrix. If $A$ has an inverse, the solution of $A \cdot X = B$ is $X = A^{-1} \cdot B$, and that of $X \cdot A = B$ is $X = B \cdot A^{-1}$.'
+formula: '$A X = B \iff X = A^{-1} B$'
+relacionados: [matriz-inversa, producto-de-matrices]
+errores:
+  - es: 'Poner $A^{-1}$ en el lado equivocado: el producto de matrices no se puede cambiar de orden.'
+    en: 'Putting $A^{-1}$ on the wrong side: the order of a matrix product cannot be changed.'

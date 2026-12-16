@@ -1,0 +1,15 @@
+nombre: { es: "Propiedades de los determinantes", en: "Properties of determinants" }
+tipo: regla
+definicion:
+  es: 'Al cambiar dos filas, el determinante cambia de signo. Al multiplicar una fila por $k$, queda multiplicado por $k$. Al sumar a una fila un múltiplo de otra, no cambia. Lo mismo pasa con las columnas.'
+  en: 'Swapping two rows changes the sign of the determinant. Multiplying a row by $k$ multiplies it by $k$. Adding a multiple of one row to another leaves it unchanged. The same holds for columns.'
+formula: '$|A \cdot B| = |A| \cdot |B|, \quad |A^T| = |A|, \quad |kA| = k^n |A|$'
+ejemplo:
+  es: 'Si $A$ es de orden $3$ y $|A| = 5$, entonces $|2A| = 2^3 \cdot 5 = 40$.'
+  en: 'If $A$ has order $3$ and $|A| = 5$, then $|2A| = 2^3 \cdot 5 = 40$.'
+relacionados: [determinante, desarrollo-por-adjuntos]
+errores:
+  - es: 'Escribir $|2A| = 2|A|$: el $2$ multiplica a todas las filas, así que sale una vez por cada una.'
+    en: 'Writing $|2A| = 2|A|$: the $2$ multiplies every row, so it comes out once for each of them.'
+  - es: 'Escribir $|A + B| = |A| + |B|$: en general es falso.'
+    en: 'Writing $|A + B| = |A| + |B|$: in general it is false.'

@@ -1,0 +1,14 @@
+nombre: { es: "Suma de matrices y producto por un número", en: "Matrix addition and scalar multiplication" }
+tipo: regla
+definicion:
+  es: 'Dos matrices del mismo tamaño se suman elemento a elemento. Para multiplicar una matriz por un número, se multiplican todos sus elementos por él.'
+  en: 'Two matrices of the same size are added entry by entry. To multiply a matrix by a number, multiply all its entries by it.'
+formula: '$A + B = (a_{ij} + b_{ij}), \quad kA = (k\,a_{ij})$'
+ejemplo:
+  es: '$2\begin{pmatrix} 1 & 3 \\ 0 & -1 \end{pmatrix} = \begin{pmatrix} 2 & 6 \\ 0 & -2 \end{pmatrix}$.'
+  en: '$2\begin{pmatrix} 1 & 3 \\ 0 & -1 \end{pmatrix} = \begin{pmatrix} 2 & 6 \\ 0 & -2 \end{pmatrix}$.'
+alias: { es: ["producto por un escalar"], en: ["scalar multiple"] }
+relacionados: [matriz, producto-de-matrices]
+errores:
+  - es: 'Sumar matrices de distinto tamaño: no se puede.'
+    en: 'Adding matrices of different sizes: it cannot be done.'

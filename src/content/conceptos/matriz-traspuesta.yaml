@@ -1,0 +1,14 @@
+nombre: { es: "Matriz traspuesta", en: "Transpose" }
+tipo: definicion
+definicion:
+  es: 'La traspuesta de $A$, $A^T$, es la matriz que sale al cambiar filas por columnas: la primera fila de $A$ es la primera columna de $A^T$. Una matriz cuadrada que es igual a su traspuesta se llama simétrica.'
+  en: 'The transpose of $A$, $A^T$, is the matrix obtained by swapping rows and columns: the first row of $A$ is the first column of $A^T$. A square matrix equal to its transpose is called symmetric.'
+formula: '$(A \cdot B)^T = B^T \cdot A^T$'
+ejemplo:
+  es: '$\begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \end{pmatrix}^T = \begin{pmatrix} 1 & 4 \\ 2 & 5 \\ 3 & 6 \end{pmatrix}$.'
+  en: '$\begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \end{pmatrix}^T = \begin{pmatrix} 1 & 4 \\ 2 & 5 \\ 3 & 6 \end{pmatrix}$.'
+alias: { es: ["matriz transpuesta", "matriz simétrica"], en: ["transposed matrix", "symmetric matrix"] }
+relacionados: [matriz, producto-de-matrices]
+errores:
+  - es: 'Olvidar que el orden cambia: $(A \cdot B)^T$ es $B^T \cdot A^T$, no $A^T \cdot B^T$.'
+    en: 'Forgetting that the order changes: $(A \cdot B)^T$ is $B^T \cdot A^T$, not $A^T \cdot B^T$.'

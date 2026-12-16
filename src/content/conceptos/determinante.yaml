@@ -1,0 +1,14 @@
+nombre: { es: "Determinante", en: "Determinant" }
+tipo: definicion
+definicion:
+  es: 'Número asociado a una matriz cuadrada. Para orden $2$ es $ad - bc$, y para órdenes mayores se calcula con la regla de Sarrus (orden $3$) o desarrollando por una fila o una columna. Es distinto de cero justo cuando la matriz tiene inversa.'
+  en: 'A number associated with a square matrix. For order $2$ it is $ad - bc$, and for larger orders it is found with the rule of Sarrus (order $3$) or by expanding along a row or a column. It is non-zero exactly when the matrix has an inverse.'
+formula: '$\begin{vmatrix} a & b \\ c & d \end{vmatrix} = ad - bc$'
+ejemplo:
+  es: '$\begin{vmatrix} 3 & 2 \\ 1 & 4 \end{vmatrix} = 12 - 2 = 10$.'
+  en: '$\begin{vmatrix} 3 & 2 \\ 1 & 4 \end{vmatrix} = 12 - 2 = 10$.'
+alias: { es: ["det"], en: ["det"] }
+relacionados: [regla-de-sarrus, desarrollo-por-adjuntos, propiedades-de-los-determinantes, matriz-inversa]
+errores:
+  - es: 'Calcular el determinante de una matriz que no es cuadrada: no existe.'
+    en: 'Working out the determinant of a matrix that is not square: it does not exist.'

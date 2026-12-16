@@ -16,7 +16,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 
 ## Matrices y sistemas
 
-4. Matrices y determinantes
+4. [Matrices y determinantes](tema-4/)
 5. Rango de una matriz
 6. Sistemas de ecuaciones lineales
 7. Rectas y planos

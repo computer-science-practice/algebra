@@ -1,0 +1,14 @@
+nombre: { es: "Matriz inversa", en: "Inverse matrix" }
+tipo: definicion
+definicion:
+  es: 'La inversa de una matriz cuadrada $A$ es la matriz $A^{-1}$ que cumple $A \cdot A^{-1} = A^{-1} \cdot A = I$. Existe solo si $|A| \ne 0$, y entonces es única.'
+  en: 'The inverse of a square matrix $A$ is the matrix $A^{-1}$ with $A \cdot A^{-1} = A^{-1} \cdot A = I$. It exists only if $|A| \ne 0$, and then it is unique.'
+formula: '$A^{-1} = \dfrac{1}{|A|} (\operatorname{adj} A)^T$'
+ejemplo:
+  es: 'La inversa de $\begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix}$ es $\begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$.'
+  en: 'The inverse of $\begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix}$ is $\begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$.'
+alias: { es: ["matriz invertible", "matriz regular", "matriz singular"], en: ["invertible matrix", "non-singular matrix", "singular matrix"] }
+relacionados: [determinante, adjunto, ecuacion-matricial]
+errores:
+  - es: 'Olvidar trasponer la matriz de adjuntos.'
+    en: 'Forgetting to transpose the matrix of cofactors.'

@@ -1,0 +1,16 @@
+nombre: { es: "Producto de matrices", en: "Matrix product" }
+tipo: regla
+definicion:
+  es: 'Si $A$ tiene tantas columnas como filas tiene $B$, el elemento de la fila $i$ y la columna $j$ de $A \cdot B$ es la suma de los productos de la fila $i$ de $A$ por la columna $j$ de $B$, elemento a elemento.'
+  en: 'If $A$ has as many columns as $B$ has rows, the entry in row $i$ and column $j$ of $A \cdot B$ is the sum of the products of row $i$ of $A$ and column $j$ of $B$, entry by entry.'
+formula: '$(m \times n) \cdot (n \times p) = m \times p$'
+ejemplo:
+  es: '$\begin{pmatrix} 1 & 2 \\ 0 & 3 \end{pmatrix} \begin{pmatrix} 4 \\ 5 \end{pmatrix} = \begin{pmatrix} 14 \\ 15 \end{pmatrix}$.'
+  en: '$\begin{pmatrix} 1 & 2 \\ 0 & 3 \end{pmatrix} \begin{pmatrix} 4 \\ 5 \end{pmatrix} = \begin{pmatrix} 14 \\ 15 \end{pmatrix}$.'
+alias: { es: ["multiplicar matrices"], en: ["matrix multiplication"] }
+relacionados: [matriz, suma-de-matrices, matriz-inversa]
+errores:
+  - es: 'Cambiar el orden: en general, $A \cdot B$ y $B \cdot A$ son distintas, y a veces solo existe una de las dos.'
+    en: 'Swapping the order: in general, $A \cdot B$ and $B \cdot A$ are different, and sometimes only one of them exists.'
+  - es: 'Multiplicar elemento a elemento, como en la suma.'
+    en: 'Multiplying entry by entry, as in addition.'

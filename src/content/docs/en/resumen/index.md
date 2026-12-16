@@ -16,7 +16,7 @@ A condensed version of each topic, meant for revision.
 
 ## Matrices and systems
 
-4. Matrices and determinants
+4. [Matrices and determinants](tema-4/)
 5. Rank of a matrix
 6. Systems of linear equations
 7. Lines and planes

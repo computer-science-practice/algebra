@@ -1,0 +1,13 @@
+nombre: { es: "Regla de Sarrus", en: "Rule of Sarrus" }
+tipo: regla
+definicion:
+  es: 'Forma de calcular un determinante de orden $3$: se suman los productos de las tres diagonales que bajan hacia la derecha y se restan los de las tres que bajan hacia la izquierda.'
+  en: 'A way to find a determinant of order $3$: add the products of the three diagonals going down to the right and subtract those of the three going down to the left.'
+formula: '$\begin{vmatrix} a & b & c \\ d & e & f \\ g & h & i \end{vmatrix} = aei + bfg + cdh - ceg - bdi - afh$'
+ejemplo:
+  es: '$\begin{vmatrix} 1 & 2 & 0 \\ 0 & 1 & 3 \\ 2 & 0 & 1 \end{vmatrix} = 1 + 12 + 0 - 0 - 0 - 0 = 13$.'
+  en: '$\begin{vmatrix} 1 & 2 & 0 \\ 0 & 1 & 3 \\ 2 & 0 & 1 \end{vmatrix} = 1 + 12 + 0 - 0 - 0 - 0 = 13$.'
+relacionados: [determinante, desarrollo-por-adjuntos]
+errores:
+  - es: 'Usarla con matrices de orden $4$: solo vale para orden $3$.'
+    en: 'Using it with matrices of order $4$: it only works for order $3$.'
