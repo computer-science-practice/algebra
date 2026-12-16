@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz-de-cambio-de-base
+enunciado:
+  es: ¿Qué hay en la primera columna de la matriz de cambio de $B$ a $B'$?
+  en: What is in the first column of the change matrix from $B$ to $B'$?
+opciones:
+- texto:
+    es: La primera coordenada de cada vector de $B$
+    en: The first coordinate of each vector of $B$
+  porque:
+    es: Eso sería una fila.
+    en: That would be a row.
+- texto:
+    es: El primer vector de $B'$, escrito en $B$
+    en: The first vector of $B'$, written in $B$
+  porque:
+    es: Esa es la matriz del cambio contrario.
+    en: That is the matrix of the opposite change.
+- texto:
+    es: El primer vector de $B$, escrito en $B'$
+    en: The first vector of $B$, written in $B'$
+  correcta: true
+  porque:
+    es: Es a donde va $(1, 0, \dots, 0)$.
+    en: It is where $(1, 0, \dots, 0)$ goes.
+- texto:
+    es: El primer vector de $B$, escrito en la canónica
+    en: The first vector of $B$, written in the standard basis
+  porque:
+    es: Solo si $B'$ es la canónica.
+    en: Only if $B'$ is the standard basis.
+pistas:
+- es: Multiplica la matriz por $(1, 0, \dots, 0)$.
+  en: Multiply the matrix by $(1, 0, \dots, 0)$.
+explicacion:
+  es: $(1, 0, \dots, 0)$ son las coordenadas en $B$ de su primer vector, y la [[matriz-de-cambio-de-base|matriz]]
+    da las que tiene en $B'$.
+  en: $(1, 0, \dots, 0)$ are the coordinates in $B$ of its first vector, and the [[matriz-de-cambio-de-base|matrix]]
+    gives those in $B'$.

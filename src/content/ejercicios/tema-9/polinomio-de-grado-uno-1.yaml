@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas
+enunciado:
+  es: Calcula las coordenadas de $5 + 3x$ en la base $\{1 + x, \ -1 + x\}$ de los polinomios de grado
+    menor o igual que $1$.
+  en: Find the coordinates of $5 + 3x$ in the basis $\{1 + x, \ -1 + x\}$ of the polynomials of degree
+    at most $1$.
+respuesta:
+  punto:
+  - '4'
+  - '-1'
+pistas:
+- es: Multiplica el primero por $a$ y el segundo por $b$, y suma.
+  en: Multiply the first by $a$ and the second by $b$, and add.
+- es: Iguala los términos independientes y los coeficientes de $x$.
+  en: Match the constant terms and the coefficients of $x$.
+explicacion:
+  es: 'Sale el sistema $\left\{\begin{aligned} a - b &= 5 \\ a + b &= 3 \end{aligned}\right.$, con solución
+    $(4, -1)$: son las [[coordenadas|coordenadas]].'
+  en: 'We get the system $\left\{\begin{aligned} a - b &= 5 \\ a + b &= 3 \end{aligned}\right.$, with
+    solution $(4, -1)$: they are the [[coordenadas|coordinates]].'

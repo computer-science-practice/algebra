@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas
+enunciado:
+  es: $\vec{v}_1 = (1, 2)$, y en la base $B = \{\vec{v}_1, \vec{v}_2\}$ el vector $(5, 4)$ tiene coordenadas
+    $(1, 2)$. Calcula $\vec{v}_2$.
+  en: $\vec{v}_1 = (1, 2)$, and in the basis $B = \{\vec{v}_1, \vec{v}_2\}$ the vector $(5, 4)$ has coordinates
+    $(1, 2)$. Find $\vec{v}_2$.
+respuesta:
+  punto:
+  - '2'
+  - '1'
+etiqueta:
+  es: $\vec{v}_2 =$
+  en: $\vec{v}_2 =$
+pistas:
+- es: Escribe la combinación que dicen las coordenadas.
+  en: Write the combination given by the coordinates.
+- es: Despeja $\vec{v}_2$.
+  en: Solve for $\vec{v}_2$.
+explicacion:
+  es: $\vec{v}_1 + 2\vec{v}_2 = (5, 4)$ da $\vec{v}_2 = (2, 1)$. Es lo que significan las [[coordenadas|coordenadas]].
+  en: $\vec{v}_1 + 2\vec{v}_2 = (5, 4)$ gives $\vec{v}_2 = (2, 1)$. That is what the [[coordenadas|coordinates]]
+    mean.

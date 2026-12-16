@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: En $\{\vec{v}_1, \vec{v}_2\}$, un vector tiene coordenadas $(4, 7)$. ¿Cuáles tiene en $\{\vec{v}_2,
+    \vec{v}_1\}$?
+  en: In $\{\vec{v}_1, \vec{v}_2\}$, a vector has coordinates $(4, 7)$. What are they in $\{\vec{v}_2,
+    \vec{v}_1\}$?
+opciones:
+- texto:
+    es: Las coordenadas $(7, 4)$
+    en: The coordinates $(7, 4)$
+  correcta: true
+  porque:
+    es: El $7$ acompaña a $\vec{v}_2$, que ahora va primero.
+    en: The $7$ goes with $\vec{v}_2$, which now comes first.
+- texto:
+    es: Las coordenadas $(-4, -7)$
+    en: The coordinates $(-4, -7)$
+  porque:
+    es: Cambiar el orden no cambia los signos.
+    en: Changing the order does not change the signs.
+- texto:
+    es: Las coordenadas $(-7, -4)$
+    en: The coordinates $(-7, -4)$
+  porque:
+    es: Cambiar el orden no cambia los signos.
+    en: Changing the order does not change the signs.
+- texto:
+    es: Las mismas, $(4, 7)$
+    en: The same, $(4, 7)$
+  porque:
+    es: Serían $4\vec{v}_2 + 7\vec{v}_1$, otro vector.
+    en: That would be $4\vec{v}_2 + 7\vec{v}_1$, another vector.
+pistas:
+- es: El vector es $4\vec{v}_1 + 7\vec{v}_2$.
+  en: The vector is $4\vec{v}_1 + 7\vec{v}_2$.
+explicacion:
+  es: 'En una base importa el orden: dice a qué vector acompaña cada [[coordenadas|coordenada]].'
+  en: 'The order matters in a basis: it says which vector each [[coordenadas|coordinate]] goes with.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cambio-entre-dos-bases
+enunciado:
+  es: $B$ y $B'$ son bases de $\mathbb{R}^3$, y $M_{B \to B'}$ es la matriz identidad. ¿Qué se puede asegurar?
+  en: $B$ and $B'$ are bases of $\mathbb{R}^3$, and $M_{B \to B'}$ is the identity matrix. What can be
+    said for sure?
+opciones:
+- texto:
+    es: Que son la misma base, en el mismo orden
+    en: They are the same basis, in the same order
+  correcta: true
+  porque:
+    es: Cada vector de $B$ es el que ocupa su lugar en $B'$.
+    en: Each vector of $B$ is the one in its place in $B'$.
+- texto:
+    es: Que las dos son la canónica
+    en: Both are the standard basis
+  porque:
+    es: Pueden ser otra, la misma en los dos casos.
+    en: They may be another one, the same in both cases.
+- texto:
+    es: Nada, depende del vector
+    en: Nothing, it depends on the vector
+  porque:
+    es: La matriz no depende del vector.
+    en: The matrix does not depend on the vector.
+- texto:
+    es: Que tienen los mismos vectores, en algún orden
+    en: They have the same vectors, in some order
+  porque:
+    es: Con otro orden, la matriz no sería $I$.
+    en: With a different order, the matrix would not be $I$.
+pistas:
+- es: Lee las columnas de la identidad.
+  en: Read the columns of the identity.
+explicacion:
+  es: 'La columna $j$ dice que el vector $j$ de $B$ es el vector $j$ de $B''$: no hay ningún [[cambio-entre-dos-bases|cambio]].'
+  en: 'Column $j$ says that vector $j$ of $B$ is vector $j$ of $B''$: there is no [[cambio-entre-dos-bases|change]]
+    at all.'

@@ -1,0 +1,56 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: En la figura, $B = \{\vec{v}_1, \vec{v}_2\}$ es una base. ¿Qué coordenadas tiene $\vec{x}$ en $B$?
+  en: In the figure, $B = \{\vec{v}_1, \vec{v}_2\}$ is a basis. What are the coordinates of $\vec{x}$
+    in $B$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Tres vectores desde el origen: v₁ llega a (1, 1), v₂ a (1, -1) y x a (4, 2).'
+      en: 'Three vectors from the origin: v₁ reaches (1, 1), v₂ (1, -1) and x (4, 2).'
+    x:
+    - -5
+    - 5
+    y:
+    - -5
+    - 5
+    igual: true
+    vectores:
+    - hasta:
+      - 1.0
+      - 1.0
+      color: 2
+      etiqueta: v₁
+      lado: 'no'
+    - hasta:
+      - 1.0
+      - -1.0
+      color: 3
+      etiqueta: v₂
+      lado: se
+    - hasta:
+      - 4.0
+      - 2.0
+      color: 1
+      etiqueta: x
+      lado: ne
+respuesta:
+  punto:
+  - '3'
+  - '1'
+etiqueta:
+  es: $[\vec{x}]_B =$
+  en: $[\vec{x}]_B =$
+pistas:
+- es: Lee las coordenadas canónicas de los tres vectores.
+  en: Read the standard coordinates of the three vectors.
+- es: ¿Cuántas veces hay que avanzar $\vec{v}_1$ y cuántas $\vec{v}_2$?
+  en: How many times must you move $\vec{v}_1$ and how many $\vec{v}_2$?
+explicacion:
+  es: $\vec{v}_1 = (1, 1)$, $\vec{v}_2 = (1, -1)$ y $\vec{x} = (4, 2) = 3\vec{v}_1 + \vec{v}_2$. Las [[coordenadas|coordenadas]]
+    son $(3, 1)$.
+  en: $\vec{v}_1 = (1, 1)$, $\vec{v}_2 = (1, -1)$ and $\vec{x} = (4, 2) = 3\vec{v}_1 + \vec{v}_2$. The
+    [[coordenadas|coordinates]] are $(3, 1)$.

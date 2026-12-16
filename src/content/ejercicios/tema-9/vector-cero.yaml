@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: ¿Verdadero o falso? El vector $\vec{0}$ tiene las mismas coordenadas en todas las bases.
+  en: True or false? The vector $\vec{0}$ has the same coordinates in every basis.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: ¿Qué combinación de una base da $\vec{0}$?
+  en: Which combination of a basis gives $\vec{0}$?
+explicacion:
+  es: 'Como los vectores de una base son independientes, la única combinación que da $\vec{0}$ tiene todos
+    los coeficientes a cero: sus [[coordenadas|coordenadas]] son siempre $(0, \dots, 0)$.'
+  en: 'Since the vectors of a basis are independent, the only combination that gives $\vec{0}$ has all
+    coefficients equal to zero: its [[coordenadas|coordinates]] are always $(0, \dots, 0)$.'

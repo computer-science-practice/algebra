@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas
+- cambio-a-la-canonica
+enunciado:
+  es: En $B = \{(1, 1), (1, 2)\}$, $[\vec{x}]_B = (2, 1)$ y $[\vec{y}]_B = (1, -1)$. ¿Qué vector es $\vec{x}
+    + 3\vec{y}$, en la canónica?
+  en: In $B = \{(1, 1), (1, 2)\}$, $[\vec{x}]_B = (2, 1)$ and $[\vec{y}]_B = (1, -1)$. Which vector is
+    $\vec{x} + 3\vec{y}$, in the standard basis?
+respuesta:
+  punto:
+  - '3'
+  - '1'
+pistas:
+- es: Opera primero con las coordenadas.
+  en: Operate with the coordinates first.
+- es: Después, pasa el resultado a la canónica.
+  en: Then take the result to the standard basis.
+explicacion:
+  es: En $B$ tiene coordenadas $(5, -2)$, y $\begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} \begin{pmatrix}
+    5 \\ -2 \end{pmatrix} = \begin{pmatrix} 3 \\ 1 \end{pmatrix}$. Es el cambio [[cambio-a-la-canonica|a
+    la canónica]].
+  en: In $B$ it has coordinates $(5, -2)$, and $\begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} \begin{pmatrix}
+    5 \\ -2 \end{pmatrix} = \begin{pmatrix} 3 \\ 1 \end{pmatrix}$. It is the change [[cambio-a-la-canonica|to
+    the standard basis]].

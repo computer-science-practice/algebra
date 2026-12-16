@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambio-desde-la-canonica
+- inversa-por-gauss
+enunciado:
+  es: Calcula la matriz de cambio de la canónica a la base $B = \{(1, 0, 1), (2, 1, 1), (1, 1, 1)\}$.
+  en: Find the change matrix from the standard basis to the basis $B = \{(1, 0, 1), (2, 1, 1), (1, 1,
+    1)\}$.
+respuesta:
+  matriz:
+  - - '0'
+    - '-1'
+    - '1'
+  - - '1'
+    - '0'
+    - '-1'
+  - - '-1'
+    - '1'
+    - '1'
+etiqueta:
+  es: $M_{C \to B} =$
+  en: $M_{C \to B} =$
+pistas:
+- es: Es la inversa de la matriz con los vectores de $B$ en columnas.
+  en: It is the inverse of the matrix with the vectors of $B$ as columns.
+- es: 'Con Gauss: escribe $I$ a la derecha y llega a $I$ a la izquierda.'
+  en: 'With Gaussian elimination: write $I$ on the right and reach $I$ on the left.'
+explicacion:
+  es: 'La inversa de $\begin{pmatrix} 1 & 2 & 1 \\ 0 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$ es $\begin{pmatrix}
+    0 & -1 & 1 \\ 1 & 0 & -1 \\ -1 & 1 & 1 \end{pmatrix}$: es el cambio [[cambio-desde-la-canonica|desde
+    la canónica]].'
+  en: 'The inverse of $\begin{pmatrix} 1 & 2 & 1 \\ 0 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$ is $\begin{pmatrix}
+    0 & -1 & 1 \\ 1 & 0 & -1 \\ -1 & 1 & 1 \end{pmatrix}$: it is the change [[cambio-desde-la-canonica|from
+    the standard basis]].'

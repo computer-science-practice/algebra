@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cambio-entre-dos-bases
+enunciado:
+  es: $M_{B \to B'} = M_{B' \to B}$ y las bases son distintas. ¿Qué cumple esa matriz, $M$?
+  en: $M_{B \to B'} = M_{B' \to B}$ and the bases are different. What does that matrix, $M$, satisfy?
+opciones:
+- texto:
+    es: Que $|M| = 0$
+    en: That $|M| = 0$
+  porque:
+    es: Una matriz de cambio tiene inversa.
+    en: A change matrix has an inverse.
+- texto:
+    es: Que $M^T = M$
+    en: That $M^T = M$
+  porque:
+    es: 'No hace falta: $\begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix}$ sirve.'
+    en: 'Not necessary: $\begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix}$ works.'
+- texto:
+    es: Que $M = I$
+    en: That $M = I$
+  porque:
+    es: Entonces las bases serían la misma.
+    en: Then the bases would be the same.
+- texto:
+    es: Que $M^2 = I$
+    en: That $M^2 = I$
+  correcta: true
+  porque:
+    es: Ir y volver no cambia nada.
+    en: Going and coming back changes nothing.
+pistas:
+- es: Los dos cambios son inversos uno del otro.
+  en: The two changes are inverses of each other.
+explicacion:
+  es: '$M_{B'' \to B} = (M_{B \to B''})^{-1}$, así que $M = M^{-1}$ y $M^2 = I$. Pasa, por ejemplo, al
+    cambiar de orden dos vectores: es un [[cambio-entre-dos-bases|cambio entre dos bases]] que se deshace
+    solo.'
+  en: '$M_{B'' \to B} = (M_{B \to B''})^{-1}$, so $M = M^{-1}$ and $M^2 = I$. It happens, for example,
+    when swapping two vectors: a [[cambio-entre-dos-bases|change between two bases]] that undoes itself.'

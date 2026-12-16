@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- coordenadas
+enunciado:
+  es: ¿Puede un vector tener las mismas coordenadas en dos bases distintas?
+  en: Can a vector have the same coordinates in two different bases?
+opciones:
+- texto:
+    es: Sí, por ejemplo $(1, 0)$ en $\{(1, 0), (0, 1)\}$ y en $\{(1, 0), (1, 1)\}$
+    en: Yes, for example $(1, 0)$ in $\{(1, 0), (0, 1)\}$ and in $\{(1, 0), (1, 1)\}$
+  correcta: true
+  porque:
+    es: En las dos es $1$ vez el primero.
+    en: In both it is $1$ times the first.
+- texto:
+    es: No, porque las coordenadas de un vector son únicas en todas las bases
+    en: No, because the coordinates of a vector are unique across all bases
+  porque:
+    es: Son únicas en cada base.
+    en: They are unique in each basis.
+- texto:
+    es: No, solo el vector cero tiene las mismas coordenadas en dos bases distintas
+    en: No, only the zero vector has the same coordinates in two different bases
+  porque:
+    es: 'Hay más: basta con que compartan un vector.'
+    en: 'There are more: it is enough for them to share a vector.'
+- texto:
+    es: Sí, todos los vectores las tienen iguales en todas las bases
+    en: Yes, all vectors have the same ones in every basis
+  porque:
+    es: Entonces no haría falta cambiar de base.
+    en: Then there would be no need to change basis.
+pistas:
+- es: Busca dos bases que compartan un vector.
+  en: Look for two bases that share a vector.
+explicacion:
+  es: Si $\vec{v}_1$ es el primer vector de las dos, sus [[coordenadas|coordenadas]] son $(1, 0)$ en ambas.
+  en: If $\vec{v}_1$ is the first vector of both, its [[coordenadas|coordinates]] are $(1, 0)$ in both.

@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas-en-un-subespacio
+enunciado:
+  es: $B = \{(1, 0, 0, 1), (0, 1, 0, 1), (0, 0, 1, 1)\}$ es una base de un subespacio. ¿Qué coordenadas
+    tiene en ella $\vec{x} = (1, -2, 4, 3)$?
+  en: $B = \{(1, 0, 0, 1), (0, 1, 0, 1), (0, 0, 1, 1)\}$ is a basis of a subspace. What are the coordinates
+    of $\vec{x} = (1, -2, 4, 3)$ in it?
+respuesta:
+  punto:
+  - '1'
+  - '-2'
+  - '4'
+etiqueta:
+  es: $[\vec{x}]_B =$
+  en: $[\vec{x}]_B =$
+pistas:
+- es: Son $3$ números, uno por cada vector de $B$.
+  en: They are $3$ numbers, one for each vector of $B$.
+- es: 'Hay $4$ ecuaciones: con $3$ salen, y la otra sirve para comprobar.'
+  en: 'There are $4$ equations: $3$ give them, and the other is a check.'
+explicacion:
+  es: $(1, -2, 4, 3) = 1(1, 0, 0, 1) + (-2)(0, 1, 0, 1) + 4(0, 0, 1, 1)$. Las [[coordenadas-en-un-subespacio|coordenadas
+    en el subespacio]] son $(1, -2, 4)$.
+  en: $(1, -2, 4, 3) = 1(1, 0, 0, 1) + (-2)(0, 1, 0, 1) + 4(0, 0, 1, 1)$. The [[coordenadas-en-un-subespacio|coordinates
+    in the subspace]] are $(1, -2, 4)$.

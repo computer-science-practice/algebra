@@ -1,0 +1,56 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambio-desde-la-canonica
+- cambio-a-la-canonica
+enunciado:
+  es: Los vectores de la figura forman la base $B = \{\vec{v}_1, \vec{v}_2\}$. Escribe la matriz que pasa
+    de la canónica a $B$.
+  en: The vectors in the figure form the basis $B = \{\vec{v}_1, \vec{v}_2\}$. Write the matrix that goes
+    from the standard basis to $B$.
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos vectores desde el origen: v₁ llega a (3, 1) y v₂, a (1, 2).'
+      en: 'Two vectors from the origin: v₁ reaches (3, 1) and v₂, (1, 2).'
+    x:
+    - -3
+    - 4
+    y:
+    - -1
+    - 3
+    igual: true
+    vectores:
+    - hasta:
+      - 3.0
+      - 1.0
+      color: 2
+      etiqueta: v₁
+      lado: se
+    - hasta:
+      - 1.0
+      - 2.0
+      color: 3
+      etiqueta: v₂
+      lado: 'no'
+respuesta:
+  matriz:
+  - - 2/5
+    - -1/5
+  - - -1/5
+    - 3/5
+etiqueta:
+  es: $M_{C \to B} =$
+  en: $M_{C \to B} =$
+pistas:
+- es: 'Lee los dos vectores y ponlos en columnas: esa matriz va de $B$ a la canónica.'
+  en: 'Read the two vectors and write them as columns: that matrix goes from $B$ to the standard basis.'
+- es: La que se pide es la inversa.
+  en: The one we want is its inverse.
+explicacion:
+  es: $\vec{v}_1 = (3, 1)$ y $\vec{v}_2 = (1, 2)$. La matriz es $\begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}^{-1}
+    = \frac{1}{5} \begin{pmatrix} 2 & -1 \\ -1 & 3 \end{pmatrix}$, el cambio [[cambio-desde-la-canonica|desde
+    la canónica]].
+  en: $\vec{v}_1 = (3, 1)$ and $\vec{v}_2 = (1, 2)$. The matrix is $\begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}^{-1}
+    = \frac{1}{5} \begin{pmatrix} 2 & -1 \\ -1 & 3 \end{pmatrix}$, the change [[cambio-desde-la-canonica|from
+    the standard basis]].

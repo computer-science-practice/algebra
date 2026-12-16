@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas
+- cambio-a-la-canonica
+enunciado:
+  es: En $B = \{(2, 1), (1, 1)\}$, $[\vec{x}]_B = (1, 3)$ y $[\vec{y}]_B = (2, 0)$. ¿Qué vector es $2\vec{x}
+    - \vec{y}$, en la canónica?
+  en: In $B = \{(2, 1), (1, 1)\}$, $[\vec{x}]_B = (1, 3)$ and $[\vec{y}]_B = (2, 0)$. Which vector is
+    $2\vec{x} - \vec{y}$, in the standard basis?
+respuesta:
+  punto:
+  - '6'
+  - '6'
+pistas:
+- es: Opera primero con las coordenadas.
+  en: Operate with the coordinates first.
+- es: Después, pasa el resultado a la canónica.
+  en: Then take the result to the standard basis.
+explicacion:
+  es: En $B$ tiene coordenadas $(0, 6)$, y $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} \begin{pmatrix}
+    0 \\ 6 \end{pmatrix} = \begin{pmatrix} 6 \\ 6 \end{pmatrix}$. Es el cambio [[cambio-a-la-canonica|a
+    la canónica]].
+  en: In $B$ it has coordinates $(0, 6)$, and $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} \begin{pmatrix}
+    0 \\ 6 \end{pmatrix} = \begin{pmatrix} 6 \\ 6 \end{pmatrix}$. It is the change [[cambio-a-la-canonica|to
+    the standard basis]].

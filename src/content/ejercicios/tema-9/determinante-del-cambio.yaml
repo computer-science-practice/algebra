@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- matriz-de-cambio-de-base
+enunciado:
+  es: ¿Cuál de estas **no** puede ser una matriz de cambio de base?
+  en: Which of these **cannot** be a change of basis matrix?
+opciones:
+- texto:
+    es: La matriz $\begin{pmatrix} 2 & 4 \\ 1 & 1 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 2 & 4 \\ 1 & 1 \end{pmatrix}$
+  porque:
+    es: Su determinante es $-2$.
+    en: Its determinant is $-2$.
+- texto:
+    es: La matriz $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$
+  porque:
+    es: Cambia el orden de la base.
+    en: It swaps the order of the basis.
+- texto:
+    es: La matriz $\begin{pmatrix} 5 & 0 \\ 0 & -1 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 5 & 0 \\ 0 & -1 \end{pmatrix}$
+  porque:
+    es: Su determinante es $-5$.
+    en: Its determinant is $-5$.
+- texto:
+    es: La matriz $\begin{pmatrix} 2 & 4 \\ 1 & 2 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 2 & 4 \\ 1 & 2 \end{pmatrix}$
+  correcta: true
+  porque:
+    es: 'Su determinante es $0$: no tiene inversa.'
+    en: 'Its determinant is $0$: it has no inverse.'
+pistas:
+- es: El cambio contrario tiene que existir.
+  en: The opposite change must exist.
+explicacion:
+  es: 'Las columnas de una [[matriz-de-cambio-de-base|matriz de cambio]] son los vectores de una base,
+    independientes: el determinante no puede ser $0$.'
+  en: 'The columns of a [[matriz-de-cambio-de-base|change matrix]] are the vectors of a basis, which are
+    independent: the determinant cannot be $0$.'

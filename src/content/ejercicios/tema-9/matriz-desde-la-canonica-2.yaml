@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- cambio-desde-la-canonica
+enunciado:
+  es: Escribe la matriz que pasa de coordenadas en la canónica a coordenadas en la base $B = \{(2, 1),
+    (1, 1)\}$.
+  en: Write the matrix that takes coordinates in the standard basis to coordinates in the basis $B = \{(2,
+    1), (1, 1)\}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '-1'
+  - - '-1'
+    - '2'
+etiqueta:
+  es: $M_{C \to B} =$
+  en: $M_{C \to B} =$
+pistas:
+- es: Es la inversa de la que tiene los vectores de $B$ en columnas.
+  en: It is the inverse of the one with the vectors of $B$ as columns.
+explicacion:
+  es: '$\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}^{-1} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$:
+    es el cambio [[cambio-desde-la-canonica|desde la canónica]].'
+  en: '$\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}^{-1} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$:
+    it is the change [[cambio-desde-la-canonica|from the standard basis]].'

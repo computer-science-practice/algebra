@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cambio-a-la-canonica
+- cambio-desde-la-canonica
+enunciado:
+  es: ¿Cuál de estos cambios se escribe sin hacer ninguna cuenta?
+  en: Which of these changes can be written without any calculation?
+opciones:
+- texto:
+    es: De la canónica a una base $B$
+    en: From the standard basis to a basis $B$
+  porque:
+    es: Hace falta una inversa.
+    en: An inverse is needed.
+- texto:
+    es: De una base $B$ a la canónica
+    en: From a basis $B$ to the standard one
+  correcta: true
+  porque:
+    es: Los vectores de $B$ en columnas.
+    en: The vectors of $B$ as columns.
+- texto:
+    es: De una base $B$ a otra $B'$
+    en: From a basis $B$ to another $B'$
+  porque:
+    es: Hacen falta una inversa y un producto.
+    en: An inverse and a product are needed.
+- texto:
+    es: Ninguno
+    en: None
+  porque:
+    es: Uno de ellos es inmediato.
+    en: One of them is immediate.
+pistas:
+- es: ¿En qué base están escritos normalmente los vectores?
+  en: In which basis are vectors usually written?
+explicacion:
+  es: 'Los vectores de $B$ ya están en coordenadas canónicas: se ponen en columnas. Es el cambio [[cambio-a-la-canonica|a
+    la canónica]].'
+  en: 'The vectors of $B$ are already in standard coordinates: write them as columns. It is the change
+    [[cambio-a-la-canonica|to the standard basis]].'

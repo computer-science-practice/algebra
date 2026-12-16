@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas
+enunciado:
+  es: Calcula las coordenadas de $\vec{x} = (4, 0, -2)$ en la base $B = \{(2, 1, 0), (0, 1, 2), (1, 0,
+    0)\}$.
+  en: Find the coordinates of $\vec{x} = (4, 0, -2)$ in the basis $B = \{(2, 1, 0), (0, 1, 2), (1, 0,
+    0)\}$.
+respuesta:
+  punto:
+  - '1'
+  - '-1'
+  - '2'
+etiqueta:
+  es: $[\vec{x}]_B =$
+  en: $[\vec{x}]_B =$
+pistas:
+- es: Plantea $a\vec{v}_1 + b\vec{v}_2 + c\vec{v}_3 = \vec{x}$.
+  en: Write $a\vec{v}_1 + b\vec{v}_2 + c\vec{v}_3 = \vec{x}$.
+- es: Es un sistema con los vectores de la base en columnas.
+  en: It is a system with the vectors of the basis as columns.
+explicacion:
+  es: 'El sistema es $\left\{\begin{aligned} 2a + c &= 4 \\ a + b &= 0 \\ 2b &= -2 \end{aligned}\right.$
+    y su solución, $(1, -1, 2)$: son las [[coordenadas|coordenadas]].'
+  en: 'The system is $\left\{\begin{aligned} 2a + c &= 4 \\ a + b &= 0 \\ 2b &= -2 \end{aligned}\right.$
+    and its solution, $(1, -1, 2)$: they are the [[coordenadas|coordinates]].'

@@ -1,0 +1,34 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambio-desde-la-canonica
+enunciado:
+  es: Calcula la matriz de cambio de la canónica a la base $B = \{(1, 1, 0), (1, 0, 1), (0, 1, 0)\}$.
+  en: Find the change matrix from the standard basis to the basis $B = \{(1, 1, 0), (1, 0, 1), (0, 1,
+    0)\}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+    - '-1'
+  - - '0'
+    - '0'
+    - '1'
+  - - '-1'
+    - '1'
+    - '1'
+etiqueta:
+  es: $M_{C \to B} =$
+  en: $M_{C \to B} =$
+pistas:
+- es: Escribe la matriz que va de $B$ a la canónica.
+  en: Write the matrix that goes from $B$ to the standard basis.
+- es: Calcula su inversa.
+  en: Find its inverse.
+explicacion:
+  es: '$M_{B \to C} = \begin{pmatrix} 1 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}$, y la que se
+    pide es su inversa: $\begin{pmatrix} 1 & 0 & -1 \\ 0 & 0 & 1 \\ -1 & 1 & 1 \end{pmatrix}$. Es el cambio
+    [[cambio-desde-la-canonica|desde la canónica]].'
+  en: '$M_{B \to C} = \begin{pmatrix} 1 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}$, and the one
+    we want is its inverse: $\begin{pmatrix} 1 & 0 & -1 \\ 0 & 0 & 1 \\ -1 & 1 & 1 \end{pmatrix}$. It
+    is the change [[cambio-desde-la-canonica|from the standard basis]].'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: En la base $B = \{(1, 4), (2, 1)\}$, un vector tiene coordenadas $(-1, 3)$. ¿Qué vector es?
+  en: In the basis $B = \{(1, 4), (2, 1)\}$, a vector has coordinates $(-1, 3)$. Which vector is it?
+respuesta:
+  punto:
+  - '5'
+  - '-1'
+pistas:
+- es: Multiplica cada vector de la base por su coordenada y suma.
+  en: Multiply each vector of the basis by its coordinate and add.
+explicacion:
+  es: $(-1)(1, 4) + 3(2, 1) = (5, -1)$. Las [[coordenadas|coordenadas]] son los coeficientes de esa combinación.
+  en: $(-1)(1, 4) + 3(2, 1) = (5, -1)$. The [[coordenadas|coordinates]] are the coefficients of that combination.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coordenadas
+enunciado:
+  es: Si se multiplican por $2$ todos los vectores de una base, ¿qué les pasa a las coordenadas de un
+    vector fijo?
+  en: If all the vectors of a basis are multiplied by $2$, what happens to the coordinates of a fixed
+    vector?
+opciones:
+- texto:
+    es: Se multiplican por $2$
+    en: They are multiplied by $2$
+  porque:
+    es: Entonces saldría un vector cuatro veces mayor.
+    en: Then we would get a vector four times as large.
+- texto:
+    es: No cambian
+    en: They do not change
+  porque:
+    es: Entonces saldría el doble del vector.
+    en: Then we would get twice the vector.
+- texto:
+    es: Depende del vector
+    en: It depends on the vector
+  porque:
+    es: Pasa lo mismo con todos.
+    en: The same happens to all of them.
+- texto:
+    es: Se dividen entre $2$
+    en: They are divided by $2$
+  correcta: true
+  porque:
+    es: Con pasos el doble de largos hacen falta la mitad.
+    en: With steps twice as long, half as many are needed.
+pistas:
+- es: $c_1 \vec{v}_1 = \frac{c_1}{2} (2\vec{v}_1)$.
+  en: $c_1 \vec{v}_1 = \frac{c_1}{2} (2\vec{v}_1)$.
+explicacion:
+  es: El vector es el mismo, así que las [[coordenadas|coordenadas]] compensan el cambio de la base. Es
+    lo que pasa al pasar de metros a kilómetros.
+  en: The vector is the same, so the [[coordenadas|coordinates]] make up for the change in the basis.
+    The same happens when going from metres to kilometres.

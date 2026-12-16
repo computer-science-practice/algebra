@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: En la base $B = \{(1, 0, 1), (0, 1, 1), (1, 1, 0)\}$, un vector tiene coordenadas $(2, 1, -1)$.
+    ¿Qué vector es?
+  en: In the basis $B = \{(1, 0, 1), (0, 1, 1), (1, 1, 0)\}$, a vector has coordinates $(2, 1, -1)$. Which
+    vector is it?
+respuesta:
+  punto:
+  - '1'
+  - '0'
+  - '3'
+pistas:
+- es: Multiplica cada vector de la base por su coordenada y suma.
+  en: Multiply each vector of the basis by its coordinate and add.
+explicacion:
+  es: $2(1, 0, 1) + 1(0, 1, 1) + (-1)(1, 1, 0) = (1, 0, 3)$. Las [[coordenadas|coordenadas]] son los coeficientes
+    de esa combinación.
+  en: $2(1, 0, 1) + 1(0, 1, 1) + (-1)(1, 1, 0) = (1, 0, 3)$. The [[coordenadas|coordinates]] are the coefficients
+    of that combination.

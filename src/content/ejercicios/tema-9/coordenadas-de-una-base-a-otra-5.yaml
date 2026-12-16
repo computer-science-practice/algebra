@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambio-entre-dos-bases
+- coordenadas
+enunciado:
+  es: $[\vec{x}]_B = (1, 2, 1)$, con $B = \{(1, 0, 1), (0, 1, 0), (1, 1, 0)\}$. Calcula sus coordenadas
+    en $B' = \{(1, 0, 0), (1, 1, 0), (1, 1, 1)\}$.
+  en: $[\vec{x}]_B = (1, 2, 1)$, with $B = \{(1, 0, 1), (0, 1, 0), (1, 1, 0)\}$. Find its coordinates
+    in $B' = \{(1, 0, 0), (1, 1, 0), (1, 1, 1)\}$.
+respuesta:
+  punto:
+  - '-1'
+  - '2'
+  - '1'
+etiqueta:
+  es: $[\vec{x}]_{B'} =$
+  en: $[\vec{x}]_{B'} =$
+pistas:
+- es: Primero, ¿qué vector es en la canónica?
+  en: First, which vector is it in the standard basis?
+- es: Después, busca sus coordenadas en $B'$.
+  en: Then find its coordinates in $B'$.
+explicacion:
+  es: 'El vector es $(2, 3, 1)$. En $B''$, $(2, 3, 1) = (-1)(1, 0, 0) + 2(1, 1, 0) + 1(1, 1, 1)$: sale
+    $(-1, 2, 1)$. Para un solo vector no hace falta calcular la matriz del [[cambio-entre-dos-bases|cambio]].'
+  en: 'The vector is $(2, 3, 1)$. In $B''$, $(2, 3, 1) = (-1)(1, 0, 0) + 2(1, 1, 0) + 1(1, 1, 1)$: we
+    get $(-1, 2, 1)$. For a single vector there is no need to find the matrix of the [[cambio-entre-dos-bases|change]].'

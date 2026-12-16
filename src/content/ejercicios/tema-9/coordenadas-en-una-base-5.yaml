@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: ¿Qué coordenadas tiene $\vec{x} = (4, -3)$ en la base $B = \{(2, 0), (0, 3)\}$?
+  en: What are the coordinates of $\vec{x} = (4, -3)$ in the basis $B = \{(2, 0), (0, 3)\}$?
+respuesta:
+  punto:
+  - '2'
+  - '-1'
+etiqueta:
+  es: $[\vec{x}]_B =$
+  en: $[\vec{x}]_B =$
+pistas:
+- es: Busca $a$ y $b$ con $a\vec{v}_1 + b\vec{v}_2 = \vec{x}$.
+  en: Find $a$ and $b$ with $a\vec{v}_1 + b\vec{v}_2 = \vec{x}$.
+explicacion:
+  es: $2(2, 0) + (-1)(0, 3) = (4, -3)$, así que las [[coordenadas|coordenadas]] son $(2, -1)$.
+  en: $2(2, 0) + (-1)(0, 3) = (4, -3)$, so the [[coordenadas|coordinates]] are $(2, -1)$.

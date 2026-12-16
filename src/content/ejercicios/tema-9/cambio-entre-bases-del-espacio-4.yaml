@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambio-entre-dos-bases
+enunciado:
+  es: Calcula la matriz de cambio de $B = \{(2, 1, 0), (1, 1, 0), (0, 0, 1)\}$ a $B' = \{(1, 0, 0), (1,
+    1, 1), (0, 0, 1)\}$.
+  en: Find the change matrix from $B = \{(2, 1, 0), (1, 1, 0), (0, 0, 1)\}$ to $B' = \{(1, 0, 0), (1,
+    1, 1), (0, 0, 1)\}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+    - '0'
+  - - '1'
+    - '1'
+    - '0'
+  - - '-1'
+    - '-1'
+    - '1'
+etiqueta:
+  es: $M_{B \to B'} =$
+  en: $M_{B \to B'} =$
+pistas:
+- es: Escribe $(M_{B' \to C} \mid M_{B \to C})$ y usa Gauss.
+  en: Write $(M_{B' \to C} \mid M_{B \to C})$ and use Gaussian elimination.
+- es: 'O calcula las coordenadas en $B''$ de cada vector de $B$: son las columnas.'
+  en: 'Or find the coordinates in $B''$ of each vector of $B$: they are the columns.'
+explicacion:
+  es: Los vectores de $B$ tienen en $B'$ las coordenadas $(1, 1, -1)$, $(0, 1, -1)$, $(0, 0, 1)$. En columnas,
+    el [[cambio-entre-dos-bases|cambio]] es $\begin{pmatrix} 1 & 0 & 0 \\ 1 & 1 & 0 \\ -1 & -1 & 1 \end{pmatrix}$.
+  en: The vectors of $B$ have in $B'$ the coordinates $(1, 1, -1)$, $(0, 1, -1)$, $(0, 0, 1)$. As columns,
+    the [[cambio-entre-dos-bases|change]] is $\begin{pmatrix} 1 & 0 & 0 \\ 1 & 1 & 0 \\ -1 & -1 & 1 \end{pmatrix}$.

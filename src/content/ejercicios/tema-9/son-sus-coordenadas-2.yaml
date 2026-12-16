@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: ¿Verdadero o falso? Las coordenadas de $(8, 1)$ en la base $\{(2, 1), (1, -1)\}$ son $(2, 3)$.
+  en: True or false? The coordinates of $(8, 1)$ in the basis $\{(2, 1), (1, -1)\}$ are $(2, 3)$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Haz la combinación con esos números.
+  en: Work out the combination with those numbers.
+explicacion:
+  es: '$2(2, 1) + 3(1, -1) = (7, -1)$, que no es $(8, 1)$. Con los números cambiados de orden, sí: las
+    [[coordenadas|coordenadas]] son $(3, 2)$.'
+  en: '$2(2, 1) + 3(1, -1) = (7, -1)$, which is not $(8, 1)$. With the numbers swapped, it is: the [[coordenadas|coordinates]]
+    are $(3, 2)$.'

@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambio-entre-dos-bases
+enunciado:
+  es: Calcula la matriz de cambio de $B = \{1, \ 1 + x\}$ a $B' = \{1 + x, \ -1 + x\}$, bases de los polinomios
+    de grado menor o igual que $1$.
+  en: Find the change matrix from $B = \{1, \ 1 + x\}$ to $B' = \{1 + x, \ -1 + x\}$, bases of the polynomials
+    of degree at most $1$.
+respuesta:
+  matriz:
+  - - 1/2
+    - '1'
+  - - -1/2
+    - '0'
+etiqueta:
+  es: $M_{B \to B'} =$
+  en: $M_{B \to B'} =$
+pistas:
+- es: Escribe cada polinomio con sus coordenadas en $\{1, x\}$.
+  en: Write each polynomial with its coordinates in $\{1, x\}$.
+- es: A partir de ahí es igual que con vectores de $\mathbb{R}^2$.
+  en: From there it is the same as with vectors of $\mathbb{R}^2$.
+explicacion:
+  es: $\begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix}^{-1} \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}
+    = \frac{1}{2} \begin{pmatrix} 1 & 2 \\ -1 & 0 \end{pmatrix}$. La base $\{1, x\}$ hace de canónica
+    en este [[cambio-entre-dos-bases|cambio]].
+  en: $\begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix}^{-1} \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}
+    = \frac{1}{2} \begin{pmatrix} 1 & 2 \\ -1 & 0 \end{pmatrix}$. The basis $\{1, x\}$ plays the role
+    of the standard one in this [[cambio-entre-dos-bases|change]].

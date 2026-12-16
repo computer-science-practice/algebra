@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- cambio-a-la-canonica
+enunciado:
+  es: Escribe la matriz que pasa de coordenadas en la base $B = \{(-1, 4), (0, 2)\}$ a coordenadas en
+    la canónica.
+  en: Write the matrix that takes coordinates in the basis $B = \{(-1, 4), (0, 2)\}$ to coordinates in
+    the standard basis.
+respuesta:
+  matriz:
+  - - '-1'
+    - '0'
+  - - '4'
+    - '2'
+etiqueta:
+  es: $M_{B \to C} =$
+  en: $M_{B \to C} =$
+pistas:
+- es: Pon los vectores de $B$ como columnas.
+  en: Write the vectors of $B$ as columns.
+explicacion:
+  es: 'Es $\begin{pmatrix} -1 & 0 \\ 4 & 2 \end{pmatrix}$: los vectores de $B$, ya escritos en la [[cambio-a-la-canonica|canónica]],
+    en columnas.'
+  en: 'It is $\begin{pmatrix} -1 & 0 \\ 4 & 2 \end{pmatrix}$: the vectors of $B$, already written in the
+    [[cambio-a-la-canonica|standard basis]], as columns.'

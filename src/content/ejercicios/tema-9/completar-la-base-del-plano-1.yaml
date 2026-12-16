@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coordenadas-en-un-subespacio
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: $S$ es el plano $x - y - z = 0$ y $B = \{(1, 1, 0), \vec{v}_2\}$ es una base de $S$. Si $[(1, 3,
+    -2)]_B = (3, -2)$, ¿cuál es $\vec{v}_2$?
+  en: $S$ is the plane $x - y - z = 0$ and $B = \{(1, 1, 0), \vec{v}_2\}$ is a basis of $S$. If $[(1,
+    3, -2)]_B = (3, -2)$, which vector is $\vec{v}_2$?
+respuesta:
+  punto:
+  - '1'
+  - '0'
+  - '1'
+pistas:
+- es: Escribe la combinación que dicen las coordenadas y despeja.
+  en: Write the combination given by the coordinates and solve for it.
+- es: Comprueba que el resultado cumple la ecuación de $S$.
+  en: Check that the result satisfies the equation of $S$.
+explicacion:
+  es: $3(1, 1, 0) + (-2)\vec{v}_2 = (1, 3, -2)$ da $\vec{v}_2 = (1, 0, 1)$, que cumple $x - y - z = 0$.
+    Son [[coordenadas-en-un-subespacio|coordenadas en un subespacio]].
+  en: $3(1, 1, 0) + (-2)\vec{v}_2 = (1, 3, -2)$ gives $\vec{v}_2 = (1, 0, 1)$, which satisfies $x - y
+    - z = 0$. They are [[coordenadas-en-un-subespacio|coordinates in a subspace]].

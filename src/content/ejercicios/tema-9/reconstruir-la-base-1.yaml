@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coordenadas
+- cambio-a-la-canonica
+enunciado:
+  es: En una base $B$, $(2, 1)$ tiene coordenadas $(1, 1)$, y $(3, 3)$, $(2, 1)$. Escribe la matriz de
+    $B$ a la canónica.
+  en: In a basis $B$, $(2, 1)$ has coordinates $(1, 1)$, and $(3, 3)$, $(2, 1)$. Write the matrix from
+    $B$ to the standard basis.
+respuesta:
+  matriz:
+  - - '1'
+    - '1'
+  - - '2'
+    - '-1'
+etiqueta:
+  es: $M_{B \to C} =$
+  en: $M_{B \to C} =$
+pistas:
+- es: Escribe las dos combinaciones con $\vec{v}_1$ y $\vec{v}_2$ como incógnitas.
+  en: Write the two combinations with $\vec{v}_1$ and $\vec{v}_2$ as unknowns.
+- es: Réstalas para que quede uno solo.
+  en: Subtract them so that only one is left.
+explicacion:
+  es: $\vec{v}_1 + \vec{v}_2 = (2, 1)$ y $2\vec{v}_1 + \vec{v}_2 = (3, 3)$ dan $\vec{v}_1 = (1, 2)$ y
+    $\vec{v}_2 = (1, -1)$. En columnas, $\begin{pmatrix} 1 & 1 \\ 2 & -1 \end{pmatrix}$, el cambio [[cambio-a-la-canonica|a
+    la canónica]].
+  en: $\vec{v}_1 + \vec{v}_2 = (2, 1)$ and $2\vec{v}_1 + \vec{v}_2 = (3, 3)$ give $\vec{v}_1 = (1, 2)$
+    and $\vec{v}_2 = (1, -1)$. As columns, $\begin{pmatrix} 1 & 1 \\ 2 & -1 \end{pmatrix}$, the change
+    [[cambio-a-la-canonica|to the standard basis]].

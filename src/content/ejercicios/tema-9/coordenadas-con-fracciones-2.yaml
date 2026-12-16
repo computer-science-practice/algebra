@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas
+enunciado:
+  es: ¿Qué coordenadas tiene $(3, \frac{9}{2})$ en la base $B = \{(2, 1), (0, 3)\}$?
+  en: What are the coordinates of $(3, \frac{9}{2})$ in the basis $B = \{(2, 1), (0, 3)\}$?
+respuesta:
+  punto:
+  - 3/2
+  - '1'
+etiqueta:
+  es: $[\vec{x}]_B =$
+  en: $[\vec{x}]_B =$
+pistas:
+- es: Plantea $a\vec{v}_1 + b\vec{v}_2 = \vec{x}$.
+  en: Write $a\vec{v}_1 + b\vec{v}_2 = \vec{x}$.
+- es: No tienen por qué ser números enteros.
+  en: They do not have to be integers.
+explicacion:
+  es: 'El sistema $\left\{\begin{aligned} 2a &= 3 \\ a + 3b &= \frac{9}{2} \end{aligned}\right.$ tiene
+    la solución $(\frac{3}{2}, 1)$: son las [[coordenadas|coordenadas]].'
+  en: 'The system $\left\{\begin{aligned} 2a &= 3 \\ a + 3b &= \frac{9}{2} \end{aligned}\right.$ has the
+    solution $(\frac{3}{2}, 1)$: they are the [[coordenadas|coordinates]].'

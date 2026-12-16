@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- matriz-de-cambio-de-base
+enunciado:
+  es: $M_{B \to B'} = \begin{pmatrix} 0 & 3 \\ 1 & 2 \end{pmatrix}$. ¿Qué se sabe del primer vector de
+    $B$?
+  en: $M_{B \to B'} = \begin{pmatrix} 0 & 3 \\ 1 & 2 \end{pmatrix}$. What is known about the first vector
+    of $B$?
+opciones:
+- texto:
+    es: Que es tres veces el segundo de $B'$
+    en: It is three times the second one of $B'$
+  porque:
+    es: Estás leyendo una fila.
+    en: You are reading a row.
+- texto:
+    es: Que es el segundo de $B'$
+    en: It is the second one of $B'$
+  correcta: true
+  porque:
+    es: La primera columna es $(0, 1)$.
+    en: The first column is $(0, 1)$.
+- texto:
+    es: Que es el primero de $B'$
+    en: It is the first one of $B'$
+  porque:
+    es: Su columna tendría que ser $(1, 0)$.
+    en: Its column would have to be $(1, 0)$.
+- texto:
+    es: Que es el vector $(0, 1)$
+    en: It is the vector $(0, 1)$
+  porque:
+    es: Esas son sus coordenadas en $B'$, no el vector.
+    en: Those are its coordinates in $B'$, not the vector.
+pistas:
+- es: Las columnas son los vectores de $B$ escritos en $B'$.
+  en: The columns are the vectors of $B$ written in $B'$.
+explicacion:
+  es: $\vec{v}_1 = 0\vec{w}_1 + 1\vec{w}_2 = \vec{w}_2$. Así se lee una [[matriz-de-cambio-de-base|matriz
+    de cambio]], columna a columna.
+  en: $\vec{v}_1 = 0\vec{w}_1 + 1\vec{w}_2 = \vec{w}_2$. This is how to read a [[matriz-de-cambio-de-base|change
+    matrix]], column by column.

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: En la base $\{1, x, x^2\}$ de los polinomios de grado menor o igual que $2$, ¿qué coordenadas tiene
+    $3 - 2x + 5x^2$?
+  en: In the basis $\{1, x, x^2\}$ of the polynomials of degree at most $2$, what are the coordinates
+    of $3 - 2x + 5x^2$?
+respuesta:
+  punto:
+  - '3'
+  - '-2'
+  - '5'
+pistas:
+- es: Son los coeficientes, en el orden de la base. Si falta un término, va un cero.
+  en: They are the coefficients, in the order of the basis. If a term is missing, write a zero.
+explicacion:
+  es: '$3 - 2x + 5x^2$ es la combinación con coeficientes $(3, -2, 5)$: son sus [[coordenadas|coordenadas]].'
+  en: '$3 - 2x + 5x^2$ is the combination with coefficients $(3, -2, 5)$: they are its [[coordenadas|coordinates]].'

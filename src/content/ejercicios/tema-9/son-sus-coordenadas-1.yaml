@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: ¿Verdadero o falso? Las coordenadas de $(4, 7)$ en la base $\{(1, 2), (1, 1)\}$ son $(3, 1)$.
+  en: True or false? The coordinates of $(4, 7)$ in the basis $\{(1, 2), (1, 1)\}$ are $(3, 1)$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Haz la combinación con esos números.
+  en: Work out the combination with those numbers.
+explicacion:
+  es: '$3(1, 2) + 1(1, 1) = (4, 7)$: son las [[coordenadas|coordenadas]].'
+  en: '$3(1, 2) + 1(1, 1) = (4, 7)$: they are the [[coordenadas|coordinates]].'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- cambio-entre-dos-bases
+- inversa-por-gauss
+enunciado:
+  es: Se escribe $(M_{B' \to C} \mid M_{B \to C})$ y se hacen transformaciones de filas hasta tener $I$
+    a la izquierda. ¿Qué queda a la derecha?
+  en: Write $(M_{B' \to C} \mid M_{B \to C})$ and apply row operations until $I$ is on the left. What
+    is left on the right?
+opciones:
+- texto:
+    es: La matriz $M_{C \to B}$
+    en: The matrix $M_{C \to B}$
+  porque:
+    es: Saldría con $M_{B \to C}$ a la izquierda e $I$ a la derecha.
+    en: That would come from $M_{B \to C}$ on the left and $I$ on the right.
+- texto:
+    es: La matriz $M_{B' \to B}$
+    en: The matrix $M_{B' \to B}$
+  porque:
+    es: Esa es la inversa.
+    en: That is the inverse.
+- texto:
+    es: La matriz $M_{C \to B'}$
+    en: The matrix $M_{C \to B'}$
+  porque:
+    es: Saldría con $I$ a la derecha al empezar.
+    en: That would come from starting with $I$ on the right.
+- texto:
+    es: La matriz $M_{B \to B'}$
+    en: The matrix $M_{B \to B'}$
+  correcta: true
+  porque:
+    es: Es multiplicar por $(M_{B' \to C})^{-1}$.
+    en: It is multiplying by $(M_{B' \to C})^{-1}$.
+pistas:
+- es: ¿Por qué matriz se multiplica para convertir la izquierda en $I$?
+  en: By which matrix do we multiply to turn the left side into $I$?
+explicacion:
+  es: Llevar la izquierda a $I$ multiplica los dos lados por $(M_{B' \to C})^{-1}$, y a la derecha queda
+    $(M_{B' \to C})^{-1} M_{B \to C}$, el [[cambio-entre-dos-bases|cambio]] de $B$ a $B'$.
+  en: Taking the left side to $I$ multiplies both sides by $(M_{B' \to C})^{-1}$, which leaves $(M_{B'
+    \to C})^{-1} M_{B \to C}$ on the right, the [[cambio-entre-dos-bases|change]] from $B$ to $B'$.

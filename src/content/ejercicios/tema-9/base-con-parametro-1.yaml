@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coordenadas
+- base
+enunciado:
+  es: En la base $\{(1, k), (1, 1)\}$, la primera coordenada de $(3, 4)$ es $1$. ¿Cuánto vale $k$?
+  en: In the basis $\{(1, k), (1, 1)\}$, the first coordinate of $(3, 4)$ is $1$. What is $k$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Escribe la combinación con la coordenada conocida.
+  en: Write the combination with the known coordinate.
+- es: Las ecuaciones sin $k$ dan las demás coordenadas.
+  en: The equations without $k$ give the other coordinates.
+explicacion:
+  es: Las [[coordenadas|coordenadas]] son $(1, 2)$, y la ecuación que lleva $k$ da $k = 2$.
+  en: The [[coordenadas|coordinates]] are $(1, 2)$, and the equation with $k$ gives $k = 2$.

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: ¿Qué coordenadas tiene $\vec{x} = (3, 2)$ en la base $B = \{(1, 2), (0, 1)\}$?
+  en: What are the coordinates of $\vec{x} = (3, 2)$ in the basis $B = \{(1, 2), (0, 1)\}$?
+respuesta:
+  punto:
+  - '3'
+  - '-4'
+etiqueta:
+  es: $[\vec{x}]_B =$
+  en: $[\vec{x}]_B =$
+pistas:
+- es: Busca $a$ y $b$ con $a\vec{v}_1 + b\vec{v}_2 = \vec{x}$.
+  en: Find $a$ and $b$ with $a\vec{v}_1 + b\vec{v}_2 = \vec{x}$.
+explicacion:
+  es: $3(1, 2) + (-4)(0, 1) = (3, 2)$, así que las [[coordenadas|coordenadas]] son $(3, -4)$.
+  en: $3(1, 2) + (-4)(0, 1) = (3, 2)$, so the [[coordenadas|coordinates]] are $(3, -4)$.

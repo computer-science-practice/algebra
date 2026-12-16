@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coordenadas
+- cambio-desde-la-canonica
+enunciado:
+  es: Calcula las coordenadas de $x^2 + 1$ en la base $\{1, \ x - 1, \ (x - 1)^2\}$ de los polinomios
+    de grado menor o igual que $2$.
+  en: Find the coordinates of $x^2 + 1$ in the basis $\{1, \ x - 1, \ (x - 1)^2\}$ of the polynomials
+    of degree at most $2$.
+respuesta:
+  punto:
+  - '2'
+  - '2'
+  - '1'
+pistas:
+- es: Escribe $a p_1 + b p_2 + c p_3$ y agrupa por potencias de $x$.
+  en: Write $a p_1 + b p_2 + c p_3$ and group by powers of $x$.
+- es: Iguala los coeficientes de $1$, $x$ y $x^2$.
+  en: Match the coefficients of $1$, $x$ and $x^2$.
+explicacion:
+  es: Al igualar los coeficientes sale el sistema $\left\{\begin{aligned} a - b + c &= 1 \\ b - 2c &=
+    0 \\ c &= 1 \end{aligned}\right.$, con solución $(2, 2, 1)$. Son las [[coordenadas|coordenadas]] en
+    esa base.
+  en: Matching the coefficients gives the system $\left\{\begin{aligned} a - b + c &= 1 \\ b - 2c &= 0
+    \\ c &= 1 \end{aligned}\right.$, with solution $(2, 2, 1)$. They are the [[coordenadas|coordinates]]
+    in that basis.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: ¿Por qué un vector no puede tener dos listas de coordenadas distintas en la misma base?
+  en: Why can a vector not have two different lists of coordinates in the same basis?
+opciones:
+- texto:
+    es: Porque solo hay una base
+    en: Because there is only one basis
+  porque:
+    es: Hay infinitas, pero la pregunta es con una fija.
+    en: There are infinitely many, but the question is about a fixed one.
+- texto:
+    es: Sí puede, si la base no es la canónica
+    en: It can, if the basis is not the standard one
+  porque:
+    es: Es igual en todas las bases.
+    en: It is the same in every basis.
+- texto:
+    es: Porque los vectores de la base generan el espacio
+    en: Because the vectors of the basis span the space
+  porque:
+    es: Eso asegura que haya coordenadas, no que sean únicas.
+    en: That ensures there are coordinates, not that they are unique.
+- texto:
+    es: Porque los vectores de la base son independientes
+    en: Because the vectors of the basis are independent
+  correcta: true
+  porque:
+    es: La resta de las dos combinaciones daría $\vec{0}$.
+    en: The difference of the two combinations would give $\vec{0}$.
+pistas:
+- es: Resta las dos combinaciones.
+  en: Subtract the two combinations.
+explicacion:
+  es: Generar da la existencia, y la independencia, que las [[coordenadas|coordenadas]] sean únicas.
+  en: Spanning gives existence, and independence makes the [[coordenadas|coordinates]] unique.

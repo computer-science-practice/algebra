@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coordenadas-en-un-subespacio
+enunciado:
+  es: $S$ es un plano de $\mathbb{R}^4$ que pasa por el origen. ¿Cuántas coordenadas tiene un vector de
+    $S$ en una base de $S$?
+  en: $S$ is a plane of $\mathbb{R}^4$ through the origin. How many coordinates does a vector of $S$ have
+    in a basis of $S$?
+opciones:
+- texto:
+    es: Depende del vector
+    en: It depends on the vector
+  porque:
+    es: Todos los vectores de $S$ tienen las mismas.
+    en: All the vectors of $S$ have the same number.
+- texto:
+    es: Tiene $4$
+    en: It has $4$
+  porque:
+    es: Esas son las de la base canónica de $\mathbb{R}^4$.
+    en: Those are the ones in the standard basis of $\mathbb{R}^4$.
+- texto:
+    es: Tiene $3$
+    en: It has $3$
+  porque:
+    es: La dimensión de un plano es $2$.
+    en: The dimension of a plane is $2$.
+- texto:
+    es: Tiene $2$
+    en: It has $2$
+  correcta: true
+  porque:
+    es: Una por cada vector de la base.
+    en: One for each vector of the basis.
+pistas:
+- es: Una coordenada por cada vector de la base.
+  en: One coordinate for each vector of the basis.
+explicacion:
+  es: El número de [[coordenadas-en-un-subespacio|coordenadas en un subespacio]] es su dimensión.
+  en: The number of [[coordenadas-en-un-subespacio|coordinates in a subspace]] is its dimension.

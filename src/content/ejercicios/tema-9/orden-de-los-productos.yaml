@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cambio-entre-dos-bases
+enunciado:
+  es: Con $M_{B \to C}$ y $M_{C \to B'}$, ¿cómo se calcula $M_{B \to B'}$?
+  en: With $M_{B \to C}$ and $M_{C \to B'}$, how is $M_{B \to B'}$ found?
+opciones:
+- texto:
+    es: Con el producto en cualquier orden
+    en: As the product in any order
+  porque:
+    es: El producto de matrices no es conmutativo.
+    en: Matrix multiplication is not commutative.
+- texto:
+    es: Con la suma de las dos
+    en: As the sum of the two
+  porque:
+    es: Los cambios se encadenan multiplicando.
+    en: Changes are chained by multiplying.
+- texto:
+    es: Con el producto $M_{B \to C} \, M_{C \to B'}$
+    en: As the product $M_{B \to C} \, M_{C \to B'}$
+  porque:
+    es: 'Está al revés: las coordenadas entran por la derecha.'
+    en: 'It is the wrong way round: the coordinates go in on the right.'
+- texto:
+    es: Con el producto $M_{C \to B'} \, M_{B \to C}$
+    en: As the product $M_{C \to B'} \, M_{B \to C}$
+  correcta: true
+  porque:
+    es: Primero actúa la de la derecha.
+    en: The one on the right acts first.
+pistas:
+- es: ¿Qué matriz toca primero las coordenadas, que van a la derecha?
+  en: Which matrix touches the coordinates, which go on the right, first?
+explicacion:
+  es: '$M_{C \to B''} \, (M_{B \to C} \, [\vec{x}]_B)$: la primera en actuar va pegada a las coordenadas.
+    Es el [[cambio-entre-dos-bases|cambio entre dos bases]].'
+  en: '$M_{C \to B''} \, (M_{B \to C} \, [\vec{x}]_B)$: the first one to act is next to the coordinates.
+    This is the [[cambio-entre-dos-bases|change between two bases]].'

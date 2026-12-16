@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas
+enunciado:
+  es: ¿Qué coordenadas tiene $(\frac{5}{2}, \frac{5}{2})$ en la base $B = \{(1, 2), (3, 1)\}$?
+  en: What are the coordinates of $(\frac{5}{2}, \frac{5}{2})$ in the basis $B = \{(1, 2), (3, 1)\}$?
+respuesta:
+  punto:
+  - '1'
+  - 1/2
+etiqueta:
+  es: $[\vec{x}]_B =$
+  en: $[\vec{x}]_B =$
+pistas:
+- es: Plantea $a\vec{v}_1 + b\vec{v}_2 = \vec{x}$.
+  en: Write $a\vec{v}_1 + b\vec{v}_2 = \vec{x}$.
+- es: No tienen por qué ser números enteros.
+  en: They do not have to be integers.
+explicacion:
+  es: 'El sistema $\left\{\begin{aligned} a + 3b &= \frac{5}{2} \\ 2a + b &= \frac{5}{2} \end{aligned}\right.$
+    tiene la solución $(1, \frac{1}{2})$: son las [[coordenadas|coordenadas]].'
+  en: 'The system $\left\{\begin{aligned} a + 3b &= \frac{5}{2} \\ 2a + b &= \frac{5}{2} \end{aligned}\right.$
+    has the solution $(1, \frac{1}{2})$: they are the [[coordenadas|coordinates]].'

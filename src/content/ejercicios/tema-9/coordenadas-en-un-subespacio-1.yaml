@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas-en-un-subespacio
+enunciado:
+  es: $B = \{(1, 0, 2), (0, 1, -3)\}$ es una base de un subespacio. ¿Qué coordenadas tiene en ella $\vec{x}
+    = (4, 2, 2)$?
+  en: $B = \{(1, 0, 2), (0, 1, -3)\}$ is a basis of a subspace. What are the coordinates of $\vec{x} =
+    (4, 2, 2)$ in it?
+respuesta:
+  punto:
+  - '4'
+  - '2'
+etiqueta:
+  es: $[\vec{x}]_B =$
+  en: $[\vec{x}]_B =$
+pistas:
+- es: Son $2$ números, uno por cada vector de $B$.
+  en: They are $2$ numbers, one for each vector of $B$.
+- es: 'Hay $3$ ecuaciones: con $2$ salen, y la otra sirve para comprobar.'
+  en: 'There are $3$ equations: $2$ give them, and the other is a check.'
+explicacion:
+  es: $(4, 2, 2) = 4(1, 0, 2) + 2(0, 1, -3)$. Las [[coordenadas-en-un-subespacio|coordenadas en el subespacio]]
+    son $(4, 2)$.
+  en: $(4, 2, 2) = 4(1, 0, 2) + 2(0, 1, -3)$. The [[coordenadas-en-un-subespacio|coordinates in the subspace]]
+    are $(4, 2)$.

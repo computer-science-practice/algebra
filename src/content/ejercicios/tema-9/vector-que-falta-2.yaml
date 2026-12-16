@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas
+enunciado:
+  es: $\vec{v}_1 = (3, 1)$, y en la base $B = \{\vec{v}_1, \vec{v}_2\}$ el vector $(4, 5)$ tiene coordenadas
+    $(2, -1)$. Calcula $\vec{v}_2$.
+  en: $\vec{v}_1 = (3, 1)$, and in the basis $B = \{\vec{v}_1, \vec{v}_2\}$ the vector $(4, 5)$ has coordinates
+    $(2, -1)$. Find $\vec{v}_2$.
+respuesta:
+  punto:
+  - '2'
+  - '-3'
+etiqueta:
+  es: $\vec{v}_2 =$
+  en: $\vec{v}_2 =$
+pistas:
+- es: Escribe la combinación que dicen las coordenadas.
+  en: Write the combination given by the coordinates.
+- es: Despeja $\vec{v}_2$.
+  en: Solve for $\vec{v}_2$.
+explicacion:
+  es: $2\vec{v}_1 - \vec{v}_2 = (4, 5)$ da $\vec{v}_2 = (2, -3)$. Es lo que significan las [[coordenadas|coordenadas]].
+  en: $2\vec{v}_1 - \vec{v}_2 = (4, 5)$ gives $\vec{v}_2 = (2, -3)$. That is what the [[coordenadas|coordinates]]
+    mean.

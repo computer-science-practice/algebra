@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coordenadas
+enunciado:
+  es: $[\vec{x}]_B = (1, 2)$ y $[\vec{y}]_B = (3, -1)$. ¿Qué coordenadas tiene $2\vec{x} - \vec{y}$ en
+    $B$?
+  en: $[\vec{x}]_B = (1, 2)$ and $[\vec{y}]_B = (3, -1)$. What are the coordinates of $2\vec{x} - \vec{y}$
+    in $B$?
+opciones:
+- texto:
+    es: Hace falta saber cuál es $B$
+    en: We need to know what $B$ is
+  porque:
+    es: Sirve para cualquier base.
+    en: It works for any basis.
+- texto:
+    es: Las coordenadas $(-1, 3)$
+    en: The coordinates $(-1, 3)$
+  porque:
+    es: $2 \cdot 2 - (-1)$ es $5$.
+    en: $2 \cdot 2 - (-1)$ is $5$.
+- texto:
+    es: Las coordenadas $(-1, 5)$
+    en: The coordinates $(-1, 5)$
+  correcta: true
+  porque:
+    es: Se opera igual con las coordenadas.
+    en: We operate in the same way with the coordinates.
+- texto:
+    es: Las coordenadas $(5, 3)$
+    en: The coordinates $(5, 3)$
+  porque:
+    es: Es $2\vec{x} + \vec{y}$.
+    en: That is $2\vec{x} + \vec{y}$.
+pistas:
+- es: Escribe los dos vectores con los de la base.
+  en: Write both vectors with those of the basis.
+explicacion:
+  es: $2(\vec{v}_1 + 2\vec{v}_2) - (3\vec{v}_1 - \vec{v}_2) = -\vec{v}_1 + 5\vec{v}_2$. Con las [[coordenadas|coordenadas]]
+    se suma y se multiplica igual que con los vectores.
+  en: $2(\vec{v}_1 + 2\vec{v}_2) - (3\vec{v}_1 - \vec{v}_2) = -\vec{v}_1 + 5\vec{v}_2$. We add and multiply
+    [[coordenadas|coordinates]] just as we do vectors.

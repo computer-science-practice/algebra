@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas
+enunciado:
+  es: ¿Qué valor de $k$ hace que, en la base $\{(1, 1), (1, -1)\}$, la primera coordenada sea $0$ en el
+    vector $(k, 1)$?
+  en: Which value of $k$ makes it so that, in the basis $\{(1, 1), (1, -1)\}$, the first coordinate is
+    $0$ for the vector $(k, 1)$?
+respuesta:
+  valor: '-1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Escribe las coordenadas como $(a, b)$ con lo que se sabe de ellas.
+  en: Write the coordinates as $(a, b)$ with what is known about them.
+- es: Plantea las dos ecuaciones.
+  en: Write the two equations.
+explicacion:
+  es: 'Las [[coordenadas|coordenadas]] son $(0, -1)$: $0(1, 1) + (-1)(1, -1) = (-1, 1)$, así que $k =
+    -1$.'
+  en: 'The [[coordenadas|coordinates]] are $(0, -1)$: $0(1, 1) + (-1)(1, -1) = (-1, 1)$, so $k = -1$.'

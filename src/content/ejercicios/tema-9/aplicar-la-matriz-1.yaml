@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz-de-cambio-de-base
+enunciado:
+  es: La matriz de cambio de $B$ a $B'$ es $\begin{pmatrix} 2 & 1 \\ -1 & 3 \end{pmatrix}$ y $[\vec{x}]_B
+    = (1, 2)$. ¿Cuáles son las coordenadas de $\vec{x}$ en $B'$?
+  en: The change matrix from $B$ to $B'$ is $\begin{pmatrix} 2 & 1 \\ -1 & 3 \end{pmatrix}$ and $[\vec{x}]_B
+    = (1, 2)$. What are the coordinates of $\vec{x}$ in $B'$?
+respuesta:
+  punto:
+  - '4'
+  - '5'
+etiqueta:
+  es: $[\vec{x}]_{B'} =$
+  en: $[\vec{x}]_{B'} =$
+pistas:
+- es: Multiplica la matriz por las coordenadas puestas en columna.
+  en: Multiply the matrix by the coordinates written as a column.
+explicacion:
+  es: '$\begin{pmatrix} 2 & 1 \\ -1 & 3 \end{pmatrix} \begin{pmatrix} 1 \\ 2 \end{pmatrix} = \begin{pmatrix}
+    4 \\ 5 \end{pmatrix}$. Es lo que hace la [[matriz-de-cambio-de-base|matriz de cambio]]: entran las
+    coordenadas en $B$ y salen las de $B''$.'
+  en: '$\begin{pmatrix} 2 & 1 \\ -1 & 3 \end{pmatrix} \begin{pmatrix} 1 \\ 2 \end{pmatrix} = \begin{pmatrix}
+    4 \\ 5 \end{pmatrix}$. This is what the [[matriz-de-cambio-de-base|change matrix]] does: the coordinates
+    in $B$ go in and those in $B''$ come out.'

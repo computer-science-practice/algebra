@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coordenadas
+- sistema-homogeneo
+enunciado:
+  es: Encuentra un vector $\vec{x}$, distinto de cero, que tenga las mismas coordenadas en $B = \{(1,
+    1), (0, 1)\}$ y en $B' = \{(2, 3), (2, 5)\}$.
+  en: Find a non-zero vector $\vec{x}$ with the same coordinates in $B = \{(1, 1), (0, 1)\}$ and in $B'
+    = \{(2, 3), (2, 5)\}$.
+respuesta:
+  base:
+  - - '2'
+    - '1'
+pistas:
+- es: Llama $(a, b)$ a las coordenadas e iguala los dos vectores que dan.
+  en: Call the coordinates $(a, b)$ and set the two resulting vectors equal.
+- es: Sale un sistema homogéneo.
+  en: You get a homogeneous system.
+explicacion:
+  es: Las coordenadas tienen que ser un múltiplo de $(2, -1)$. El vector es $(2, 1)$ o cualquier múltiplo
+    suyo distinto de cero. Sale de un [[sistema-homogeneo|sistema homogéneo]].
+  en: The coordinates must be a multiple of $(2, -1)$. The vector is $(2, 1)$ or any non-zero multiple
+    of it. It comes from a [[sistema-homogeneo|homogeneous system]].

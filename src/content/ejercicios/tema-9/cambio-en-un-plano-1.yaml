@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- coordenadas-en-un-subespacio
+- cambio-entre-dos-bases
+enunciado:
+  es: $B = \{(1, 0, 1), (0, 1, 1)\}$ y $B' = \{(1, 1, 2), (1, 2, 3)\}$ son bases del mismo subespacio.
+    Calcula la matriz de cambio de $B'$ a $B$.
+  en: $B = \{(1, 0, 1), (0, 1, 1)\}$ and $B' = \{(1, 1, 2), (1, 2, 3)\}$ are bases of the same subspace.
+    Find the change matrix from $B'$ to $B$.
+respuesta:
+  matriz:
+  - - '1'
+    - '1'
+  - - '1'
+    - '2'
+etiqueta:
+  es: $M_{B' \to B} =$
+  en: $M_{B' \to B} =$
+pistas:
+- es: Las columnas son los vectores de $B'$ escritos en $B$.
+  en: The columns are the vectors of $B'$ written in $B$.
+- es: Es una matriz $2 \times 2$, porque el subespacio tiene dimensión $2$.
+  en: It is a $2 \times 2$ matrix, because the subspace has dimension $2$.
+explicacion:
+  es: En $B$, $(1, 1, 2)$ tiene coordenadas $(1, 1)$, y $(1, 2, 3)$, $(1, 2)$. En columnas, $\begin{pmatrix}
+    1 & 1 \\ 1 & 2 \end{pmatrix}$. Son [[coordenadas-en-un-subespacio|coordenadas en el subespacio]].
+  en: In $B$, $(1, 1, 2)$ has coordinates $(1, 1)$, and $(1, 2, 3)$, $(1, 2)$. As columns, $\begin{pmatrix}
+    1 & 1 \\ 1 & 2 \end{pmatrix}$. They are [[coordenadas-en-un-subespacio|coordinates in the subspace]].

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: $B = \{\vec{v}_1, \vec{v}_2, \vec{v}_3\}$ es una base. ¿Qué coordenadas tiene $\vec{v}_2$ en $B$?
+  en: $B = \{\vec{v}_1, \vec{v}_2, \vec{v}_3\}$ is a basis. What are the coordinates of $\vec{v}_2$ in
+    $B$?
+opciones:
+- texto:
+    es: Las coordenadas $(0, 1, 0)$
+    en: The coordinates $(0, 1, 0)$
+  correcta: true
+  porque:
+    es: $\vec{v}_2 = 0\vec{v}_1 + 1\vec{v}_2 + 0\vec{v}_3$.
+    en: $\vec{v}_2 = 0\vec{v}_1 + 1\vec{v}_2 + 0\vec{v}_3$.
+- texto:
+    es: Las coordenadas $(0, 2, 0)$
+    en: The coordinates $(0, 2, 0)$
+  porque:
+    es: Es el doble de $\vec{v}_2$.
+    en: That is twice $\vec{v}_2$.
+- texto:
+    es: Depende de cuáles sean los vectores
+    en: It depends on which vectors they are
+  porque:
+    es: 'No depende: es siempre igual.'
+    en: 'It does not: it is always the same.'
+- texto:
+    es: Las coordenadas $(1, 1, 1)$
+    en: The coordinates $(1, 1, 1)$
+  porque:
+    es: Es la suma de los tres.
+    en: That is the sum of the three.
+pistas:
+- es: Escríbelo como combinación de los tres.
+  en: Write it as a combination of the three.
+explicacion:
+  es: Los vectores de una base tienen en ella [[coordenadas|coordenadas]] con un $1$ y lo demás ceros.
+  en: The vectors of a basis have [[coordenadas|coordinates]] in it with one $1$ and zeros elsewhere.

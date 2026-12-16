@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- coordenadas
+enunciado:
+  es: Calcula las coordenadas de $1 + 2x$ en la base $\{2 + x, \ 1 + x\}$ de los polinomios de grado menor
+    o igual que $1$.
+  en: Find the coordinates of $1 + 2x$ in the basis $\{2 + x, \ 1 + x\}$ of the polynomials of degree
+    at most $1$.
+respuesta:
+  punto:
+  - '-1'
+  - '3'
+pistas:
+- es: Multiplica el primero por $a$ y el segundo por $b$, y suma.
+  en: Multiply the first by $a$ and the second by $b$, and add.
+- es: Iguala los términos independientes y los coeficientes de $x$.
+  en: Match the constant terms and the coefficients of $x$.
+explicacion:
+  es: 'Sale el sistema $\left\{\begin{aligned} 2a + b &= 1 \\ a + b &= 2 \end{aligned}\right.$, con solución
+    $(-1, 3)$: son las [[coordenadas|coordenadas]].'
+  en: 'We get the system $\left\{\begin{aligned} 2a + b &= 1 \\ a + b &= 2 \end{aligned}\right.$, with
+    solution $(-1, 3)$: they are the [[coordenadas|coordinates]].'

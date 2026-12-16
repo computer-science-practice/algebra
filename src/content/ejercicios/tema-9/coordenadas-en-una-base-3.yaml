@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: ¿Qué coordenadas tiene $\vec{x} = (-2, 5)$ en la base $B = \{(0, 1), (1, 0)\}$?
+  en: What are the coordinates of $\vec{x} = (-2, 5)$ in the basis $B = \{(0, 1), (1, 0)\}$?
+respuesta:
+  punto:
+  - '5'
+  - '-2'
+etiqueta:
+  es: $[\vec{x}]_B =$
+  en: $[\vec{x}]_B =$
+pistas:
+- es: Busca $a$ y $b$ con $a\vec{v}_1 + b\vec{v}_2 = \vec{x}$.
+  en: Find $a$ and $b$ with $a\vec{v}_1 + b\vec{v}_2 = \vec{x}$.
+explicacion:
+  es: $5(0, 1) + (-2)(1, 0) = (-2, 5)$, así que las [[coordenadas|coordenadas]] son $(5, -2)$.
+  en: $5(0, 1) + (-2)(1, 0) = (-2, 5)$, so the [[coordenadas|coordinates]] are $(5, -2)$.

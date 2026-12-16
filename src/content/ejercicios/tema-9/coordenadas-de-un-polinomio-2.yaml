@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: En la base $\{x^2, x, 1\}$ de los polinomios de grado menor o igual que $2$, ¿qué coordenadas tiene
+    $4x^2 - 1$?
+  en: In the basis $\{x^2, x, 1\}$ of the polynomials of degree at most $2$, what are the coordinates
+    of $4x^2 - 1$?
+respuesta:
+  punto:
+  - '4'
+  - '0'
+  - '-1'
+pistas:
+- es: Son los coeficientes, en el orden de la base. Si falta un término, va un cero.
+  en: They are the coefficients, in the order of the basis. If a term is missing, write a zero.
+explicacion:
+  es: '$4x^2 - 1$ es la combinación con coeficientes $(4, 0, -1)$: son sus [[coordenadas|coordenadas]].'
+  en: '$4x^2 - 1$ is the combination with coefficients $(4, 0, -1)$: they are its [[coordenadas|coordinates]].'

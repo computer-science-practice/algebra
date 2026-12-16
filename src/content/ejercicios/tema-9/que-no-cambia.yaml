@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- coordenadas
+- matriz-de-cambio-de-base
+enunciado:
+  es: Al hacer un cambio de base, ¿qué cambia?
+  en: In a change of basis, what changes?
+opciones:
+- texto:
+    es: Las coordenadas, pero no el vector
+    en: The coordinates, but not the vector
+  correcta: true
+  porque:
+    es: Es el mismo vector, descrito con otros números.
+    en: It is the same vector, described by other numbers.
+- texto:
+    es: El vector y las coordenadas
+    en: The vector and the coordinates
+  porque:
+    es: El vector es el mismo.
+    en: The vector is the same.
+- texto:
+    es: El vector, pero no las coordenadas
+    en: The vector, but not the coordinates
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: La dimensión del espacio
+    en: The dimension of the space
+  porque:
+    es: Todas las bases tienen los mismos vectores.
+    en: All bases have the same number of vectors.
+pistas:
+- es: Piensa en el punto de la cuadrícula torcida.
+  en: Think of the point on the slanted grid.
+explicacion:
+  es: El vector está donde estaba. Cambian las [[coordenadas|coordenadas]], que dependen de la base.
+  en: The vector stays where it was. The [[coordenadas|coordinates]], which depend on the basis, change.

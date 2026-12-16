@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- coordenadas
+enunciado:
+  es: En la base $B = \{(1, -1), (0, 2)\}$, un vector tiene coordenadas $(3, 2)$. ¿Qué vector es?
+  en: In the basis $B = \{(1, -1), (0, 2)\}$, a vector has coordinates $(3, 2)$. Which vector is it?
+respuesta:
+  punto:
+  - '3'
+  - '1'
+pistas:
+- es: Multiplica cada vector de la base por su coordenada y suma.
+  en: Multiply each vector of the basis by its coordinate and add.
+explicacion:
+  es: $3(1, -1) + 2(0, 2) = (3, 1)$. Las [[coordenadas|coordenadas]] son los coeficientes de esa combinación.
+  en: $3(1, -1) + 2(0, 2) = (3, 1)$. The [[coordenadas|coordinates]] are the coefficients of that combination.
