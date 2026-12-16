@@ -40,7 +40,7 @@ fractions, powers or equations, start with
 
 8. [Subspaces, bases and dimension](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/) · [exam](ejercicios/tema-8/examen/)
 9. [Coordinates and change of basis](temario/tema-9/) · [summary](resumen/tema-9/) · [exercises](ejercicios/tema-9/) · [exam](ejercicios/tema-9/examen/)
-10. Dot product and orthogonality
+10. [Dot product and orthogonality](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
 
 ### Linear maps
 

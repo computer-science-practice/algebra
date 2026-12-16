@@ -40,7 +40,7 @@ ecuaciones, empieza por
 
 8. [Subespacios, bases y dimensión](temario/tema-8/) · [resumen](resumen/tema-8/) · [ejercicios](ejercicios/tema-8/) · [examen](ejercicios/tema-8/examen/)
 9. [Coordenadas y cambio de base](temario/tema-9/) · [resumen](resumen/tema-9/) · [ejercicios](ejercicios/tema-9/) · [examen](ejercicios/tema-9/examen/)
-10. Producto escalar y ortogonalidad
+10. [Producto escalar y ortogonalidad](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
 
 ### Aplicaciones lineales
 

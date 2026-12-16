@@ -26,3 +26,4 @@ escribes tú el resultado, que se corrige al momento por lo que vale y no por c�
 
 8. [Subespacios, bases y dimensión](tema-8/) · [examen](tema-8/examen/)
 9. [Coordenadas y cambio de base](tema-9/) · [examen](tema-9/examen/)
+10. [Producto escalar y ortogonalidad](tema-10/) · [examen](tema-10/examen/)
