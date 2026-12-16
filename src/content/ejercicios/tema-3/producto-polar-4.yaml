@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- producto-en-forma-polar
+enunciado:
+  es: Calcula $1_{215^\circ} \cdot 8_{145^\circ}$ en forma polar.
+  en: Work out $1_{215^\circ} \cdot 8_{145^\circ}$ in polar form.
+respuesta:
+  valor: 8_0°
+complejo: true
+forma: polar
+pistas:
+- es: ¿Qué se hace con los módulos? ¿Y con los argumentos?
+  en: What do you do with the moduli? And with the arguments?
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'Los módulos se multiplican y los [[producto-en-forma-polar|argumentos se suman]]: $(1 \cdot 8)_{215^\circ
+    + 145^\circ} = 8_{360^\circ} = 8_{0^\circ}$.'
+  en: 'The moduli are multiplied and the [[producto-en-forma-polar|arguments are added]]: $(1 \cdot 8)_{215^\circ
+    + 145^\circ} = 8_{360^\circ} = 8_{0^\circ}$.'

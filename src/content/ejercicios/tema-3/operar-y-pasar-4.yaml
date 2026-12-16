@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-en-forma-polar
+- forma-trigonometrica
+enunciado:
+  es: Calcula $\frac{6_{10^\circ}}{3_{40^\circ}}$ y escribe el resultado en forma binómica.
+  en: Work out $\frac{6_{10^\circ}}{3_{40^\circ}}$ and write the result in rectangular form.
+respuesta:
+  valor: raiz(3) -  i
+complejo: true
+forma: binomica
+pistas:
+- es: Opera primero en forma polar.
+  en: Operate in polar form first.
+- es: Después, calcula el coseno y el seno del ángulo que sale.
+  en: Then work out the cosine and the sine of the resulting angle.
+explicacion:
+  es: En [[producto-en-forma-polar|forma polar]] sale $2_{330^\circ}$. Con su coseno y su seno queda $\sqrt{3}
+    - i$.
+  en: In [[producto-en-forma-polar|polar form]] the result is $2_{330^\circ}$. With its cosine and its
+    sine this becomes $\sqrt{3} - i$.

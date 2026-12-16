@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-exponencial
+enunciado:
+  es: Escribe $2 - 2i$ en forma exponencial, $re^{i\theta}$, con $\theta$ en radianes entre $0$ y $2\pi$.
+    ¿Cuánto vale $\theta$?
+  en: Write $2 - 2i$ in exponential form, $re^{i\theta}$, with $\theta$ in radians between $0$ and $2\pi$.
+    What is $\theta$?
+respuesta:
+  valor: 7pi/4
+etiqueta:
+  es: $\theta =$
+  en: $\theta =$
+pistas:
+- es: Calcula el argumento en grados y pásalo a radianes.
+  en: Find the argument in degrees and convert it to radians.
+explicacion:
+  es: En forma polar es $(2\sqrt{2})_{315^\circ}$, y $315^\circ = \frac{7\pi}{4}$. La [[forma-exponencial|forma
+    exponencial]] es $2\sqrt{2}e^{i\,7\pi/4}$.
+  en: In polar form it is $(2\sqrt{2})_{315^\circ}$, and $315^\circ = \frac{7\pi}{4}$. The [[forma-exponencial|exponential
+    form]] is $2\sqrt{2}e^{i\,7\pi/4}$.

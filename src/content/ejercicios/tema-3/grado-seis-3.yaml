@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- raices-n-esimas
+- teorema-fundamental-del-algebra
+enunciado:
+  es: Encuentra las seis soluciones complejas de $z^6 + 26z^3 - 27 = 0$.
+  en: Find the six complex solutions of $z^6 + 26z^3 - 27 = 0$.
+respuesta:
+  soluciones:
+  - 3_60°
+  - 3_180°
+  - 3_300°
+  - 1_0°
+  - 1_120°
+  - 1_240°
+complejo: true
+pistas:
+- es: Cambia $z^3$ por $t$.
+  en: Replace $z^3$ with $t$.
+- es: Sale $t = -27$ o $t = 1$. Cada valor da tres soluciones.
+  en: You get $t = -27$ or $t = 1$. Each value gives three solutions.
+explicacion:
+  es: Con $t = z^3$ queda $t = -27$ o $t = 1$. Las [[raices-n-esimas|raíces cúbicas]] de $-27$ son $3_{60^\circ}$,
+    $3_{180^\circ}$ y $3_{300^\circ}$, y las de $1$, $1_{0^\circ}$, $1_{120^\circ}$ y $1_{240^\circ}$.
+  en: With $t = z^3$ we get $t = -27$ or $t = 1$. The [[raices-n-esimas|cube roots]] of $-27$ are $3_{60^\circ}$,
+    $3_{180^\circ}$ and $3_{300^\circ}$, and those of $1$, $1_{0^\circ}$, $1_{120^\circ}$ and $1_{240^\circ}$.

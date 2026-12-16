@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- formula-de-de-moivre
+- producto-en-forma-polar
+enunciado:
+  es: Calcula $\displaystyle \frac{\left(-1 - \sqrt{3}\,i\right)^4}{\left(1 + i\right)^2}$ y escribe el
+    resultado en forma binómica.
+  en: Work out $\displaystyle \frac{\left(-1 - \sqrt{3}\,i\right)^4}{\left(1 + i\right)^2}$ and write
+    the result in rectangular form.
+respuesta:
+  valor: -4raiz(3) + 4 i
+complejo: true
+forma: binomica
+pistas:
+- es: Pasa las dos bases a forma polar.
+  en: Put both bases in polar form.
+- es: Son $2_{240^\circ}$ y $(\sqrt{2})_{45^\circ}$.
+  en: They are $2_{240^\circ}$ and $(\sqrt{2})_{45^\circ}$.
+explicacion:
+  es: Las bases son $2_{240^\circ}$ y $(\sqrt{2})_{45^\circ}$. Con la [[formula-de-de-moivre|fórmula de
+    De Moivre]], las potencias son $16_{240^\circ}$ y $2_{90^\circ}$, y su cociente, $8_{150^\circ} =
+    -4\sqrt{3} + 4i$.
+  en: The bases are $2_{240^\circ}$ and $(\sqrt{2})_{45^\circ}$. With [[formula-de-de-moivre|De Moivre's
+    formula]], the powers are $16_{240^\circ}$ and $2_{90^\circ}$, and their quotient, $8_{150^\circ}
+    = -4\sqrt{3} + 4i$.

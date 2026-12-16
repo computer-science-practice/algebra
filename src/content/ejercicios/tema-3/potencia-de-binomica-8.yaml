@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- formula-de-de-moivre
+- forma-polar
+enunciado:
+  es: Calcula $\left(-1 - i\right)^{9}$ y escribe el resultado en forma binómica.
+  en: Work out $\left(-1 - i\right)^{9}$ and write the result in rectangular form.
+respuesta:
+  valor: -16 - 16 i
+complejo: true
+forma: binomica
+pistas:
+- es: Pasa a forma polar antes de elevar.
+  en: Go to polar form before raising to the power.
+- es: La base es $(\sqrt{2})_{225^\circ}$.
+  en: The base is $(\sqrt{2})_{225^\circ}$.
+explicacion:
+  es: La base es $(\sqrt{2})_{225^\circ}$. Con la [[formula-de-de-moivre|fórmula de De Moivre]], el módulo
+    es $(\sqrt{2})^{9} = 16\sqrt{2}$ y el argumento, $9 \cdot 225^\circ = 2025^\circ$, que es como $225^\circ$.
+    Queda $-16 - 16i$.
+  en: The base is $(\sqrt{2})_{225^\circ}$. With [[formula-de-de-moivre|De Moivre's formula]], the modulus
+    is $(\sqrt{2})^{9} = 16\sqrt{2}$ and the argument, $9 \cdot 225^\circ = 2025^\circ$, which is the
+    same as $225^\circ$. This gives $-16 - 16i$.

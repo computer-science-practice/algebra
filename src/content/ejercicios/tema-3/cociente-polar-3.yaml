@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- producto-en-forma-polar
+enunciado:
+  es: Calcula $\frac{6_{30^\circ}}{6_{80^\circ}}$ en forma polar.
+  en: Work out $\frac{6_{30^\circ}}{6_{80^\circ}}$ in polar form.
+respuesta:
+  valor: 1_310°
+complejo: true
+forma: polar
+pistas:
+- es: Los módulos se dividen. ¿Y los argumentos?
+  en: The moduli are divided. And the arguments?
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'Los módulos se dividen y los [[producto-en-forma-polar|argumentos se restan]]: $\left(\frac{6}{6}\right)_{30^\circ
+    - 80^\circ} = 1_{-50^\circ} = 1_{310^\circ}$.'
+  en: 'The moduli are divided and the [[producto-en-forma-polar|arguments are subtracted]]: $\left(\frac{6}{6}\right)_{30^\circ
+    - 80^\circ} = 1_{-50^\circ} = 1_{310^\circ}$.'

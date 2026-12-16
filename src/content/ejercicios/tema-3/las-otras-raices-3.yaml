@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Una de las raíces cuartas de un número es $-3 + 3i$. Encuentra las demás.
+  en: One of the fourth roots of a number is $-3 + 3i$. Find the others.
+respuesta:
+  soluciones:
+  - 3raiz(2)_225°
+  - 3raiz(2)_315°
+  - 3raiz(2)_45°
+complejo: true
+pistas:
+- es: No hace falta calcular el número.
+  en: There is no need to find the number.
+- es: Todas tienen el mismo módulo y están separadas $90^\circ$.
+  en: They all have the same modulus and are $90^\circ$ apart.
+explicacion:
+  es: 'La que se conoce es $(3\sqrt{2})_{135^\circ}$. Las demás [[raices-n-esimas|raíces]] salen al girarla
+    de $90^\circ$ en $90^\circ$: $(3\sqrt{2})_{225^\circ}$, $(3\sqrt{2})_{315^\circ}$ y $(3\sqrt{2})_{45^\circ}$.'
+  en: 'The known one is $(3\sqrt{2})_{135^\circ}$. The other [[raices-n-esimas|roots]] come from rotating
+    it by $90^\circ$ each time: $(3\sqrt{2})_{225^\circ}$, $(3\sqrt{2})_{315^\circ}$ and $(3\sqrt{2})_{45^\circ}$.'

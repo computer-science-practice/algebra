@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- formula-de-de-moivre
+enunciado:
+  es: ¿Para qué enteros $n \ge 1$ es $(1 + i)^n$ un número real?
+  en: For which integers $n \ge 1$ is $(1 + i)^n$ a real number?
+opciones:
+- texto:
+    es: Para los múltiplos de $4$
+    en: For the multiples of $4$
+  correcta: true
+  porque:
+    es: $45^\circ \cdot n$ es múltiplo de $180^\circ$.
+    en: $45^\circ \cdot n$ is a multiple of $180^\circ$.
+- texto:
+    es: Para los múltiplos de $8$, y solo para ellos
+    en: For the multiples of $8$, and only for them
+  porque:
+    es: $(1 + i)^4 = -4$ también es real.
+    en: $(1 + i)^4 = -4$ is real too.
+- texto:
+    es: Para los múltiplos de $2$
+    en: For the multiples of $2$
+  porque:
+    es: $(1 + i)^2 = 2i$ no es real.
+    en: $(1 + i)^2 = 2i$ is not real.
+- texto:
+    es: Para ninguno, porque la base no es real
+    en: For none, because the base is not real
+  porque:
+    es: Una potencia sí puede serlo.
+    en: A power can be real.
+pistas:
+- es: El argumento de la potencia es $45^\circ \cdot n$.
+  en: The argument of the power is $45^\circ \cdot n$.
+explicacion:
+  es: Un número es real si su argumento es múltiplo de $180^\circ$. Por la [[formula-de-de-moivre|fórmula
+    de De Moivre]], $45 n = 180 k$, es decir, $n = 4k$.
+  en: A number is real if its argument is a multiple of $180^\circ$. By [[formula-de-de-moivre|De Moivre's
+    formula]], $45 n = 180 k$, that is, $n = 4k$.

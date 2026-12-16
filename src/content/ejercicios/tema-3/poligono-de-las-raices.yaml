@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Al dibujar las raíces $n$-ésimas de un número sale un octógono regular con un vértice en $-2$. ¿Cuál
+    es el número?
+  en: Drawing the $n$th roots of a number gives a regular octagon with a vertex at $-2$. What is the number?
+opciones:
+- texto:
+    es: El número $-16$
+    en: The number $-16$
+  porque:
+    es: Eso es $-2 \cdot 8$, no una potencia.
+    en: That is $-2 \cdot 8$, not a power.
+- texto:
+    es: El número $-256$
+    en: The number $-256$
+  porque:
+    es: Una potencia octava de un número real no es negativa.
+    en: An eighth power of a real number is not negative.
+- texto:
+    es: El número $256$
+    en: The number $256$
+  correcta: true
+  porque:
+    es: $(-2)^8 = 256$.
+    en: $(-2)^8 = 256$.
+- texto:
+    es: El número $2$
+    en: The number $2$
+  porque:
+    es: Ese es el módulo de las raíces.
+    en: That is the modulus of the roots.
+pistas:
+- es: ¿Cuánto vale $n$? Cualquier vértice, elevado a $n$, da el número.
+  en: What is $n$? Any vertex, raised to $n$, gives the number.
+explicacion:
+  es: Un octógono son ocho [[raices-n-esimas|raíces]], así que $n = 8$ y el número es $(-2)^8 = 256$.
+  en: An octagon means eight [[raices-n-esimas|roots]], so $n = 8$ and the number is $(-2)^8 = 256$.

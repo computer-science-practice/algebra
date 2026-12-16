@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Encuentra todas las raíces cúbicas de $125$.
+  en: Find all the cube roots of $125$.
+respuesta:
+  soluciones:
+  - 5_0°
+  - 5_120°
+  - 5_240°
+complejo: true
+pistas:
+- es: Son $3$, todas con el mismo módulo.
+  en: There are $3$, all with the same modulus.
+- es: La primera tiene argumento $\frac{0^\circ}{3}$, y cada una está a $\frac{360^\circ}{3}$ de la anterior.
+  en: The first has argument $\frac{0^\circ}{3}$, and each one is $\frac{360^\circ}{3}$ from the previous
+    one.
+explicacion:
+  es: 'En forma polar, $125 = 125_{0^\circ}$. El módulo de las [[raices-n-esimas|raíces]] es $5$, y los
+    argumentos empiezan en $0^\circ$ y van de $120^\circ$ en $120^\circ$: $5_{0^\circ}$, $5_{120^\circ}$
+    y $5_{240^\circ}$.'
+  en: 'In polar form, $125 = 125_{0^\circ}$. The modulus of the [[raices-n-esimas|roots]] is $5$, and
+    the arguments start at $0^\circ$ and go up by $120^\circ$: $5_{0^\circ}$, $5_{120^\circ}$ and $5_{240^\circ}$.'

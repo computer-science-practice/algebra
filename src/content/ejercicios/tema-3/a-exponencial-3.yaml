@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-exponencial
+enunciado:
+  es: Escribe $-\sqrt{3} - i$ en forma exponencial, $re^{i\theta}$, con $\theta$ en radianes entre $0$
+    y $2\pi$. ¿Cuánto vale $\theta$?
+  en: Write $-\sqrt{3} - i$ in exponential form, $re^{i\theta}$, with $\theta$ in radians between $0$
+    and $2\pi$. What is $\theta$?
+respuesta:
+  valor: 7pi/6
+etiqueta:
+  es: $\theta =$
+  en: $\theta =$
+pistas:
+- es: Calcula el argumento en grados y pásalo a radianes.
+  en: Find the argument in degrees and convert it to radians.
+explicacion:
+  es: En forma polar es $2_{210^\circ}$, y $210^\circ = \frac{7\pi}{6}$. La [[forma-exponencial|forma
+    exponencial]] es $2e^{i\,7\pi/6}$.
+  en: In polar form it is $2_{210^\circ}$, and $210^\circ = \frac{7\pi}{6}$. The [[forma-exponencial|exponential
+    form]] is $2e^{i\,7\pi/6}$.

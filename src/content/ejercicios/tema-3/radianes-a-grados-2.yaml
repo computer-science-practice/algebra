@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-exponencial
+enunciado:
+  es: ¿Cuántos grados son $\frac{7\pi}{4}$ radianes?
+  en: How many degrees is $\frac{7\pi}{4}$ radians?
+respuesta:
+  valor: '315'
+etiqueta:
+  es: 'Grados:'
+  en: 'Degrees:'
+pistas:
+- es: Cambia $\pi$ por $180^\circ$.
+  en: Replace $\pi$ with $180^\circ$.
+explicacion:
+  es: $\frac{7 \cdot 180^\circ}{4} = 315^\circ$. Para usar una [[forma-exponencial|forma exponencial]]
+    en polar, se pasa el ángulo a grados.
+  en: $\frac{7 \cdot 180^\circ}{4} = 315^\circ$. To turn an [[forma-exponencial|exponential form]] into
+    a polar one, convert the angle to degrees.

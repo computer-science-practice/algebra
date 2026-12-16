@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- formula-de-de-moivre
+- producto-en-forma-polar
+enunciado:
+  es: Calcula $\displaystyle \frac{\left(\sqrt{3} + i\right)^6}{\left(-1 + i\right)^8}$ y escribe el resultado
+    en forma binómica.
+  en: Work out $\displaystyle \frac{\left(\sqrt{3} + i\right)^6}{\left(-1 + i\right)^8}$ and write the
+    result in rectangular form.
+respuesta:
+  valor: '-4'
+complejo: true
+forma: binomica
+pistas:
+- es: Pasa las dos bases a forma polar.
+  en: Put both bases in polar form.
+- es: Son $2_{30^\circ}$ y $(\sqrt{2})_{135^\circ}$.
+  en: They are $2_{30^\circ}$ and $(\sqrt{2})_{135^\circ}$.
+explicacion:
+  es: Las bases son $2_{30^\circ}$ y $(\sqrt{2})_{135^\circ}$. Con la [[formula-de-de-moivre|fórmula de
+    De Moivre]], las potencias son $64_{180^\circ}$ y $16_{0^\circ}$, y su cociente, $4_{180^\circ} =
+    -4$.
+  en: The bases are $2_{30^\circ}$ and $(\sqrt{2})_{135^\circ}$. With [[formula-de-de-moivre|De Moivre's
+    formula]], the powers are $64_{180^\circ}$ and $16_{0^\circ}$, and their quotient, $4_{180^\circ}
+    = -4$.

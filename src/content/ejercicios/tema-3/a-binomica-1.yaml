@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-trigonometrica
+- forma-polar
+enunciado:
+  es: Escribe $6_{30^\circ}$ en forma binómica.
+  en: Write $6_{30^\circ}$ in rectangular form.
+respuesta:
+  valor: 3raiz(3) + 3 i
+complejo: true
+forma: binomica
+pistas:
+- es: Calcula $6(\cos 30^\circ + i \operatorname{sen} 30^\circ)$.
+  en: Work out $6(\cos 30^\circ + i \operatorname{sen} 30^\circ)$.
+explicacion:
+  es: En [[forma-trigonometrica|forma trigonométrica]] es $6(\cos 30^\circ + i \operatorname{sen} 30^\circ)$,
+    con $\cos 30^\circ = \frac{\sqrt{3}}{2}$ y $\operatorname{sen} 30^\circ = \frac{1}{2}$. Queda $3\sqrt{3}
+    + 3i$.
+  en: In [[forma-trigonometrica|trigonometric form]] it is $6(\cos 30^\circ + i \operatorname{sen} 30^\circ)$,
+    with $\cos 30^\circ = \frac{\sqrt{3}}{2}$ and $\operatorname{sen} 30^\circ = \frac{1}{2}$. This gives
+    $3\sqrt{3} + 3i$.

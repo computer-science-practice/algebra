@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: ¿Cuántas raíces cúbicas complejas tiene el número $5$?
+  en: How many complex cube roots does the number $5$ have?
+opciones:
+- texto:
+    es: Tiene tres, y solo una es real
+    en: It has three, and only one is real
+  correcta: true
+  porque:
+    es: Están separadas $120^\circ$.
+    en: They are $120^\circ$ apart.
+- texto:
+    es: Tiene una, porque $5$ es positivo
+    en: It has one, because $5$ is positive
+  porque:
+    es: Esa es la única real.
+    en: That is the only real one.
+- texto:
+    es: Tiene dos, una positiva y otra negativa
+    en: It has two, one positive and one negative
+  porque:
+    es: El cubo de un número negativo es negativo.
+    en: The cube of a negative number is negative.
+- texto:
+    es: Tiene tres, y las tres son reales
+    en: It has three, and all three are real
+  porque:
+    es: 'Forman un triángulo: solo una está en el eje real.'
+    en: 'They form a triangle: only one is on the real axis.'
+pistas:
+- es: Todo complejo distinto de cero tiene tantas raíces $n$-ésimas como indica $n$.
+  en: Every non-zero complex number has as many $n$th roots as $n$ says.
+explicacion:
+  es: Son tres [[raices-n-esimas|raíces]] con módulo $\sqrt[3]{5}$ y argumentos $0^\circ$, $120^\circ$
+    y $240^\circ$. Solo la primera es real.
+  en: There are three [[raices-n-esimas|roots]] with modulus $\sqrt[3]{5}$ and arguments $0^\circ$, $120^\circ$
+    and $240^\circ$. Only the first is real.

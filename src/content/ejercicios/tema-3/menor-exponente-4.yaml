@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- formula-de-de-moivre
+- argumento
+enunciado:
+  es: ¿Cuál es el menor entero $n \ge 1$ para el que $\left(-\sqrt{3} + i\right)^n$ es un imaginario puro?
+  en: What is the smallest integer $n \ge 1$ for which $\left(-\sqrt{3} + i\right)^n$ is pure imaginary?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Pasa a forma polar y fíjate solo en el argumento.
+  en: Go to polar form and look only at the argument.
+- es: El argumento de la potencia tiene que ser $90^\circ$ o $270^\circ$, salvo vueltas enteras.
+  en: The argument of the power must be $90^\circ$ or $270^\circ$, up to whole turns.
+explicacion:
+  es: 'La base es $2_{150^\circ}$, y el argumento de su potencia, por la [[formula-de-de-moivre|fórmula
+    de De Moivre]], $150^\circ \cdot n$. Tiene que ser $90^\circ$ o $270^\circ$, salvo vueltas enteras,
+    y el primer $n$ que lo cumple es $3$: $150^\circ \cdot 3 = 450^\circ$.'
+  en: 'The base is $2_{150^\circ}$, and the argument of its power, by [[formula-de-de-moivre|De Moivre''s
+    formula]], is $150^\circ \cdot n$. It must be $90^\circ$ or $270^\circ$, up to whole turns, and the
+    first $n$ that works is $3$: $150^\circ \cdot 3 = 450^\circ$.'

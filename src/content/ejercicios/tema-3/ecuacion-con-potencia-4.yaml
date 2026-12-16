@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Encuentra todas las soluciones complejas de $z^6 - 1 = 0$.
+  en: Find all the complex solutions of $z^6 - 1 = 0$.
+respuesta:
+  soluciones:
+  - 1_0°
+  - 1_60°
+  - 1_120°
+  - 1_180°
+  - 1_240°
+  - 1_300°
+complejo: true
+pistas:
+- es: Despeja la potencia de $z$.
+  en: Isolate the power of $z$.
+- es: 'Las soluciones son las raíces del otro lado: pásalo a forma polar.'
+  en: 'The solutions are the roots of the other side: put it in polar form.'
+explicacion:
+  es: '$z^6 = 1 = 1_{0^\circ}$. Las [[raices-n-esimas|raíces]] tienen módulo $1$ y están separadas $60^\circ$:
+    $1_{0^\circ}$, $1_{60^\circ}$, $1_{120^\circ}$, $1_{180^\circ}$, $1_{240^\circ}$ y $1_{300^\circ}$.'
+  en: '$z^6 = 1 = 1_{0^\circ}$. The [[raices-n-esimas|roots]] have modulus $1$ and are $60^\circ$ apart:
+    $1_{0^\circ}$, $1_{60^\circ}$, $1_{120^\circ}$, $1_{180^\circ}$, $1_{240^\circ}$ and $1_{300^\circ}$.'

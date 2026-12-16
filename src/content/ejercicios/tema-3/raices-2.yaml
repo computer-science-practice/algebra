@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Encuentra todas las raíces cúbicas de $-8$.
+  en: Find all the cube roots of $-8$.
+respuesta:
+  soluciones:
+  - 2_60°
+  - 2_180°
+  - 2_300°
+complejo: true
+pistas:
+- es: Son $3$, todas con el mismo módulo.
+  en: There are $3$, all with the same modulus.
+- es: La primera tiene argumento $\frac{180^\circ}{3}$, y cada una está a $\frac{360^\circ}{3}$ de la
+    anterior.
+  en: The first has argument $\frac{180^\circ}{3}$, and each one is $\frac{360^\circ}{3}$ from the previous
+    one.
+explicacion:
+  es: 'En forma polar, $-8 = 8_{180^\circ}$. El módulo de las [[raices-n-esimas|raíces]] es $2$, y los
+    argumentos empiezan en $60^\circ$ y van de $120^\circ$ en $120^\circ$: $2_{60^\circ}$, $2_{180^\circ}$
+    y $2_{300^\circ}$.'
+  en: 'In polar form, $-8 = 8_{180^\circ}$. The modulus of the [[raices-n-esimas|roots]] is $2$, and the
+    arguments start at $60^\circ$ and go up by $120^\circ$: $2_{60^\circ}$, $2_{180^\circ}$ and $2_{300^\circ}$.'

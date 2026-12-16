@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Encuentra todas las soluciones complejas de $z^3 + 27 = 0$.
+  en: Find all the complex solutions of $z^3 + 27 = 0$.
+respuesta:
+  soluciones:
+  - 3_60°
+  - 3_180°
+  - 3_300°
+complejo: true
+pistas:
+- es: Despeja la potencia de $z$.
+  en: Isolate the power of $z$.
+- es: 'Las soluciones son las raíces del otro lado: pásalo a forma polar.'
+  en: 'The solutions are the roots of the other side: put it in polar form.'
+explicacion:
+  es: '$z^3 = -27 = 27_{180^\circ}$. Las [[raices-n-esimas|raíces]] tienen módulo $3$ y están separadas
+    $120^\circ$: $3_{60^\circ}$, $3_{180^\circ}$ y $3_{300^\circ}$.'
+  en: '$z^3 = -27 = 27_{180^\circ}$. The [[raices-n-esimas|roots]] have modulus $3$ and are $120^\circ$
+    apart: $3_{60^\circ}$, $3_{180^\circ}$ and $3_{300^\circ}$.'

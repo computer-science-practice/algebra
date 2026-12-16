@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Encuentra todas las raíces cuadradas de $-16i$.
+  en: Find all the square roots of $-16i$.
+respuesta:
+  soluciones:
+  - 4_135°
+  - 4_315°
+complejo: true
+pistas:
+- es: Son $2$, todas con el mismo módulo.
+  en: There are $2$, all with the same modulus.
+- es: La primera tiene argumento $\frac{270^\circ}{2}$, y cada una está a $\frac{360^\circ}{2}$ de la
+    anterior.
+  en: The first has argument $\frac{270^\circ}{2}$, and each one is $\frac{360^\circ}{2}$ from the previous
+    one.
+explicacion:
+  es: 'En forma polar, $-16i = 16_{270^\circ}$. El módulo de las [[raices-n-esimas|raíces]] es $4$, y
+    los argumentos empiezan en $135^\circ$ y van de $180^\circ$ en $180^\circ$: $4_{135^\circ}$ y $4_{315^\circ}$.'
+  en: 'In polar form, $-16i = 16_{270^\circ}$. The modulus of the [[raices-n-esimas|roots]] is $4$, and
+    the arguments start at $135^\circ$ and go up by $180^\circ$: $4_{135^\circ}$ and $4_{315^\circ}$.'

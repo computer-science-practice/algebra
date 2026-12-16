@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-en-forma-polar
+- forma-trigonometrica
+enunciado:
+  es: Calcula $(\sqrt{2})_{100^\circ} \cdot 4_{125^\circ}$ y escribe el resultado en forma binómica.
+  en: Work out $(\sqrt{2})_{100^\circ} \cdot 4_{125^\circ}$ and write the result in rectangular form.
+respuesta:
+  valor: -4 - 4 i
+complejo: true
+forma: binomica
+pistas:
+- es: Opera primero en forma polar.
+  en: Operate in polar form first.
+- es: Después, calcula el coseno y el seno del ángulo que sale.
+  en: Then work out the cosine and the sine of the resulting angle.
+explicacion:
+  es: En [[producto-en-forma-polar|forma polar]] sale $(4\sqrt{2})_{225^\circ}$. Con su coseno y su seno
+    queda $-4 - 4i$.
+  en: In [[producto-en-forma-polar|polar form]] the result is $(4\sqrt{2})_{225^\circ}$. With its cosine
+    and its sine this becomes $-4 - 4i$.

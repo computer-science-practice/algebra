@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- raices-n-esimas
+- producto-en-forma-polar
+enunciado:
+  es: Encuentra todas las raíces cúbicas de $\displaystyle \frac{8 + 8i}{1 - i}$.
+  en: Find all the cube roots of $\displaystyle \frac{8 + 8i}{1 - i}$.
+respuesta:
+  soluciones:
+  - 2_30°
+  - 2_150°
+  - 2_270°
+complejo: true
+pistas:
+- es: 'Opera antes de calcular las raíces: en forma polar es más rápido.'
+  en: 'Operate before finding the roots: it is faster in polar form.'
+- es: El resultado es $8_{90^\circ}$.
+  en: The result is $8_{90^\circ}$.
+explicacion:
+  es: '$\frac{(8\sqrt{2})_{45^\circ}}{(\sqrt{2})_{315^\circ}} = 8_{-270^\circ} = 8_{90^\circ}$. Sus [[raices-n-esimas|raíces]]
+    tienen módulo $2$: $2_{30^\circ}$, $2_{150^\circ}$ y $2_{270^\circ}$.'
+  en: '$\frac{(8\sqrt{2})_{45^\circ}}{(\sqrt{2})_{315^\circ}} = 8_{-270^\circ} = 8_{90^\circ}$. Its [[raices-n-esimas|roots]]
+    have modulus $2$: $2_{30^\circ}$, $2_{150^\circ}$ and $2_{270^\circ}$.'

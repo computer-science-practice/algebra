@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- formula-de-de-moivre
+- argumento
+enunciado:
+  es: ¿Cuál es el menor entero $n \ge 1$ para el que $\left(-\frac{1}{2} - \frac{\sqrt{3}}{2}\,i\right)^n$
+    es un número real positivo?
+  en: What is the smallest integer $n \ge 1$ for which $\left(-\frac{1}{2} - \frac{\sqrt{3}}{2}\,i\right)^n$
+    is a positive real number?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Pasa a forma polar y fíjate solo en el argumento.
+  en: Go to polar form and look only at the argument.
+- es: El argumento de la potencia tiene que ser múltiplo de $360^\circ$.
+  en: The argument of the power must be a multiple of $360^\circ$.
+explicacion:
+  es: 'La base es $1_{240^\circ}$, y el argumento de su potencia, por la [[formula-de-de-moivre|fórmula
+    de De Moivre]], $240^\circ \cdot n$. Tiene que ser múltiplo de $360^\circ$, y el primer $n$ que lo
+    cumple es $3$: $240^\circ \cdot 3 = 720^\circ$.'
+  en: 'The base is $1_{240^\circ}$, and the argument of its power, by [[formula-de-de-moivre|De Moivre''s
+    formula]], is $240^\circ \cdot n$. It must be a multiple of $360^\circ$, and the first $n$ that works
+    is $3$: $240^\circ \cdot 3 = 720^\circ$.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Una de las raíces cúbicas de un número es $2 + 2\sqrt{3}\,i$. Encuentra las demás.
+  en: One of the cube roots of a number is $2 + 2\sqrt{3}\,i$. Find the others.
+respuesta:
+  soluciones:
+  - 4_180°
+  - 4_300°
+complejo: true
+pistas:
+- es: No hace falta calcular el número.
+  en: There is no need to find the number.
+- es: Todas tienen el mismo módulo y están separadas $120^\circ$.
+  en: They all have the same modulus and are $120^\circ$ apart.
+explicacion:
+  es: 'La que se conoce es $4_{60^\circ}$. Las demás [[raices-n-esimas|raíces]] salen al girarla de $120^\circ$
+    en $120^\circ$: $4_{180^\circ}$ y $4_{300^\circ}$.'
+  en: 'The known one is $4_{60^\circ}$. The other [[raices-n-esimas|roots]] come from rotating it by $120^\circ$
+    each time: $4_{180^\circ}$ and $4_{300^\circ}$.'

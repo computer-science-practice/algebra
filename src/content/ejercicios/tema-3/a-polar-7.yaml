@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-polar
+- argumento
+enunciado:
+  es: Escribe $-4 - 4\sqrt{3}\,i$ en forma polar.
+  en: Write $-4 - 4\sqrt{3}\,i$ in polar form.
+respuesta:
+  valor: 8_240°
+complejo: true
+forma: polar
+pistas:
+- es: ¿En qué cuadrante está?
+  en: Which quadrant is it in?
+- es: Busca el ángulo agudo con tangente $\frac{|b|}{|a|}$ y colócalo en el cuadrante.
+  en: Find the acute angle with tangent $\frac{|b|}{|a|}$ and place it in the quadrant.
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'El módulo es $8$. El punto está en el tercer cuadrante y el ángulo agudo tiene tangente $\sqrt{3}$:
+    es $60^\circ$. El [[argumento|argumento]] es $180^\circ + 60^\circ = 240^\circ$, y el número, $8_{240^\circ}$.'
+  en: 'The modulus is $8$. The point is in the third quadrant and the acute angle has tangent $\sqrt{3}$:
+    it is $60^\circ$. The [[argumento|argument]] is $180^\circ + 60^\circ = 240^\circ$, and the number,
+    $8_{240^\circ}$.'

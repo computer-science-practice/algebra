@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-en-forma-polar
+- forma-trigonometrica
+enunciado:
+  es: Calcula $5_{250^\circ} \cdot 2_{110^\circ}$ y escribe el resultado en forma binómica.
+  en: Work out $5_{250^\circ} \cdot 2_{110^\circ}$ and write the result in rectangular form.
+respuesta:
+  valor: '10'
+complejo: true
+forma: binomica
+pistas:
+- es: Opera primero en forma polar.
+  en: Operate in polar form first.
+- es: Después, calcula el coseno y el seno del ángulo que sale.
+  en: Then work out the cosine and the sine of the resulting angle.
+explicacion:
+  es: En [[producto-en-forma-polar|forma polar]] sale $10_{0^\circ}$. Con su coseno y su seno queda $10$.
+  en: In [[producto-en-forma-polar|polar form]] the result is $10_{0^\circ}$. With its cosine and its
+    sine this becomes $10$.

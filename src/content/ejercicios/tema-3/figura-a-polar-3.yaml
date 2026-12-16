@@ -1,0 +1,48 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-polar
+- argumento
+- plano-complejo
+enunciado:
+  es: Escribe en forma polar el número $z$ de la figura.
+  en: Write the number $z$ in the figure in polar form.
+figura:
+  grafica:
+    descripcion:
+      es: Una flecha z desde el origen del plano complejo hasta el punto que está 4 a la izquierda y 4
+        hacia abajo.
+      en: An arrow z from the origin of the complex plane to the point 4 to the left and 4 down.
+    x:
+    - -5
+    - 5
+    y:
+    - -5
+    - 5
+    igual: true
+    ejes:
+    - Re
+    - Im
+    vectores:
+    - hasta:
+      - -4
+      - -4
+      etiqueta: z
+      color: 1
+      lado: so
+respuesta:
+  valor: 4raiz(2)_225°
+complejo: true
+forma: polar
+pistas:
+- es: Lee las dos coordenadas en los ejes.
+  en: Read the two coordinates on the axes.
+- es: Con ellas, calcula el módulo y el argumento.
+  en: Use them to find the modulus and the argument.
+explicacion:
+  es: 'En la figura, $z = -4 - 4i$. El módulo es $4\sqrt{2}$. El punto está en el tercer cuadrante y el
+    ángulo agudo tiene tangente $1$: es $45^\circ$. El [[argumento|argumento]] es $180^\circ + 45^\circ
+    = 225^\circ$, y el número, $(4\sqrt{2})_{225^\circ}$.'
+  en: 'In the figure, $z = -4 - 4i$. The modulus is $4\sqrt{2}$. The point is in the third quadrant and
+    the acute angle has tangent $1$: it is $45^\circ$. The [[argumento|argument]] is $180^\circ + 45^\circ
+    = 225^\circ$, and the number, $(4\sqrt{2})_{225^\circ}$.'

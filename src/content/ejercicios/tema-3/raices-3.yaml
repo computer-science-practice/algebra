@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Encuentra todas las raíces cuartas de $16_{120^\circ}$.
+  en: Find all the fourth roots of $16_{120^\circ}$.
+respuesta:
+  soluciones:
+  - 2_30°
+  - 2_120°
+  - 2_210°
+  - 2_300°
+complejo: true
+pistas:
+- es: Son $4$, todas con el mismo módulo.
+  en: There are $4$, all with the same modulus.
+- es: La primera tiene argumento $\frac{120^\circ}{4}$, y cada una está a $\frac{360^\circ}{4}$ de la
+    anterior.
+  en: The first has argument $\frac{120^\circ}{4}$, and each one is $\frac{360^\circ}{4}$ from the previous
+    one.
+explicacion:
+  es: 'El módulo de las [[raices-n-esimas|raíces]] es $2$, y los argumentos empiezan en $30^\circ$ y van
+    de $90^\circ$ en $90^\circ$: $2_{30^\circ}$, $2_{120^\circ}$, $2_{210^\circ}$ y $2_{300^\circ}$.'
+  en: 'The modulus of the [[raices-n-esimas|roots]] is $2$, and the arguments start at $30^\circ$ and
+    go up by $90^\circ$: $2_{30^\circ}$, $2_{120^\circ}$, $2_{210^\circ}$ and $2_{300^\circ}$.'

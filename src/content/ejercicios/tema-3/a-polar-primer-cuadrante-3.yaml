@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-polar
+- argumento
+enunciado:
+  es: Escribe $\sqrt{3} + i$ en forma polar.
+  en: Write $\sqrt{3} + i$ in polar form.
+respuesta:
+  valor: 2_30°
+complejo: true
+forma: polar
+pistas:
+- es: Primero el módulo. Después, el ángulo del primer cuadrante cuya tangente es $\frac{b}{a}$.
+  en: First the modulus. Then the first-quadrant angle whose tangent is $\frac{b}{a}$.
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'El módulo es $2$. El punto está en el primer cuadrante y el ángulo agudo tiene tangente $\frac{\sqrt{3}}{3}$:
+    es $30^\circ$. El [[argumento|argumento]] es $30^\circ$, y el número, $2_{30^\circ}$.'
+  en: 'The modulus is $2$. The point is in the first quadrant and the acute angle has tangent $\frac{\sqrt{3}}{3}$:
+    it is $30^\circ$. The [[argumento|argument]] is $30^\circ$, and the number, $2_{30^\circ}$.'

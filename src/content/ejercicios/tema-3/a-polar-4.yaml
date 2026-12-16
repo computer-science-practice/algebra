@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-polar
+- argumento
+enunciado:
+  es: Escribe $-1 - i$ en forma polar.
+  en: Write $-1 - i$ in polar form.
+respuesta:
+  valor: raiz(2)_225°
+complejo: true
+forma: polar
+pistas:
+- es: ¿En qué cuadrante está?
+  en: Which quadrant is it in?
+- es: Busca el ángulo agudo con tangente $\frac{|b|}{|a|}$ y colócalo en el cuadrante.
+  en: Find the acute angle with tangent $\frac{|b|}{|a|}$ and place it in the quadrant.
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'El módulo es $\sqrt{2}$. El punto está en el tercer cuadrante y el ángulo agudo tiene tangente
+    $1$: es $45^\circ$. El [[argumento|argumento]] es $180^\circ + 45^\circ = 225^\circ$, y el número,
+    $(\sqrt{2})_{225^\circ}$.'
+  en: 'The modulus is $\sqrt{2}$. The point is in the third quadrant and the acute angle has tangent $1$:
+    it is $45^\circ$. The [[argumento|argument]] is $180^\circ + 45^\circ = 225^\circ$, and the number,
+    $(\sqrt{2})_{225^\circ}$.'

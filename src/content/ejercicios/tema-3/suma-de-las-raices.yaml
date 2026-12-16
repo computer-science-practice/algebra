@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: ¿Cuánto suman las tres raíces cúbicas de un número complejo distinto de cero?
+  en: What is the sum of the three cube roots of a non-zero complex number?
+opciones:
+- texto:
+    es: Suman siempre uno
+    en: They always add up to one
+  porque:
+    es: Ni siquiera pasa con las de $1$.
+    en: It does not even happen with those of $1$.
+- texto:
+    es: Suman el triple del módulo
+    en: They add up to three times the modulus
+  porque:
+    es: Tendrían que ir todas en la misma dirección.
+    en: They would all have to point the same way.
+- texto:
+    es: Suman siempre cero
+    en: They always add up to zero
+  correcta: true
+  porque:
+    es: 'Sus flechas se compensan: forman un triángulo centrado en el origen.'
+    en: 'Their arrows cancel out: they form a triangle centred at the origin.'
+- texto:
+    es: Suman el propio número
+    en: They add up to the number itself
+  porque:
+    es: Lo que da el número es el cubo de cada una.
+    en: What gives the number is the cube of each one.
+pistas:
+- es: Las soluciones de $z^3 - w = 0$ suman lo contrario del coeficiente de $z^2$. O piensa en las tres
+    flechas.
+  en: The solutions of $z^3 - w = 0$ add up to the opposite of the coefficient of $z^2$. Or think of the
+    three arrows.
+explicacion:
+  es: 'Las [[raices-n-esimas|raíces]] son los vértices de un triángulo equilátero centrado en el origen.
+    Al girar $120^\circ$ el dibujo queda igual, y la suma también: el único número que no cambia al girarlo
+    es $0$.'
+  en: 'The [[raices-n-esimas|roots]] are the vertices of an equilateral triangle centred at the origin.
+    Rotating by $120^\circ$ leaves the drawing the same, and the sum too: the only number that does not
+    change when rotated is $0$.'

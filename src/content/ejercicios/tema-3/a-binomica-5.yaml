@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-trigonometrica
+- forma-polar
+enunciado:
+  es: Escribe $5_{180^\circ}$ en forma binómica.
+  en: Write $5_{180^\circ}$ in rectangular form.
+respuesta:
+  valor: '-5'
+complejo: true
+forma: binomica
+pistas:
+- es: Calcula $5(\cos 180^\circ + i \operatorname{sen} 180^\circ)$.
+  en: Work out $5(\cos 180^\circ + i \operatorname{sen} 180^\circ)$.
+explicacion:
+  es: En [[forma-trigonometrica|forma trigonométrica]] es $5(\cos 180^\circ + i \operatorname{sen} 180^\circ)$,
+    con $\cos 180^\circ = -1$ y $\operatorname{sen} 180^\circ = 0$. Queda $-5$.
+  en: In [[forma-trigonometrica|trigonometric form]] it is $5(\cos 180^\circ + i \operatorname{sen} 180^\circ)$,
+    with $\cos 180^\circ = -1$ and $\operatorname{sen} 180^\circ = 0$. This gives $-5$.

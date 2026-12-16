@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- producto-en-forma-polar
+enunciado:
+  es: ¿Cuál es el inverso de $4_{70^\circ}$?
+  en: What is the reciprocal of $4_{70^\circ}$?
+opciones:
+- texto:
+    es: El número $4_{250^\circ}$
+    en: The number $4_{250^\circ}$
+  porque:
+    es: Ese es el opuesto.
+    en: That is the opposite.
+- texto:
+    es: El número $4_{290^\circ}$
+    en: The number $4_{290^\circ}$
+  porque:
+    es: 'Ese es el conjugado: el producto es $16$.'
+    en: 'That is the conjugate: the product is $16$.'
+- texto:
+    es: El número $\left(\frac{1}{4}\right)_{290^\circ}$
+    en: The number $\left(\frac{1}{4}\right)_{290^\circ}$
+  correcta: true
+  porque:
+    es: El producto de los dos es $1_{360^\circ} = 1$.
+    en: The product of both is $1_{360^\circ} = 1$.
+- texto:
+    es: El número $\left(\frac{1}{4}\right)_{70^\circ}$
+    en: The number $\left(\frac{1}{4}\right)_{70^\circ}$
+  porque:
+    es: El producto sería $1_{140^\circ}$.
+    en: The product would be $1_{140^\circ}$.
+pistas:
+- es: El producto tiene que ser $1 = 1_{0^\circ}$.
+  en: The product must be $1 = 1_{0^\circ}$.
+explicacion:
+  es: '$\frac{1_{0^\circ}}{4_{70^\circ}} = \left(\frac{1}{4}\right)_{-70^\circ} = \left(\frac{1}{4}\right)_{290^\circ}$:
+    se [[producto-en-forma-polar|dividen los módulos y se restan los argumentos]].'
+  en: '$\frac{1_{0^\circ}}{4_{70^\circ}} = \left(\frac{1}{4}\right)_{-70^\circ} = \left(\frac{1}{4}\right)_{290^\circ}$:
+    [[producto-en-forma-polar|divide the moduli and subtract the arguments]].'

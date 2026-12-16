@@ -1,0 +1,48 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-polar
+- plano-complejo
+enunciado:
+  es: La flecha de la figura mide $2$. Escribe el número $z$ en forma polar.
+  en: The arrow in the figure has length $2$. Write the number $z$ in polar form.
+figura:
+  grafica:
+    descripcion:
+      es: Una flecha z desde el origen del plano complejo. Un arco marca 210 grados desde la parte positiva
+        del eje real hasta ella.
+      en: An arrow z from the origin of the complex plane. An arc marks 210 degrees from the positive
+        part of the real axis to it.
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 4
+    igual: true
+    ejes:
+    - Re
+    - Im
+    vectores:
+    - hasta:
+      - -1.7321
+      - -1.0
+      etiqueta: z
+      color: 1
+      lado: s
+    angulos:
+    - desde: 0
+      hasta: 210
+      radio: 0.9
+      color: 2
+      etiqueta: 210°
+respuesta:
+  valor: 2_210°
+complejo: true
+forma: polar
+pistas:
+- es: El módulo es la longitud de la flecha, y el argumento, el ángulo marcado.
+  en: The modulus is the length of the arrow, and the argument, the marked angle.
+explicacion:
+  es: 'El módulo es $2$ y el argumento, $210^\circ$: en [[forma-polar|forma polar]], $z = 2_{210^\circ}$.'
+  en: 'The modulus is $2$ and the argument, $210^\circ$: in [[forma-polar|polar form]], $z = 2_{210^\circ}$.'

@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- formula-de-de-moivre
+- forma-polar
+enunciado:
+  es: Calcula $\left(-\frac{1}{2} + \frac{\sqrt{3}}{2}\,i\right)^{50}$ y escribe el resultado en forma
+    binómica.
+  en: Work out $\left(-\frac{1}{2} + \frac{\sqrt{3}}{2}\,i\right)^{50}$ and write the result in rectangular
+    form.
+respuesta:
+  valor: -1/2 - (raiz(3)/2) i
+complejo: true
+forma: binomica
+pistas:
+- es: Pasa a forma polar antes de elevar.
+  en: Go to polar form before raising to the power.
+- es: La base es $1_{120^\circ}$.
+  en: The base is $1_{120^\circ}$.
+explicacion:
+  es: La base es $1_{120^\circ}$. Con la [[formula-de-de-moivre|fórmula de De Moivre]], el módulo es $1^{50}
+    = 1$ y el argumento, $50 \cdot 120^\circ = 6000^\circ$, que es como $240^\circ$. Queda $-\frac{1}{2}
+    - \frac{\sqrt{3}}{2}\,i$.
+  en: The base is $1_{120^\circ}$. With [[formula-de-de-moivre|De Moivre's formula]], the modulus is $1^{50}
+    = 1$ and the argument, $50 \cdot 120^\circ = 6000^\circ$, which is the same as $240^\circ$. This gives
+    $-\frac{1}{2} - \frac{\sqrt{3}}{2}\,i$.

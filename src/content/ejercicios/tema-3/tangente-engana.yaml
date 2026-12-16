@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- argumento
+enunciado:
+  es: Para $z = -2 - 2i$, una calculadora da $\operatorname{arctg}\frac{-2}{-2} = 45^\circ$. ¿Cuál es
+    el argumento de $z$?
+  en: For $z = -2 - 2i$, a calculator gives $\operatorname{arctg}\frac{-2}{-2} = 45^\circ$. What is the
+    argument of $z$?
+opciones:
+- texto:
+    es: Es $135^\circ$, porque las dos partes son negativas
+    en: It is $135^\circ$, because both parts are negative
+  porque:
+    es: Ese ángulo es del segundo cuadrante.
+    en: That angle is in the second quadrant.
+- texto:
+    es: Es $315^\circ$, porque la parte imaginaria es negativa
+    en: It is $315^\circ$, because the imaginary part is negative
+  porque:
+    es: Ese ángulo es del cuarto cuadrante, con parte real positiva.
+    en: That angle is in the fourth quadrant, with a positive real part.
+- texto:
+    es: Es $225^\circ$, porque el punto está en el tercer cuadrante
+    en: It is $225^\circ$, because the point is in the third quadrant
+  correcta: true
+  porque:
+    es: $180^\circ + 45^\circ$.
+    en: $180^\circ + 45^\circ$.
+- texto:
+    es: Es $45^\circ$, como dice la calculadora
+    en: It is $45^\circ$, as the calculator says
+  porque:
+    es: Ese es el de $2 + 2i$, que tiene la misma tangente.
+    en: That is the argument of $2 + 2i$, which has the same tangent.
+pistas:
+- es: Dibuja el punto $(-2, -2)$.
+  en: Draw the point $(-2, -2)$.
+explicacion:
+  es: Un número y su opuesto tienen la misma tangente. El [[argumento|argumento]] se decide mirando el
+    cuadrante.
+  en: A number and its opposite have the same tangent. The [[argumento|argument]] is decided by looking
+    at the quadrant.

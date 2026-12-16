@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- raices-n-esimas
+- producto-en-forma-polar
+enunciado:
+  es: Multiplica las $7$ soluciones complejas de $z^7 = 128$. ¿Qué número sale?
+  en: Multiply the $7$ complex solutions of $z^7 = 128$. What number do you get?
+respuesta:
+  valor: '128'
+pistas:
+- es: 'Los módulos: $7$ veces $2$. Los argumentos: $0, 1, 2, \dots, 6$ veces $\frac{360^\circ}{7}$.'
+  en: 'The moduli: $7$ times $2$. The arguments: $0, 1, 2, \dots, 6$ times $\frac{360^\circ}{7}$.'
+- es: $0 + 1 + \dots + 6 = 21$.
+  en: $0 + 1 + \dots + 6 = 21$.
+explicacion:
+  es: 'El módulo del producto es $2^7 = 128$. El argumento es $21 \cdot \frac{360^\circ}{7} = 3 \cdot
+    360^\circ$: vueltas enteras. El [[producto-en-forma-polar|producto]] es $128$.'
+  en: 'The modulus of the product is $2^7 = 128$. The argument is $21 \cdot \frac{360^\circ}{7} = 3 \cdot
+    360^\circ$: whole turns. The [[producto-en-forma-polar|product]] is $128$.'

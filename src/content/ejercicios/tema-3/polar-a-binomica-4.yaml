@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-trigonometrica
+enunciado:
+  es: Escribe $10_{150^\circ}$ en forma binómica.
+  en: Write $10_{150^\circ}$ in rectangular form.
+respuesta:
+  valor: -5raiz(3) + 5 i
+complejo: true
+forma: binomica
+pistas:
+- es: Escribe la forma trigonométrica.
+  en: Write the trigonometric form.
+- es: Los valores salen del ángulo agudo, $30^\circ$, y los signos, del cuadrante.
+  en: The values come from the acute angle, $30^\circ$, and the signs, from the quadrant.
+explicacion:
+  es: $\cos 150^\circ = -\frac{\sqrt{3}}{2}$ y $\operatorname{sen} 150^\circ = \frac{1}{2}$. Con la [[forma-trigonometrica|forma
+    trigonométrica]], $10_{150^\circ} = -5\sqrt{3} + 5i$.
+  en: $\cos 150^\circ = -\frac{\sqrt{3}}{2}$ and $\operatorname{sen} 150^\circ = \frac{1}{2}$. With the
+    [[forma-trigonometrica|trigonometric form]], $10_{150^\circ} = -5\sqrt{3} + 5i$.

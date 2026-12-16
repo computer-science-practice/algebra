@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-exponencial
+enunciado:
+  es: Escribe $-6i$ en forma exponencial, $re^{i\theta}$, con $\theta$ en radianes entre $0$ y $2\pi$.
+    ¿Cuánto vale $\theta$?
+  en: Write $-6i$ in exponential form, $re^{i\theta}$, with $\theta$ in radians between $0$ and $2\pi$.
+    What is $\theta$?
+respuesta:
+  valor: 3pi/2
+etiqueta:
+  es: $\theta =$
+  en: $\theta =$
+pistas:
+- es: Calcula el argumento en grados y pásalo a radianes.
+  en: Find the argument in degrees and convert it to radians.
+explicacion:
+  es: En forma polar es $6_{270^\circ}$, y $270^\circ = \frac{3\pi}{2}$. La [[forma-exponencial|forma
+    exponencial]] es $6e^{i\,3\pi/2}$.
+  en: In polar form it is $6_{270^\circ}$, and $270^\circ = \frac{3\pi}{2}$. The [[forma-exponencial|exponential
+    form]] is $6e^{i\,3\pi/2}$.

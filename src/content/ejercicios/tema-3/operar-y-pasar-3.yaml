@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-en-forma-polar
+- forma-trigonometrica
+enunciado:
+  es: Calcula $\frac{8_{200^\circ}}{2_{50^\circ}}$ y escribe el resultado en forma binómica.
+  en: Work out $\frac{8_{200^\circ}}{2_{50^\circ}}$ and write the result in rectangular form.
+respuesta:
+  valor: -2raiz(3) + 2 i
+complejo: true
+forma: binomica
+pistas:
+- es: Opera primero en forma polar.
+  en: Operate in polar form first.
+- es: Después, calcula el coseno y el seno del ángulo que sale.
+  en: Then work out the cosine and the sine of the resulting angle.
+explicacion:
+  es: En [[producto-en-forma-polar|forma polar]] sale $4_{150^\circ}$. Con su coseno y su seno queda $-2\sqrt{3}
+    + 2i$.
+  en: In [[producto-en-forma-polar|polar form]] the result is $4_{150^\circ}$. With its cosine and its
+    sine this becomes $-2\sqrt{3} + 2i$.

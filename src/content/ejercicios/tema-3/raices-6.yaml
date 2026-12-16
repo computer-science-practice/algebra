@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Encuentra todas las raíces cuadradas de $9_{60^\circ}$.
+  en: Find all the square roots of $9_{60^\circ}$.
+respuesta:
+  soluciones:
+  - 3_30°
+  - 3_210°
+complejo: true
+pistas:
+- es: Son $2$, todas con el mismo módulo.
+  en: There are $2$, all with the same modulus.
+- es: La primera tiene argumento $\frac{60^\circ}{2}$, y cada una está a $\frac{360^\circ}{2}$ de la anterior.
+  en: The first has argument $\frac{60^\circ}{2}$, and each one is $\frac{360^\circ}{2}$ from the previous
+    one.
+explicacion:
+  es: 'El módulo de las [[raices-n-esimas|raíces]] es $3$, y los argumentos empiezan en $30^\circ$ y van
+    de $180^\circ$ en $180^\circ$: $3_{30^\circ}$ y $3_{210^\circ}$.'
+  en: 'The modulus of the [[raices-n-esimas|roots]] is $3$, and the arguments start at $30^\circ$ and
+    go up by $180^\circ$: $3_{30^\circ}$ and $3_{210^\circ}$.'

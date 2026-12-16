@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-polar
+- argumento
+enunciado:
+  es: Escribe $7$ en forma polar.
+  en: Write $7$ in polar form.
+respuesta:
+  valor: 7_0°
+complejo: true
+forma: polar
+pistas:
+- es: 'Dibuja el punto: el ángulo se ve sin hacer cuentas.'
+  en: 'Draw the point: the angle can be seen with no calculations.'
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'El punto está en la parte derecha del eje real, a distancia $7$: su argumento es $0^\circ$, y su
+    [[forma-polar|forma polar]], $7_{0^\circ}$.'
+  en: 'The point is on the right part of the real axis, at distance $7$: its argument is $0^\circ$, and
+    its [[forma-polar|polar form]], $7_{0^\circ}$.'

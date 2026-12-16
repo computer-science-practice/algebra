@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- raices-n-esimas
+- producto-en-forma-polar
+enunciado:
+  es: Multiplica las $5$ soluciones complejas de $z^5 = 243$. ¿Qué número sale?
+  en: Multiply the $5$ complex solutions of $z^5 = 243$. What number do you get?
+respuesta:
+  valor: '243'
+pistas:
+- es: 'Los módulos: $5$ veces $3$. Los argumentos: $0, 1, 2, \dots, 4$ veces $\frac{360^\circ}{5}$.'
+  en: 'The moduli: $5$ times $3$. The arguments: $0, 1, 2, \dots, 4$ times $\frac{360^\circ}{5}$.'
+- es: $0 + 1 + \dots + 4 = 10$.
+  en: $0 + 1 + \dots + 4 = 10$.
+explicacion:
+  es: 'El módulo del producto es $3^5 = 243$. El argumento es $10 \cdot \frac{360^\circ}{5} = 2 \cdot
+    360^\circ$: vueltas enteras. El [[producto-en-forma-polar|producto]] es $243$.'
+  en: 'The modulus of the product is $3^5 = 243$. The argument is $10 \cdot \frac{360^\circ}{5} = 2 \cdot
+    360^\circ$: whole turns. The [[producto-en-forma-polar|product]] is $243$.'

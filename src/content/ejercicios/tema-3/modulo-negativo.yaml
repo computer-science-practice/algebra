@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- forma-polar
+enunciado:
+  es: ¿Cuál es la forma polar correcta de $-3$?
+  en: Which is the correct polar form of $-3$?
+opciones:
+- texto:
+    es: La forma $-3_{0^\circ}$
+    en: The form $-3_{0^\circ}$
+  porque:
+    es: 'El módulo es una longitud: no puede ser negativo.'
+    en: 'The modulus is a length: it cannot be negative.'
+- texto:
+    es: La forma $3_{270^\circ}$
+    en: The form $3_{270^\circ}$
+  porque:
+    es: Ese número es $-3i$.
+    en: That number is $-3i$.
+- texto:
+    es: La forma $3_{180^\circ}$
+    en: The form $3_{180^\circ}$
+  correcta: true
+  porque:
+    es: A distancia $3$, hacia la izquierda.
+    en: At distance $3$, to the left.
+- texto:
+    es: La forma $3_{0^\circ}$
+    en: The form $3_{0^\circ}$
+  porque:
+    es: Ese número es $3$.
+    en: That number is $3$.
+pistas:
+- es: 'El módulo nunca es negativo: el signo lo pone el ángulo.'
+  en: 'The modulus is never negative: the angle takes care of the sign.'
+explicacion:
+  es: 'En [[forma-polar|forma polar]], $-3$ está a distancia $3$ del origen y en la parte izquierda del
+    eje real: $3_{180^\circ}$.'
+  en: 'In [[forma-polar|polar form]], $-3$ is at distance $3$ from the origin, on the left part of the
+    real axis: $3_{180^\circ}$.'

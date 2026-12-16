@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-trigonometrica
+enunciado:
+  es: Escribe $6_{330^\circ}$ en forma binómica.
+  en: Write $6_{330^\circ}$ in rectangular form.
+respuesta:
+  valor: 3raiz(3) - 3 i
+complejo: true
+forma: binomica
+pistas:
+- es: Escribe la forma trigonométrica.
+  en: Write the trigonometric form.
+- es: Los valores salen del ángulo agudo, $30^\circ$, y los signos, del cuadrante.
+  en: The values come from the acute angle, $30^\circ$, and the signs, from the quadrant.
+explicacion:
+  es: $\cos 330^\circ = \frac{\sqrt{3}}{2}$ y $\operatorname{sen} 330^\circ = -\frac{1}{2}$. Con la [[forma-trigonometrica|forma
+    trigonométrica]], $6_{330^\circ} = 3\sqrt{3} - 3i$.
+  en: $\cos 330^\circ = \frac{\sqrt{3}}{2}$ and $\operatorname{sen} 330^\circ = -\frac{1}{2}$. With the
+    [[forma-trigonometrica|trigonometric form]], $6_{330^\circ} = 3\sqrt{3} - 3i$.

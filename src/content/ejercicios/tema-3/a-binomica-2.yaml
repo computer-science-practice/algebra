@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-trigonometrica
+- forma-polar
+enunciado:
+  es: Escribe $2_{45^\circ}$ en forma binómica.
+  en: Write $2_{45^\circ}$ in rectangular form.
+respuesta:
+  valor: raiz(2) + raiz(2) i
+complejo: true
+forma: binomica
+pistas:
+- es: Calcula $2(\cos 45^\circ + i \operatorname{sen} 45^\circ)$.
+  en: Work out $2(\cos 45^\circ + i \operatorname{sen} 45^\circ)$.
+explicacion:
+  es: En [[forma-trigonometrica|forma trigonométrica]] es $2(\cos 45^\circ + i \operatorname{sen} 45^\circ)$,
+    con $\cos 45^\circ = \frac{\sqrt{2}}{2}$ y $\operatorname{sen} 45^\circ = \frac{\sqrt{2}}{2}$. Queda
+    $\sqrt{2} + \sqrt{2}\,i$.
+  en: In [[forma-trigonometrica|trigonometric form]] it is $2(\cos 45^\circ + i \operatorname{sen} 45^\circ)$,
+    with $\cos 45^\circ = \frac{\sqrt{2}}{2}$ and $\operatorname{sen} 45^\circ = \frac{\sqrt{2}}{2}$.
+    This gives $\sqrt{2} + \sqrt{2}\,i$.

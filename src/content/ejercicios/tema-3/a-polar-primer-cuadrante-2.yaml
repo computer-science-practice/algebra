@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-polar
+- argumento
+enunciado:
+  es: Escribe $2 + 2\sqrt{3}\,i$ en forma polar.
+  en: Write $2 + 2\sqrt{3}\,i$ in polar form.
+respuesta:
+  valor: 4_60°
+complejo: true
+forma: polar
+pistas:
+- es: Primero el módulo. Después, el ángulo del primer cuadrante cuya tangente es $\frac{b}{a}$.
+  en: First the modulus. Then the first-quadrant angle whose tangent is $\frac{b}{a}$.
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'El módulo es $4$. El punto está en el primer cuadrante y el ángulo agudo tiene tangente $\sqrt{3}$:
+    es $60^\circ$. El [[argumento|argumento]] es $60^\circ$, y el número, $4_{60^\circ}$.'
+  en: 'The modulus is $4$. The point is in the first quadrant and the acute angle has tangent $\sqrt{3}$:
+    it is $60^\circ$. The [[argumento|argument]] is $60^\circ$, and the number, $4_{60^\circ}$.'

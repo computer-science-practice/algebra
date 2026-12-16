@@ -1,0 +1,54 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- producto-en-forma-polar
+- plano-complejo
+enunciado:
+  es: La flecha de la figura va de $c$ a $z$. Se gira $90^\circ$ alrededor de $c$, en sentido contrario
+    a las agujas del reloj. ¿Qué número complejo queda en la punta?
+  en: The arrow in the figure goes from $c$ to $z$. It is rotated by $90^\circ$ about $c$, anticlockwise.
+    Which complex number is at its tip?
+figura:
+  grafica:
+    descripcion:
+      es: Una flecha que empieza en el punto c, de coordenadas 0 y 2, y acaba en z, de coordenadas 3 y
+        2.
+      en: An arrow that starts at the point c, with coordinates 0 and 2, and ends at z, with coordinates
+        3 and 2.
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 4
+    igual: true
+    ejes:
+    - Re
+    - Im
+    vectores:
+    - desde:
+      - 0
+      - 2
+      hasta:
+      - 3
+      - 2
+      etiqueta: z
+      color: 1
+    puntos:
+    - x: 0
+      y: 2
+      etiqueta: c
+      lado: 'no'
+respuesta:
+  valor: 5i
+complejo: true
+pistas:
+- es: La flecha es $z - c$.
+  en: The arrow is $z - c$.
+- es: Gírala multiplicando por $i$ y vuelve a ponerla en $c$.
+  en: Rotate it by multiplying by $i$ and put it back at $c$.
+explicacion:
+  es: En la figura, $c = 2i$ y $z = 3 + 2i$. La flecha es $z - c = 3$, y [[producto-en-forma-polar|girada]],
+    $i(z - c) = 3i$. Al sumar $c$ queda $5i$.
+  en: In the figure, $c = 2i$ and $z = 3 + 2i$. The arrow is $z - c = 3$, and [[producto-en-forma-polar|rotated]],
+    $i(z - c) = 3i$. Adding $c$ gives $5i$.

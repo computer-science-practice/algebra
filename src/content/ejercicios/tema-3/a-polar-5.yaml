@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-polar
+- argumento
+enunciado:
+  es: Escribe $-3\sqrt{3} + 3i$ en forma polar.
+  en: Write $-3\sqrt{3} + 3i$ in polar form.
+respuesta:
+  valor: 6_150°
+complejo: true
+forma: polar
+pistas:
+- es: ¿En qué cuadrante está?
+  en: Which quadrant is it in?
+- es: Busca el ángulo agudo con tangente $\frac{|b|}{|a|}$ y colócalo en el cuadrante.
+  en: Find the acute angle with tangent $\frac{|b|}{|a|}$ and place it in the quadrant.
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'El módulo es $6$. El punto está en el segundo cuadrante y el ángulo agudo tiene tangente $\frac{\sqrt{3}}{3}$:
+    es $30^\circ$. El [[argumento|argumento]] es $180^\circ - 30^\circ = 150^\circ$, y el número, $6_{150^\circ}$.'
+  en: 'The modulus is $6$. The point is in the second quadrant and the acute angle has tangent $\frac{\sqrt{3}}{3}$:
+    it is $30^\circ$. The [[argumento|argument]] is $180^\circ - 30^\circ = 150^\circ$, and the number,
+    $6_{150^\circ}$.'

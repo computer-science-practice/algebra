@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- formula-de-de-moivre
+- forma-polar
+enunciado:
+  es: Calcula $\left(-2 + 2i\right)^{4}$ y escribe el resultado en forma binómica.
+  en: Work out $\left(-2 + 2i\right)^{4}$ and write the result in rectangular form.
+respuesta:
+  valor: '-64'
+complejo: true
+forma: binomica
+pistas:
+- es: Pasa a forma polar antes de elevar.
+  en: Go to polar form before raising to the power.
+- es: La base es $(2\sqrt{2})_{135^\circ}$.
+  en: The base is $(2\sqrt{2})_{135^\circ}$.
+explicacion:
+  es: La base es $(2\sqrt{2})_{135^\circ}$. Con la [[formula-de-de-moivre|fórmula de De Moivre]], el módulo
+    es $(2\sqrt{2})^{4} = 64$ y el argumento, $4 \cdot 135^\circ = 540^\circ$, que es como $180^\circ$.
+    Queda $-64$.
+  en: The base is $(2\sqrt{2})_{135^\circ}$. With [[formula-de-de-moivre|De Moivre's formula]], the modulus
+    is $(2\sqrt{2})^{4} = 64$ and the argument, $4 \cdot 135^\circ = 540^\circ$, which is the same as
+    $180^\circ$. This gives $-64$.

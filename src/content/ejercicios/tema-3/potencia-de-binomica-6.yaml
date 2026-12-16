@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- formula-de-de-moivre
+- forma-polar
+enunciado:
+  es: Calcula $\left(\sqrt{3} - i\right)^{4}$ y escribe el resultado en forma binómica.
+  en: Work out $\left(\sqrt{3} - i\right)^{4}$ and write the result in rectangular form.
+respuesta:
+  valor: -8 - 8raiz(3) i
+complejo: true
+forma: binomica
+pistas:
+- es: Pasa a forma polar antes de elevar.
+  en: Go to polar form before raising to the power.
+- es: La base es $2_{330^\circ}$.
+  en: The base is $2_{330^\circ}$.
+explicacion:
+  es: La base es $2_{330^\circ}$. Con la [[formula-de-de-moivre|fórmula de De Moivre]], el módulo es $2^{4}
+    = 16$ y el argumento, $4 \cdot 330^\circ = 1320^\circ$, que es como $240^\circ$. Queda $-8 - 8\sqrt{3}\,i$.
+  en: The base is $2_{330^\circ}$. With [[formula-de-de-moivre|De Moivre's formula]], the modulus is $2^{4}
+    = 16$ and the argument, $4 \cdot 330^\circ = 1320^\circ$, which is the same as $240^\circ$. This gives
+    $-8 - 8\sqrt{3}\,i$.

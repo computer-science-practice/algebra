@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- argumento
+enunciado:
+  es: ¿Cuál de estos ángulos es también un argumento del número $4_{50^\circ}$?
+  en: Which of these angles is also an argument of the number $4_{50^\circ}$?
+opciones:
+- texto:
+    es: El ángulo de $-50^\circ$
+    en: The angle $-50^\circ$
+  porque:
+    es: Es el del conjugado.
+    en: It belongs to the conjugate.
+- texto:
+    es: El ángulo de $140^\circ$
+    en: The angle $140^\circ$
+  porque:
+    es: 'Un cuarto de vuelta más: es el del número multiplicado por $i$.'
+    en: 'A quarter turn more: it belongs to the number multiplied by $i$.'
+- texto:
+    es: El ángulo de $230^\circ$
+    en: The angle $230^\circ$
+  porque:
+    es: 'Media vuelta más: es el del opuesto.'
+    en: 'Half a turn more: it belongs to the opposite number.'
+- texto:
+    es: El ángulo de $410^\circ$
+    en: The angle $410^\circ$
+  correcta: true
+  porque:
+    es: $410^\circ = 50^\circ + 360^\circ$.
+    en: $410^\circ = 50^\circ + 360^\circ$.
+pistas:
+- es: Solo se pueden sumar o restar vueltas enteras.
+  en: Only whole turns can be added or subtracted.
+explicacion:
+  es: El [[argumento|argumento]] no cambia al sumarle $360^\circ$, o cualquier número entero de vueltas.
+  en: The [[argumento|argument]] does not change when $360^\circ$, or any whole number of turns, is added.

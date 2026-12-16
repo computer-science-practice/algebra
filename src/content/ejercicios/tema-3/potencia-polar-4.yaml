@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- formula-de-de-moivre
+enunciado:
+  es: Calcula $(2_{100^\circ})^5$ en forma polar.
+  en: Work out $(2_{100^\circ})^5$ in polar form.
+respuesta:
+  valor: 32_140°
+complejo: true
+forma: polar
+pistas:
+- es: El módulo se eleva a $5$. El argumento, no.
+  en: The modulus is raised to $5$. The argument is not.
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: Por la [[formula-de-de-moivre|fórmula de De Moivre]], $\left(2^5\right)_{5 \cdot 100^\circ} = 32_{500^\circ}
+    = 32_{140^\circ}$.
+  en: By [[formula-de-de-moivre|De Moivre's formula]], $\left(2^5\right)_{5 \cdot 100^\circ} = 32_{500^\circ}
+    = 32_{140^\circ}$.

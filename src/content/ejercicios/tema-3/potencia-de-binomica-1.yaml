@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- formula-de-de-moivre
+- forma-polar
+enunciado:
+  es: Calcula $\left(1 + i\right)^{10}$ y escribe el resultado en forma binómica.
+  en: Work out $\left(1 + i\right)^{10}$ and write the result in rectangular form.
+respuesta:
+  valor: 32 i
+complejo: true
+forma: binomica
+pistas:
+- es: Pasa a forma polar antes de elevar.
+  en: Go to polar form before raising to the power.
+- es: La base es $(\sqrt{2})_{45^\circ}$.
+  en: The base is $(\sqrt{2})_{45^\circ}$.
+explicacion:
+  es: La base es $(\sqrt{2})_{45^\circ}$. Con la [[formula-de-de-moivre|fórmula de De Moivre]], el módulo
+    es $(\sqrt{2})^{10} = 32$ y el argumento, $10 \cdot 45^\circ = 450^\circ$, que es como $90^\circ$.
+    Queda $32i$.
+  en: The base is $(\sqrt{2})_{45^\circ}$. With [[formula-de-de-moivre|De Moivre's formula]], the modulus
+    is $(\sqrt{2})^{10} = 32$ and the argument, $10 \cdot 45^\circ = 450^\circ$, which is the same as
+    $90^\circ$. This gives $32i$.

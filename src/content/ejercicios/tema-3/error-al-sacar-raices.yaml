@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Alguien resuelve $z^2 = (1 + 2i)^2$ y escribe como única solución $z = 1 + 2i$. ¿Es correcto?
+  en: Someone solves $z^2 = (1 + 2i)^2$ and writes $z = 1 + 2i$ as the only solution. Is this right?
+opciones:
+- texto:
+    es: 'No: falta la solución $z = 1 - 2i$'
+    en: 'No: the solution $z = 1 - 2i$ is missing'
+  porque:
+    es: Su cuadrado es $-3 - 4i$, y no $-3 + 4i$.
+    en: Its square is $-3 - 4i$, not $-3 + 4i$.
+- texto:
+    es: Sí, porque la otra raíz no es un número complejo
+    en: Yes, because the other root is not a complex number
+  porque:
+    es: Sí lo es.
+    en: It is one.
+- texto:
+    es: 'No: falta la solución $z = -1 - 2i$'
+    en: 'No: the solution $z = -1 - 2i$ is missing'
+  correcta: true
+  porque:
+    es: Está a $180^\circ$ de la otra.
+    en: It is $180^\circ$ from the other one.
+- texto:
+    es: 'Sí: los cuadrados se van y queda una solución'
+    en: 'Yes: the squares cancel and one solution is left'
+  porque:
+    es: También al trabajar con reales, $x^2 = 9$ da dos.
+    en: Even with real numbers, $x^2 = 9$ gives two.
+pistas:
+- es: ¿Cuántas raíces cuadradas tiene un complejo distinto de cero?
+  en: How many square roots does a non-zero complex number have?
+explicacion:
+  es: 'Hay dos [[raices-n-esimas|raíces cuadradas]], separadas $180^\circ$: una es la opuesta de la otra.'
+  en: 'There are two [[raices-n-esimas|square roots]], $180^\circ$ apart: one is the opposite of the other.'

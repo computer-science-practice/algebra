@@ -1,0 +1,56 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-n-esimas
+- formula-de-de-moivre
+enunciado:
+  es: Los puntos de la figura son las raíces quintas de un número $w$. Una de ellas es $z = 2_{10^\circ}$.
+    Escribe $w$ en forma polar.
+  en: The points in the figure are the fifth roots of a number $w$. One of them is $z = 2_{10^\circ}$.
+    Write $w$ in polar form.
+figura:
+  grafica:
+    descripcion:
+      es: Los vértices de un polígono regular de 5 lados centrado en el origen. El vértice z está a distancia
+        2, con un ángulo de 10 grados.
+      en: The vertices of a regular polygon with 5 sides centred at the origin. The vertex z is at distance
+        2, with an angle of 10 degrees.
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 4
+    igual: true
+    ejes:
+    - Re
+    - Im
+    poligonos:
+    - vertices:
+      - - 1.9696
+        - 0.3473
+      - - 0.2783
+        - 1.9805
+      - - -1.7976
+        - 0.8767
+      - - -1.3893
+        - -1.4387
+      - - 0.9389
+        - -1.7659
+      color: 2
+    puntos:
+    - x: 1.9696
+      y: 0.3473
+      etiqueta: z
+respuesta:
+  valor: 32_50°
+complejo: true
+forma: polar
+pistas:
+- es: Si $z$ es una raíz, $z^5 = w$.
+  en: If $z$ is a root, $z^5 = w$.
+explicacion:
+  es: $w = z^5 = \left(2^5\right)_{5 \cdot 10^\circ} = 32_{50^\circ}$, por la [[formula-de-de-moivre|fórmula
+    de De Moivre]]. Con cualquier otra de las raíces sale lo mismo.
+  en: $w = z^5 = \left(2^5\right)_{5 \cdot 10^\circ} = 32_{50^\circ}$, by [[formula-de-de-moivre|De Moivre's
+    formula]]. Any other root gives the same.

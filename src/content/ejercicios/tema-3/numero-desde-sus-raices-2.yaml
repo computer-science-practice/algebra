@@ -1,0 +1,54 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-n-esimas
+- formula-de-de-moivre
+enunciado:
+  es: Los puntos de la figura son las raíces cuartas de un número $w$. Una de ellas es $z = 3_{20^\circ}$.
+    Escribe $w$ en forma polar.
+  en: The points in the figure are the fourth roots of a number $w$. One of them is $z = 3_{20^\circ}$.
+    Write $w$ in polar form.
+figura:
+  grafica:
+    descripcion:
+      es: Los vértices de un polígono regular de 4 lados centrado en el origen. El vértice z está a distancia
+        3, con un ángulo de 20 grados.
+      en: The vertices of a regular polygon with 4 sides centred at the origin. The vertex z is at distance
+        3, with an angle of 20 degrees.
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 4
+    igual: true
+    ejes:
+    - Re
+    - Im
+    poligonos:
+    - vertices:
+      - - 2.8191
+        - 1.0261
+      - - -1.0261
+        - 2.8191
+      - - -2.8191
+        - -1.0261
+      - - 1.0261
+        - -2.8191
+      color: 2
+    puntos:
+    - x: 2.8191
+      y: 1.0261
+      etiqueta: z
+respuesta:
+  valor: 81_80°
+complejo: true
+forma: polar
+pistas:
+- es: Si $z$ es una raíz, $z^4 = w$.
+  en: If $z$ is a root, $z^4 = w$.
+explicacion:
+  es: $w = z^4 = \left(3^4\right)_{4 \cdot 20^\circ} = 81_{80^\circ}$, por la [[formula-de-de-moivre|fórmula
+    de De Moivre]]. Con cualquier otra de las raíces sale lo mismo.
+  en: $w = z^4 = \left(3^4\right)_{4 \cdot 20^\circ} = 81_{80^\circ}$, by [[formula-de-de-moivre|De Moivre's
+    formula]]. Any other root gives the same.

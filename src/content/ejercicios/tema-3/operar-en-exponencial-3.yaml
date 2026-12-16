@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-exponencial
+- producto-en-forma-polar
+enunciado:
+  es: Calcula $\left(2e^{i\,\pi/6}\right)^3$ y escribe el resultado en forma binómica.
+  en: Work out $\left(2e^{i\,\pi/6}\right)^3$ and write the result in rectangular form.
+respuesta:
+  valor: 8 i
+complejo: true
+forma: binomica
+pistas:
+- es: Usa las propiedades de las potencias.
+  en: Use the properties of powers.
+- es: Para pasar a binómica, $e^{i\theta} = \cos \theta + i \operatorname{sen} \theta$.
+  en: To go to rectangular form, $e^{i\theta} = \cos \theta + i \operatorname{sen} \theta$.
+explicacion:
+  es: El resultado es $8e^{i\,\pi/2}$, es decir, $8_{90^\circ}$. Con la [[forma-exponencial|fórmula de
+    Euler]], $8i$.
+  en: The result is $8e^{i\,\pi/2}$, that is, $8_{90^\circ}$. With [[forma-exponencial|Euler's formula]],
+    $8i$.

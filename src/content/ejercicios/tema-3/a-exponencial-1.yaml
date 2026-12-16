@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-exponencial
+enunciado:
+  es: Escribe $3 + 3i$ en forma exponencial, $re^{i\theta}$, con $\theta$ en radianes entre $0$ y $2\pi$.
+    ¿Cuánto vale $\theta$?
+  en: Write $3 + 3i$ in exponential form, $re^{i\theta}$, with $\theta$ in radians between $0$ and $2\pi$.
+    What is $\theta$?
+respuesta:
+  valor: pi/4
+etiqueta:
+  es: $\theta =$
+  en: $\theta =$
+pistas:
+- es: Calcula el argumento en grados y pásalo a radianes.
+  en: Find the argument in degrees and convert it to radians.
+explicacion:
+  es: En forma polar es $(3\sqrt{2})_{45^\circ}$, y $45^\circ = \frac{\pi}{4}$. La [[forma-exponencial|forma
+    exponencial]] es $3\sqrt{2}e^{i\,\pi/4}$.
+  en: In polar form it is $(3\sqrt{2})_{45^\circ}$, and $45^\circ = \frac{\pi}{4}$. The [[forma-exponencial|exponential
+    form]] is $3\sqrt{2}e^{i\,\pi/4}$.

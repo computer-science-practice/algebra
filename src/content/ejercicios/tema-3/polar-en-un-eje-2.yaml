@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-polar
+- argumento
+enunciado:
+  es: Escribe $3i$ en forma polar.
+  en: Write $3i$ in polar form.
+respuesta:
+  valor: 3_90°
+complejo: true
+forma: polar
+pistas:
+- es: 'Dibuja el punto: el ángulo se ve sin hacer cuentas.'
+  en: 'Draw the point: the angle can be seen with no calculations.'
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'El punto está en la parte de arriba del eje imaginario, a distancia $3$: su argumento es $90^\circ$,
+    y su [[forma-polar|forma polar]], $3_{90^\circ}$.'
+  en: 'The point is on the upper part of the imaginary axis, at distance $3$: its argument is $90^\circ$,
+    and its [[forma-polar|polar form]], $3_{90^\circ}$.'

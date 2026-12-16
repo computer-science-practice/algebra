@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: ¿Qué números son a la vez raíces cuartas y raíces sextas de $1$?
+  en: Which numbers are both fourth roots and sixth roots of $1$?
+opciones:
+- texto:
+    es: Solo el $1$
+    en: Only $1$
+  porque:
+    es: $(-1)^4 = (-1)^6 = 1$.
+    en: $(-1)^4 = (-1)^6 = 1$.
+- texto:
+    es: Ninguno, porque $4$ no divide a $6$
+    en: None, because $4$ does not divide $6$
+  porque:
+    es: El $1$ es raíz de cualquier orden.
+    en: $1$ is a root of any order.
+- texto:
+    es: Los números $1$, $i$, $-1$ y $-i$
+    en: The numbers $1$, $i$, $-1$ and $-i$
+  porque:
+    es: $i^6 = -1$.
+    en: $i^6 = -1$.
+- texto:
+    es: Solo el $1$ y el $-1$
+    en: Only $1$ and $-1$
+  correcta: true
+  porque:
+    es: Los argumentos comunes son $0^\circ$ y $180^\circ$.
+    en: The common arguments are $0^\circ$ and $180^\circ$.
+pistas:
+- es: Escribe los argumentos de unas y de otras.
+  en: Write down the arguments of both sets.
+explicacion:
+  es: Las cuartas tienen argumentos $0^\circ, 90^\circ, 180^\circ, 270^\circ$, y las sextas, $0^\circ,
+    60^\circ, 120^\circ, 180^\circ, 240^\circ, 300^\circ$. Coinciden en $0^\circ$ y $180^\circ$. Son [[raices-n-esimas|raíces
+    de la unidad]].
+  en: The fourth roots have arguments $0^\circ, 90^\circ, 180^\circ, 270^\circ$, and the sixth roots,
+    $0^\circ, 60^\circ, 120^\circ, 180^\circ, 240^\circ, 300^\circ$. They share $0^\circ$ and $180^\circ$.
+    They are [[raices-n-esimas|roots of unity]].

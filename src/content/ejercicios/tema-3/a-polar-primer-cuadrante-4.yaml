@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-polar
+- argumento
+enunciado:
+  es: Escribe $5 + 5i$ en forma polar.
+  en: Write $5 + 5i$ in polar form.
+respuesta:
+  valor: 5raiz(2)_45°
+complejo: true
+forma: polar
+pistas:
+- es: Primero el módulo. Después, el ángulo del primer cuadrante cuya tangente es $\frac{b}{a}$.
+  en: First the modulus. Then the first-quadrant angle whose tangent is $\frac{b}{a}$.
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'El módulo es $5\sqrt{2}$. El punto está en el primer cuadrante y el ángulo agudo tiene tangente
+    $1$: es $45^\circ$. El [[argumento|argumento]] es $45^\circ$, y el número, $(5\sqrt{2})_{45^\circ}$.'
+  en: 'The modulus is $5\sqrt{2}$. The point is in the first quadrant and the acute angle has tangent
+    $1$: it is $45^\circ$. The [[argumento|argument]] is $45^\circ$, and the number, $(5\sqrt{2})_{45^\circ}$.'

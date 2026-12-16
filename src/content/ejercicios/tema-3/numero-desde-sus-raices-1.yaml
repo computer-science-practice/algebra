@@ -1,0 +1,52 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-n-esimas
+- formula-de-de-moivre
+enunciado:
+  es: Los puntos de la figura son las raíces cúbicas de un número $w$. Una de ellas es $z = 2_{40^\circ}$.
+    Escribe $w$ en forma polar.
+  en: The points in the figure are the cube roots of a number $w$. One of them is $z = 2_{40^\circ}$.
+    Write $w$ in polar form.
+figura:
+  grafica:
+    descripcion:
+      es: Los vértices de un polígono regular de 3 lados centrado en el origen. El vértice z está a distancia
+        2, con un ángulo de 40 grados.
+      en: The vertices of a regular polygon with 3 sides centred at the origin. The vertex z is at distance
+        2, with an angle of 40 degrees.
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 4
+    igual: true
+    ejes:
+    - Re
+    - Im
+    poligonos:
+    - vertices:
+      - - 1.5321
+        - 1.2856
+      - - -1.8794
+        - 0.684
+      - - 0.3473
+        - -1.9696
+      color: 2
+    puntos:
+    - x: 1.5321
+      y: 1.2856
+      etiqueta: z
+respuesta:
+  valor: 8_120°
+complejo: true
+forma: polar
+pistas:
+- es: Si $z$ es una raíz, $z^3 = w$.
+  en: If $z$ is a root, $z^3 = w$.
+explicacion:
+  es: $w = z^3 = \left(2^3\right)_{3 \cdot 40^\circ} = 8_{120^\circ}$, por la [[formula-de-de-moivre|fórmula
+    de De Moivre]]. Con cualquier otra de las raíces sale lo mismo.
+  en: $w = z^3 = \left(2^3\right)_{3 \cdot 40^\circ} = 8_{120^\circ}$, by [[formula-de-de-moivre|De Moivre's
+    formula]]. Any other root gives the same.

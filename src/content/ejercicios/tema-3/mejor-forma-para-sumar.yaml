@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- forma-polar
+- forma-binomica
+enunciado:
+  es: Hay que calcular $2_{30^\circ} + 2_{60^\circ}$. ¿Qué conviene hacer?
+  en: We need to work out $2_{30^\circ} + 2_{60^\circ}$. What is the best thing to do?
+opciones:
+- texto:
+    es: Pasar los dos a forma binómica y sumar
+    en: Put both in rectangular form and add
+  correcta: true
+  porque:
+    es: Se suman las partes reales y las imaginarias.
+    en: The real and the imaginary parts are added.
+- texto:
+    es: Sumar los módulos y sumar los ángulos
+    en: Add the moduli and add the angles
+  porque:
+    es: Saldría $4_{90^\circ}$, que no es la suma.
+    en: That would give $4_{90^\circ}$, which is not the sum.
+- texto:
+    es: Multiplicar los módulos y sumar los ángulos
+    en: Multiply the moduli and add the angles
+  porque:
+    es: Eso es el producto.
+    en: That is the product.
+- texto:
+    es: Sumar los módulos y dejar los ángulos
+    en: Add the moduli and leave the angles
+  porque:
+    es: Los módulos no se suman al sumar complejos.
+    en: Moduli do not add up when adding complex numbers.
+pistas:
+- es: ¿En qué forma se suma parte con parte?
+  en: In which form do you add part by part?
+explicacion:
+  es: La [[forma-polar|forma polar]] es cómoda para multiplicar, dividir y elevar. Para sumar hay que
+    volver a la [[forma-binomica|forma binómica]].
+  en: '[[forma-polar|Polar form]] is handy for multiplying, dividing and raising to powers. To add, go
+    back to [[forma-binomica|rectangular form]].'

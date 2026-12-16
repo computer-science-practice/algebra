@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-trigonometrica
+enunciado:
+  es: Escribe $2_{240^\circ}$ en forma binómica.
+  en: Write $2_{240^\circ}$ in rectangular form.
+respuesta:
+  valor: -1 - raiz(3) i
+complejo: true
+forma: binomica
+pistas:
+- es: Escribe la forma trigonométrica.
+  en: Write the trigonometric form.
+- es: Los valores salen del ángulo agudo, $60^\circ$, y los signos, del cuadrante.
+  en: The values come from the acute angle, $60^\circ$, and the signs, from the quadrant.
+explicacion:
+  es: $\cos 240^\circ = -\frac{1}{2}$ y $\operatorname{sen} 240^\circ = -\frac{\sqrt{3}}{2}$. Con la [[forma-trigonometrica|forma
+    trigonométrica]], $2_{240^\circ} = -1 - \sqrt{3}\,i$.
+  en: $\cos 240^\circ = -\frac{1}{2}$ and $\operatorname{sen} 240^\circ = -\frac{\sqrt{3}}{2}$. With the
+    [[forma-trigonometrica|trigonometric form]], $2_{240^\circ} = -1 - \sqrt{3}\,i$.

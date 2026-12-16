@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-trigonometrica
+enunciado:
+  es: Escribe $4_{120^\circ}$ en forma binómica.
+  en: Write $4_{120^\circ}$ in rectangular form.
+respuesta:
+  valor: -2 + 2raiz(3) i
+complejo: true
+forma: binomica
+pistas:
+- es: Escribe la forma trigonométrica.
+  en: Write the trigonometric form.
+- es: Los valores salen del ángulo agudo, $60^\circ$, y los signos, del cuadrante.
+  en: The values come from the acute angle, $60^\circ$, and the signs, from the quadrant.
+explicacion:
+  es: $\cos 120^\circ = -\frac{1}{2}$ y $\operatorname{sen} 120^\circ = \frac{\sqrt{3}}{2}$. Con la [[forma-trigonometrica|forma
+    trigonométrica]], $4_{120^\circ} = -2 + 2\sqrt{3}\,i$.
+  en: $\cos 120^\circ = -\frac{1}{2}$ and $\operatorname{sen} 120^\circ = \frac{\sqrt{3}}{2}$. With the
+    [[forma-trigonometrica|trigonometric form]], $4_{120^\circ} = -2 + 2\sqrt{3}\,i$.

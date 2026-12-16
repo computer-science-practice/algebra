@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-exponencial
+enunciado:
+  es: ¿Cuántos grados son $\frac{5\pi}{6}$ radianes?
+  en: How many degrees is $\frac{5\pi}{6}$ radians?
+respuesta:
+  valor: '150'
+etiqueta:
+  es: 'Grados:'
+  en: 'Degrees:'
+pistas:
+- es: Cambia $\pi$ por $180^\circ$.
+  en: Replace $\pi$ with $180^\circ$.
+explicacion:
+  es: $\frac{5 \cdot 180^\circ}{6} = 150^\circ$. Para usar una [[forma-exponencial|forma exponencial]]
+    en polar, se pasa el ángulo a grados.
+  en: $\frac{5 \cdot 180^\circ}{6} = 150^\circ$. To turn an [[forma-exponencial|exponential form]] into
+    a polar one, convert the angle to degrees.

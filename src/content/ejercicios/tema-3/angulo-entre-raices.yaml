@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Las raíces sextas de un complejo distinto de cero se dibujan en el plano. ¿Qué ángulo hay entre
+    cada una y la siguiente?
+  en: The sixth roots of a non-zero complex number are drawn in the plane. What is the angle between each
+    one and the next?
+opciones:
+- texto:
+    es: Depende del número
+    en: It depends on the number
+  porque:
+    es: El número cambia dónde empiezan, no la separación.
+    en: The number changes where they start, not the spacing.
+- texto:
+    es: Un ángulo de $30^\circ$
+    en: An angle of $30^\circ$
+  porque:
+    es: Serían doce raíces.
+    en: There would be twelve roots.
+- texto:
+    es: Un ángulo de $60^\circ$
+    en: An angle of $60^\circ$
+  correcta: true
+  porque:
+    es: '$360^\circ : 6 = 60^\circ$.'
+    en: '$360^\circ : 6 = 60^\circ$.'
+- texto:
+    es: Un ángulo de $72^\circ$
+    en: An angle of $72^\circ$
+  porque:
+    es: Esas son las raíces quintas.
+    en: Those are the fifth roots.
+pistas:
+- es: Se reparten por igual en una vuelta entera.
+  en: They are evenly spread over a whole turn.
+explicacion:
+  es: Las $n$ [[raices-n-esimas|raíces]] se reparten en $360^\circ$, así que están separadas $\frac{360^\circ}{n}$.
+  en: The $n$ [[raices-n-esimas|roots]] are spread over $360^\circ$, so they are $\frac{360^\circ}{n}$
+    apart.

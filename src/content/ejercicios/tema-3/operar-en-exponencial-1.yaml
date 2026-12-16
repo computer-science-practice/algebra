@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-exponencial
+- producto-en-forma-polar
+enunciado:
+  es: Calcula $2e^{i\,\pi/4} \cdot 3e^{i\,\pi/2}$ y escribe el resultado en forma binómica.
+  en: Work out $2e^{i\,\pi/4} \cdot 3e^{i\,\pi/2}$ and write the result in rectangular form.
+respuesta:
+  valor: -3raiz(2) + 3raiz(2) i
+complejo: true
+forma: binomica
+pistas:
+- es: Usa las propiedades de las potencias.
+  en: Use the properties of powers.
+- es: Para pasar a binómica, $e^{i\theta} = \cos \theta + i \operatorname{sen} \theta$.
+  en: To go to rectangular form, $e^{i\theta} = \cos \theta + i \operatorname{sen} \theta$.
+explicacion:
+  es: El resultado es $6e^{i\,3\pi/4}$, es decir, $6_{135^\circ}$. Con la [[forma-exponencial|fórmula
+    de Euler]], $-3\sqrt{2} + 3\sqrt{2}\,i$.
+  en: The result is $6e^{i\,3\pi/4}$, that is, $6_{135^\circ}$. With [[forma-exponencial|Euler's formula]],
+    $-3\sqrt{2} + 3\sqrt{2}\,i$.

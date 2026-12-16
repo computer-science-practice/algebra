@@ -1,0 +1,48 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-polar
+- argumento
+- plano-complejo
+enunciado:
+  es: Escribe en forma polar el número $z$ de la figura.
+  en: Write the number $z$ in the figure in polar form.
+figura:
+  grafica:
+    descripcion:
+      es: Una flecha z desde el origen del plano complejo hasta el punto que está 3 a la izquierda y 3
+        hacia arriba.
+      en: An arrow z from the origin of the complex plane to the point 3 to the left and 3 up.
+    x:
+    - -5
+    - 5
+    y:
+    - -5
+    - 5
+    igual: true
+    ejes:
+    - Re
+    - Im
+    vectores:
+    - hasta:
+      - -3
+      - 3
+      etiqueta: z
+      color: 1
+      lado: 'no'
+respuesta:
+  valor: 3raiz(2)_135°
+complejo: true
+forma: polar
+pistas:
+- es: Lee las dos coordenadas en los ejes.
+  en: Read the two coordinates on the axes.
+- es: Con ellas, calcula el módulo y el argumento.
+  en: Use them to find the modulus and the argument.
+explicacion:
+  es: 'En la figura, $z = -3 + 3i$. El módulo es $3\sqrt{2}$. El punto está en el segundo cuadrante y
+    el ángulo agudo tiene tangente $1$: es $45^\circ$. El [[argumento|argumento]] es $180^\circ - 45^\circ
+    = 135^\circ$, y el número, $(3\sqrt{2})_{135^\circ}$.'
+  en: 'In the figure, $z = -3 + 3i$. The modulus is $3\sqrt{2}$. The point is in the second quadrant and
+    the acute angle has tangent $1$: it is $45^\circ$. The [[argumento|argument]] is $180^\circ - 45^\circ
+    = 135^\circ$, and the number, $(3\sqrt{2})_{135^\circ}$.'

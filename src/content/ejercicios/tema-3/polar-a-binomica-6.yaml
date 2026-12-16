@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-trigonometrica
+enunciado:
+  es: Escribe $(4\sqrt{2})_{315^\circ}$ en forma binómica.
+  en: Write $(4\sqrt{2})_{315^\circ}$ in rectangular form.
+respuesta:
+  valor: 4 - 4 i
+complejo: true
+forma: binomica
+pistas:
+- es: Escribe la forma trigonométrica.
+  en: Write the trigonometric form.
+- es: Los valores salen del ángulo agudo, $45^\circ$, y los signos, del cuadrante.
+  en: The values come from the acute angle, $45^\circ$, and the signs, from the quadrant.
+explicacion:
+  es: $\cos 315^\circ = \frac{\sqrt{2}}{2}$ y $\operatorname{sen} 315^\circ = -\frac{\sqrt{2}}{2}$. Con
+    la [[forma-trigonometrica|forma trigonométrica]], $(4\sqrt{2})_{315^\circ} = 4 - 4i$.
+  en: $\cos 315^\circ = \frac{\sqrt{2}}{2}$ and $\operatorname{sen} 315^\circ = -\frac{\sqrt{2}}{2}$.
+    With the [[forma-trigonometrica|trigonometric form]], $(4\sqrt{2})_{315^\circ} = 4 - 4i$.

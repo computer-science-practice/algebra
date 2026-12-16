@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- producto-en-forma-polar
+enunciado:
+  es: Calcula $\frac{10_{250^\circ}}{5_{115^\circ}}$ en forma polar.
+  en: Work out $\frac{10_{250^\circ}}{5_{115^\circ}}$ in polar form.
+respuesta:
+  valor: 2_135°
+complejo: true
+forma: polar
+pistas:
+- es: Los módulos se dividen. ¿Y los argumentos?
+  en: The moduli are divided. And the arguments?
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'Los módulos se dividen y los [[producto-en-forma-polar|argumentos se restan]]: $\left(\frac{10}{5}\right)_{250^\circ
+    - 115^\circ} = 2_{135^\circ}$.'
+  en: 'The moduli are divided and the [[producto-en-forma-polar|arguments are subtracted]]: $\left(\frac{10}{5}\right)_{250^\circ
+    - 115^\circ} = 2_{135^\circ}$.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- producto-en-forma-polar
+enunciado:
+  es: ¿Qué le pasa a la flecha de un complejo al multiplicarlo por $i$?
+  en: What happens to the arrow of a complex number when it is multiplied by $i$?
+opciones:
+- texto:
+    es: Gira $90^\circ$ y conserva su longitud
+    en: It rotates $90^\circ$ and keeps its length
+  correcta: true
+  porque:
+    es: '$i = 1_{90^\circ}$: se suma $90^\circ$ y se multiplica por $1$.'
+    en: '$i = 1_{90^\circ}$: $90^\circ$ is added and the length is multiplied by $1$.'
+- texto:
+    es: Gira $180^\circ$ y conserva su longitud
+    en: It rotates $180^\circ$ and keeps its length
+  porque:
+    es: Eso es multiplicar por $-1$.
+    en: That is multiplying by $-1$.
+- texto:
+    es: Se refleja en el eje imaginario
+    en: It is reflected in the imaginary axis
+  porque:
+    es: Multiplicar siempre gira; nunca refleja.
+    en: Multiplying always rotates; it never reflects.
+- texto:
+    es: Gira $90^\circ$ y se alarga el doble
+    en: It rotates $90^\circ$ and doubles in length
+  porque:
+    es: Eso es multiplicar por $2i$.
+    en: That is multiplying by $2i$.
+pistas:
+- es: Escribe $i$ en forma polar.
+  en: Write $i$ in polar form.
+explicacion:
+  es: Al [[producto-en-forma-polar|multiplicar en forma polar]] por $1_{90^\circ}$, el módulo no cambia
+    y el argumento aumenta $90^\circ$.
+  en: When [[producto-en-forma-polar|multiplying in polar form]] by $1_{90^\circ}$, the modulus does not
+    change and the argument increases by $90^\circ$.

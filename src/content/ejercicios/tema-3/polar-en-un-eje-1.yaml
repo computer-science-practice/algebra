@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-polar
+- argumento
+enunciado:
+  es: Escribe $-5$ en forma polar.
+  en: Write $-5$ in polar form.
+respuesta:
+  valor: 5_180°
+complejo: true
+forma: polar
+pistas:
+- es: 'Dibuja el punto: el ángulo se ve sin hacer cuentas.'
+  en: 'Draw the point: the angle can be seen with no calculations.'
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'El punto está en la parte izquierda del eje real, a distancia $5$: su argumento es $180^\circ$,
+    y su [[forma-polar|forma polar]], $5_{180^\circ}$.'
+  en: 'The point is on the left part of the real axis, at distance $5$: its argument is $180^\circ$, and
+    its [[forma-polar|polar form]], $5_{180^\circ}$.'

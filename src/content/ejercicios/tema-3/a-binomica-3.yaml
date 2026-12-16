@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-trigonometrica
+- forma-polar
+enunciado:
+  es: Escribe $8_{60^\circ}$ en forma binómica.
+  en: Write $8_{60^\circ}$ in rectangular form.
+respuesta:
+  valor: 4 + 4raiz(3) i
+complejo: true
+forma: binomica
+pistas:
+- es: Calcula $8(\cos 60^\circ + i \operatorname{sen} 60^\circ)$.
+  en: Work out $8(\cos 60^\circ + i \operatorname{sen} 60^\circ)$.
+explicacion:
+  es: En [[forma-trigonometrica|forma trigonométrica]] es $8(\cos 60^\circ + i \operatorname{sen} 60^\circ)$,
+    con $\cos 60^\circ = \frac{1}{2}$ y $\operatorname{sen} 60^\circ = \frac{\sqrt{3}}{2}$. Queda $4 +
+    4\sqrt{3}\,i$.
+  en: In [[forma-trigonometrica|trigonometric form]] it is $8(\cos 60^\circ + i \operatorname{sen} 60^\circ)$,
+    with $\cos 60^\circ = \frac{1}{2}$ and $\operatorname{sen} 60^\circ = \frac{\sqrt{3}}{2}$. This gives
+    $4 + 4\sqrt{3}\,i$.

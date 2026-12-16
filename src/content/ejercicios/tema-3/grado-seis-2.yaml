@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- raices-n-esimas
+- teorema-fundamental-del-algebra
+enunciado:
+  es: Encuentra las seis soluciones complejas de $z^6 + 7z^3 - 8 = 0$.
+  en: Find the six complex solutions of $z^6 + 7z^3 - 8 = 0$.
+respuesta:
+  soluciones:
+  - 1_0°
+  - 1_120°
+  - 1_240°
+  - 2_60°
+  - 2_180°
+  - 2_300°
+complejo: true
+pistas:
+- es: Cambia $z^3$ por $t$.
+  en: Replace $z^3$ with $t$.
+- es: Sale $t = 1$ o $t = -8$. Cada valor da tres soluciones.
+  en: You get $t = 1$ or $t = -8$. Each value gives three solutions.
+explicacion:
+  es: Con $t = z^3$ queda $t = 1$ o $t = -8$. Las [[raices-n-esimas|raíces cúbicas]] de $1$ son $1_{0^\circ}$,
+    $1_{120^\circ}$ y $1_{240^\circ}$, y las de $-8$, $2_{60^\circ}$, $2_{180^\circ}$ y $2_{300^\circ}$.
+  en: With $t = z^3$ we get $t = 1$ or $t = -8$. The [[raices-n-esimas|cube roots]] of $1$ are $1_{0^\circ}$,
+    $1_{120^\circ}$ and $1_{240^\circ}$, and those of $-8$, $2_{60^\circ}$, $2_{180^\circ}$ and $2_{300^\circ}$.

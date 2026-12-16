@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-exponencial
+enunciado:
+  es: Pasa $300^\circ$ a radianes.
+  en: Convert $300^\circ$ to radians.
+respuesta:
+  valor: 5pi/3
+pistas:
+- es: $180^\circ$ son $\pi$ radianes.
+  en: $180^\circ$ is $\pi$ radians.
+explicacion:
+  es: $300 \cdot \frac{\pi}{180} = \frac{5\pi}{3}$. En la [[forma-exponencial|forma exponencial]], el
+    ángulo va siempre en radianes.
+  en: $300 \cdot \frac{\pi}{180} = \frac{5\pi}{3}$. In [[forma-exponencial|exponential form]], the angle
+    is always in radians.

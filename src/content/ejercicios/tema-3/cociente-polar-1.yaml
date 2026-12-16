@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- producto-en-forma-polar
+enunciado:
+  es: Calcula $\frac{12_{100^\circ}}{3_{40^\circ}}$ en forma polar.
+  en: Work out $\frac{12_{100^\circ}}{3_{40^\circ}}$ in polar form.
+respuesta:
+  valor: 4_60°
+complejo: true
+forma: polar
+pistas:
+- es: Los módulos se dividen. ¿Y los argumentos?
+  en: The moduli are divided. And the arguments?
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'Los módulos se dividen y los [[producto-en-forma-polar|argumentos se restan]]: $\left(\frac{12}{3}\right)_{100^\circ
+    - 40^\circ} = 4_{60^\circ}$.'
+  en: 'The moduli are divided and the [[producto-en-forma-polar|arguments are subtracted]]: $\left(\frac{12}{3}\right)_{100^\circ
+    - 40^\circ} = 4_{60^\circ}$.'

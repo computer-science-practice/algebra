@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-exponencial
+enunciado:
+  es: Pasa $135^\circ$ a radianes.
+  en: Convert $135^\circ$ to radians.
+respuesta:
+  valor: 3pi/4
+pistas:
+- es: $180^\circ$ son $\pi$ radianes.
+  en: $180^\circ$ is $\pi$ radians.
+explicacion:
+  es: $135 \cdot \frac{\pi}{180} = \frac{3\pi}{4}$. En la [[forma-exponencial|forma exponencial]], el
+    ángulo va siempre en radianes.
+  en: $135 \cdot \frac{\pi}{180} = \frac{3\pi}{4}$. In [[forma-exponencial|exponential form]], the angle
+    is always in radians.

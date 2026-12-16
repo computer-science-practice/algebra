@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Encuentra todas las raíces cúbicas de $27_{90^\circ}$.
+  en: Find all the cube roots of $27_{90^\circ}$.
+respuesta:
+  soluciones:
+  - 3_30°
+  - 3_150°
+  - 3_270°
+complejo: true
+pistas:
+- es: Son $3$, todas con el mismo módulo.
+  en: There are $3$, all with the same modulus.
+- es: La primera tiene argumento $\frac{90^\circ}{3}$, y cada una está a $\frac{360^\circ}{3}$ de la anterior.
+  en: The first has argument $\frac{90^\circ}{3}$, and each one is $\frac{360^\circ}{3}$ from the previous
+    one.
+explicacion:
+  es: 'El módulo de las [[raices-n-esimas|raíces]] es $3$, y los argumentos empiezan en $30^\circ$ y van
+    de $120^\circ$ en $120^\circ$: $3_{30^\circ}$, $3_{150^\circ}$ y $3_{270^\circ}$.'
+  en: 'The modulus of the [[raices-n-esimas|roots]] is $3$, and the arguments start at $30^\circ$ and
+    go up by $120^\circ$: $3_{30^\circ}$, $3_{150^\circ}$ and $3_{270^\circ}$.'

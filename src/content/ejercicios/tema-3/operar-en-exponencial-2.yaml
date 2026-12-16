@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-exponencial
+- producto-en-forma-polar
+enunciado:
+  es: Calcula $\frac{6e^{i\,5\pi/6}}{2e^{i\,\pi/3}}$ y escribe el resultado en forma binómica.
+  en: Work out $\frac{6e^{i\,5\pi/6}}{2e^{i\,\pi/3}}$ and write the result in rectangular form.
+respuesta:
+  valor: 3 i
+complejo: true
+forma: binomica
+pistas:
+- es: Usa las propiedades de las potencias.
+  en: Use the properties of powers.
+- es: Para pasar a binómica, $e^{i\theta} = \cos \theta + i \operatorname{sen} \theta$.
+  en: To go to rectangular form, $e^{i\theta} = \cos \theta + i \operatorname{sen} \theta$.
+explicacion:
+  es: El resultado es $3e^{i\,\pi/2}$, es decir, $3_{90^\circ}$. Con la [[forma-exponencial|fórmula de
+    Euler]], $3i$.
+  en: The result is $3e^{i\,\pi/2}$, that is, $3_{90^\circ}$. With [[forma-exponencial|Euler's formula]],
+    $3i$.

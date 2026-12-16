@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-n-esimas
+enunciado:
+  es: Encuentra todas las soluciones complejas de $2z^2 + 18i = 0$.
+  en: Find all the complex solutions of $2z^2 + 18i = 0$.
+respuesta:
+  soluciones:
+  - 3_135°
+  - 3_315°
+complejo: true
+pistas:
+- es: Despeja la potencia de $z$.
+  en: Isolate the power of $z$.
+- es: 'Las soluciones son las raíces del otro lado: pásalo a forma polar.'
+  en: 'The solutions are the roots of the other side: put it in polar form.'
+explicacion:
+  es: '$z^2 = -9i = 9_{270^\circ}$. Las [[raices-n-esimas|raíces]] tienen módulo $3$ y están separadas
+    $180^\circ$: $3_{135^\circ}$ y $3_{315^\circ}$.'
+  en: '$z^2 = -9i = 9_{270^\circ}$. The [[raices-n-esimas|roots]] have modulus $3$ and are $180^\circ$
+    apart: $3_{135^\circ}$ and $3_{315^\circ}$.'

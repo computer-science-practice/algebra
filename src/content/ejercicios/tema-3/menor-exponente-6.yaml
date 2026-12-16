@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- formula-de-de-moivre
+- argumento
+enunciado:
+  es: ¿Cuál es el menor entero $n \ge 1$ para el que $\left(1 - \sqrt{3}\,i\right)^n$ es un número real?
+  en: What is the smallest integer $n \ge 1$ for which $\left(1 - \sqrt{3}\,i\right)^n$ is a real number?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Pasa a forma polar y fíjate solo en el argumento.
+  en: Go to polar form and look only at the argument.
+- es: El argumento de la potencia tiene que ser múltiplo de $180^\circ$.
+  en: The argument of the power must be a multiple of $180^\circ$.
+explicacion:
+  es: 'La base es $2_{300^\circ}$, y el argumento de su potencia, por la [[formula-de-de-moivre|fórmula
+    de De Moivre]], $300^\circ \cdot n$. Tiene que ser múltiplo de $180^\circ$, y el primer $n$ que lo
+    cumple es $3$: $300^\circ \cdot 3 = 900^\circ$.'
+  en: 'The base is $2_{300^\circ}$, and the argument of its power, by [[formula-de-de-moivre|De Moivre''s
+    formula]], is $300^\circ \cdot n$. It must be a multiple of $180^\circ$, and the first $n$ that works
+    is $3$: $300^\circ \cdot 3 = 900^\circ$.'

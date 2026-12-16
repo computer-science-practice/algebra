@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- forma-polar
+- conjugado
+enunciado:
+  es: ¿Cuál es el conjugado de $r_\theta$?
+  en: What is the conjugate of $r_\theta$?
+opciones:
+- texto:
+    es: El número $r_{-\theta}$
+    en: The number $r_{-\theta}$
+  correcta: true
+  porque:
+    es: El reflejo en el eje real cambia el signo del ángulo.
+    en: Reflecting in the real axis changes the sign of the angle.
+- texto:
+    es: El número $(-r)_\theta$
+    en: The number $(-r)_\theta$
+  porque:
+    es: El módulo no puede ser negativo.
+    en: The modulus cannot be negative.
+- texto:
+    es: El número $\left(\frac{1}{r}\right)_{-\theta}$
+    en: The number $\left(\frac{1}{r}\right)_{-\theta}$
+  porque:
+    es: Ese es el inverso.
+    en: That is the reciprocal.
+- texto:
+    es: El número $r_{180^\circ + \theta}$
+    en: The number $r_{180^\circ + \theta}$
+  porque:
+    es: Ese es el opuesto.
+    en: That is the opposite.
+pistas:
+- es: Dibuja un número y su reflejo en el eje real.
+  en: Draw a number and its reflection in the real axis.
+explicacion:
+  es: 'El [[conjugado|conjugado]] está a la misma distancia del origen y al otro lado del eje real: mismo
+    módulo y argumento con el signo cambiado.'
+  en: 'The [[conjugado|conjugate]] is at the same distance from the origin, on the other side of the real
+    axis: same modulus and the argument with its sign changed.'

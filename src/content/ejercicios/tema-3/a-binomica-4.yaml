@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-trigonometrica
+- forma-polar
+enunciado:
+  es: Escribe $9_{270^\circ}$ en forma binómica.
+  en: Write $9_{270^\circ}$ in rectangular form.
+respuesta:
+  valor: -9 i
+complejo: true
+forma: binomica
+pistas:
+- es: Calcula $9(\cos 270^\circ + i \operatorname{sen} 270^\circ)$.
+  en: Work out $9(\cos 270^\circ + i \operatorname{sen} 270^\circ)$.
+explicacion:
+  es: En [[forma-trigonometrica|forma trigonométrica]] es $9(\cos 270^\circ + i \operatorname{sen} 270^\circ)$,
+    con $\cos 270^\circ = 0$ y $\operatorname{sen} 270^\circ = -1$. Queda $-9i$.
+  en: In [[forma-trigonometrica|trigonometric form]] it is $9(\cos 270^\circ + i \operatorname{sen} 270^\circ)$,
+    with $\cos 270^\circ = 0$ and $\operatorname{sen} 270^\circ = -1$. This gives $-9i$.

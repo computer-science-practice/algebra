@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-polar
+- argumento
+enunciado:
+  es: Escribe $-4i$ en forma polar.
+  en: Write $-4i$ in polar form.
+respuesta:
+  valor: 4_270°
+complejo: true
+forma: polar
+pistas:
+- es: 'Dibuja el punto: el ángulo se ve sin hacer cuentas.'
+  en: 'Draw the point: the angle can be seen with no calculations.'
+- es: 'Da el argumento en grados, entre $0^\circ$ y $360^\circ$: por ejemplo, 2_60°.'
+  en: 'Give the argument in degrees, between $0^\circ$ and $360^\circ$: for example, 2_60°.'
+explicacion:
+  es: 'El punto está en la parte de abajo del eje imaginario, a distancia $4$: su argumento es $270^\circ$,
+    y su [[forma-polar|forma polar]], $4_{270^\circ}$.'
+  en: 'The point is on the lower part of the imaginary axis, at distance $4$: its argument is $270^\circ$,
+    and its [[forma-polar|polar form]], $4_{270^\circ}$.'

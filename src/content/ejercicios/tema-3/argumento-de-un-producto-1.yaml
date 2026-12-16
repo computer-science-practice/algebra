@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- argumento
+- producto-en-forma-polar
+enunciado:
+  es: Calcula el argumento de $\left(1 + i\right)\left(1 + \sqrt{3}\,i\right)^2$, en grados o en radianes.
+  en: Find the argument of $\left(1 + i\right)\left(1 + \sqrt{3}\,i\right)^2$, in degrees or in radians.
+respuesta:
+  valor: 165°
+angulo: true
+etiqueta:
+  es: $\theta =$
+  en: $\theta =$
+pistas:
+- es: 'No hace falta multiplicar: basta con los argumentos de cada factor.'
+  en: 'There is no need to multiply: the arguments of each factor are enough.'
+explicacion:
+  es: Los [[argumento|argumentos]] son $45^\circ$ y $60^\circ$. El del producto es $45^\circ + 2 \cdot
+    60^\circ = 165^\circ$.
+  en: The [[argumento|arguments]] are $45^\circ$ and $60^\circ$. That of the product is $45^\circ + 2
+    \cdot 60^\circ = 165^\circ$.

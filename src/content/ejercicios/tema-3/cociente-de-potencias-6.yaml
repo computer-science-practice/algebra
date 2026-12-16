@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- formula-de-de-moivre
+- producto-en-forma-polar
+enunciado:
+  es: Calcula $\displaystyle \frac{\left(-1 - i\right)^6}{\left(\sqrt{3} - i\right)^2}$ y escribe el resultado
+    en forma binómica.
+  en: Work out $\displaystyle \frac{\left(-1 - i\right)^6}{\left(\sqrt{3} - i\right)^2}$ and write the
+    result in rectangular form.
+respuesta:
+  valor: raiz(3) -  i
+complejo: true
+forma: binomica
+pistas:
+- es: Pasa las dos bases a forma polar.
+  en: Put both bases in polar form.
+- es: Son $(\sqrt{2})_{225^\circ}$ y $2_{330^\circ}$.
+  en: They are $(\sqrt{2})_{225^\circ}$ and $2_{330^\circ}$.
+explicacion:
+  es: Las bases son $(\sqrt{2})_{225^\circ}$ y $2_{330^\circ}$. Con la [[formula-de-de-moivre|fórmula
+    de De Moivre]], las potencias son $8_{270^\circ}$ y $4_{300^\circ}$, y su cociente, $2_{330^\circ}
+    = \sqrt{3} - i$.
+  en: The bases are $(\sqrt{2})_{225^\circ}$ and $2_{330^\circ}$. With [[formula-de-de-moivre|De Moivre's
+    formula]], the powers are $8_{270^\circ}$ and $4_{300^\circ}$, and their quotient, $2_{330^\circ}
+    = \sqrt{3} - i$.
