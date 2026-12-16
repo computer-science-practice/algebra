@@ -1,0 +1,24 @@
+/* Estilos propios de Álgebra. */
+
+/* Paleta: el azul de su logo (tono 215). Más claro en modo oscuro y más oscuro en modo claro, para
+   que el texto de acento tenga contraste. Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(215, 50%, 18%);
+	--sl-color-accent: hsl(215, 88%, 62%);
+	--sl-color-accent-high: hsl(212, 100%, 84%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(215, 85%, 94%);
+	--sl-color-accent: hsl(215, 80%, 40%);
+	--sl-color-accent-high: hsl(215, 75%, 26%);
+}
+
+/* En las figuras, el segundo color es naranja: el azul de Matemáticas se confundiría con el acento. */
+.grafica {
+	--c1: #c2410c;
+}
+
+[data-theme='dark'] .grafica {
+	--c1: #ffa94d;
+}
