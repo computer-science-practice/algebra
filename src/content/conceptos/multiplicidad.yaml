@@ -1,0 +1,14 @@
+nombre: { es: "Multiplicidad algebraica y geométrica", en: "Algebraic and geometric multiplicity" }
+tipo: definicion
+definicion:
+  es: 'La algebraica es el número de veces que el valor propio es raíz del polinomio característico; la geométrica, la dimensión de su subespacio propio. La geométrica es como mínimo $1$ y nunca supera a la algebraica.'
+  en: 'The algebraic one is the number of times the eigenvalue is a root of the characteristic polynomial; the geometric one, the dimension of its eigenspace. The geometric one is at least $1$ and never exceeds the algebraic one.'
+formula: '$1 \le \dim E_\lambda \le m_\lambda$'
+ejemplo:
+  es: 'En $\begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$, el valor propio $2$ es doble, pero $\dim E_2 = 1$.'
+  en: 'In $\begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$, the eigenvalue $2$ is double, but $\dim E_2 = 1$.'
+alias: { es: ["multiplicidad algebraica", "multiplicidad geométrica", "valor propio doble"], en: ["algebraic multiplicity", "geometric multiplicity", "double eigenvalue"] }
+relacionados: [polinomio-caracteristico, subespacio-propio, criterio-de-diagonalizacion]
+errores:
+  - es: 'Suponer que un valor propio doble tiene siempre dos vectores propios independientes.'
+    en: 'Assuming that a double eigenvalue always has two independent eigenvectors.'

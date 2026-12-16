@@ -1,0 +1,200 @@
+---
+title: 'Tema 12. Valores propios y diagonalización'
+description: Qué son los valores y los vectores propios, cómo se calculan, cuándo se puede diagonalizar una matriz y cómo usarlo para elevarla a cualquier potencia.
+sidebar:
+  label: '12. Valores propios y diagonalización'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Casi todos los vectores cambian de dirección al aplicarles una matriz. Unos pocos no: solo se estiran o se
+encogen. Con esos como base, la aplicación se vuelve tan sencilla como multiplicar cada coordenada por un
+número.
+
+Así ordena páginas un buscador, así se resumen datos con cientos de columnas en unas pocas y así se calcula
+el estado de un sistema después de mil pasos sin dar los mil.
+
+## Valores y vectores propios
+
+<Explica concepto="vector-propio">
+
+Un vector $\vec{v} \ne \vec{0}$ es un **vector propio** de la matriz cuadrada $A$ si su imagen es un
+múltiplo suyo. El número es el **valor propio**, y se suele escribir con la letra griega $\lambda$ (lambda):
+
+$$
+A\vec{v} = \lambda \vec{v}, \qquad \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} \begin{pmatrix} 1 \\ 1 \end{pmatrix} = \begin{pmatrix} 3 \\ 3 \end{pmatrix} = 3 \begin{pmatrix} 1 \\ 1 \end{pmatrix}.
+$$
+
+Todos los múltiplos de un vector propio, menos $\vec{0}$, también lo son, con el mismo valor propio. Por eso
+lo que importa es la recta, y se elige el vector más cómodo.
+
+</Explica>
+
+<Grafica
+  descripcion="Con la matriz de filas (2, 1) y (1, 2), el vector v = (1, 1) va a (3, 3), sobre su misma recta. El vector w = (1, 0) va a (2, 1), que está en otra dirección."
+  x={[-1, 5]} y={[-1, 4]} igual
+  curvas={[{ f: 'x', discontinua: true }]}
+  vectores={[
+    { hasta: [3, 3], color: 2, etiqueta: 'Av', lado: 'no', discontinuo: true },
+    { hasta: [1, 1], color: 2, etiqueta: 'v', lado: 'no' },
+    { hasta: [2, 1], color: 3, etiqueta: 'Aw', lado: 'e', discontinuo: true },
+    { hasta: [1, 0], color: 3, etiqueta: 'w', lado: 'n' },
+  ]}
+/>
+
+## Cómo se calculan
+
+<Explica concepto="polinomio-caracteristico">
+
+$A\vec{v} = \lambda\vec{v}$ es lo mismo que $(A - \lambda I)\vec{v} = \vec{0}$, un
+[[sistema-homogeneo|sistema homogéneo]]. Para que tenga soluciones distintas de $\vec{0}$, el determinante
+tiene que ser cero. Ese determinante, $p(\lambda) = |A - \lambda I|$, es el **polinomio característico**, y
+sus raíces son los valores propios.
+
+**Ejemplo.**
+
+$$
+A = \begin{pmatrix} 4 & 1 \\ 2 & 3 \end{pmatrix}, \qquad \begin{vmatrix} 4 - \lambda & 1 \\ 2 & 3 - \lambda \end{vmatrix} = (4 - \lambda)(3 - \lambda) - 2 = \lambda^2 - 7\lambda + 10.
+$$
+
+Las raíces son $\lambda = 5$ y $\lambda = 2$. Si la matriz es triangular no hay nada que calcular: los
+valores propios son los elementos de la diagonal.
+
+</Explica>
+
+<Explica concepto="subespacio-propio">
+
+Para cada valor propio se resuelve $(A - \lambda I)\vec{v} = \vec{0}$. Las soluciones forman el **subespacio
+propio** $E_\lambda$, que es el [[nucleo|núcleo]] de $A - \lambda I$. En el ejemplo:
+
+- $\lambda = 5$: $\begin{pmatrix} -1 & 1 \\ 2 & -2 \end{pmatrix} \vec{v} = \vec{0} \implies x = y$,
+  $E_5 = \langle (1, 1) \rangle$.
+- $\lambda = 2$: $\begin{pmatrix} 2 & 1 \\ 2 & 1 \end{pmatrix} \vec{v} = \vec{0} \implies y = -2x$,
+  $E_2 = \langle (1, -2) \rangle$.
+
+Siempre queda alguna incógnita libre. Si la única solución es $\vec{0}$, hay un error en los valores
+propios.
+
+</Explica>
+
+<Explica concepto="traza">
+
+Para comprobarlo hay un atajo. La **traza**, $\operatorname{tr}(A)$, es la suma de los elementos de la
+diagonal. Es igual a la suma de los valores propios, y el [[determinante|determinante]], a su producto.
+Aquí, $4 + 3 = 5 + 2$ y $|A| = 10 = 5 \cdot 2$. De ahí sale también que $A$ tiene inversa justo cuando $0$
+**no** es un valor propio.
+
+En una matriz $2 \times 2$, el polinomio característico se puede escribir directamente:
+$\lambda^2 - \operatorname{tr}(A) \lambda + |A|$.
+
+</Explica>
+
+## Diagonalizar
+
+<Explica concepto="matriz-diagonalizable">
+
+Si hay vectores propios suficientes para formar una base, la matriz de la aplicación en esa base es
+**diagonal**: cada vector de la base solo se multiplica por su valor propio. Con los vectores propios en las
+columnas de $P$ y los valores propios, en el mismo orden, en la diagonal de $D$:
+
+$$
+D = P^{-1}AP, \qquad P = \begin{pmatrix} 1 & 1 \\ 1 & -2 \end{pmatrix}, \qquad D = \begin{pmatrix} 5 & 0 \\ 0 & 2 \end{pmatrix}.
+$$
+
+Se dice que $A$ es **diagonalizable**: es [[matrices-semejantes|semejante]] a una matriz diagonal. Para
+comprobarlo sin la inversa, basta con ver que $AP = PD$.
+
+$P$ no es única: se puede cambiar el orden, si también se cambia en $D$, y cada vector por un múltiplo suyo.
+
+</Explica>
+
+<Explica concepto="multiplicidad">
+
+¿Cuándo no hay vectores suficientes? Cada valor propio tiene dos multiplicidades. La **algebraica**,
+$m_\lambda$, dice cuántas veces es raíz del polinomio característico. La **geométrica** es
+$\dim E_\lambda = n - \operatorname{rg}(A - \lambda I)$: cuántos vectores propios independientes tiene.
+Siempre hay al menos uno, y nunca más que la algebraica:
+
+$$
+1 \le \dim E_\lambda \le m_\lambda.
+$$
+
+</Explica>
+
+<Explica concepto="criterio-de-diagonalizacion">
+
+Los vectores propios de valores propios distintos son siempre independientes, así que basta con contar. Una
+matriz es diagonalizable en $\mathbb{R}$ si se cumplen las dos condiciones:
+
+1. Todas las raíces del polinomio característico son reales.
+2. $\dim E_\lambda = m_\lambda$ para cada valor propio.
+
+Si los $n$ valores propios son reales y distintos, la segunda se cumple sola. Solo hay que mirarla en los
+repetidos.
+
+**Ejemplo.** Las dos matrices tienen el valor propio $2$, doble, y el $3$, simple:
+
+$$
+B = \begin{pmatrix} 2 & 0 & 1 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{pmatrix}, \qquad C = \begin{pmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{pmatrix}.
+$$
+
+- $\operatorname{rg}(B - 2I) = 1$, así que $\dim E_2 = 3 - 1 = 2$: $B$ **es** diagonalizable.
+- $\operatorname{rg}(C - 2I) = 2$, así que $\dim E_2 = 3 - 2 = 1$: $C$ **no** lo es.
+
+</Explica>
+
+También puede fallar la primera condición. El giro de $90°$,
+$\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, cambia la dirección de todos los vectores, y su polinomio,
+$\lambda^2 + 1$, no tiene raíces reales. Con números complejos sí se diagonaliza: sus valores propios son
+$i$ y $-i$.
+
+## Potencias
+
+<Explica concepto="potencia-de-una-matriz">
+
+Elevar una matriz diagonal es fácil: se eleva cada elemento de la diagonal. Y si $A = PDP^{-1}$, al
+multiplicar $A$ por sí misma las $P^{-1}P$ del medio desaparecen:
+
+$$
+A^n = PD^nP^{-1}.
+$$
+
+Con la matriz del ejemplo:
+
+$$
+A^n = \begin{pmatrix} 1 & 1 \\ 1 & -2 \end{pmatrix} \begin{pmatrix} 5^n & 0 \\ 0 & 2^n \end{pmatrix} \frac{1}{3} \begin{pmatrix} 2 & 1 \\ 1 & -1 \end{pmatrix} = \frac{1}{3} \begin{pmatrix} 2 \cdot 5^n + 2^n & 5^n - 2^n \\ 2 \cdot 5^n - 2 \cdot 2^n & 5^n + 2 \cdot 2^n \end{pmatrix}.
+$$
+
+Se comprueba con $n = 1$, que tiene que dar $A$. Así se obtiene también la fórmula de muchas
+[[sucesion-recurrente|sucesiones recurrentes]], como la de Fibonacci.
+
+</Explica>
+
+## Matrices simétricas
+
+<Explica concepto="diagonalizacion-ortogonal">
+
+Si $A^T = A$, todo sale bien. Una matriz real **simétrica** tiene siempre todos sus valores propios reales,
+es siempre diagonalizable y sus vectores propios de valores propios distintos son
+[[vectores-ortogonales|ortogonales]]. Si además se divide cada uno entre su norma, la matriz de paso es
+[[matriz-ortogonal|ortogonal]] y su inversa es la traspuesta: $D = Q^T A Q$.
+
+$$
+\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}: \qquad Q = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}, \qquad D = \begin{pmatrix} 3 & 0 \\ 0 & 1 \end{pmatrix}.
+$$
+
+Si un valor propio está repetido, dentro de su subespacio propio se busca una base ortogonal con
+[[gram-schmidt|Gram-Schmidt]].
+
+</Explica>
+
+## Para practicar
+
+1. ¿Es $(2, -1)$ un vector propio de $\begin{pmatrix} 1 & -4 \\ -1 & 1 \end{pmatrix}$? ¿Con qué valor
+   propio?
+2. Calcula los valores y los vectores propios de $\begin{pmatrix} 1 & 2 \\ 3 & 2 \end{pmatrix}$.
+3. Una matriz $3 \times 3$ tiene valores propios $1$ y $4$, y traza $6$. ¿Cuál es el valor propio que falta?
+4. ¿Es diagonalizable $\begin{pmatrix} 3 & -1 \\ 1 & 1 \end{pmatrix}$?
+5. Calcula $A^n$ con $A = \begin{pmatrix} 3 & 1 \\ 0 & 2 \end{pmatrix}$.

@@ -1,0 +1,14 @@
+nombre: { es: "Matrices simétricas", en: "Symmetric matrices" }
+tipo: teorema
+definicion:
+  es: 'Toda matriz real simétrica tiene todos sus valores propios reales y es diagonalizable con una matriz ortogonal: hay una base ortonormal de vectores propios.'
+  en: 'Every real symmetric matrix has only real eigenvalues and is diagonalizable with an orthogonal matrix: there is an orthonormal basis of eigenvectors.'
+formula: '$A^T = A \implies D = Q^T A Q$, $Q^{-1} = Q^T$'
+ejemplo:
+  es: 'Los vectores propios de $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, $(1, 1)$ y $(1, -1)$, son ortogonales.'
+  en: 'The eigenvectors of $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, $(1, 1)$ and $(1, -1)$, are orthogonal.'
+alias: { es: ["teorema espectral", "diagonalización ortogonal"], en: ["spectral theorem", "orthogonal diagonalization"] }
+relacionados: [matriz-diagonalizable, matriz-ortogonal, base-ortonormal, gram-schmidt]
+errores:
+  - es: 'Olvidar dividir los vectores propios entre su norma: sin eso, la matriz de paso no es ortogonal.'
+    en: 'Forgetting to divide the eigenvectors by their norm: without it, the change matrix is not orthogonal.'

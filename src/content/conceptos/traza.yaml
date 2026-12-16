@@ -1,0 +1,14 @@
+nombre: { es: "Traza y valores propios", en: "Trace and eigenvalues" }
+tipo: regla
+definicion:
+  es: 'La traza es la suma de los elementos de la diagonal. Coincide con la suma de los valores propios, y el determinante, con su producto, si se cuenta cada uno tantas veces como su multiplicidad algebraica e incluyendo los complejos.'
+  en: 'The trace is the sum of the diagonal entries. It equals the sum of the eigenvalues, and the determinant equals their product, counting each as many times as its algebraic multiplicity and including the complex ones.'
+formula: '$\operatorname{tr}(A) = \lambda_1 + \dots + \lambda_n$, $|A| = \lambda_1 \cdots \lambda_n$'
+ejemplo:
+  es: '$\begin{pmatrix} 4 & 1 \\ 2 & 3 \end{pmatrix}$ tiene traza $7 = 5 + 2$ y determinante $10 = 5 \cdot 2$.'
+  en: '$\begin{pmatrix} 4 & 1 \\ 2 & 3 \end{pmatrix}$ has trace $7 = 5 + 2$ and determinant $10 = 5 \cdot 2$.'
+alias: { es: ["suma de la diagonal"], en: ["sum of the diagonal"] }
+relacionados: [polinomio-caracteristico, vector-propio, determinante]
+errores:
+  - es: 'Contar una sola vez un valor propio doble.'
+    en: 'Counting a double eigenvalue only once.'

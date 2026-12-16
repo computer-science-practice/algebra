@@ -1,0 +1,14 @@
+nombre: { es: "Polinomio característico", en: "Characteristic polynomial" }
+tipo: definicion
+definicion:
+  es: 'Determinante de la matriz después de restar $\lambda$ a los elementos de la diagonal. Sus raíces son los valores propios.'
+  en: 'The determinant of the matrix after subtracting $\lambda$ from the diagonal entries. Its roots are the eigenvalues.'
+formula: '$p(\lambda) = |A - \lambda I|$'
+ejemplo:
+  es: '$\begin{vmatrix} 4 - \lambda & 1 \\ 2 & 3 - \lambda \end{vmatrix} = \lambda^2 - 7\lambda + 10$, con raíces $5$ y $2$.'
+  en: '$\begin{vmatrix} 4 - \lambda & 1 \\ 2 & 3 - \lambda \end{vmatrix} = \lambda^2 - 7\lambda + 10$, with roots $5$ and $2$.'
+alias: { es: ["ecuación característica"], en: ["characteristic equation"] }
+relacionados: [vector-propio, traza, determinante, multiplicidad]
+errores:
+  - es: 'Restar $\lambda$ a todos los elementos, y no solo a los de la diagonal.'
+    en: 'Subtracting $\lambda$ from all the entries, not just those on the diagonal.'

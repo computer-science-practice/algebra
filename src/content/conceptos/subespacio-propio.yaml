@@ -1,0 +1,14 @@
+nombre: { es: "Subespacio propio", en: "Eigenspace" }
+tipo: definicion
+definicion:
+  es: 'Todos los vectores propios de un valor propio, junto con el vector cero. Es el núcleo de $A - \lambda I$.'
+  en: 'All the eigenvectors of an eigenvalue, together with the zero vector. It is the kernel of $A - \lambda I$.'
+formula: '$E_\lambda = \operatorname{Ker}(A - \lambda I)$, $\dim E_\lambda = n - \operatorname{rg}(A - \lambda I)$'
+ejemplo:
+  es: 'Para $\begin{pmatrix} 4 & 1 \\ 2 & 3 \end{pmatrix}$, $E_5 = \langle (1, 1) \rangle$ y $E_2 = \langle (1, -2) \rangle$.'
+  en: 'For $\begin{pmatrix} 4 & 1 \\ 2 & 3 \end{pmatrix}$, $E_5 = \langle (1, 1) \rangle$ and $E_2 = \langle (1, -2) \rangle$.'
+alias: { es: ["espacio propio", "autoespacio"], en: ["characteristic space"] }
+relacionados: [vector-propio, nucleo, multiplicidad]
+errores:
+  - es: 'Que solo salga $\vec{0}$: entonces ese número no era un valor propio.'
+    en: 'Getting only $\vec{0}$: then that number was not an eigenvalue.'

@@ -30,5 +30,5 @@ Versión condensada de cada tema, pensada para repasar.
 ## Aplicaciones lineales
 
 11. [Aplicaciones lineales](tema-11/)
-12. Valores propios y diagonalización
+12. [Valores propios y diagonalización](tema-12/)
 13. Transformaciones geométricas

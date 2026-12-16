@@ -1,0 +1,14 @@
+nombre: { es: "Cuándo es diagonalizable", en: "When it is diagonalizable" }
+tipo: teorema
+definicion:
+  es: 'Una matriz real es diagonalizable en $\mathbb{R}$ si todas las raíces de su polinomio característico son reales y la dimensión de cada subespacio propio es igual a su multiplicidad algebraica. Si los $n$ valores propios son reales y distintos, siempre lo es.'
+  en: 'A real matrix is diagonalizable over $\mathbb{R}$ if all the roots of its characteristic polynomial are real and the dimension of each eigenspace equals its algebraic multiplicity. If the $n$ eigenvalues are real and different, it always is.'
+formula: '$\dim E_\lambda = m_\lambda$'
+ejemplo:
+  es: '$\begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$ no lo es: $m_2 = 2$ y $\dim E_2 = 1$.'
+  en: '$\begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$ is not: $m_2 = 2$ and $\dim E_2 = 1$.'
+alias: { es: ["condición de diagonalización", "base de vectores propios"], en: ["diagonalization criterion", "basis of eigenvectors"] }
+relacionados: [multiplicidad, matriz-diagonalizable, subespacio-propio]
+errores:
+  - es: 'Decir que no es diagonalizable solo porque hay un valor propio repetido.'
+    en: 'Saying that it is not diagonalizable just because there is a repeated eigenvalue.'

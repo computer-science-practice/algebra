@@ -30,5 +30,5 @@ A condensed version of each topic, meant for revision.
 ## Linear maps
 
 11. [Linear maps](tema-11/)
-12. Eigenvalues and diagonalisation
+12. [Eigenvalues and diagonalisation](tema-12/)
 13. Geometric transformations

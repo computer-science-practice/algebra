@@ -1,0 +1,14 @@
+nombre: { es: "Valor propio y vector propio", en: "Eigenvalue and eigenvector" }
+tipo: definicion
+definicion:
+  es: 'Un vector propio es un vector distinto de cero que la aplicación solo estira, encoge o invierte: su imagen es un múltiplo suyo. El número por el que se multiplica es el valor propio.'
+  en: 'An eigenvector is a non-zero vector that the map only stretches, shrinks or reverses: its image is a multiple of it. The number it is multiplied by is the eigenvalue.'
+formula: '$A\vec{v} = \lambda \vec{v}$, $\vec{v} \ne \vec{0}$'
+ejemplo:
+  es: '$(1, 1)$ es un vector propio de $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ con valor propio $3$: su imagen es $(3, 3)$.'
+  en: '$(1, 1)$ is an eigenvector of $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ with eigenvalue $3$: its image is $(3, 3)$.'
+alias: { es: ["valor propio", "autovalor", "autovector", "lambda"], en: ["eigenvalue", "characteristic value", "lambda"] }
+relacionados: [polinomio-caracteristico, subespacio-propio, aplicacion-lineal]
+errores:
+  - es: 'Dar $\vec{0}$ como vector propio. El valor propio sí puede ser $0$.'
+    en: 'Giving $\vec{0}$ as an eigenvector. The eigenvalue, however, can be $0$.'

@@ -1,0 +1,14 @@
+nombre: { es: "Matriz diagonalizable", en: "Diagonalizable matrix" }
+tipo: definicion
+definicion:
+  es: 'Matriz semejante a una diagonal. La diagonal lleva los valores propios, y la matriz de paso, los vectores propios en columnas y en el mismo orden.'
+  en: 'A matrix similar to a diagonal one. The diagonal one holds the eigenvalues, and the change matrix, the eigenvectors as columns in the same order.'
+formula: '$D = P^{-1}AP$, $A = PDP^{-1}$'
+ejemplo:
+  es: '$A = \begin{pmatrix} 4 & 1 \\ 2 & 3 \end{pmatrix}$, $P = \begin{pmatrix} 1 & 1 \\ 1 & -2 \end{pmatrix}$, $D = \begin{pmatrix} 5 & 0 \\ 0 & 2 \end{pmatrix}$'
+  en: '$A = \begin{pmatrix} 4 & 1 \\ 2 & 3 \end{pmatrix}$, $P = \begin{pmatrix} 1 & 1 \\ 1 & -2 \end{pmatrix}$, $D = \begin{pmatrix} 5 & 0 \\ 0 & 2 \end{pmatrix}$'
+alias: { es: ["diagonalizar", "diagonalización", "matriz de paso"], en: ["diagonalize", "diagonalization", "change matrix"] }
+relacionados: [matrices-semejantes, criterio-de-diagonalizacion, potencia-de-una-matriz]
+errores:
+  - es: 'Poner los valores propios en un orden y los vectores propios en otro.'
+    en: 'Writing the eigenvalues in one order and the eigenvectors in another.'
