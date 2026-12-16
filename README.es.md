@@ -15,6 +15,9 @@ Web: https://computer-science-practice.github.io/algebra/
 | Conceptos | Una ficha por concepto: definiciones, propiedades, métodos… |
 | Resumen | Versión condensada de cada tema, para repasar. |
 | Ejercicios | Más de 1600, de tres niveles, con pistas, corrección al momento y explicación. Unos son de tipo test; en otros se escribe el resultado: un número, una matriz, una base o la ecuación de un plano. Cada tema tiene además un examen. |
+| Práctica rápida | Ejercicios al azar de uno en uno, de los temas y niveles que elijas. |
+| Examen final | Diez preguntas al azar de los temas que elijas. |
+| Recursos | Vídeos, apuntes abiertos, herramientas y cursos externos. |
 | Referencias | De dónde sale el material, con la bibliografía de la asignatura. |
 
 Todo está en español y en inglés. El español es la versión de referencia.

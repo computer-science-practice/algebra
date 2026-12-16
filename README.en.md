@@ -14,6 +14,9 @@ Website: https://computer-science-practice.github.io/algebra/en/
 | Concepts | One card per concept: definitions, properties, methods… |
 | Summary | A condensed version of each topic, for revision. |
 | Exercises | Over 1,600 at three levels, with hints, instant checking and an explanation. Some are multiple choice; in others you write the result: a number, a matrix, a basis or the equation of a plane. Each topic also has an exam. |
+| Quick practice | Random exercises one at a time, from the topics and levels you choose. |
+| Final exam | Ten random questions from the topics you choose. |
+| Resources | Videos, open notes, external tools and courses. |
 | References | Where the material comes from, with the subject bibliography. |
 
 Everything is in Spanish and English. Spanish is the reference version.
