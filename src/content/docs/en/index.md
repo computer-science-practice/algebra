@@ -25,7 +25,7 @@ fractions, powers or equations, start with
 
 ### Numbers
 
-1. [Proof by induction](temario/tema-1/) · [summary](resumen/tema-1/)
+1. [Proof by induction](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
 2. Complex numbers
 3. Polar form and roots
 

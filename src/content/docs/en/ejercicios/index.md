@@ -1,0 +1,14 @@
+---
+title: Exercises
+description: Interactive exercises for Algebra.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Interactive exercises, each linked to the concepts it practises. Some are multiple choice; in others
+you write the result, which is checked by its value and not by how you write it.
+
+## Numbers
+
+1. [Proof by induction](tema-1/) · [exam](tema-1/examen/)

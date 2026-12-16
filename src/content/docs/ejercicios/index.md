@@ -1,0 +1,14 @@
+---
+title: Ejercicios
+description: Ejercicios interactivos de Álgebra.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Ejercicios interactivos, cada uno ligado a los conceptos que practica. Unos son de tipo test; en otros
+escribes tú el resultado, que se corrige al momento por lo que vale y no por cómo lo escribas.
+
+## Números
+
+1. [Demostrar por inducción](tema-1/) · [examen](tema-1/examen/)
