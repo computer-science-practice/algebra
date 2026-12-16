@@ -1,0 +1,14 @@
+nombre: { es: "Número complejo", en: "Complex number" }
+tipo: definicion
+definicion:
+  es: 'Expresión de la forma $a + bi$, donde $a$ y $b$ son números reales e $i$ es la unidad imaginaria, que cumple $i^2 = -1$.'
+  en: 'An expression of the form $a + bi$, where $a$ and $b$ are real numbers and $i$ is the imaginary unit, which satisfies $i^2 = -1$.'
+formula: '$z = a + bi, \quad i^2 = -1$'
+ejemplo:
+  es: '$3 - 2i$, $5i$ y $7$ son números complejos.'
+  en: '$3 - 2i$, $5i$ and $7$ are complex numbers.'
+alias: { es: ["números imaginarios", "unidad imaginaria"], en: ["imaginary numbers", "imaginary unit"] }
+relacionados: [forma-binomica, conjugado, plano-complejo]
+errores:
+  - es: 'Escribir $\sqrt{-4} \cdot \sqrt{-9} = \sqrt{36} = 6$: esa regla de las raíces solo vale con números positivos o cero. Con $2i \cdot 3i$ sale $-6$.'
+    en: 'Writing $\sqrt{-4} \cdot \sqrt{-9} = \sqrt{36} = 6$: that rule for roots only holds for positive numbers or zero. With $2i \cdot 3i$ the result is $-6$.'

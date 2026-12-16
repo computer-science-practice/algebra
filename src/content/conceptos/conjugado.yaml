@@ -1,0 +1,14 @@
+nombre: { es: "Conjugado", en: "Conjugate" }
+tipo: definicion
+definicion:
+  es: 'El conjugado de $z = a + bi$ es $\bar{z} = a - bi$: se cambia el signo de la parte imaginaria.'
+  en: 'The conjugate of $z = a + bi$ is $\bar{z} = a - bi$: the sign of the imaginary part is changed.'
+formula: '$z \cdot \bar{z} = a^2 + b^2$'
+ejemplo:
+  es: 'El conjugado de $2 - 5i$ es $2 + 5i$, y su producto es $4 + 25 = 29$.'
+  en: 'The conjugate of $2 - 5i$ is $2 + 5i$, and their product is $4 + 25 = 29$.'
+alias: { es: ["conjugado de un complejo"], en: ["complex conjugate"] }
+relacionados: [modulo-de-un-complejo, division-de-complejos, raices-conjugadas]
+errores:
+  - es: 'Cambiar el signo de las dos partes: eso da el opuesto, $-z$, no el conjugado.'
+    en: 'Changing the sign of both parts: that gives the opposite, $-z$, not the conjugate.'

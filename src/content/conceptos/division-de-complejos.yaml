@@ -1,0 +1,14 @@
+nombre: { es: "División de complejos", en: "Division of complex numbers" }
+tipo: metodo
+definicion:
+  es: 'Para dividir dos complejos en forma binómica, se multiplican el numerador y el denominador por el conjugado del denominador, que así pasa a ser un número real.'
+  en: 'To divide two complex numbers in rectangular form, multiply the numerator and the denominator by the conjugate of the denominator, which then becomes a real number.'
+formula: '$\dfrac{z}{w} = \dfrac{z \cdot \bar{w}}{|w|^2} \quad (w \ne 0)$'
+ejemplo:
+  es: '$\dfrac{1 + 3i}{1 - i} = \dfrac{(1 + 3i)(1 + i)}{2} = \dfrac{-2 + 4i}{2} = -1 + 2i$.'
+  en: '$\dfrac{1 + 3i}{1 - i} = \dfrac{(1 + 3i)(1 + i)}{2} = \dfrac{-2 + 4i}{2} = -1 + 2i$.'
+alias: { es: ["inverso de un complejo"], en: ["reciprocal of a complex number"] }
+relacionados: [conjugado, modulo-de-un-complejo]
+errores:
+  - es: 'Multiplicar solo el denominador por el conjugado: el resultado ya no es la misma fracción.'
+    en: 'Multiplying only the denominator by the conjugate: the result is no longer the same fraction.'

@@ -1,0 +1,268 @@
+---
+title: 'Topic 2. Complex numbers'
+description: What a complex number is, how to operate in rectangular form, what the conjugate and the modulus are, and how to solve equations with no real solution.
+sidebar:
+  label: '2. Complex numbers'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The equation $x^2 = 4$ has two solutions. The equation $x^2 = -4$ has none: no real number gives a negative
+result when squared. It looks like the end of the road, but adding **one** new number, just one, is enough
+for every quadratic equation to have a solution.
+
+That number is $i$, and the complex numbers are built from it. They are not a whim: they describe rotations
+in the plane, sound signals or alternating current, and they will come back when we study matrices.
+
+## A new number
+
+<Explica concepto="numero-complejo">
+
+The **imaginary unit**, $i$, is a number that satisfies
+
+$$
+i^2 = -1.
+$$
+
+It is not a real number. A **complex number** is any expression $a + bi$, with $a$ and $b$ real: for
+example, $3 - 2i$ or $\frac{1}{2} + 5i$. The set of all of them is called $\mathbb{C}$.
+
+Real numbers are complex too: $7$ is $7 + 0i$. Those with no real part, such as $5i$, are called **pure
+imaginary**.
+
+With $i$, the equation from the beginning now has solutions: $(2i)^2 = 4i^2 = -4$, and also $(-2i)^2 = -4$.
+The solutions of $x^2 = -4$ are $2i$ and $-2i$.
+
+</Explica>
+
+<Explica concepto="forma-binomica">
+
+Writing a complex number as $z = a + bi$ is writing it in **rectangular form**. The number $a$ is the **real
+part**, $\operatorname{Re}(z)$, and the number $b$ is the **imaginary part**, $\operatorname{Im}(z)$. Both
+are real numbers: the imaginary part of $4 - 3i$ is $-3$, not $-3i$.
+
+Two complex numbers are equal only if their real parts **and** their imaginary parts match. One equality
+between complex numbers is worth **two** equalities between real numbers. If $x + 2yi = 5 - 6i$, with $x$
+and $y$ real, then $x = 5$ and $2y = -6$, that is, $y = -3$.
+
+</Explica>
+
+## Adding, subtracting and multiplying
+
+We operate as with any algebraic expression, and at the end we replace $i^2$ with $-1$.
+
+To **add** or **subtract**, put the real parts together on one side and the imaginary parts on the other:
+
+$$
+(3 - 2i) + (1 + 5i) = 4 + 3i, \qquad (3 - 2i) - (1 + 5i) = 2 - 7i.
+$$
+
+To **multiply**, expand the brackets:
+
+$$
+(3 - 2i)(1 + 5i) = 3 + 15i - 2i - 10i^2 = 3 + 13i + 10 = 13 + 13i.
+$$
+
+The term $-10i^2$ has turned into $+10$. Forgetting that change of sign is the most common mistake.
+
+The special products also work:
+
+$$
+(2 + 3i)^2 = 4 + 12i + 9i^2 = 4 + 12i - 9 = -5 + 12i.
+$$
+
+### Powers of i
+
+<Explica concepto="potencias-de-i">
+
+Multiplying by $i$ again and again gives only four results:
+
+$$
+i^1 = i, \qquad i^2 = -1, \qquad i^3 = i^2 \cdot i = -i, \qquad i^4 = i^2 \cdot i^2 = 1.
+$$
+
+Since $i^4 = 1$, from there on they repeat: $i^5 = i$, $i^6 = -1$… To find $i^n$, divide $n$ by $4$ and look
+at the **remainder**:
+
+| Remainder | $0$ | $1$ | $2$ | $3$ |
+|---|---|---|---|---|
+| $i^n$ | $1$ | $i$ | $-1$ | $-i$ |
+
+For example, $2026 = 4 \cdot 506 + 2$, so $i^{2026} = i^2 = -1$.
+
+</Explica>
+
+## The complex plane
+
+<Explica concepto="plano-complejo">
+
+Real numbers are drawn on a line. A complex number has two parts, so it needs a plane: $a + bi$ is the point
+$(a, b)$. The horizontal axis is the **real axis** and the vertical one is the **imaginary axis**.
+
+It is also drawn as a vector, an arrow from the origin to the point. Then adding two complex numbers means
+following one arrow and, from its tip, the other one.
+
+<Grafica
+  descripcion="The complex numbers 3 + i and 1 + 2i as arrows from the origin, and their sum, 4 + 3i, at the opposite corner of the parallelogram they form."
+  x={[-1, 6]} y={[-1, 4]} igual ejes={['Re', 'Im']}
+  vectores={[
+    { hasta: [3, 1], etiqueta: '3 + i', color: 1, lado: 'se' },
+    { hasta: [1, 2], etiqueta: '1 + 2i', color: 2, lado: 'no' },
+    { hasta: [4, 3], etiqueta: '4 + 3i', color: 3 },
+    { desde: [3, 1], hasta: [4, 3], color: 2, discontinuo: true },
+    { desde: [1, 2], hasta: [4, 3], color: 1, discontinuo: true },
+  ]}
+/>
+
+</Explica>
+
+### The conjugate
+
+<Explica concepto="conjugado">
+
+The **conjugate** of $z = a + bi$ is $\bar{z} = a - bi$. In the plane it is its reflection in the real axis.
+If $z = 2 + 3i$, then $\bar{z} = 2 - 3i$.
+
+Multiplying a complex number by its conjugate makes the imaginary part disappear:
+
+$$
+z \cdot \bar{z} = (a + bi)(a - bi) = a^2 - b^2 i^2 = a^2 + b^2.
+$$
+
+The conjugate gets along with the operations: the conjugate of a sum is the sum of the conjugates, and that
+of a product, the product of the conjugates. Also, $z + \bar{z} = 2a$ is always real, and $z = \bar{z}$ only
+when $z$ is real.
+
+</Explica>
+
+### The modulus
+
+<Explica concepto="modulo-de-un-complejo">
+
+The **modulus** of $z = a + bi$ is the length of its arrow, that is, its distance to the origin. By
+Pythagoras' theorem:
+
+$$
+|z| = \sqrt{a^2 + b^2}.
+$$
+
+For example, $|3 - 4i| = \sqrt{3^2 + (-4)^2} = \sqrt{25} = 5$. The $i$ is not part of the calculation: only
+the two parts are.
+
+The modulus is a real number, never negative, and it is $0$ only for $z = 0$. Comparing with the previous
+section, $z \cdot \bar{z} = |z|^2$. And it has two very useful properties:
+
+$$
+|z \cdot w| = |z| \cdot |w|, \qquad \left|\frac{z}{w}\right| = \frac{|z|}{|w|} \quad (w \ne 0).
+$$
+
+The same does not happen with sums: $|1 + i| = \sqrt{2}$, not $1 + 1 = 2$. What does always hold is
+$|z + w| \le |z| + |w|$, because going straight is never longer than taking a detour.
+
+</Explica>
+
+<Grafica
+  descripcion="The complex number 4 + 3i and its conjugate, 4 − 3i, symmetric about the real axis. Both are at distance 5 from the origin."
+  x={[-1, 6]} y={[-4, 4]} igual ejes={['Re', 'Im']}
+  vectores={[
+    { hasta: [4, 3], etiqueta: '4 + 3i', color: 1 },
+    { hasta: [4, -3], etiqueta: '4 − 3i', color: 2, lado: 'se' },
+  ]}
+  segmentos={[{ desde: [4, -3], hasta: [4, 3], color: 3 }]}
+/>
+
+## Dividing
+
+<Explica concepto="division-de-complejos">
+
+A quotient such as $\frac{7 + i}{2 - i}$ is not in rectangular form: there is an $i$ in the denominator. To
+remove it, multiply **top and bottom** by the conjugate of the denominator. The fraction does not change,
+because it is like multiplying by $1$, and a real number is left at the bottom.
+
+$$
+\frac{7 + i}{2 - i} = \frac{(7 + i)(2 + i)}{(2 - i)(2 + i)} = \frac{14 + 7i + 2i + i^2}{4 + 1} = \frac{13 + 9i}{5} = \frac{13}{5} + \frac{9}{5}i.
+$$
+
+The same trick gives the **reciprocal** of any non-zero complex number:
+
+$$
+\frac{1}{3 + 4i} = \frac{3 - 4i}{9 + 16} = \frac{3}{25} - \frac{4}{25}i.
+$$
+
+One case worth remembering is $\frac{1}{i} = -i$, because $i \cdot (-i) = -i^2 = 1$.
+
+</Explica>
+
+### Linear equations
+
+They are solved as usual: isolate the unknown and divide. For example, $(1 + i)z - 3 = 1 - 2i$:
+
+$$
+z = \frac{4 - 2i}{1 + i} = \frac{(4 - 2i)(1 - i)}{2} = \frac{4 - 4i - 2i + 2i^2}{2} = \frac{2 - 6i}{2} = 1 - 3i.
+$$
+
+If both $z$ and $\bar{z}$ appear in the equation, it cannot be solved like that. In that case, write
+$z = a + bi$ and match the parts. In $2z + \bar{z} = 6 - 2i$ we get $2a + 2bi + a - bi = 3a + bi = 6 - 2i$,
+so $a = 2$, $b = -2$: the solution is $z = 2 - 2i$.
+
+## Quadratic equations
+
+The usual formula works with no changes. If $a x^2 + bx + c = 0$ has real coefficients and the discriminant
+$b^2 - 4ac$ is negative, the square root is written with $i$. For example, in $x^2 - 4x + 13 = 0$:
+
+$$
+x = \frac{4 \pm \sqrt{16 - 52}}{2} = \frac{4 \pm \sqrt{-36}}{2} = \frac{4 \pm 6i}{2} = 2 \pm 3i.
+$$
+
+We get a number and its conjugate. It is no coincidence.
+
+<Explica concepto="raices-conjugadas">
+
+If a polynomial has only **real** coefficients and $z$ is a root, $\bar{z}$ is a root too. The reason is
+that, when we conjugate $p(z) = 0$, the coefficients do not change and we get $p(\bar{z}) = 0$. Non-real
+roots always come in twos.
+
+The condition matters: $z - i$ has a coefficient that is not real, and its only root is $i$.
+
+The other way round, the polynomial can be built from a root. If it has real coefficients and one root is
+$2 + 3i$, the other is $2 - 3i$, and
+
+$$
+(x - (2 + 3i))(x - (2 - 3i)) = (x - 2)^2 - (3i)^2 = x^2 - 4x + 13.
+$$
+
+</Explica>
+
+## How many roots there are
+
+<Explica concepto="teorema-fundamental-del-algebra">
+
+Will we need to invent another number for equations of degree three, or degree ten? No. The **fundamental
+theorem of algebra** says that every polynomial of degree $n \ge 1$, with real or complex coefficients, has
+at least one root in $\mathbb{C}$.
+
+Once a root $r$ is found, the polynomial is divided by $x - r$, leaving one of one degree less, which also
+has a root. Repeating this gives exactly $n$ roots, counting each as many times as it appears.
+
+**Example.** The roots of $p(x) = x^3 - 3x^2 + 7x - 5$.
+
+- Try the divisors of $-5$: $p(1) = 1 - 3 + 7 - 5 = 0$, so $1$ is a root.
+- Dividing by $x - 1$ gives $x^2 - 2x + 5$.
+- Its roots are $\frac{2 \pm \sqrt{-16}}{2} = 1 \pm 2i$.
+
+In total, three roots: $1$, $1 + 2i$ and $1 - 2i$. One real root and a pair of conjugates.
+
+</Explica>
+
+The two results together lead to another conclusion: a polynomial of **odd** degree with real coefficients
+always has some real root, because the non-real ones come in pairs and cannot cover an odd number.
+
+## Practice
+
+1. Work out $(2 - i)(3 + 4i)$ and $(1 - 2i)^2$.
+2. Write $\frac{5 + 5i}{2 + i}$ in rectangular form.
+3. Work out $i^{50} + i^{51}$.
+4. Solve $x^2 + 2x + 10 = 0$ and draw the solutions in the complex plane.
+5. Find the three roots of $x^3 - 8$, knowing that one of them is $2$.

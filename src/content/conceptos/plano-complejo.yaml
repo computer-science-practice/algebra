@@ -1,0 +1,10 @@
+nombre: { es: "Plano complejo", en: "Complex plane" }
+tipo: definicion
+definicion:
+  es: 'Plano en el que el número $a + bi$ es el punto $(a, b)$, o el vector que va del origen a ese punto. El eje horizontal es el eje real y el vertical, el imaginario.'
+  en: 'The plane in which the number $a + bi$ is the point $(a, b)$, or the vector from the origin to that point. The horizontal axis is the real axis and the vertical one, the imaginary axis.'
+ejemplo:
+  es: '$2 + 3i$ es el punto $(2, 3)$, e $i$ es el punto $(0, 1)$.'
+  en: '$2 + 3i$ is the point $(2, 3)$, and $i$ is the point $(0, 1)$.'
+alias: { es: ["plano de Argand", "afijo"], en: ["Argand plane", "Argand diagram"] }
+relacionados: [forma-binomica, modulo-de-un-complejo]

@@ -1,0 +1,9 @@
+nombre: { es: "Teorema fundamental del álgebra", en: "Fundamental theorem of algebra" }
+tipo: teorema
+definicion:
+  es: 'Todo polinomio de grado $n \ge 1$ con coeficientes complejos tiene al menos una raíz compleja. Como consecuencia, tiene exactamente $n$ raíces si cada una se cuenta tantas veces como se repite.'
+  en: 'Every polynomial of degree $n \ge 1$ with complex coefficients has at least one complex root. As a consequence, it has exactly $n$ roots if each is counted as many times as it is repeated.'
+ejemplo:
+  es: '$z^2 + 1$ no tiene raíces reales, pero tiene dos complejas: $i$ y $-i$.'
+  en: '$z^2 + 1$ has no real roots, but it has two complex ones: $i$ and $-i$.'
+relacionados: [raices-conjugadas, numero-complejo]

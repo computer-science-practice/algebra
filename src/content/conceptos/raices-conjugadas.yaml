@@ -1,0 +1,12 @@
+nombre: { es: "Raíces conjugadas", en: "Conjugate roots" }
+tipo: teorema
+definicion:
+  es: 'Si un polinomio tiene coeficientes reales y $z$ es una raíz, su conjugado $\bar{z}$ también lo es. Las raíces no reales van siempre por parejas.'
+  en: 'If a polynomial has real coefficients and $z$ is a root, its conjugate $\bar{z}$ is a root too. Non-real roots always come in pairs.'
+ejemplo:
+  es: 'Si $2 + i$ es raíz de un polinomio con coeficientes reales, $2 - i$ también.'
+  en: 'If $2 + i$ is a root of a polynomial with real coefficients, so is $2 - i$.'
+relacionados: [conjugado, teorema-fundamental-del-algebra]
+errores:
+  - es: 'Aplicarlo con coeficientes que no son reales: la única raíz de $z - i$ es $i$, y $-i$ no lo es.'
+    en: 'Applying it when the coefficients are not real: the only root of $z - i$ is $i$, and $-i$ is not one.'

@@ -1,0 +1,268 @@
+---
+title: 'Tema 2. Números complejos'
+description: Qué es un número complejo, cómo se opera en forma binómica, qué son el conjugado y el módulo, y cómo se resuelven las ecuaciones que no tienen solución real.
+sidebar:
+  label: '2. Números complejos'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+La ecuación $x^2 = 4$ tiene dos soluciones. La ecuación $x^2 = -4$, ninguna: ningún número real da un
+resultado negativo al elevarlo al cuadrado. Parece el final del camino, pero basta con añadir **un** número
+nuevo, uno solo, para que todas las ecuaciones de segundo grado tengan solución.
+
+Ese número es $i$, y con él se construyen los números complejos. No son un capricho: sirven para describir
+giros en el plano, señales de sonido o corriente alterna, y volverán a aparecer al estudiar las matrices.
+
+## Un número nuevo
+
+<Explica concepto="numero-complejo">
+
+La **unidad imaginaria**, $i$, es un número que cumple
+
+$$
+i^2 = -1.
+$$
+
+No es un número real. Un **número complejo** es cualquier expresión $a + bi$, con $a$ y $b$ reales: por
+ejemplo, $3 - 2i$ o $\frac{1}{2} + 5i$. El conjunto de todos se llama $\mathbb{C}$.
+
+Los números reales también son complejos: $7$ es $7 + 0i$. Los que no tienen parte real, como $5i$, se
+llaman **imaginarios puros**.
+
+Con $i$, la ecuación del principio ya tiene solución: $(2i)^2 = 4i^2 = -4$, y también $(-2i)^2 = -4$. Las
+soluciones de $x^2 = -4$ son $2i$ y $-2i$.
+
+</Explica>
+
+<Explica concepto="forma-binomica">
+
+Escribir un complejo como $z = a + bi$ es escribirlo en **forma binómica**. El número $a$ es la **parte
+real**, $\operatorname{Re}(z)$, y el número $b$, la **parte imaginaria**, $\operatorname{Im}(z)$. Las dos
+son números reales: la parte imaginaria de $4 - 3i$ es $-3$, no $-3i$.
+
+Dos complejos son iguales solo si coinciden sus partes reales **y** sus partes imaginarias. Una igualdad
+entre complejos equivale a **dos** igualdades entre reales. Si $x + 2yi = 5 - 6i$, con $x$ e $y$ reales,
+entonces $x = 5$ y $2y = -6$, es decir, $y = -3$.
+
+</Explica>
+
+## Sumar, restar y multiplicar
+
+Se opera como con cualquier expresión con letras, y al final se cambia $i^2$ por $-1$.
+
+Para **sumar** o **restar**, se juntan las partes reales por un lado y las imaginarias por otro:
+
+$$
+(3 - 2i) + (1 + 5i) = 4 + 3i, \qquad (3 - 2i) - (1 + 5i) = 2 - 7i.
+$$
+
+Para **multiplicar**, se aplica la propiedad distributiva:
+
+$$
+(3 - 2i)(1 + 5i) = 3 + 15i - 2i - 10i^2 = 3 + 13i + 10 = 13 + 13i.
+$$
+
+El término $-10i^2$ se ha convertido en $+10$. Olvidar ese cambio de signo es el error más habitual.
+
+Las identidades notables también sirven:
+
+$$
+(2 + 3i)^2 = 4 + 12i + 9i^2 = 4 + 12i - 9 = -5 + 12i.
+$$
+
+### Potencias de i
+
+<Explica concepto="potencias-de-i">
+
+Al multiplicar por $i$ una y otra vez aparecen solo cuatro resultados:
+
+$$
+i^1 = i, \qquad i^2 = -1, \qquad i^3 = i^2 \cdot i = -i, \qquad i^4 = i^2 \cdot i^2 = 1.
+$$
+
+Como $i^4 = 1$, a partir de ahí se repiten: $i^5 = i$, $i^6 = -1$… Para calcular $i^n$ se divide $n$ entre
+$4$ y se mira el **resto**:
+
+| Resto | $0$ | $1$ | $2$ | $3$ |
+|---|---|---|---|---|
+| $i^n$ | $1$ | $i$ | $-1$ | $-i$ |
+
+Por ejemplo, $2026 = 4 \cdot 506 + 2$, así que $i^{2026} = i^2 = -1$.
+
+</Explica>
+
+## El plano complejo
+
+<Explica concepto="plano-complejo">
+
+Los números reales se dibujan en una recta. Un complejo tiene dos partes, así que necesita un plano:
+$a + bi$ es el punto $(a, b)$. El eje horizontal es el **eje real** y el vertical, el **eje imaginario**.
+
+También se dibuja como un vector, una flecha que sale del origen y llega al punto. Así, sumar dos complejos
+es recorrer una flecha y, desde su punta, la otra.
+
+<Grafica
+  descripcion="Los complejos 3 + i y 1 + 2i como flechas desde el origen, y su suma, 4 + 3i, en la esquina opuesta del paralelogramo que forman."
+  x={[-1, 6]} y={[-1, 4]} igual ejes={['Re', 'Im']}
+  vectores={[
+    { hasta: [3, 1], etiqueta: '3 + i', color: 1, lado: 'se' },
+    { hasta: [1, 2], etiqueta: '1 + 2i', color: 2, lado: 'no' },
+    { hasta: [4, 3], etiqueta: '4 + 3i', color: 3 },
+    { desde: [3, 1], hasta: [4, 3], color: 2, discontinuo: true },
+    { desde: [1, 2], hasta: [4, 3], color: 1, discontinuo: true },
+  ]}
+/>
+
+</Explica>
+
+### El conjugado
+
+<Explica concepto="conjugado">
+
+El **conjugado** de $z = a + bi$ es $\bar{z} = a - bi$. En el plano es su reflejo en el eje real. Si
+$z = 2 + 3i$, entonces $\bar{z} = 2 - 3i$.
+
+Al multiplicar un complejo por su conjugado desaparece la parte imaginaria:
+
+$$
+z \cdot \bar{z} = (a + bi)(a - bi) = a^2 - b^2 i^2 = a^2 + b^2.
+$$
+
+El conjugado se lleva bien con las operaciones: el conjugado de una suma es la suma de los conjugados, y el
+de un producto, el producto de los conjugados. Además, $z + \bar{z} = 2a$ es siempre real, y $z = \bar{z}$
+solo cuando $z$ es real.
+
+</Explica>
+
+### El módulo
+
+<Explica concepto="modulo-de-un-complejo">
+
+El **módulo** de $z = a + bi$ es la longitud de su flecha, es decir, su distancia al origen. Por el teorema
+de Pitágoras:
+
+$$
+|z| = \sqrt{a^2 + b^2}.
+$$
+
+Por ejemplo, $|3 - 4i| = \sqrt{3^2 + (-4)^2} = \sqrt{25} = 5$. La $i$ no entra en la cuenta: solo las dos
+partes.
+
+El módulo es un número real, nunca negativo, y solo vale $0$ para $z = 0$. Comparado con el apartado
+anterior, $z \cdot \bar{z} = |z|^2$. Y cumple dos propiedades muy útiles:
+
+$$
+|z \cdot w| = |z| \cdot |w|, \qquad \left|\frac{z}{w}\right| = \frac{|z|}{|w|} \quad (w \ne 0).
+$$
+
+Con la suma no pasa lo mismo: $|1 + i| = \sqrt{2}$, y no $1 + 1 = 2$. Lo que sí se cumple siempre es
+$|z + w| \le |z| + |w|$, porque ir en línea recta nunca es más largo que dar un rodeo.
+
+</Explica>
+
+<Grafica
+  descripcion="El complejo 4 + 3i y su conjugado, 4 − 3i, simétricos respecto al eje real. Los dos están a distancia 5 del origen."
+  x={[-1, 6]} y={[-4, 4]} igual ejes={['Re', 'Im']}
+  vectores={[
+    { hasta: [4, 3], etiqueta: '4 + 3i', color: 1 },
+    { hasta: [4, -3], etiqueta: '4 − 3i', color: 2, lado: 'se' },
+  ]}
+  segmentos={[{ desde: [4, -3], hasta: [4, 3], color: 3 }]}
+/>
+
+## Dividir
+
+<Explica concepto="division-de-complejos">
+
+Un cociente como $\frac{7 + i}{2 - i}$ no está en forma binómica: hay una $i$ en el denominador. Para
+quitarla se multiplican **arriba y abajo** por el conjugado del denominador. La fracción no cambia, porque
+es como multiplicar por $1$, y abajo queda un número real.
+
+$$
+\frac{7 + i}{2 - i} = \frac{(7 + i)(2 + i)}{(2 - i)(2 + i)} = \frac{14 + 7i + 2i + i^2}{4 + 1} = \frac{13 + 9i}{5} = \frac{13}{5} + \frac{9}{5}i.
+$$
+
+Con el mismo truco se calcula el **inverso** de cualquier complejo que no sea cero:
+
+$$
+\frac{1}{3 + 4i} = \frac{3 - 4i}{9 + 16} = \frac{3}{25} - \frac{4}{25}i.
+$$
+
+Un caso que conviene recordar es $\frac{1}{i} = -i$, porque $i \cdot (-i) = -i^2 = 1$.
+
+</Explica>
+
+### Ecuaciones de primer grado
+
+Se resuelven como siempre: se despeja y se divide. Por ejemplo, $(1 + i)z - 3 = 1 - 2i$:
+
+$$
+z = \frac{4 - 2i}{1 + i} = \frac{(4 - 2i)(1 - i)}{2} = \frac{4 - 4i - 2i + 2i^2}{2} = \frac{2 - 6i}{2} = 1 - 3i.
+$$
+
+Si en la ecuación aparecen $z$ y $\bar{z}$ a la vez, no se puede despejar así. Entonces se escribe
+$z = a + bi$ y se igualan las partes. En $2z + \bar{z} = 6 - 2i$ queda
+$2a + 2bi + a - bi = 3a + bi = 6 - 2i$, y sale $a = 2$, $b = -2$: la solución es $z = 2 - 2i$.
+
+## Ecuaciones de segundo grado
+
+La fórmula de siempre vale sin cambios. Si $a x^2 + bx + c = 0$ tiene coeficientes reales y el discriminante
+$b^2 - 4ac$ es negativo, la raíz cuadrada se escribe con $i$. Por ejemplo, en $x^2 - 4x + 13 = 0$:
+
+$$
+x = \frac{4 \pm \sqrt{16 - 52}}{2} = \frac{4 \pm \sqrt{-36}}{2} = \frac{4 \pm 6i}{2} = 2 \pm 3i.
+$$
+
+Ha salido un número y su conjugado. No es casualidad.
+
+<Explica concepto="raices-conjugadas">
+
+Si un polinomio tiene todos sus coeficientes **reales** y $z$ es una raíz, $\bar{z}$ también lo es. La razón
+es que, al conjugar $p(z) = 0$, los coeficientes no cambian y queda $p(\bar{z}) = 0$. Las raíces que no son
+reales van siempre de dos en dos.
+
+La condición importa: $z - i$ tiene un coeficiente que no es real, y su única raíz es $i$.
+
+A la inversa, se puede construir el polinomio a partir de una raíz. Si tiene coeficientes reales y una raíz
+es $2 + 3i$, la otra es $2 - 3i$, y
+
+$$
+(x - (2 + 3i))(x - (2 - 3i)) = (x - 2)^2 - (3i)^2 = x^2 - 4x + 13.
+$$
+
+</Explica>
+
+## Cuántas raíces hay
+
+<Explica concepto="teorema-fundamental-del-algebra">
+
+¿Hará falta inventar otro número para las ecuaciones de grado tres, o de grado diez? No. El **teorema
+fundamental del álgebra** dice que todo polinomio de grado $n \ge 1$, con coeficientes reales o complejos,
+tiene al menos una raíz en $\mathbb{C}$.
+
+Al encontrar una raíz $r$, el polinomio se divide entre $x - r$ y queda otro de un grado menos, que también
+tiene raíz. Repitiendo, salen exactamente $n$ raíces, contando cada una tantas veces como aparece.
+
+**Ejemplo.** Las raíces de $p(x) = x^3 - 3x^2 + 7x - 5$.
+
+- Se prueba con los divisores de $-5$: $p(1) = 1 - 3 + 7 - 5 = 0$, así que $1$ es raíz.
+- Al dividir entre $x - 1$ queda $x^2 - 2x + 5$.
+- Sus raíces son $\frac{2 \pm \sqrt{-16}}{2} = 1 \pm 2i$.
+
+En total, tres raíces: $1$, $1 + 2i$ y $1 - 2i$. Una real y una pareja de conjugadas.
+
+</Explica>
+
+De los dos resultados juntos sale otra conclusión: un polinomio de grado **impar** con coeficientes reales
+tiene siempre alguna raíz real, porque las que no lo son van por parejas y no pueden cubrir un número impar.
+
+## Para practicar
+
+1. Calcula $(2 - i)(3 + 4i)$ y $(1 - 2i)^2$.
+2. Escribe en forma binómica $\frac{5 + 5i}{2 + i}$.
+3. Calcula $i^{50} + i^{51}$.
+4. Resuelve $x^2 + 2x + 10 = 0$ y dibuja las soluciones en el plano complejo.
+5. Encuentra las tres raíces de $x^3 - 8$ sabiendo que una es $2$.
