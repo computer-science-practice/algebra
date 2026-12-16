@@ -1,0 +1,34 @@
+---
+title: Summary
+description: Algebra summaries for revision.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A condensed version of each topic, meant for revision.
+
+## Numbers
+
+1. Proof by induction
+2. Complex numbers
+3. Polar form and roots
+
+## Matrices and systems
+
+4. Matrices and determinants
+5. Rank of a matrix
+6. Systems of linear equations
+7. Lines and planes
+
+## Vector spaces
+
+8. Subspaces, bases and dimension
+9. Coordinates and change of basis
+10. Dot product and orthogonality
+
+## Linear maps
+
+11. Linear maps
+12. Eigenvalues and diagonalisation
+13. Geometric transformations

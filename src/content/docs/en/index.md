@@ -1,0 +1,49 @@
+---
+title: Algebra
+description: Study material on complex numbers, matrices, linear systems, vector spaces and linear maps, for Computer Science degree students.
+tableOfContents: false
+---
+
+Rotating a character in a video game, compressing an image or ranking the results of a search engine
+are, on the inside, operations with vectors and matrices. This subject explains those tools from the
+start: complex numbers, matrices and systems of equations, the spaces where vectors live and the maps
+that transform them.
+
+## What you will find
+
+- **Lessons**: the full explanation of each topic, with original examples and figures.
+- **Concepts**: one card per definition, property or method. Linked terms in the text open a small
+  window with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
+
+Topics are published one at a time, block by block. If it has been a while since you worked with
+fractions, powers or equations, start with
+[Mathematics for Engineering](https://computer-science-practice.github.io/matematicas/en/).
+
+## The topics
+
+### Numbers
+
+1. Proof by induction
+2. Complex numbers
+3. Polar form and roots
+
+### Matrices and systems
+
+4. Matrices and determinants
+5. Rank of a matrix
+6. Systems of linear equations
+7. Lines and planes
+
+### Vector spaces
+
+8. Subspaces, bases and dimension
+9. Coordinates and change of basis
+10. Dot product and orthogonality
+
+### Linear maps
+
+11. Linear maps
+12. Eigenvalues and diagonalisation
+13. Geometric transformations

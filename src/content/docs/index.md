@@ -1,0 +1,49 @@
+---
+title: Álgebra
+description: Material de refuerzo sobre números complejos, matrices, sistemas lineales, espacios vectoriales y aplicaciones lineales, para el Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+Girar un personaje en un videojuego, comprimir una imagen u ordenar los resultados de un buscador son,
+por dentro, operaciones con vectores y matrices. Esta asignatura explica esas herramientas desde el
+principio: los números complejos, las matrices y los sistemas de ecuaciones, los espacios donde viven
+los vectores y las aplicaciones que los transforman.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema, con ejemplos propios y figuras.
+- **Conceptos**: una ficha por definición, propiedad o método. Los términos enlazados del texto
+  abren una ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+- **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
+
+Los temas se publican uno a uno, por bloques. Si hace tiempo que no operas con fracciones, potencias o
+ecuaciones, empieza por
+[Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/).
+
+## Los temas
+
+### Números
+
+1. Demostrar por inducción
+2. Números complejos
+3. Forma polar y raíces
+
+### Matrices y sistemas
+
+4. Matrices y determinantes
+5. Rango de una matriz
+6. Sistemas de ecuaciones lineales
+7. Rectas y planos
+
+### Espacios vectoriales
+
+8. Subespacios, bases y dimensión
+9. Coordenadas y cambio de base
+10. Producto escalar y ortogonalidad
+
+### Aplicaciones lineales
+
+11. Aplicaciones lineales
+12. Valores propios y diagonalización
+13. Transformaciones geométricas

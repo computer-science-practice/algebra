@@ -1,0 +1,34 @@
+---
+title: Temario
+description: Temario de Álgebra, tema a tema.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Explicación completa de cada tema de la asignatura. Los temas se publican por bloques.
+
+## Números
+
+1. Demostrar por inducción
+2. Números complejos
+3. Forma polar y raíces
+
+## Matrices y sistemas
+
+4. Matrices y determinantes
+5. Rango de una matriz
+6. Sistemas de ecuaciones lineales
+7. Rectas y planos
+
+## Espacios vectoriales
+
+8. Subespacios, bases y dimensión
+9. Coordenadas y cambio de base
+10. Producto escalar y ortogonalidad
+
+## Aplicaciones lineales
+
+11. Aplicaciones lineales
+12. Valores propios y diagonalización
+13. Transformaciones geométricas
