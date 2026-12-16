@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz
+enunciado:
+  es: Si $A = \begin{pmatrix} 3 & -1 & 4 \\ 0 & 7 & -5 \end{pmatrix}$, ¿cuánto vale $a_{23}$?
+  en: If $A = \begin{pmatrix} 3 & -1 & 4 \\ 0 & 7 & -5 \end{pmatrix}$, what is $a_{23}$?
+respuesta:
+  valor: '-5'
+pistas:
+- es: Primero la fila y después la columna.
+  en: First the row and then the column.
+explicacion:
+  es: 'Está en la fila $2$ y la columna $3$ de la [[matriz|matriz]]: vale $-5$.'
+  en: 'It is in row $2$ and column $3$ of the [[matriz|matrix]]: it is $-5$.'

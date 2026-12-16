@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: La matriz $X = \begin{pmatrix} 5 & 4 \\ x & y \end{pmatrix}$ cumple $A \cdot X = X \cdot A$, con
+    $A = \begin{pmatrix} 1 & 2 \\ 0 & 3 \end{pmatrix}$. Encuentra $(x, y)$.
+  en: The matrix $X = \begin{pmatrix} 5 & 4 \\ x & y \end{pmatrix}$ satisfies $A \cdot X = X \cdot A$,
+    with $A = \begin{pmatrix} 1 & 2 \\ 0 & 3 \end{pmatrix}$. Find $(x, y)$.
+respuesta:
+  punto:
+  - '0'
+  - '9'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Haz los dos productos con $x$ e $y$ dentro e iguala elemento a elemento.
+  en: Work out both products with $x$ and $y$ in them and match entry by entry.
+explicacion:
+  es: Al igualar los dos [[producto-de-matrices|productos]] sale $x = 0$ e $y = 9$. Con esos valores,
+    los dos dan $\begin{pmatrix} 5 & 22 \\ 0 & 27 \end{pmatrix}$.
+  en: Matching the two [[producto-de-matrices|products]] gives $x = 0$ and $y = 9$. With those values,
+    both give $\begin{pmatrix} 5 & 22 \\ 0 & 27 \end{pmatrix}$.

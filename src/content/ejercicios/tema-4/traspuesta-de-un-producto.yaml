@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz-traspuesta
+enunciado:
+  es: ¿A qué es igual $(A \cdot B)^T$?
+  en: What is $(A \cdot B)^T$ equal to?
+opciones:
+- texto:
+    es: Al producto $B \cdot A$
+    en: To the product $B \cdot A$
+  porque:
+    es: Falta trasponer.
+    en: The transposes are missing.
+- texto:
+    es: A la suma $A^T + B^T$
+    en: To the sum $A^T + B^T$
+  porque:
+    es: Eso es $(A + B)^T$.
+    en: That is $(A + B)^T$.
+- texto:
+    es: Al producto $B^T \cdot A^T$
+    en: To the product $B^T \cdot A^T$
+  correcta: true
+  porque:
+    es: El orden se invierte.
+    en: The order is reversed.
+- texto:
+    es: Al producto $A^T \cdot B^T$
+    en: To the product $A^T \cdot B^T$
+  porque:
+    es: Si $A$ es $2 \times 3$ y $B$, $3 \times 4$, ese producto ni existe.
+    en: If $A$ is $2 \times 3$ and $B$, $3 \times 4$, that product does not even exist.
+pistas:
+- es: Mira los tamaños con $A$ de $2 \times 3$ y $B$ de $3 \times 4$.
+  en: Check the sizes with $A$ of $2 \times 3$ and $B$ of $3 \times 4$.
+explicacion:
+  es: $A \cdot B$ es $2 \times 4$, y su [[matriz-traspuesta|traspuesta]], $4 \times 2$. Solo $B^T \cdot
+    A^T$, que es $(4 \times 3) \cdot (3 \times 2)$, tiene ese tamaño.
+  en: $A \cdot B$ is $2 \times 4$, and its [[matriz-traspuesta|transpose]], $4 \times 2$. Only $B^T \cdot
+    A^T$, which is $(4 \times 3) \cdot (3 \times 2)$, has that size.

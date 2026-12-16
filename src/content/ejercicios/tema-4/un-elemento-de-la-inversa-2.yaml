@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-inversa
+- adjunto
+enunciado:
+  es: Sea $A = \begin{pmatrix} 2 & 0 & 1 \\ 1 & 1 & 0 \\ 3 & 1 & 4 \end{pmatrix}$. ¿Qué número está en
+    la fila $2$ y la columna $1$ de $A^{-1}$?
+  en: Let $A = \begin{pmatrix} 2 & 0 & 1 \\ 1 & 1 & 0 \\ 3 & 1 & 4 \end{pmatrix}$. Which number is in
+    row $2$ and column $1$ of $A^{-1}$?
+respuesta:
+  valor: -2/3
+pistas:
+- es: 'No hace falta calcular la inversa entera: basta con un adjunto.'
+  en: 'There is no need to find the whole inverse: one cofactor is enough.'
+- es: Por la traspuesta, es el adjunto $A_{12}$ dividido entre $|A|$.
+  en: Because of the transpose, it is the cofactor $A_{12}$ divided by $|A|$.
+explicacion:
+  es: En la [[matriz-inversa|inversa]], ese sitio lo ocupa $\frac{A_{12}}{|A|} = \frac{-4}{6}$, es decir,
+    $-\frac{2}{3}$.
+  en: In the [[matriz-inversa|inverse]], that place holds $\frac{A_{12}}{|A|} = \frac{-4}{6}$, that is,
+    $-\frac{2}{3}$.

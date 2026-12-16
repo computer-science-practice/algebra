@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- adjunto
+enunciado:
+  es: Calcula el adjunto $A_{23}$ de la matriz $A = \begin{pmatrix} 4 & 1 & 2 \\ 0 & 3 & -1 \\ 1 & 2 &
+    6 \end{pmatrix}$.
+  en: Find the cofactor $A_{23}$ of the matrix $A = \begin{pmatrix} 4 & 1 & 2 \\ 0 & 3 & -1 \\ 1 & 2 &
+    6 \end{pmatrix}$.
+respuesta:
+  valor: '-7'
+pistas:
+- es: Quita la fila $2$ y la columna $3$. Después, el signo.
+  en: Remove row $2$ and column $3$. Then the sign.
+explicacion:
+  es: 'Queda el menor $\begin{vmatrix} 4 & 1 \\ 1 & 2 \end{vmatrix} = 7$. $2 + 3$ es impar, así que el
+    signo cambia: el [[adjunto|adjunto]] vale $-7$.'
+  en: 'The minor left is $\begin{vmatrix} 4 & 1 \\ 1 & 2 \end{vmatrix} = 7$. $2 + 3$ is odd, so the sign
+    changes: the [[adjunto|cofactor]] is $-7$.'

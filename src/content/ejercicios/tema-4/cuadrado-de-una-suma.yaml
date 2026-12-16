@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Si $A$ y $B$ son matrices cuadradas del mismo orden, ¿a qué es igual $(A + B)^2$?
+  en: If $A$ and $B$ are square matrices of the same order, what is $(A + B)^2$ equal to?
+opciones:
+- texto:
+    es: Al producto $2(A + B)$
+    en: To the product $2(A + B)$
+  porque:
+    es: Elevar al cuadrado no es multiplicar por $2$.
+    en: Squaring is not multiplying by $2$.
+- texto:
+    es: A la suma $A^2 + B^2$
+    en: To the sum $A^2 + B^2$
+  porque:
+    es: Faltan los productos cruzados.
+    en: The cross products are missing.
+- texto:
+    es: A la suma $A^2 + AB + BA + B^2$
+    en: To the sum $A^2 + AB + BA + B^2$
+  correcta: true
+  porque:
+    es: Los dos productos cruzados pueden ser distintos.
+    en: The two cross products may be different.
+- texto:
+    es: A la suma $A^2 + 2AB + B^2$
+    en: To the sum $A^2 + 2AB + B^2$
+  porque:
+    es: Solo si $AB = BA$.
+    en: Only if $AB = BA$.
+pistas:
+- es: Multiplica $(A + B)(A + B)$ sin cambiar el orden de ningún producto.
+  en: Multiply $(A + B)(A + B)$ without changing the order of any product.
+explicacion:
+  es: $(A + B)(A + B) = AA + AB + BA + BB$. Como el [[producto-de-matrices|producto]] depende del orden,
+    $AB$ y $BA$ no se pueden juntar.
+  en: $(A + B)(A + B) = AA + AB + BA + BB$. Since the [[producto-de-matrices|product]] depends on the
+    order, $AB$ and $BA$ cannot be combined.

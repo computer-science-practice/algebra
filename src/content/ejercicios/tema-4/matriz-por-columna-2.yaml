@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Calcula $\begin{pmatrix} 1 & 0 & 2 \\ 3 & 1 & -1 \\ 0 & 2 & 1 \end{pmatrix} \begin{pmatrix} 1 \\
+    2 \\ 3 \end{pmatrix}$.
+  en: Work out $\begin{pmatrix} 1 & 0 & 2 \\ 3 & 1 & -1 \\ 0 & 2 & 1 \end{pmatrix} \begin{pmatrix} 1 \\
+    2 \\ 3 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '7'
+  - - '2'
+  - - '7'
+pistas:
+- es: El resultado es una columna, con un número por cada fila de la primera matriz.
+  en: The result is a column, with one number for each row of the first matrix.
+explicacion:
+  es: 'Cada [[producto-de-matrices|fila por la columna]] da un número: $7, 2, 7$. El resultado es $\begin{pmatrix}
+    7 \\ 2 \\ 7 \end{pmatrix}$.'
+  en: 'Each [[producto-de-matrices|row times the column]] gives a number: $7, 2, 7$. The result is $\begin{pmatrix}
+    7 \\ 2 \\ 7 \end{pmatrix}$.'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- suma-de-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 2 & 0 \\ -1 & 4 \end{pmatrix}$ y $B = \begin{pmatrix} 1 & 3 \\ 2 & -2 \end{pmatrix}$,
+    calcula $3A + B$.
+  en: With $A = \begin{pmatrix} 2 & 0 \\ -1 & 4 \end{pmatrix}$ and $B = \begin{pmatrix} 1 & 3 \\ 2 & -2
+    \end{pmatrix}$, work out $3A + B$.
+respuesta:
+  matriz:
+  - - '7'
+    - '3'
+  - - '-1'
+    - '10'
+pistas:
+- es: Se trabaja elemento a elemento, cada uno con el que ocupa su mismo sitio.
+  en: Work entry by entry, each with the one in the same place.
+explicacion:
+  es: '[[suma-de-matrices|Elemento a elemento]]: el de la esquina es $6 + 1 = 7$. El resultado es $\begin{pmatrix}
+    7 & 3 \\ -1 & 10 \end{pmatrix}$.'
+  en: '[[suma-de-matrices|Entry by entry]]: the corner one is $6 + 1 = 7$. The result is $\begin{pmatrix}
+    7 & 3 \\ -1 & 10 \end{pmatrix}$.'

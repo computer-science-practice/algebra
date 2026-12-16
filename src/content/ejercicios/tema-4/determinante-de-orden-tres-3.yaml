@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-sarrus
+- determinante
+enunciado:
+  es: Calcula $\begin{vmatrix} 3 & 1 & 2 \\ -1 & 2 & 1 \\ 4 & 0 & 5 \end{vmatrix}$.
+  en: Work out $\begin{vmatrix} 3 & 1 & 2 \\ -1 & 2 & 1 \\ 4 & 0 & 5 \end{vmatrix}$.
+respuesta:
+  valor: '23'
+pistas:
+- es: Puedes usar la regla de Sarrus o hacer ceros antes de desarrollar.
+  en: You can use the rule of Sarrus or make zeros before expanding.
+- es: Las diagonales que bajan hacia la derecha suman $34$.
+  en: The diagonals going down to the right add up to $34$.
+explicacion:
+  es: 'Por la [[regla-de-sarrus|regla de Sarrus]]: $(30 + 4 + 0) - (16 - 5 + 0) = 34 - 11 = 23$.'
+  en: 'By the [[regla-de-sarrus|rule of Sarrus]]: $(30 + 4 + 0) - (16 - 5 + 0) = 34 - 11 = 23$.'

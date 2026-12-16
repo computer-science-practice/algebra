@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-determinantes
+enunciado:
+  es: Si $A$ y $B$ son matrices de orden $3$ con $|A| = 4$ y $|B| = 6$, ¿cuánto vale $|A^{-1} \cdot B|$?
+  en: If $A$ and $B$ are matrices of order $3$ with $|A| = 4$ and $|B| = 6$, what is $|A^{-1} \cdot B|$?
+respuesta:
+  valor: 3/2
+pistas:
+- es: No hace falta conocer las matrices.
+  en: There is no need to know the matrices.
+- es: Recuerda las fórmulas de $|A \cdot B|$, $|kA|$, $|A^T|$ y $|A^{-1}|$.
+  en: Remember the formulas for $|A \cdot B|$, $|kA|$, $|A^T|$ and $|A^{-1}|$.
+explicacion:
+  es: Con las [[propiedades-de-los-determinantes|propiedades de los determinantes]], $|A^{-1} \cdot B|
+    = \frac{1}{4} \cdot 6 = \frac{3}{2}$.
+  en: With the [[propiedades-de-los-determinantes|properties of determinants]], $|A^{-1} \cdot B| = \frac{1}{4}
+    \cdot 6 = \frac{3}{2}$.

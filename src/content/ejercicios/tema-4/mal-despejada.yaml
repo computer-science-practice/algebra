@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ecuacion-matricial
+enunciado:
+  es: Para resolver $A \cdot X \cdot B = C$, con $A$ y $B$ con inversa, alguien escribe $X = A^{-1} \cdot
+    B^{-1} \cdot C$. ¿Cuál es la solución correcta?
+  en: To solve $A \cdot X \cdot B = C$, where $A$ and $B$ have inverses, someone writes $X = A^{-1} \cdot
+    B^{-1} \cdot C$. What is the correct solution?
+opciones:
+- texto:
+    es: La matriz $C \cdot A^{-1} \cdot B^{-1}$
+    en: The matrix $C \cdot A^{-1} \cdot B^{-1}$
+  porque:
+    es: $A^{-1}$ tiene que ir por la izquierda.
+    en: $A^{-1}$ must go on the left.
+- texto:
+    es: La matriz $A^{-1} \cdot C \cdot B^{-1}$
+    en: The matrix $A^{-1} \cdot C \cdot B^{-1}$
+  correcta: true
+  porque:
+    es: $A^{-1}$ entra por la izquierda y $B^{-1}$, por la derecha.
+    en: $A^{-1}$ goes in on the left and $B^{-1}$, on the right.
+- texto:
+    es: 'Esa misma: $A^{-1} \cdot B^{-1} \cdot C$'
+    en: 'That one: $A^{-1} \cdot B^{-1} \cdot C$'
+  porque:
+    es: $B$ está a la derecha de $X$, así que su inversa va por la derecha.
+    en: $B$ is to the right of $X$, so its inverse goes on the right.
+- texto:
+    es: La matriz $B^{-1} \cdot C \cdot A^{-1}$
+    en: The matrix $B^{-1} \cdot C \cdot A^{-1}$
+  porque:
+    es: Los lados están cambiados.
+    en: The sides are swapped.
+pistas:
+- es: Quita primero $A$ y después $B$, cada una por su lado.
+  en: Remove $A$ first and then $B$, each from its own side.
+explicacion:
+  es: 'En una [[ecuacion-matricial|ecuación matricial]], cada matriz se quita por el lado en el que está:
+    $X \cdot B = A^{-1}C$, y $X = A^{-1}CB^{-1}$.'
+  en: 'In a [[ecuacion-matricial|matrix equation]], each matrix is removed from the side it is on: $X
+    \cdot B = A^{-1}C$, and $X = A^{-1}CB^{-1}$.'

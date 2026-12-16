@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- determinante
+enunciado:
+  es: Calcula $\begin{vmatrix} 5 & 2 \\ 3 & 4 \end{vmatrix}$.
+  en: Work out $\begin{vmatrix} 5 & 2 \\ 3 & 4 \end{vmatrix}$.
+respuesta:
+  valor: '14'
+pistas:
+- es: Producto de la diagonal principal menos el de la otra.
+  en: Product of the main diagonal minus that of the other.
+explicacion:
+  es: El [[determinante|determinante]] es $5 \cdot 4 - 2 \cdot 3 = 14$.
+  en: The [[determinante|determinant]] is $5 \cdot 4 - 2 \cdot 3 = 14$.

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz-inversa
+enunciado:
+  es: Calcula la inversa de $\begin{pmatrix} 1 & 4 \\ 1 & 5 \end{pmatrix}$.
+  en: Find the inverse of $\begin{pmatrix} 1 & 4 \\ 1 & 5 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '5'
+    - '-4'
+  - - '-1'
+    - '1'
+pistas:
+- es: Cambia de sitio los de la diagonal, cambia de signo los otros y divide entre el determinante.
+  en: Swap the ones on the diagonal, change the sign of the others and divide by the determinant.
+explicacion:
+  es: El determinante es $1$, y la [[matriz-inversa|inversa]], $\begin{pmatrix} 5 & -4 \\ -1 & 1 \end{pmatrix}$.
+  en: The determinant is $1$, and the [[matriz-inversa|inverse]], $\begin{pmatrix} 5 & -4 \\ -1 & 1 \end{pmatrix}$.

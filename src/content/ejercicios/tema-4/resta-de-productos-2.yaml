@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 2 & 1 \\ -1 & 1 \end{pmatrix}$ y $B = \begin{pmatrix} 1 & 0 \\ 2 & 3 \end{pmatrix}$,
+    calcula $A \cdot B - B \cdot A$.
+  en: With $A = \begin{pmatrix} 2 & 1 \\ -1 & 1 \end{pmatrix}$ and $B = \begin{pmatrix} 1 & 0 \\ 2 & 3
+    \end{pmatrix}$, work out $A \cdot B - B \cdot A$.
+respuesta:
+  matriz:
+  - - '2'
+    - '2'
+  - - '0'
+    - '-2'
+pistas:
+- es: 'No sale cero: el orden importa.'
+  en: 'The result is not zero: the order matters.'
+explicacion:
+  es: '$A \cdot B = \begin{pmatrix} 4 & 3 \\ 1 & 3 \end{pmatrix}$ y $B \cdot A = \begin{pmatrix} 2 & 1
+    \\ 1 & 5 \end{pmatrix}$. La resta es $\begin{pmatrix} 2 & 2 \\ 0 & -2 \end{pmatrix}$: el [[producto-de-matrices|producto]]
+    depende del orden.'
+  en: '$A \cdot B = \begin{pmatrix} 4 & 3 \\ 1 & 3 \end{pmatrix}$ and $B \cdot A = \begin{pmatrix} 2 &
+    1 \\ 1 & 5 \end{pmatrix}$. The difference is $\begin{pmatrix} 2 & 2 \\ 0 & -2 \end{pmatrix}$: the
+    [[producto-de-matrices|product]] depends on the order.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: $A$ es una matriz $2 \times 4$ y $B$, una matriz $4 \times 3$. ¿Qué se puede decir de $A \cdot B$?
+  en: $A$ is a $2 \times 4$ matrix and $B$, a $4 \times 3$ matrix. What can be said about $A \cdot B$?
+opciones:
+- texto:
+    es: No existe, porque no tienen el mismo tamaño
+    en: It does not exist, because they are not the same size
+  porque:
+    es: Eso hace falta para sumar, no para multiplicar.
+    en: That is needed for adding, not for multiplying.
+- texto:
+    es: Existe y es una matriz $3 \times 2$
+    en: It exists and is a $3 \times 2$ matrix
+  porque:
+    es: Las filas salen de la primera matriz.
+    en: The rows come from the first matrix.
+- texto:
+    es: Existe y es una matriz $4 \times 4$
+    en: It exists and is a $4 \times 4$ matrix
+  porque:
+    es: Los números de en medio desaparecen.
+    en: The middle numbers disappear.
+- texto:
+    es: Existe y es una matriz $2 \times 3$
+    en: It exists and is a $2 \times 3$ matrix
+  correcta: true
+  porque:
+    es: Las filas de $A$ y las columnas de $B$ tienen $4$ elementos.
+    en: The rows of $A$ and the columns of $B$ have $4$ entries.
+pistas:
+- es: $(m \times n) \cdot (n \times p)$
+  en: $(m \times n) \cdot (n \times p)$
+explicacion:
+  es: 'Para el [[producto-de-matrices|producto]], los números de en medio tienen que coincidir, y los
+    de fuera dan el tamaño: $2 \times 3$.'
+  en: 'For the [[producto-de-matrices|product]], the middle numbers must match, and the outer ones give
+    the size: $2 \times 3$.'

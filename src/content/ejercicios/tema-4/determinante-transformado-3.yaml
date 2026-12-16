@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-determinantes
+enunciado:
+  es: Se sabe que $\begin{vmatrix} a & b & c \\ d & e & f \\ g & h & i \end{vmatrix} = 3$. ¿Cuánto vale
+    $\begin{vmatrix} a & 5b & c \\ d & 5e & f \\ g & 5h & i \end{vmatrix}$?
+  en: We know that $\begin{vmatrix} a & b & c \\ d & e & f \\ g & h & i \end{vmatrix} = 3$. What is $\begin{vmatrix}
+    a & 5b & c \\ d & 5e & f \\ g & 5h & i \end{vmatrix}$?
+respuesta:
+  valor: '15'
+pistas:
+- es: Busca qué se ha hecho con las filas o las columnas.
+  en: Find out what has been done to the rows or the columns.
+explicacion:
+  es: La segunda columna está multiplicada por $5$. Con las [[propiedades-de-los-determinantes|propiedades]],
+    sale $15$.
+  en: The second column is multiplied by $5$. With the [[propiedades-de-los-determinantes|properties]],
+    the result is $15$.

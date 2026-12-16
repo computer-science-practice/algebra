@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-inversa
+- determinante
+enunciado:
+  es: ¿Para qué valores de $k$ **no** tiene inversa $\begin{pmatrix} 2 & k & 1 \\ 1 & 1 & 0 \\ 0 & 3 &
+    1 \end{pmatrix}$?
+  en: For which values of $k$ does $\begin{pmatrix} 2 & k & 1 \\ 1 & 1 & 0 \\ 0 & 3 & 1 \end{pmatrix}$
+    **not** have an inverse?
+respuesta:
+  soluciones:
+  - '5'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: ¿Cuánto tiene que valer el determinante?
+  en: What must the determinant be?
+- es: El determinante es $5 - k$.
+  en: The determinant is $5 - k$.
+explicacion:
+  es: 'No hay [[matriz-inversa|inversa]] cuando el determinante es cero: $5 - k = 0$ da $k = 5$.'
+  en: 'There is no [[matriz-inversa|inverse]] when the determinant is zero: $5 - k = 0$ gives $k = 5$.'

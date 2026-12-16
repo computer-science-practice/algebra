@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-sarrus
+- determinante
+enunciado:
+  es: Calcula $\begin{vmatrix} 1 & 2 & 3 \\ 0 & 1 & 4 \\ 5 & 6 & 0 \end{vmatrix}$.
+  en: Work out $\begin{vmatrix} 1 & 2 & 3 \\ 0 & 1 & 4 \\ 5 & 6 & 0 \end{vmatrix}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Puedes usar la regla de Sarrus o hacer ceros antes de desarrollar.
+  en: You can use the rule of Sarrus or make zeros before expanding.
+- es: Las diagonales que bajan hacia la derecha suman $40$.
+  en: The diagonals going down to the right add up to $40$.
+explicacion:
+  es: 'Por la [[regla-de-sarrus|regla de Sarrus]]: $(0 + 40 + 0) - (15 + 0 + 24) = 40 - 39 = 1$.'
+  en: 'By the [[regla-de-sarrus|rule of Sarrus]]: $(0 + 40 + 0) - (15 + 0 + 24) = 40 - 39 = 1$.'

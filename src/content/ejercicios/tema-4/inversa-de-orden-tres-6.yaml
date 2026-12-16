@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-inversa
+- adjunto
+enunciado:
+  es: Calcula la inversa de $\begin{pmatrix} 3 & 1 & 0 \\ 0 & 2 & 1 \\ 1 & 0 & 1 \end{pmatrix}$.
+  en: Find the inverse of $\begin{pmatrix} 3 & 1 & 0 \\ 0 & 2 & 1 \\ 1 & 0 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - 2/7
+    - -1/7
+    - 1/7
+  - - 1/7
+    - 3/7
+    - -3/7
+  - - -2/7
+    - 1/7
+    - 6/7
+pistas:
+- es: El determinante vale $7$.
+  en: The determinant is $7$.
+- es: Calcula los nueve adjuntos, traspón y divide entre el determinante.
+  en: Find the nine cofactors, transpose and divide by the determinant.
+explicacion:
+  es: $|A| = 7$ y la matriz de adjuntos es $\begin{pmatrix} 2 & 1 & -2 \\ -1 & 3 & 1 \\ 1 & -3 & 6 \end{pmatrix}$.
+    Al trasponer y dividir, la [[matriz-inversa|inversa]] es $\begin{pmatrix} \frac{2}{7} & -\frac{1}{7}
+    & \frac{1}{7} \\ \frac{1}{7} & \frac{3}{7} & -\frac{3}{7} \\ -\frac{2}{7} & \frac{1}{7} & \frac{6}{7}
+    \end{pmatrix}$.
+  en: $|A| = 7$ and the matrix of cofactors is $\begin{pmatrix} 2 & 1 & -2 \\ -1 & 3 & 1 \\ 1 & -3 & 6
+    \end{pmatrix}$. Transposing and dividing, the [[matriz-inversa|inverse]] is $\begin{pmatrix} \frac{2}{7}
+    & -\frac{1}{7} & \frac{1}{7} \\ \frac{1}{7} & \frac{3}{7} & -\frac{3}{7} \\ -\frac{2}{7} & \frac{1}{7}
+    & \frac{6}{7} \end{pmatrix}$.

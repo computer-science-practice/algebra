@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Calcula $\begin{pmatrix} 1 & -1 & 2 \end{pmatrix} \begin{pmatrix} 3 & 0 \\ 1 & 2 \\ -1 & 4 \end{pmatrix}$.
+  en: Work out $\begin{pmatrix} 1 & -1 & 2 \end{pmatrix} \begin{pmatrix} 3 & 0 \\ 1 & 2 \\ -1 & 4 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '0'
+    - '6'
+pistas:
+- es: Mira antes qué tamaño tiene que salir.
+  en: First see what size the result must be.
+- es: Fila por columna, y suma.
+  en: Row by column, and add.
+explicacion:
+  es: 'Es una $1 \times 3$ por una $3 \times 2$: sale una $1 \times 2$. El [[producto-de-matrices|producto]]
+    es $\begin{pmatrix} 0 & 6 \end{pmatrix}$.'
+  en: 'It is a $1 \times 3$ times a $3 \times 2$: the result is $1 \times 2$. The [[producto-de-matrices|product]]
+    is $\begin{pmatrix} 0 & 6 \end{pmatrix}$.'

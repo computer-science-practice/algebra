@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Calcula $\begin{pmatrix} 0 & 4 \\ -1 & 2 \end{pmatrix} \begin{pmatrix} 3 & 1 \\ 1 & -2 \end{pmatrix}$.
+  en: Work out $\begin{pmatrix} 0 & 4 \\ -1 & 2 \end{pmatrix} \begin{pmatrix} 3 & 1 \\ 1 & -2 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '4'
+    - '-8'
+  - - '-1'
+    - '-5'
+pistas:
+- es: Cada fila de la primera por cada columna de la segunda.
+  en: Each row of the first times each column of the second.
+explicacion:
+  es: La primera fila por la primera columna da $0 \cdot 3 + 4 \cdot 1 = 4$. Con el resto, el [[producto-de-matrices|producto]]
+    es $\begin{pmatrix} 4 & -8 \\ -1 & -5 \end{pmatrix}$.
+  en: The first row times the first column gives $0 \cdot 3 + 4 \cdot 1 = 4$. With the rest, the [[producto-de-matrices|product]]
+    is $\begin{pmatrix} 4 & -8 \\ -1 & -5 \end{pmatrix}$.

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-determinantes
+enunciado:
+  es: Se sabe que $\begin{vmatrix} a & b & c \\ d & e & f \\ g & h & i \end{vmatrix} = -4$. ¿Cuánto vale
+    $\begin{vmatrix} a & b & c \\ d + 3a & e + 3b & f + 3c \\ g & h & i \end{vmatrix}$?
+  en: We know that $\begin{vmatrix} a & b & c \\ d & e & f \\ g & h & i \end{vmatrix} = -4$. What is $\begin{vmatrix}
+    a & b & c \\ d + 3a & e + 3b & f + 3c \\ g & h & i \end{vmatrix}$?
+respuesta:
+  valor: '-4'
+pistas:
+- es: Busca qué se ha hecho con las filas o las columnas.
+  en: Find out what has been done to the rows or the columns.
+explicacion:
+  es: A la segunda fila se le ha sumado el triple de la primera, y eso no cambia nada. Con las [[propiedades-de-los-determinantes|propiedades]],
+    sale $-4$.
+  en: Three times the first row has been added to the second, and that changes nothing. With the [[propiedades-de-los-determinantes|properties]],
+    the result is $-4$.

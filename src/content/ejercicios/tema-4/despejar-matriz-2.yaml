@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-matricial
+- matriz-inversa
+enunciado:
+  es: Resuelve $X \cdot A - B = C$, con $A = \begin{pmatrix} 3 & 1 \\ 2 & 1 \end{pmatrix}$, $B = \begin{pmatrix}
+    1 & 0 \\ 1 & 2 \end{pmatrix}$ y $C = \begin{pmatrix} 0 & 0 \\ 11 & 3 \end{pmatrix}$.
+  en: Solve $X \cdot A - B = C$, with $A = \begin{pmatrix} 3 & 1 \\ 2 & 1 \end{pmatrix}$, $B = \begin{pmatrix}
+    1 & 0 \\ 1 & 2 \end{pmatrix}$ and $C = \begin{pmatrix} 0 & 0 \\ 11 & 3 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '-1'
+  - - '2'
+    - '3'
+etiqueta:
+  es: $X =$
+  en: $X =$
+pistas:
+- es: Despeja $X$ con letras antes de hacer cuentas.
+  en: Isolate $X$ with letters before doing any calculations.
+- es: $X = (B + C) A^{-1}$.
+  en: $X = (B + C) A^{-1}$.
+explicacion:
+  es: Al despejar en la [[ecuacion-matricial|ecuación]] queda $X = (B + C) A^{-1} = \begin{pmatrix} 1
+    & -1 \\ 2 & 3 \end{pmatrix}$.
+  en: Isolating the unknown in the [[ecuacion-matricial|equation]] gives $X = (B + C) A^{-1} = \begin{pmatrix}
+    1 & -1 \\ 2 & 3 \end{pmatrix}$.

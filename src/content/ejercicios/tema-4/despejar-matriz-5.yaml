@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-matricial
+- matriz-inversa
+enunciado:
+  es: Resuelve $A \cdot X \cdot B = C$, con $A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$, $B = \begin{pmatrix}
+    1 & 1 \\ 0 & 1 \end{pmatrix}$ y $C = \begin{pmatrix} 5 & 1 \\ 4 & 2 \end{pmatrix}$.
+  en: Solve $A \cdot X \cdot B = C$, with $A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$, $B = \begin{pmatrix}
+    1 & 1 \\ 0 & 1 \end{pmatrix}$ and $C = \begin{pmatrix} 5 & 1 \\ 4 & 2 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '-2'
+  - - '3'
+    - '0'
+etiqueta:
+  es: $X =$
+  en: $X =$
+pistas:
+- es: Despeja $X$ con letras antes de hacer cuentas.
+  en: Isolate $X$ with letters before doing any calculations.
+- es: $X = A^{-1} C B^{-1}$.
+  en: $X = A^{-1} C B^{-1}$.
+explicacion:
+  es: Al despejar en la [[ecuacion-matricial|ecuación]] queda $X = A^{-1} C B^{-1} = \begin{pmatrix} 1
+    & -2 \\ 3 & 0 \end{pmatrix}$.
+  en: Isolating the unknown in the [[ecuacion-matricial|equation]] gives $X = A^{-1} C B^{-1} = \begin{pmatrix}
+    1 & -2 \\ 3 & 0 \end{pmatrix}$.

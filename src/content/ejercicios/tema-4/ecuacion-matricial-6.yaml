@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-matricial
+- matriz-inversa
+enunciado:
+  es: Resuelve $A \cdot X = B$, con $A = \begin{pmatrix} 2 & 1 \\ 4 & 3 \end{pmatrix}$ y $B = \begin{pmatrix}
+    3 & 3 \\ 7 & 5 \end{pmatrix}$.
+  en: Solve $A \cdot X = B$, with $A = \begin{pmatrix} 2 & 1 \\ 4 & 3 \end{pmatrix}$ and $B = \begin{pmatrix}
+    3 & 3 \\ 7 & 5 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '2'
+  - - '1'
+    - '-1'
+etiqueta:
+  es: $X =$
+  en: $X =$
+pistas:
+- es: Multiplica por $A^{-1}$. ¿Por qué lado?
+  en: Multiply by $A^{-1}$. On which side?
+- es: $A^{-1} = \begin{pmatrix} \frac{3}{2} & -\frac{1}{2} \\ -2 & 1 \end{pmatrix}$.
+  en: $A^{-1} = \begin{pmatrix} \frac{3}{2} & -\frac{1}{2} \\ -2 & 1 \end{pmatrix}$.
+explicacion:
+  es: 'La solución de la [[ecuacion-matricial|ecuación]] es $X = A^{-1} \cdot B$, con $A^{-1} = \begin{pmatrix}
+    \frac{3}{2} & -\frac{1}{2} \\ -2 & 1 \end{pmatrix}$: $X = \begin{pmatrix} 1 & 2 \\ 1 & -1 \end{pmatrix}$.'
+  en: 'The solution of the [[ecuacion-matricial|equation]] is $X = A^{-1} \cdot B$, with $A^{-1} = \begin{pmatrix}
+    \frac{3}{2} & -\frac{1}{2} \\ -2 & 1 \end{pmatrix}$: $X = \begin{pmatrix} 1 & 2 \\ 1 & -1 \end{pmatrix}$.'

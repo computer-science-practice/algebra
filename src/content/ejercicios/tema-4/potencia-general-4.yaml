@@ -1,0 +1,32 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- producto-de-matrices
+- principio-de-induccion
+enunciado:
+  es: Si $A = \begin{pmatrix} 1 & 0 \\ 2 & 1 \end{pmatrix}$, encuentra $A^n$ para cualquier entero $n
+    \ge 1$.
+  en: If $A = \begin{pmatrix} 1 & 0 \\ 2 & 1 \end{pmatrix}$, find $A^n$ for any integer $n \ge 1$.
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+  - - 2n
+    - '1'
+variables:
+- n
+etiqueta:
+  es: $A^n =$
+  en: $A^n =$
+pistas:
+- es: Calcula $A^2$, $A^3$ y $A^4$ y busca el patrón.
+  en: Work out $A^2$, $A^3$ and $A^4$ and look for the pattern.
+- es: $A^3 = \begin{pmatrix} 1 & 0 \\ 6 & 1 \end{pmatrix}$.
+  en: $A^3 = \begin{pmatrix} 1 & 0 \\ 6 & 1 \end{pmatrix}$.
+explicacion:
+  es: $A^2 = \begin{pmatrix} 1 & 0 \\ 4 & 1 \end{pmatrix}$ y $A^3 = \begin{pmatrix} 1 & 0 \\ 6 & 1 \end{pmatrix}$.
+    El patrón es $A^n = \begin{pmatrix} 1 & 0 \\ 2n & 1 \end{pmatrix}$, y se demuestra por [[principio-de-induccion|inducción]]
+    multiplicando por $A$.
+  en: $A^2 = \begin{pmatrix} 1 & 0 \\ 4 & 1 \end{pmatrix}$ and $A^3 = \begin{pmatrix} 1 & 0 \\ 6 & 1 \end{pmatrix}$.
+    The pattern is $A^n = \begin{pmatrix} 1 & 0 \\ 2n & 1 \end{pmatrix}$, and it is proved by [[principio-de-induccion|induction]],
+    multiplying by $A$.

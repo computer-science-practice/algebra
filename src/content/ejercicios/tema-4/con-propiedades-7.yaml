@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-determinantes
+enunciado:
+  es: Si $A$ es una matriz de orden $3$ con $|A| = 3$, ¿cuánto vale $|A^T \cdot A|$?
+  en: If $A$ is a matrix of order $3$ with $|A| = 3$, what is $|A^T \cdot A|$?
+respuesta:
+  valor: '9'
+pistas:
+- es: No hace falta conocer las matrices.
+  en: There is no need to know the matrices.
+- es: Recuerda las fórmulas de $|A \cdot B|$, $|kA|$, $|A^T|$ y $|A^{-1}|$.
+  en: Remember the formulas for $|A \cdot B|$, $|kA|$, $|A^T|$ and $|A^{-1}|$.
+explicacion:
+  es: Con las [[propiedades-de-los-determinantes|propiedades de los determinantes]], $|A^T \cdot A| =
+    3 \cdot 3 = 9$.
+  en: With the [[propiedades-de-los-determinantes|properties of determinants]], $|A^T \cdot A| = 3 \cdot
+    3 = 9$.

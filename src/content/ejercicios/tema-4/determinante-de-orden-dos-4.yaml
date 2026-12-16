@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- determinante
+enunciado:
+  es: Calcula $\begin{vmatrix} 7 & -2 \\ -3 & 1 \end{vmatrix}$.
+  en: Work out $\begin{vmatrix} 7 & -2 \\ -3 & 1 \end{vmatrix}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Producto de la diagonal principal menos el de la otra.
+  en: Product of the main diagonal minus that of the other.
+explicacion:
+  es: El [[determinante|determinante]] es $7 \cdot 1 - (-2) \cdot (-3) = 1$.
+  en: The [[determinante|determinant]] is $7 \cdot 1 - (-2) \cdot (-3) = 1$.

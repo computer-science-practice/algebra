@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: ¿Se cumple $A \cdot B = B \cdot A$ para cualquier par de matrices cuadradas del mismo orden?
+  en: Does $A \cdot B = B \cdot A$ hold for any pair of square matrices of the same order?
+opciones:
+- texto:
+    es: 'Sí: igual que con los números'
+    en: 'Yes: just as with numbers'
+  porque:
+    es: Con matrices el orden importa.
+    en: With matrices the order matters.
+- texto:
+    es: 'No: se cumple en algunos casos, pero no siempre'
+    en: 'No: it holds in some cases, but not always'
+  correcta: true
+  porque:
+    es: Con la identidad sí, por ejemplo.
+    en: With the identity it does, for example.
+- texto:
+    es: 'No: no se cumple en ningún caso'
+    en: 'No: it never holds'
+  porque:
+    es: $A \cdot I = I \cdot A$ siempre se cumple.
+    en: $A \cdot I = I \cdot A$ always holds.
+- texto:
+    es: Sí, siempre que las dos tengan inversa
+    en: Yes, as long as both have an inverse
+  porque:
+    es: Tener inversa no lo asegura.
+    en: Having an inverse does not guarantee it.
+pistas:
+- es: Busca un ejemplo en el que sí y otro en el que no.
+  en: Look for an example where it holds and one where it does not.
+explicacion:
+  es: 'El [[producto-de-matrices|producto de matrices]] no es conmutativo: en general, al cambiar el orden
+    cambia el resultado.'
+  en: 'The [[producto-de-matrices|matrix product]] is not commutative: in general, changing the order
+    changes the result.'

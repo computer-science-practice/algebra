@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Si $A = \begin{pmatrix} 1 & 2 \\ -1 & 0 \end{pmatrix}$, calcula $A^2$.
+  en: If $A = \begin{pmatrix} 1 & 2 \\ -1 & 0 \end{pmatrix}$, work out $A^2$.
+respuesta:
+  matriz:
+  - - '-1'
+    - '2'
+  - - '-1'
+    - '-2'
+pistas:
+- es: $A^2 = A \cdot A$. No se elevan los elementos uno a uno.
+  en: $A^2 = A \cdot A$. The entries are not raised one by one.
+explicacion:
+  es: $A^2 = \begin{pmatrix} -1 & 2 \\ -1 & -2 \end{pmatrix}$. Son [[producto-de-matrices|productos]]
+    repetidos.
+  en: $A^2 = \begin{pmatrix} -1 & 2 \\ -1 & -2 \end{pmatrix}$. They are repeated [[producto-de-matrices|products]].

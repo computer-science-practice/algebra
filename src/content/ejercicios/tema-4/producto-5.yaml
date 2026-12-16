@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Calcula $\begin{pmatrix} 5 & 0 \\ 1 & -2 \end{pmatrix} \begin{pmatrix} 2 & 3 \\ 0 & 1 \end{pmatrix}$.
+  en: Work out $\begin{pmatrix} 5 & 0 \\ 1 & -2 \end{pmatrix} \begin{pmatrix} 2 & 3 \\ 0 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '10'
+    - '15'
+  - - '2'
+    - '1'
+pistas:
+- es: Cada fila de la primera por cada columna de la segunda.
+  en: Each row of the first times each column of the second.
+explicacion:
+  es: La primera fila por la primera columna da $5 \cdot 2 + 0 \cdot 0 = 10$. Con el resto, el [[producto-de-matrices|producto]]
+    es $\begin{pmatrix} 10 & 15 \\ 2 & 1 \end{pmatrix}$.
+  en: The first row times the first column gives $5 \cdot 2 + 0 \cdot 0 = 10$. With the rest, the [[producto-de-matrices|product]]
+    is $\begin{pmatrix} 10 & 15 \\ 2 & 1 \end{pmatrix}$.

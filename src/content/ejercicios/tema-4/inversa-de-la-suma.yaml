@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- matriz-inversa
+enunciado:
+  es: Si $A$ y $B$ tienen inversa, ¿qué pasa con $A + B$?
+  en: If $A$ and $B$ have inverses, what about $A + B$?
+opciones:
+- texto:
+    es: Puede tener inversa o no tenerla
+    en: It may or may not have an inverse
+  correcta: true
+  porque:
+    es: Con $B = A$ la tiene; con $B = -A$, no.
+    en: With $B = A$ it does; with $B = -A$, it does not.
+- texto:
+    es: No tiene inversa en ningún caso
+    en: It never has an inverse
+  porque:
+    es: $I + I = 2I$ la tiene.
+    en: $I + I = 2I$ has one.
+- texto:
+    es: Tiene inversa, y es $A^{-1} + B^{-1}$
+    en: It has an inverse, namely $A^{-1} + B^{-1}$
+  porque:
+    es: 'Ni con números: $\frac{1}{2 + 2} \ne \frac{1}{2} + \frac{1}{2}$.'
+    en: 'Not even with numbers: $\frac{1}{2 + 2} \ne \frac{1}{2} + \frac{1}{2}$.'
+- texto:
+    es: Tiene inversa, pero no hay fórmula para ella
+    en: It has an inverse, but there is no formula for it
+  porque:
+    es: Con $B = -A$ sale la matriz cero.
+    en: With $B = -A$ we get the zero matrix.
+pistas:
+- es: Prueba con $B = A$ y con $B = -A$.
+  en: Try $B = A$ and $B = -A$.
+explicacion:
+  es: De $|A| \ne 0$ y $|B| \ne 0$ no se sabe nada de $|A + B|$, así que no se puede asegurar que haya
+    [[matriz-inversa|inversa]].
+  en: $|A| \ne 0$ and $|B| \ne 0$ say nothing about $|A + B|$, so an [[matriz-inversa|inverse]] cannot
+    be guaranteed.

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-inversa
+- adjunto
+enunciado:
+  es: Sea $A = \begin{pmatrix} 1 & 2 & 0 \\ 0 & 1 & 3 \\ 2 & 1 & 1 \end{pmatrix}$. ¿Qué número está en
+    la fila $1$ y la columna $3$ de $A^{-1}$?
+  en: Let $A = \begin{pmatrix} 1 & 2 & 0 \\ 0 & 1 & 3 \\ 2 & 1 & 1 \end{pmatrix}$. Which number is in
+    row $1$ and column $3$ of $A^{-1}$?
+respuesta:
+  valor: 3/5
+pistas:
+- es: 'No hace falta calcular la inversa entera: basta con un adjunto.'
+  en: 'There is no need to find the whole inverse: one cofactor is enough.'
+- es: Por la traspuesta, es el adjunto $A_{31}$ dividido entre $|A|$.
+  en: Because of the transpose, it is the cofactor $A_{31}$ divided by $|A|$.
+explicacion:
+  es: En la [[matriz-inversa|inversa]], ese sitio lo ocupa $\frac{A_{31}}{|A|} = \frac{6}{10}$, es decir,
+    $\frac{3}{5}$.
+  en: In the [[matriz-inversa|inverse]], that place holds $\frac{A_{31}}{|A|} = \frac{6}{10}$, that is,
+    $\frac{3}{5}$.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedades-de-los-determinantes
+enunciado:
+  es: $A$ es de orden $3$ y $|A| = 7$. Alguien dice que $|2A| = 14$. ¿Qué ha pasado por alto?
+  en: $A$ has order $3$ and $|A| = 7$. Someone says that $|2A| = 14$. What have they overlooked?
+opciones:
+- texto:
+    es: 'Nada: $|2A| = 2|A| = 14$'
+    en: 'Nothing: $|2A| = 2|A| = 14$'
+  porque:
+    es: Eso sería multiplicar una sola fila.
+    en: That would be multiplying a single row.
+- texto:
+    es: 'Que el $2$ se eleva al cuadrado: sale $28$'
+    en: 'That the $2$ is squared: the result is $28$'
+  porque:
+    es: Eso es para orden $2$.
+    en: That is for order $2$.
+- texto:
+    es: Que el $2$ no cambia el determinante
+    en: That the $2$ does not change the determinant
+  porque:
+    es: Multiplicar una fila sí lo cambia.
+    en: Multiplying a row does change it.
+- texto:
+    es: Que el $2$ multiplica a las tres filas
+    en: That the $2$ multiplies all three rows
+  correcta: true
+  porque:
+    es: 'Sale un $2$ de cada una: $2^3 \cdot 7 = 56$.'
+    en: 'A $2$ comes out of each one: $2^3 \cdot 7 = 56$.'
+pistas:
+- es: ¿Cuántas filas de $2A$ llevan un factor $2$?
+  en: How many rows of $2A$ have a factor $2$?
+explicacion:
+  es: '$|kA| = k^n|A|$, una de las [[propiedades-de-los-determinantes|propiedades]]: aquí, $2^3 \cdot
+    7 = 56$.'
+  en: '$|kA| = k^n|A|$, one of the [[propiedades-de-los-determinantes|properties]]: here, $2^3 \cdot 7
+    = 56$.'

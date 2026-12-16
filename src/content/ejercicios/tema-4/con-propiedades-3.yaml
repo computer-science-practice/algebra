@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-determinantes
+enunciado:
+  es: Si $A$ y $B$ son matrices de orden $3$ con $|A| = 2$ y $|B| = -3$, ¿cuánto vale $|A \cdot B|$?
+  en: If $A$ and $B$ are matrices of order $3$ with $|A| = 2$ and $|B| = -3$, what is $|A \cdot B|$?
+respuesta:
+  valor: '-6'
+pistas:
+- es: No hace falta conocer las matrices.
+  en: There is no need to know the matrices.
+- es: Recuerda las fórmulas de $|A \cdot B|$, $|kA|$, $|A^T|$ y $|A^{-1}|$.
+  en: Remember the formulas for $|A \cdot B|$, $|kA|$, $|A^T|$ and $|A^{-1}|$.
+explicacion:
+  es: Con las [[propiedades-de-los-determinantes|propiedades de los determinantes]], $|A \cdot B| = 2
+    \cdot (-3) = -6$.
+  en: With the [[propiedades-de-los-determinantes|properties of determinants]], $|A \cdot B| = 2 \cdot
+    (-3) = -6$.

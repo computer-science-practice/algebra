@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-inversa
+- determinante
+enunciado:
+  es: ¿Para qué valores de $k$ **no** tiene inversa $\begin{pmatrix} k & 8 \\ 2 & k \end{pmatrix}$?
+  en: For which values of $k$ does $\begin{pmatrix} k & 8 \\ 2 & k \end{pmatrix}$ **not** have an inverse?
+respuesta:
+  soluciones:
+  - '4'
+  - '-4'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: ¿Cuánto tiene que valer el determinante?
+  en: What must the determinant be?
+- es: El determinante es $k^2 - 16$.
+  en: The determinant is $k^2 - 16$.
+explicacion:
+  es: 'No hay [[matriz-inversa|inversa]] cuando el determinante es cero: $k^2 - 16 = 0$ da $k = 4$ o $k
+    = -4$.'
+  en: 'There is no [[matriz-inversa|inverse]] when the determinant is zero: $k^2 - 16 = 0$ gives $k =
+    4$ or $k = -4$.'

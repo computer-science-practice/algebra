@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- matriz-inversa
+enunciado:
+  es: Una matriz cuadrada cumple $A^2 = 3A - 2I$. Entonces tiene inversa, y es $A^{-1} = xA + yI$. Encuentra
+    $(x, y)$.
+  en: A square matrix satisfies $A^2 = 3A - 2I$. Then it has an inverse, namely $A^{-1} = xA + yI$. Find
+    $(x, y)$.
+respuesta:
+  punto:
+  - -1/2
+  - 3/2
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Deja $I$ sola en un lado y saca factor común $A$ en el otro.
+  en: Leave $I$ alone on one side and take out the common factor $A$ on the other.
+- es: $A^2 - 3A = -2I$.
+  en: $A^2 - 3A = -2I$.
+explicacion:
+  es: $A \cdot (A - 3I) = -2I$, así que $A \cdot \frac{1}{-2}(A - 3I) = I$. La [[matriz-inversa|inversa]]
+    es $-\frac{1}{2}A + \frac{3}{2}I$.
+  en: $A \cdot (A - 3I) = -2I$, so $A \cdot \frac{1}{-2}(A - 3I) = I$. The [[matriz-inversa|inverse]]
+    is $-\frac{1}{2}A + \frac{3}{2}I$.

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- propiedades-de-los-determinantes
+- matriz-inversa
+enunciado:
+  es: Si $A$ y $B$ son matrices de orden $4$ con $|A| = 3$ y $|B| = 2$, ¿cuánto vale $|-A^T B^{-1}|$?
+  en: If $A$ and $B$ are matrices of order $4$ with $|A| = 3$ and $|B| = 2$, what is $|-A^T B^{-1}|$?
+respuesta:
+  valor: 3/2
+pistas:
+- es: Separa el determinante en factores, uno por matriz.
+  en: Split the determinant into factors, one per matrix.
+- es: El número que multiplica sale elevado a $4$.
+  en: The number that multiplies comes out raised to $4$.
+explicacion:
+  es: Con las [[propiedades-de-los-determinantes|propiedades]], $|-A^T B^{-1}| = (-1)^4 \cdot 3 \cdot
+    \frac{1}{2} = \frac{3}{2}$.
+  en: With the [[propiedades-de-los-determinantes|properties]], $|-A^T B^{-1}| = (-1)^4 \cdot 3 \cdot
+    \frac{1}{2} = \frac{3}{2}$.

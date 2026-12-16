@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-sarrus
+- desarrollo-por-adjuntos
+enunciado:
+  es: ¿Cómo se puede calcular un determinante de orden $4$?
+  en: How can a determinant of order $4$ be found?
+opciones:
+- texto:
+    es: Desarrollando por una fila o una columna
+    en: By expanding along a row or a column
+  correcta: true
+  porque:
+    es: Así queda en determinantes de orden $3$.
+    en: This leaves determinants of order $3$.
+- texto:
+    es: 'De ninguna forma: solo existe hasta orden $3$'
+    en: 'In no way: it only exists up to order $3$'
+  porque:
+    es: Existe para cualquier orden.
+    en: It exists for any order.
+- texto:
+    es: Con la regla de Sarrus, con cuatro diagonales
+    en: With the rule of Sarrus, with four diagonals
+  porque:
+    es: Sarrus solo vale para orden $3$.
+    en: Sarrus only works for order $3$.
+- texto:
+    es: Multiplicando los cuatro elementos de la diagonal
+    en: By multiplying the four entries of the diagonal
+  porque:
+    es: Eso solo vale con matrices triangulares.
+    en: That only works for triangular matrices.
+pistas:
+- es: ¿Qué método vale para cualquier orden?
+  en: Which method works for any order?
+explicacion:
+  es: El [[desarrollo-por-adjuntos|desarrollo por adjuntos]] vale para cualquier orden. La [[regla-de-sarrus|regla
+    de Sarrus]], solo para orden $3$.
+  en: '[[desarrollo-por-adjuntos|Cofactor expansion]] works for any order. The [[regla-de-sarrus|rule
+    of Sarrus]] only works for order $3$.'

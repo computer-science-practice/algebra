@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-traspuesta
+- producto-de-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 1 & 2 & 0 \\ 3 & -1 & 1 \end{pmatrix}$ y $B = \begin{pmatrix} 2 & 0 & 1
+    \\ 1 & 1 & 4 \end{pmatrix}$, calcula $A \cdot B^T$.
+  en: With $A = \begin{pmatrix} 1 & 2 & 0 \\ 3 & -1 & 1 \end{pmatrix}$ and $B = \begin{pmatrix} 2 & 0
+    & 1 \\ 1 & 1 & 4 \end{pmatrix}$, work out $A \cdot B^T$.
+respuesta:
+  matriz:
+  - - '2'
+    - '3'
+  - - '7'
+    - '6'
+pistas:
+- es: Escribe primero la matriz traspuesta.
+  en: Write the transpose first.
+explicacion:
+  es: 'Se escribe la [[matriz-traspuesta|traspuesta]] y se multiplica fila por columna: $\begin{pmatrix}
+    2 & 3 \\ 7 & 6 \end{pmatrix}$.'
+  en: 'Write the [[matriz-traspuesta|transpose]] and multiply row by column: $\begin{pmatrix} 2 & 3 \\
+    7 & 6 \end{pmatrix}$.'

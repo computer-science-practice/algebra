@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- propiedades-de-los-determinantes
+- matriz-inversa
+enunciado:
+  es: Si $A$ es una matriz de orden $2$ con $|A| = 5$, ¿cuánto vale $|3A^2 A^T|$?
+  en: If $A$ is a matrix of order $2$ with $|A| = 5$, what is $|3A^2 A^T|$?
+respuesta:
+  valor: '1125'
+pistas:
+- es: Separa el determinante en factores, uno por matriz.
+  en: Split the determinant into factors, one per matrix.
+- es: El número que multiplica sale elevado a $2$.
+  en: The number that multiplies comes out raised to $2$.
+explicacion:
+  es: Con las [[propiedades-de-los-determinantes|propiedades]], $|3A^2 A^T| = 3^2 \cdot 5^2 \cdot 5 =
+    1125$.
+  en: With the [[propiedades-de-los-determinantes|properties]], $|3A^2 A^T| = 3^2 \cdot 5^2 \cdot 5 =
+    1125$.

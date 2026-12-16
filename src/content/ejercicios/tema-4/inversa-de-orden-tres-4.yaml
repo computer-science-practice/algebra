@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-inversa
+- adjunto
+enunciado:
+  es: Calcula la inversa de $\begin{pmatrix} 1 & 1 & 2 \\ 0 & 1 & 1 \\ 1 & 0 & 2 \end{pmatrix}$.
+  en: Find the inverse of $\begin{pmatrix} 1 & 1 & 2 \\ 0 & 1 & 1 \\ 1 & 0 & 2 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '2'
+    - '-2'
+    - '-1'
+  - - '1'
+    - '0'
+    - '-1'
+  - - '-1'
+    - '1'
+    - '1'
+pistas:
+- es: El determinante vale $1$.
+  en: The determinant is $1$.
+- es: Calcula los nueve adjuntos, traspón y divide entre el determinante.
+  en: Find the nine cofactors, transpose and divide by the determinant.
+explicacion:
+  es: $|A| = 1$ y la matriz de adjuntos es $\begin{pmatrix} 2 & 1 & -1 \\ -2 & 0 & 1 \\ -1 & -1 & 1 \end{pmatrix}$.
+    Al trasponer y dividir, la [[matriz-inversa|inversa]] es $\begin{pmatrix} 2 & -2 & -1 \\ 1 & 0 & -1
+    \\ -1 & 1 & 1 \end{pmatrix}$.
+  en: $|A| = 1$ and the matrix of cofactors is $\begin{pmatrix} 2 & 1 & -1 \\ -2 & 0 & 1 \\ -1 & -1 &
+    1 \end{pmatrix}$. Transposing and dividing, the [[matriz-inversa|inverse]] is $\begin{pmatrix} 2 &
+    -2 & -1 \\ 1 & 0 & -1 \\ -1 & 1 & 1 \end{pmatrix}$.

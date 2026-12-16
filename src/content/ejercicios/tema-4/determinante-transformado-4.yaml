@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-los-determinantes
+enunciado:
+  es: Se sabe que $\begin{vmatrix} a & b & c \\ d & e & f \\ g & h & i \end{vmatrix} = 2$. ¿Cuánto vale
+    $\begin{vmatrix} g & h & i \\ a & b & c \\ d & e & f \end{vmatrix}$?
+  en: We know that $\begin{vmatrix} a & b & c \\ d & e & f \\ g & h & i \end{vmatrix} = 2$. What is $\begin{vmatrix}
+    g & h & i \\ a & b & c \\ d & e & f \end{vmatrix}$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Busca qué se ha hecho con las filas o las columnas.
+  en: Find out what has been done to the rows or the columns.
+explicacion:
+  es: Para llegar a este orden hacen falta dos cambios de filas, y los dos signos se compensan. Con las
+    [[propiedades-de-los-determinantes|propiedades]], sale $2$.
+  en: Two row swaps are needed to reach this order, and the two signs cancel out. With the [[propiedades-de-los-determinantes|properties]],
+    the result is $2$.

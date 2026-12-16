@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-sarrus
+enunciado:
+  es: Calcula $\begin{vmatrix} 0 & 2 & 1 \\ 3 & 0 & 1 \\ 1 & 1 & 0 \end{vmatrix}$.
+  en: Work out $\begin{vmatrix} 0 & 2 & 1 \\ 3 & 0 & 1 \\ 1 & 1 & 0 \end{vmatrix}$.
+respuesta:
+  valor: '5'
+pistas:
+- es: 'Usa la regla de Sarrus: muchos productos valen cero.'
+  en: 'Use the rule of Sarrus: many products are zero.'
+explicacion:
+  es: Con la [[regla-de-sarrus|regla de Sarrus]], las diagonales que bajan hacia la derecha suman $5$,
+    y las otras, $0$. El resultado es $5 - 0 = 5$.
+  en: With the [[regla-de-sarrus|rule of Sarrus]], the diagonals going down to the right add up to $5$,
+    and the others, $0$. The result is $5 - 0 = 5$.

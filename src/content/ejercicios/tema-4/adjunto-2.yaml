@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- adjunto
+enunciado:
+  es: Calcula el adjunto $A_{33}$ de la matriz $A = \begin{pmatrix} 1 & 0 & 3 \\ 2 & 2 & 1 \\ 0 & 4 &
+    5 \end{pmatrix}$.
+  en: Find the cofactor $A_{33}$ of the matrix $A = \begin{pmatrix} 1 & 0 & 3 \\ 2 & 2 & 1 \\ 0 & 4 &
+    5 \end{pmatrix}$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Quita la fila $3$ y la columna $3$. Después, el signo.
+  en: Remove row $3$ and column $3$. Then the sign.
+explicacion:
+  es: 'Queda el menor $\begin{vmatrix} 1 & 0 \\ 2 & 2 \end{vmatrix} = 2$. $3 + 3$ es par, así que el signo
+    no cambia: el [[adjunto|adjunto]] vale $2$.'
+  en: 'The minor left is $\begin{vmatrix} 1 & 0 \\ 2 & 2 \end{vmatrix} = 2$. $3 + 3$ is even, so the sign
+    does not change: the [[adjunto|cofactor]] is $2$.'

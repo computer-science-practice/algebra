@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Si $A = \begin{pmatrix} 0 & 2 & 1 \\ 0 & 0 & 3 \\ 0 & 0 & 0 \end{pmatrix}$, calcula $A^{3}$.
+  en: If $A = \begin{pmatrix} 0 & 2 & 1 \\ 0 & 0 & 3 \\ 0 & 0 & 0 \end{pmatrix}$, work out $A^{3}$.
+respuesta:
+  matriz:
+  - - '0'
+    - '0'
+    - '0'
+  - - '0'
+    - '0'
+    - '0'
+  - - '0'
+    - '0'
+    - '0'
+pistas:
+- es: Calcula las primeras potencias y mira si se repiten.
+  en: Work out the first powers and see whether they repeat.
+explicacion:
+  es: '$A^2 = \begin{pmatrix} 0 & 0 & 6 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$, y al multiplicar otra
+    vez por $A$ ya no queda nada: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$.'
+  en: '$A^2 = \begin{pmatrix} 0 & 0 & 6 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$, and multiplying by $A$
+    again leaves nothing: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$.'

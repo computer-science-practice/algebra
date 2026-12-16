@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz-traspuesta
+enunciado:
+  es: Escribe la traspuesta de $\begin{pmatrix} 1 & 5 & -2 \\ 0 & 3 & 4 \end{pmatrix}$.
+  en: Write the transpose of $\begin{pmatrix} 1 & 5 & -2 \\ 0 & 3 & 4 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+  - - '5'
+    - '3'
+  - - '-2'
+    - '4'
+pistas:
+- es: La primera fila pasa a ser la primera columna.
+  en: The first row becomes the first column.
+explicacion:
+  es: 'Las filas pasan a ser columnas: la [[matriz-traspuesta|traspuesta]] es $\begin{pmatrix} 1 & 0 \\
+    5 & 3 \\ -2 & 4 \end{pmatrix}$.'
+  en: 'Rows become columns: the [[matriz-traspuesta|transpose]] is $\begin{pmatrix} 1 & 0 \\ 5 & 3 \\
+    -2 & 4 \end{pmatrix}$.'

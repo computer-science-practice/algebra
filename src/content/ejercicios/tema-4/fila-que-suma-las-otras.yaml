@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- propiedades-de-los-determinantes
+enunciado:
+  es: En una matriz de orden $5$, la primera fila es la suma de las otras cuatro. ¿Qué se sabe de ella?
+  en: In a matrix of order $5$, the first row is the sum of the other four. What do we know about it?
+opciones:
+- texto:
+    es: Que su determinante es $5$, uno por cada fila
+    en: Its determinant is $5$, one for each row
+  porque:
+    es: Las filas no se cuentan.
+    en: Rows are not counted.
+- texto:
+    es: Que tiene inversa, pero no se puede calcular por Sarrus
+    en: It has an inverse, but it cannot be found by Sarrus
+  porque:
+    es: No la tiene.
+    en: It has none.
+- texto:
+    es: Nada, si no se dan los números
+    en: Nothing, without the numbers
+  porque:
+    es: Basta con la relación entre las filas.
+    en: The relation between the rows is enough.
+- texto:
+    es: Que no tiene inversa, porque su determinante es cero
+    en: It has no inverse, because its determinant is zero
+  correcta: true
+  porque:
+    es: Al restar las otras cuatro, la primera queda de ceros.
+    en: Subtracting the other four turns the first into zeros.
+pistas:
+- es: Réstale a la primera fila las otras cuatro.
+  en: Subtract the other four rows from the first.
+explicacion:
+  es: 'Restar filas no cambia el determinante, por las [[propiedades-de-los-determinantes|propiedades]],
+    y deja una fila de ceros: vale $0$ y no hay [[matriz-inversa|inversa]].'
+  en: 'Subtracting rows does not change the determinant, by the [[propiedades-de-los-determinantes|properties]],
+    and leaves a row of zeros: it is $0$ and there is no [[matriz-inversa|inverse]].'

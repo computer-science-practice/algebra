@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- determinante
+- desarrollo-por-adjuntos
+enunciado:
+  es: Encuentra todos los valores de $k$ para los que $\begin{vmatrix} k & 0 & 4 \\ 1 & 2 & 3 \\ 1 & 0
+    & k \end{vmatrix} = 0$.
+  en: Find all the values of $k$ for which $\begin{vmatrix} k & 0 & 4 \\ 1 & 2 & 3 \\ 1 & 0 & k \end{vmatrix}
+    = 0$.
+respuesta:
+  soluciones:
+  - '2'
+  - '-2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Calcula el determinante con $k$ dentro.
+  en: Work out the determinant with $k$ in it.
+- es: Sale $2(k^2 - 4)$.
+  en: The result is $2(k^2 - 4)$.
+explicacion:
+  es: El [[determinante|determinante]] es $2(k^2 - 4)$, que se anula para $k = 2$ y $k = -2$.
+  en: The [[determinante|determinant]] is $2(k^2 - 4)$, which is zero for $k = 2$ and $k = -2$.

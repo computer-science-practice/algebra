@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz-traspuesta
+enunciado:
+  es: Escribe la traspuesta de $\begin{pmatrix} 2 & -1 \\ 7 & 0 \\ 6 & 3 \end{pmatrix}$.
+  en: Write the transpose of $\begin{pmatrix} 2 & -1 \\ 7 & 0 \\ 6 & 3 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '2'
+    - '7'
+    - '6'
+  - - '-1'
+    - '0'
+    - '3'
+pistas:
+- es: La primera fila pasa a ser la primera columna.
+  en: The first row becomes the first column.
+explicacion:
+  es: 'Las filas pasan a ser columnas: la [[matriz-traspuesta|traspuesta]] es $\begin{pmatrix} 2 & 7 &
+    6 \\ -1 & 0 & 3 \end{pmatrix}$.'
+  en: 'Rows become columns: the [[matriz-traspuesta|transpose]] is $\begin{pmatrix} 2 & 7 & 6 \\ -1 &
+    0 & 3 \end{pmatrix}$.'

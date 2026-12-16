@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz-inversa
+- determinante
+enunciado:
+  es: ¿Cuándo tiene inversa una matriz cuadrada?
+  en: When does a square matrix have an inverse?
+opciones:
+- texto:
+    es: Siempre, porque es cuadrada
+    en: Always, because it is square
+  porque:
+    es: $\begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$ no la tiene.
+    en: $\begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$ has none.
+- texto:
+    es: Cuando su determinante es cero
+    en: When its determinant is zero
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the other way round.
+- texto:
+    es: Cuando su determinante no es cero
+    en: When its determinant is not zero
+  correcta: true
+  porque:
+    es: Entonces se puede dividir entre él.
+    en: Then we can divide by it.
+- texto:
+    es: Cuando no tiene ningún cero
+    en: When it has no zeros
+  porque:
+    es: La identidad tiene ceros y es su propia inversa.
+    en: The identity has zeros and is its own inverse.
+pistas:
+- es: 'Mira la fórmula de la inversa: ¿por qué número se divide?'
+  en: 'Look at the formula for the inverse: which number do we divide by?'
+explicacion:
+  es: '$A^{-1} = \frac{1}{|A|}(\operatorname{adj} A)^T$: la [[matriz-inversa|inversa]] existe justo cuando
+    $|A| \ne 0$.'
+  en: '$A^{-1} = \frac{1}{|A|}(\operatorname{adj} A)^T$: the [[matriz-inversa|inverse]] exists exactly
+    when $|A| \ne 0$.'

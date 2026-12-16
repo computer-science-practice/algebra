@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-sarrus
+- determinante
+enunciado:
+  es: Calcula $\begin{vmatrix} 1 & 1 & 1 \\ 1 & 2 & 3 \\ 1 & 4 & 9 \end{vmatrix}$.
+  en: Work out $\begin{vmatrix} 1 & 1 & 1 \\ 1 & 2 & 3 \\ 1 & 4 & 9 \end{vmatrix}$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Puedes usar la regla de Sarrus o hacer ceros antes de desarrollar.
+  en: You can use the rule of Sarrus or make zeros before expanding.
+- es: Las diagonales que bajan hacia la derecha suman $25$.
+  en: The diagonals going down to the right add up to $25$.
+explicacion:
+  es: 'Por la [[regla-de-sarrus|regla de Sarrus]]: $(18 + 3 + 4) - (2 + 9 + 12) = 25 - 23 = 2$.'
+  en: 'By the [[regla-de-sarrus|rule of Sarrus]]: $(18 + 3 + 4) - (2 + 9 + 12) = 25 - 23 = 2$.'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- producto-de-matrices
+- matriz-inversa
+enunciado:
+  es: De $A \cdot B = A \cdot C$, ¿se puede concluir que $B = C$?
+  en: From $A \cdot B = A \cdot C$, can we conclude that $B = C$?
+opciones:
+- texto:
+    es: 'Sí, siempre: se tacha $A$ en los dos lados'
+    en: 'Yes, always: cross out $A$ on both sides'
+  porque:
+    es: Con matrices no hay división.
+    en: There is no division with matrices.
+- texto:
+    es: No, en ningún caso
+    en: No, in no case
+  porque:
+    es: Si $A$ tiene inversa, sí.
+    en: If $A$ has an inverse, yes.
+- texto:
+    es: Solo si $A$ tiene inversa
+    en: Only if $A$ has an inverse
+  correcta: true
+  porque:
+    es: Entonces se multiplica por $A^{-1}$ por la izquierda.
+    en: Then multiply by $A^{-1}$ on the left.
+- texto:
+    es: Sí, siempre que $A$ no sea la matriz cero
+    en: Yes, as long as $A$ is not the zero matrix
+  porque:
+    es: Con $A = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ falla.
+    en: It fails with $A = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$.
+pistas:
+- es: ¿Qué harías para quitar $A$ del lado izquierdo?
+  en: What would you do to remove $A$ from the left side?
+explicacion:
+  es: Para quitar $A$ hay que multiplicar por su [[matriz-inversa|inversa]], y no siempre existe.
+  en: To remove $A$ you must multiply by its [[matriz-inversa|inverse]], and it does not always exist.

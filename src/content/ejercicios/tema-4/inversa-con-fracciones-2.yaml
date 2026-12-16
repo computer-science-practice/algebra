@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-inversa
+enunciado:
+  es: Calcula la inversa de $\begin{pmatrix} 2 & -4 \\ 3 & 1 \end{pmatrix}$.
+  en: Find the inverse of $\begin{pmatrix} 2 & -4 \\ 3 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - 1/14
+    - 2/7
+  - - -3/14
+    - 1/7
+pistas:
+- es: El determinante vale $14$.
+  en: The determinant is $14$.
+explicacion:
+  es: '$A^{-1} = \frac{1}{14} \begin{pmatrix} 1 & 4 \\ -3 & 2 \end{pmatrix} = \begin{pmatrix} \frac{1}{14}
+    & \frac{2}{7} \\ -\frac{3}{14} & \frac{1}{7} \end{pmatrix}$. Compruébala multiplicando: $A$ por su
+    [[matriz-inversa|inversa]] da $I$.'
+  en: '$A^{-1} = \frac{1}{14} \begin{pmatrix} 1 & 4 \\ -3 & 2 \end{pmatrix} = \begin{pmatrix} \frac{1}{14}
+    & \frac{2}{7} \\ -\frac{3}{14} & \frac{1}{7} \end{pmatrix}$. Check it by multiplying: $A$ times its
+    [[matriz-inversa|inverse]] gives $I$.'

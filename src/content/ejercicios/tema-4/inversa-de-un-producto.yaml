@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- matriz-inversa
+enunciado:
+  es: Si $A$ y $B$ tienen inversa, ¿cuál es la inversa de $A \cdot B$?
+  en: If $A$ and $B$ have inverses, what is the inverse of $A \cdot B$?
+opciones:
+- texto:
+    es: El producto $A^{-1} \cdot B^{-1}$
+    en: The product $A^{-1} \cdot B^{-1}$
+  porque:
+    es: $A B A^{-1} B^{-1}$ no se simplifica.
+    en: $A B A^{-1} B^{-1}$ does not simplify.
+- texto:
+    es: El producto $A \cdot B^{-1}$
+    en: The product $A \cdot B^{-1}$
+  porque:
+    es: Falta invertir $A$.
+    en: $A$ has not been inverted.
+- texto:
+    es: El producto $B^{-1} \cdot A^{-1}$
+    en: The product $B^{-1} \cdot A^{-1}$
+  correcta: true
+  porque:
+    es: $A B B^{-1} A^{-1} = A I A^{-1} = I$.
+    en: $A B B^{-1} A^{-1} = A I A^{-1} = I$.
+- texto:
+    es: No tiene por qué existir
+    en: It need not exist
+  porque:
+    es: $|AB| = |A| \cdot |B| \ne 0$.
+    en: $|AB| = |A| \cdot |B| \ne 0$.
+pistas:
+- es: Prueba cada opción multiplicándola por $A \cdot B$.
+  en: Try each option by multiplying it by $A \cdot B$.
+explicacion:
+  es: 'La [[matriz-inversa|inversa]] deshace en el orden contrario: $(AB)^{-1} = B^{-1}A^{-1}$.'
+  en: 'The [[matriz-inversa|inverse]] undoes things in the opposite order: $(AB)^{-1} = B^{-1}A^{-1}$.'

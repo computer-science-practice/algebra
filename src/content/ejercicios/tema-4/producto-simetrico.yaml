@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- matriz-traspuesta
+enunciado:
+  es: $A$ es una matriz cualquiera, no necesariamente cuadrada. ¿Qué tiene siempre $A^T \cdot A$?
+  en: $A$ is any matrix, not necessarily square. What is always true of $A^T \cdot A$?
+opciones:
+- texto:
+    es: Puede no existir, si $A$ no es cuadrada
+    en: It may not exist, if $A$ is not square
+  porque:
+    es: $(n \times m) \cdot (m \times n)$ siempre se puede hacer.
+    en: $(n \times m) \cdot (m \times n)$ can always be done.
+- texto:
+    es: Es cuadrada, pero puede no ser simétrica
+    en: It is square, but it may not be symmetric
+  porque:
+    es: Siempre es igual a su traspuesta.
+    en: It is always equal to its transpose.
+- texto:
+    es: Es igual a la identidad
+    en: It is equal to the identity
+  porque:
+    es: Solo en casos especiales.
+    en: Only in special cases.
+- texto:
+    es: Es cuadrada y simétrica
+    en: It is square and symmetric
+  correcta: true
+  porque:
+    es: $(A^T A)^T = A^T (A^T)^T = A^T A$.
+    en: $(A^T A)^T = A^T (A^T)^T = A^T A$.
+pistas:
+- es: Traspón el producto y mira qué sale.
+  en: Transpose the product and see what you get.
+explicacion:
+  es: Si $A$ es $m \times n$, $A^T A$ es $n \times n$. Al [[matriz-traspuesta|trasponer]] el producto
+    se invierte el orden y vuelve a salir $A^T A$.
+  en: If $A$ is $m \times n$, $A^T A$ is $n \times n$. [[matriz-traspuesta|Transposing]] the product reverses
+    the order and gives $A^T A$ again.

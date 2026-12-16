@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- determinante
+- matriz-cuadrada
+enunciado:
+  es: Calcula $\begin{vmatrix} 3 & 7 & -1 \\ 0 & -2 & 5 \\ 0 & 0 & 4 \end{vmatrix}$.
+  en: Work out $\begin{vmatrix} 3 & 7 & -1 \\ 0 & -2 & 5 \\ 0 & 0 & 4 \end{vmatrix}$.
+respuesta:
+  valor: '-24'
+pistas:
+- es: ¿Qué forma tiene la matriz?
+  en: What shape does the matrix have?
+explicacion:
+  es: 'La matriz es [[matriz-cuadrada|triangular]], así que basta con multiplicar la diagonal: $3 \cdot
+    (-2) \cdot 4 = -24$.'
+  en: 'The matrix is [[matriz-cuadrada|triangular]], so just multiply the diagonal: $3 \cdot (-2) \cdot
+    4 = -24$.'

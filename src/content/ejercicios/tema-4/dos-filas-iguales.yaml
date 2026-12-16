@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- propiedades-de-los-determinantes
+enunciado:
+  es: Una matriz de orden $4$ tiene iguales las filas segunda y cuarta. ¿Cuánto vale su determinante?
+  en: A matrix of order $4$ has equal second and fourth rows. What is its determinant?
+opciones:
+- texto:
+    es: Vale cero, sean cuales sean los números
+    en: It is zero, whatever the numbers are
+  correcta: true
+  porque:
+    es: Al cambiar esas dos filas, la matriz queda igual y el signo cambia.
+    en: Swapping those two rows leaves the matrix the same and changes the sign.
+- texto:
+    es: No existe el determinante
+    en: The determinant does not exist
+  porque:
+    es: Existe para cualquier matriz cuadrada.
+    en: It exists for any square matrix.
+- texto:
+    es: Vale uno, sean cuales sean los números
+    en: It is one, whatever the numbers are
+  porque:
+    es: Eso pasa con la identidad.
+    en: That is the case of the identity.
+- texto:
+    es: Depende de las otras dos filas
+    en: It depends on the other two rows
+  porque:
+    es: No importa lo que haya en ellas.
+    en: What is in them does not matter.
+pistas:
+- es: ¿Qué pasa si se cambian esas dos filas entre sí?
+  en: What happens if those two rows are swapped?
+explicacion:
+  es: 'Al restar una fila a la otra queda una fila de ceros, y el determinante no cambia. Es una de las
+    [[propiedades-de-los-determinantes|propiedades]]: vale $0$.'
+  en: 'Subtracting one row from the other leaves a row of zeros, and the determinant does not change.
+    It is one of the [[propiedades-de-los-determinantes|properties]]: it is $0$.'

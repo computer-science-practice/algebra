@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- propiedades-de-los-determinantes
+enunciado:
+  es: A la tercera fila de una matriz cuadrada se le suma el doble de la primera. ¿Qué le pasa al determinante?
+  en: Twice the first row is added to the third row of a square matrix. What happens to the determinant?
+opciones:
+- texto:
+    es: Cambia de signo
+    en: Its sign changes
+  porque:
+    es: Eso pasa al cambiar dos filas de sitio.
+    en: That happens when two rows are swapped.
+- texto:
+    es: No cambia
+    en: It does not change
+  correcta: true
+  porque:
+    es: Es la propiedad que sirve para hacer ceros.
+    en: It is the property used to make zeros.
+- texto:
+    es: Se multiplica por $2$
+    en: It is multiplied by $2$
+  porque:
+    es: Eso pasa al multiplicar una fila por $2$.
+    en: That happens when a row is multiplied by $2$.
+- texto:
+    es: Aumenta en $2$ unidades
+    en: It increases by $2$ units
+  porque:
+    es: Los determinantes no se suman así.
+    en: Determinants do not add up like that.
+pistas:
+- es: Es una de las tres propiedades de las filas.
+  en: It is one of the three properties of rows.
+explicacion:
+  es: Sumar a una fila un múltiplo de **otra** no cambia el determinante. Las tres están en las [[propiedades-de-los-determinantes|propiedades]].
+  en: Adding a multiple of **another** row does not change the determinant. The three are in the [[propiedades-de-los-determinantes|properties]].

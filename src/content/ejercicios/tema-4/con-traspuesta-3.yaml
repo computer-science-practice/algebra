@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-traspuesta
+- producto-de-matrices
+enunciado:
+  es: Con $A = \begin{pmatrix} 2 & -1 \\ 1 & 0 \\ 0 & 3 \end{pmatrix}$, calcula $A^T \cdot A$.
+  en: With $A = \begin{pmatrix} 2 & -1 \\ 1 & 0 \\ 0 & 3 \end{pmatrix}$, work out $A^T \cdot A$.
+respuesta:
+  matriz:
+  - - '5'
+    - '-2'
+  - - '-2'
+    - '10'
+pistas:
+- es: Escribe primero la matriz traspuesta.
+  en: Write the transpose first.
+explicacion:
+  es: 'Se escribe la [[matriz-traspuesta|traspuesta]] y se multiplica fila por columna: $\begin{pmatrix}
+    5 & -2 \\ -2 & 10 \end{pmatrix}$.'
+  en: 'Write the [[matriz-traspuesta|transpose]] and multiply row by column: $\begin{pmatrix} 5 & -2 \\
+    -2 & 10 \end{pmatrix}$.'

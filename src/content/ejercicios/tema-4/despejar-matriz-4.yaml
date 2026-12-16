@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-matricial
+- matriz-inversa
+enunciado:
+  es: Resuelve $A \cdot X = 3X + B$, con $A = \begin{pmatrix} 4 & 1 \\ 1 & 5 \end{pmatrix}$ y $B = \begin{pmatrix}
+    2 & 0 \\ 4 & -1 \end{pmatrix}$.
+  en: Solve $A \cdot X = 3X + B$, with $A = \begin{pmatrix} 4 & 1 \\ 1 & 5 \end{pmatrix}$ and $B = \begin{pmatrix}
+    2 & 0 \\ 4 & -1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '0'
+    - '1'
+  - - '2'
+    - '-1'
+etiqueta:
+  es: $X =$
+  en: $X =$
+pistas:
+- es: Despeja $X$ con letras antes de hacer cuentas.
+  en: Isolate $X$ with letters before doing any calculations.
+- es: $X = (A - 3I)^{-1} B$.
+  en: $X = (A - 3I)^{-1} B$.
+explicacion:
+  es: Al despejar en la [[ecuacion-matricial|ecuación]] queda $X = (A - 3I)^{-1} B = \begin{pmatrix} 0
+    & 1 \\ 2 & -1 \end{pmatrix}$.
+  en: Isolating the unknown in the [[ecuacion-matricial|equation]] gives $X = (A - 3I)^{-1} B = \begin{pmatrix}
+    0 & 1 \\ 2 & -1 \end{pmatrix}$.

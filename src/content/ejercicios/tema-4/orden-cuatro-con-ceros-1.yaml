@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- desarrollo-por-adjuntos
+enunciado:
+  es: Calcula $\begin{vmatrix} 2 & 0 & 1 & 3 \\ 0 & 0 & 4 & 0 \\ 1 & 1 & 5 & 2 \\ 3 & 1 & 2 & 0 \end{vmatrix}$.
+  en: Work out $\begin{vmatrix} 2 & 0 & 1 & 3 \\ 0 & 0 & 4 & 0 \\ 1 & 1 & 5 & 2 \\ 3 & 1 & 2 & 0 \end{vmatrix}$.
+respuesta:
+  valor: '40'
+pistas:
+- es: Busca la fila o la columna con más ceros.
+  en: Look for the row or column with most zeros.
+- es: 'Desarrolla por la segunda fila: solo queda un sumando.'
+  en: 'Expand along the second row: only one term is left.'
+explicacion:
+  es: '[[desarrollo-por-adjuntos|Desarrollando]] por la segunda fila queda $-4 \cdot \begin{vmatrix} 2
+    & 0 & 3 \\ 1 & 1 & 2 \\ 3 & 1 & 0 \end{vmatrix} = -4 \cdot (-10) = 40$.'
+  en: '[[desarrollo-por-adjuntos|Expanding]] along the second row leaves $-4 \cdot \begin{vmatrix} 2 &
+    0 & 3 \\ 1 & 1 & 2 \\ 3 & 1 & 0 \end{vmatrix} = -4 \cdot (-10) = 40$.'

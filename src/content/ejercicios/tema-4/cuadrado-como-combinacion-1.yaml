@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- producto-de-matrices
+- suma-de-matrices
+enunciado:
+  es: Si $A = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$, encuentra los números $p$ y $q$ que cumplen
+    $A^2 = pA + qI$. Escribe $(p, q)$.
+  en: If $A = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$, find the numbers $p$ and $q$ such that $A^2
+    = pA + qI$. Write $(p, q)$.
+respuesta:
+  punto:
+  - '2'
+  - '-1'
+etiqueta:
+  es: $(p, q) =$
+  en: $(p, q) =$
+pistas:
+- es: Calcula $A^2$ e iguala elemento a elemento.
+  en: Work out $A^2$ and match entry by entry.
+- es: 'Empieza por un elemento fuera de la diagonal: ahí $I$ vale $0$.'
+  en: 'Start with an entry off the diagonal: $I$ is $0$ there.'
+explicacion:
+  es: $A^2 = \begin{pmatrix} 1 & 4 \\ 0 & 1 \end{pmatrix}$. Fuera de la diagonal sale $p = 2$, y en la
+    diagonal, $q = -1$. Es una igualdad de [[suma-de-matrices|combinaciones de matrices]].
+  en: $A^2 = \begin{pmatrix} 1 & 4 \\ 0 & 1 \end{pmatrix}$. Off the diagonal we get $p = 2$, and on the
+    diagonal, $q = -1$. It is an equality of [[suma-de-matrices|combinations of matrices]].

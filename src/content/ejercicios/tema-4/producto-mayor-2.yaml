@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Calcula $\begin{pmatrix} 2 & 1 \\ 0 & 3 \\ -1 & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 & 2 \\ 3 &
+    -1 & 1 \end{pmatrix}$.
+  en: Work out $\begin{pmatrix} 2 & 1 \\ 0 & 3 \\ -1 & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 & 2 \\ 3
+    & -1 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '5'
+    - '-1'
+    - '5'
+  - - '9'
+    - '-3'
+    - '3'
+  - - '2'
+    - '-1'
+    - '-1'
+pistas:
+- es: Mira antes qué tamaño tiene que salir.
+  en: First see what size the result must be.
+- es: Fila por columna, y suma.
+  en: Row by column, and add.
+explicacion:
+  es: 'Es una $3 \times 2$ por una $2 \times 3$: sale una $3 \times 3$. El [[producto-de-matrices|producto]]
+    es $\begin{pmatrix} 5 & -1 & 5 \\ 9 & -3 & 3 \\ 2 & -1 & -1 \end{pmatrix}$.'
+  en: 'It is a $3 \times 2$ times a $2 \times 3$: the result is $3 \times 3$. The [[producto-de-matrices|product]]
+    is $\begin{pmatrix} 5 & -1 & 5 \\ 9 & -3 & 3 \\ 2 & -1 & -1 \end{pmatrix}$.'

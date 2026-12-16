@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz
+enunciado:
+  es: Si $A = \begin{pmatrix} 6 & 2 \\ -8 & 1 \\ 9 & 0 \end{pmatrix}$, ¿cuánto vale $a_{31}$?
+  en: If $A = \begin{pmatrix} 6 & 2 \\ -8 & 1 \\ 9 & 0 \end{pmatrix}$, what is $a_{31}$?
+respuesta:
+  valor: '9'
+pistas:
+- es: Primero la fila y después la columna.
+  en: First the row and then the column.
+explicacion:
+  es: 'Está en la fila $3$ y la columna $1$ de la [[matriz|matriz]]: vale $9$.'
+  en: 'It is in row $3$ and column $1$ of the [[matriz|matrix]]: it is $9$.'

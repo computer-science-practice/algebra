@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- matriz-inversa
+- propiedades-de-los-determinantes
+enunciado:
+  es: Una matriz cumple $A^{-1} = A$. ¿Cuánto puede valer $|A|$?
+  en: A matrix satisfies $A^{-1} = A$. What can $|A|$ be?
+opciones:
+- texto:
+    es: Puede valer $1$ o $-1$
+    en: It can be $1$ or $-1$
+  correcta: true
+  porque:
+    es: $|A|^2 = |A \cdot A| = |I| = 1$.
+    en: $|A|^2 = |A \cdot A| = |I| = 1$.
+- texto:
+    es: Solo puede valer $1$
+    en: It can only be $1$
+  porque:
+    es: $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ también es su propia inversa.
+    en: $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ is its own inverse too.
+- texto:
+    es: Puede valer $0$ o $1$
+    en: It can be $0$ or $1$
+  porque:
+    es: Con $0$ no habría inversa.
+    en: With $0$ there would be no inverse.
+- texto:
+    es: Puede valer cualquier número distinto de cero
+    en: It can be any non-zero number
+  porque:
+    es: $|A^{-1}| = \frac{1}{|A|}$ tiene que coincidir con $|A|$.
+    en: $|A^{-1}| = \frac{1}{|A|}$ must equal $|A|$.
+pistas:
+- es: Toma determinantes en $A \cdot A = I$.
+  en: Take determinants in $A \cdot A = I$.
+explicacion:
+  es: De $A^{-1} = A$ sale $A \cdot A = I$, y con las [[propiedades-de-los-determinantes|propiedades]],
+    $|A|^2 = 1$.
+  en: $A^{-1} = A$ gives $A \cdot A = I$, and by the [[propiedades-de-los-determinantes|properties]],
+    $|A|^2 = 1$.

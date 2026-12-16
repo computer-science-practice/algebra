@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- adjunto
+enunciado:
+  es: Calcula el adjunto $A_{12}$ de la matriz $A = \begin{pmatrix} 2 & 1 & 0 \\ 3 & 4 & 1 \\ 5 & -1 &
+    2 \end{pmatrix}$.
+  en: Find the cofactor $A_{12}$ of the matrix $A = \begin{pmatrix} 2 & 1 & 0 \\ 3 & 4 & 1 \\ 5 & -1 &
+    2 \end{pmatrix}$.
+respuesta:
+  valor: '-1'
+pistas:
+- es: Quita la fila $1$ y la columna $2$. Después, el signo.
+  en: Remove row $1$ and column $2$. Then the sign.
+explicacion:
+  es: 'Queda el menor $\begin{vmatrix} 3 & 1 \\ 5 & 2 \end{vmatrix} = 1$. $1 + 2$ es impar, así que el
+    signo cambia: el [[adjunto|adjunto]] vale $-1$.'
+  en: 'The minor left is $\begin{vmatrix} 3 & 1 \\ 5 & 2 \end{vmatrix} = 1$. $1 + 2$ is odd, so the sign
+    changes: the [[adjunto|cofactor]] is $-1$.'

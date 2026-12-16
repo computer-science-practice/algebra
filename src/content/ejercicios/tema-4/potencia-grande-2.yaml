@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- producto-de-matrices
+enunciado:
+  es: Si $A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, calcula $A^{2027}$.
+  en: If $A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, work out $A^{2027}$.
+respuesta:
+  matriz:
+  - - '0'
+    - '1'
+  - - '-1'
+    - '0'
+pistas:
+- es: Calcula las primeras potencias y mira si se repiten.
+  en: Work out the first powers and see whether they repeat.
+explicacion:
+  es: '$A^2 = -I$ y $A^4 = I$, así que las potencias se repiten de cuatro en cuatro. Como $2027 = 4 \cdot
+    506 + 3$, $A^{2027} = A^3 = -A$: $\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$. Es el [[producto-de-matrices|producto]]
+    de siempre, sin repetirlo tantas veces.'
+  en: '$A^2 = -I$ and $A^4 = I$, so the powers repeat every four. Since $2027 = 4 \cdot 506 + 3$, $A^{2027}
+    = A^3 = -A$: $\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$. It is the usual [[producto-de-matrices|product]],
+    without repeating it so many times.'

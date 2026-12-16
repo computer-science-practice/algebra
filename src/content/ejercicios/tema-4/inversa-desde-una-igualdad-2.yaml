@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- matriz-inversa
+enunciado:
+  es: Una matriz cuadrada cumple $A^2 = A + 5I$. Entonces tiene inversa, y es $A^{-1} = xA + yI$. Encuentra
+    $(x, y)$.
+  en: A square matrix satisfies $A^2 = A + 5I$. Then it has an inverse, namely $A^{-1} = xA + yI$. Find
+    $(x, y)$.
+respuesta:
+  punto:
+  - 1/5
+  - -1/5
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Deja $I$ sola en un lado y saca factor común $A$ en el otro.
+  en: Leave $I$ alone on one side and take out the common factor $A$ on the other.
+- es: $A^2 - A = 5I$.
+  en: $A^2 - A = 5I$.
+explicacion:
+  es: $A \cdot (A - I) = 5I$, así que $A \cdot \frac{1}{5}(A - I) = I$. La [[matriz-inversa|inversa]]
+    es $\frac{1}{5}A - \frac{1}{5}I$.
+  en: $A \cdot (A - I) = 5I$, so $A \cdot \frac{1}{5}(A - I) = I$. The [[matriz-inversa|inverse]] is $\frac{1}{5}A
+    - \frac{1}{5}I$.

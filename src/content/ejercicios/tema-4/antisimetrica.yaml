@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- matriz-traspuesta
+- propiedades-de-los-determinantes
+enunciado:
+  es: Una matriz de orden $3$ cumple $A^T = -A$. ¿Cuánto vale $|A|$?
+  en: A matrix of order $3$ satisfies $A^T = -A$. What is $|A|$?
+opciones:
+- texto:
+    es: Vale siempre uno
+    en: It is always one
+  porque:
+    es: La igualdad obliga a otra cosa.
+    en: The equality forces something else.
+- texto:
+    es: Vale siempre cero
+    en: It is always zero
+  correcta: true
+  porque:
+    es: $|A| = |A^T| = (-1)^3|A| = -|A|$.
+    en: $|A| = |A^T| = (-1)^3|A| = -|A|$.
+- texto:
+    es: Puede ser cualquier número negativo
+    en: It can be any negative number
+  porque:
+    es: $|A| = -|A|$ no se cumple con ninguno.
+    en: $|A| = -|A|$ holds for none of them.
+- texto:
+    es: Depende de los números de la matriz
+    en: It depends on the numbers in the matrix
+  porque:
+    es: Sale lo mismo con todas.
+    en: The result is the same for all of them.
+pistas:
+- es: Toma determinantes en los dos lados. ¿Qué sale de $|-A|$ en orden $3$?
+  en: Take determinants on both sides. What does $|-A|$ give in order $3$?
+explicacion:
+  es: $|A^T| = |A|$ y $|-A| = (-1)^3|A| = -|A|$, por las [[propiedades-de-los-determinantes|propiedades
+    de los determinantes]]. El único número igual a su opuesto es $0$.
+  en: $|A^T| = |A|$ and $|-A| = (-1)^3|A| = -|A|$, by the [[propiedades-de-los-determinantes|properties
+    of determinants]]. The only number equal to its opposite is $0$.
