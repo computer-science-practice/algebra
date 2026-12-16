@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- raices-conjugadas
+enunciado:
+  es: Un polinomio de grado $2$ tiene coeficientes reales, el de $x^2$ es $1$, y $3 + 2i$ es una raíz.
+    Escríbelo desarrollado.
+  en: A polynomial of degree $2$ has real coefficients, that of $x^2$ is $1$, and $3 + 2i$ is a root.
+    Write it expanded.
+respuesta:
+  valor: x^2 - 6x + 13
+variables:
+- x
+forma: expandida
+pistas:
+- es: ¿Cuál es la otra raíz?
+  en: What is the other root?
+- es: El polinomio es $(x - r_1)(x - r_2)$.
+  en: The polynomial is $(x - r_1)(x - r_2)$.
+explicacion:
+  es: La otra raíz es la [[raices-conjugadas|conjugada]], $3 - 2i$. Su suma es $6$ y su producto, $13$,
+    así que el polinomio es $x^2 - 6x + 13$.
+  en: The other root is the [[raices-conjugadas|conjugate]], $3 - 2i$. Their sum is $6$ and their product,
+    $13$, so the polynomial is $x^2 - 6x + 13$.

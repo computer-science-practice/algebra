@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-complejo
+- raices-conjugadas
+enunciado:
+  es: Resuelve $x^2 + 4x + 20 = 0$ en los números complejos.
+  en: Solve $x^2 + 4x + 20 = 0$ in the complex numbers.
+respuesta:
+  soluciones:
+  - -2 + 4i
+  - -2 - 4i
+complejo: true
+pistas:
+- es: Usa la fórmula de siempre. El discriminante sale negativo.
+  en: Use the usual formula. The discriminant is negative.
+- es: $\sqrt{-64} = 8i$.
+  en: $\sqrt{-64} = 8i$.
+explicacion:
+  es: El discriminante es $-64$, y las soluciones, $\frac{-4 \pm 8i}{2}$, es decir, $-2 + 4i$ y $-2 -
+    4i$. Como los coeficientes son reales, son [[raices-conjugadas|conjugadas]].
+  en: The discriminant is $-64$, and the solutions are $\frac{-4 \pm 8i}{2}$, that is, $-2 + 4i$ and $-2
+    - 4i$. Since the coefficients are real, they are [[raices-conjugadas|conjugates]].

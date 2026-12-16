@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-binomica
+enunciado:
+  es: ¿Cuál es la parte real de $(4 + i)(2 - 2i)$?
+  en: What is the real part of $(4 + i)(2 - 2i)$?
+respuesta:
+  valor: '10'
+pistas:
+- es: Multiplica primero, escribe el resultado como $a + bi$ y fíjate en $a$.
+  en: Multiply first, write the result as $a + bi$ and look at $a$.
+explicacion:
+  es: $(4 + i)(2 - 2i) = 10 - 6i$. La parte real es el número real $10$.
+  en: $(4 + i)(2 - 2i) = 10 - 6i$. The real part is the real number $10$.

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-binomica
+enunciado:
+  es: ¿Cuál es la parte imaginaria de $(2 + 5i)(1 - 3i)$?
+  en: What is the imaginary part of $(2 + 5i)(1 - 3i)$?
+respuesta:
+  valor: '-1'
+pistas:
+- es: Multiplica primero, escribe el resultado como $a + bi$ y fíjate en $b$.
+  en: Multiply first, write the result as $a + bi$ and look at $b$.
+explicacion:
+  es: $(2 + 5i)(1 - 3i) = 17 - i$. La parte imaginaria es el número real $-1$, sin la $i$.
+  en: $(2 + 5i)(1 - 3i) = 17 - i$. The imaginary part is the real number $-1$, without the $i$.

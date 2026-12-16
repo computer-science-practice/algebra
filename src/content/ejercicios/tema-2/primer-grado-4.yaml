@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-complejos
+enunciado:
+  es: Resuelve la ecuación $(1 - 2i)z + 4i = 5 + 9i$.
+  en: Solve the equation $(1 - 2i)z + 4i = 5 + 9i$.
+respuesta:
+  valor: -1 + 3i
+complejo: true
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: 'Despeja $z$: pasa el término sin $z$ al otro lado.'
+  en: 'Isolate $z$: move the term without $z$ to the other side.'
+- es: Divide entre $1 - 2i$ con el conjugado.
+  en: Divide by $1 - 2i$ using the conjugate.
+explicacion:
+  es: Al despejar queda $z = \frac{5 + 5i}{1 - 2i} = \frac{-5 + 15i}{5} = -1 + 3i$, con una [[division-de-complejos|división
+    de complejos]].
+  en: Isolating gives $z = \frac{5 + 5i}{1 - 2i} = \frac{-5 + 15i}{5} = -1 + 3i$, by a [[division-de-complejos|division
+    of complex numbers]].

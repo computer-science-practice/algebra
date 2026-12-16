@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-complejo
+enunciado:
+  es: Calcula $(1 + i)^4$.
+  en: Work out $(1 + i)^4$.
+respuesta:
+  valor: '-4'
+complejo: true
+forma: binomica
+pistas:
+- es: Empieza por el cuadrado.
+  en: Start with the square.
+explicacion:
+  es: $(1 + i)^2 = 2i$, y $(1 + i)^4 = (2i)^2 = -4$.
+  en: $(1 + i)^2 = 2i$, and $(1 + i)^4 = (2i)^2 = -4$.

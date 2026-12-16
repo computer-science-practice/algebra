@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- modulo-de-un-complejo
+enunciado:
+  es: Encuentra todos los complejos $z$ con $|z| = 5$ y $z + \bar{z} = 6$.
+  en: Find all the complex numbers $z$ with $|z| = 5$ and $z + \bar{z} = 6$.
+respuesta:
+  soluciones:
+  - 3 + 4i
+  - 3 - 4i
+complejo: true
+pistas:
+- es: $z + \bar{z}$ es el doble de la parte real.
+  en: $z + \bar{z}$ is twice the real part.
+- es: 'Con la parte real y el módulo se calcula la imaginaria: hay dos posibilidades.'
+  en: 'The real part and the modulus give the imaginary part: there are two options.'
+explicacion:
+  es: $z + \bar{z} = 2a = 6$ da $a = 3$. Por el [[modulo-de-un-complejo|módulo]], $b^2 = 25 - 9 = 16$,
+    y $b = \pm 4$. Son $3 + 4i$ y $3 - 4i$.
+  en: $z + \bar{z} = 2a = 6$ gives $a = 3$. By the [[modulo-de-un-complejo|modulus]], $b^2 = 25 - 9 =
+    16$, and $b = \pm 4$. They are $3 + 4i$ and $3 - 4i$.

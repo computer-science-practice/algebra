@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- conjugado
+enunciado:
+  es: Escribe el conjugado de $-4i$.
+  en: Write the conjugate of $-4i$.
+respuesta:
+  valor: 4i
+complejo: true
+pistas:
+- es: Solo cambia el signo de la parte imaginaria.
+  en: Only the sign of the imaginary part changes.
+explicacion:
+  es: 'La parte real, $0$, se queda igual y la imaginaria pasa de $-4$ a $4$: el [[conjugado|conjugado]]
+    es $4i$.'
+  en: 'The real part, $0$, stays the same and the imaginary part goes from $-4$ to $4$: the [[conjugado|conjugate]]
+    is $4i$.'

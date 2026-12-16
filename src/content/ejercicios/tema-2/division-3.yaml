@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-complejos
+- conjugado
+enunciado:
+  es: Escribe $\frac{1 + 7i}{3 - i}$ en forma binómica.
+  en: Write $\frac{1 + 7i}{3 - i}$ in rectangular form.
+respuesta:
+  valor: -2/5 + (11/5)i
+complejo: true
+forma: binomica
+pistas:
+- es: Multiplica arriba y abajo por el conjugado del denominador.
+  en: Multiply top and bottom by the conjugate of the denominator.
+- es: Abajo queda $10$.
+  en: The bottom becomes $10$.
+explicacion:
+  es: $\frac{1 + 7i}{3 - i} = \frac{(1 + 7i)(3 + i)}{(3 - i)(3 + i)} = \frac{-4 + 22i}{10} = -\frac{2}{5}
+    + \frac{11}{5}i$. Es la [[division-de-complejos|división con el conjugado]].
+  en: $\frac{1 + 7i}{3 - i} = \frac{(1 + 7i)(3 + i)}{(3 - i)(3 + i)} = \frac{-4 + 22i}{10} = -\frac{2}{5}
+    + \frac{11}{5}i$. This is the [[division-de-complejos|division with the conjugate]].

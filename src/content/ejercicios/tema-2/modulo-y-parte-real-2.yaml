@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- modulo-de-un-complejo
+enunciado:
+  es: Encuentra todos los complejos $z$ con $|z| = 13$ y $z + \bar{z} = -10$.
+  en: Find all the complex numbers $z$ with $|z| = 13$ and $z + \bar{z} = -10$.
+respuesta:
+  soluciones:
+  - -5 + 12i
+  - -5 - 12i
+complejo: true
+pistas:
+- es: $z + \bar{z}$ es el doble de la parte real.
+  en: $z + \bar{z}$ is twice the real part.
+- es: 'Con la parte real y el módulo se calcula la imaginaria: hay dos posibilidades.'
+  en: 'The real part and the modulus give the imaginary part: there are two options.'
+explicacion:
+  es: $z + \bar{z} = 2a = -10$ da $a = -5$. Por el [[modulo-de-un-complejo|módulo]], $b^2 = 169 - 25 =
+    144$, y $b = \pm 12$. Son $-5 + 12i$ y $-5 - 12i$.
+  en: $z + \bar{z} = 2a = -10$ gives $a = -5$. By the [[modulo-de-un-complejo|modulus]], $b^2 = 169 -
+    25 = 144$, and $b = \pm 12$. They are $-5 + 12i$ and $-5 - 12i$.

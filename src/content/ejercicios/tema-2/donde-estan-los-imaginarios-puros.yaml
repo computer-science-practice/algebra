@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- plano-complejo
+enunciado:
+  es: ¿Dónde están en el plano complejo los números $3i$, $-i$ y $8i$?
+  en: Where are the numbers $3i$, $-i$ and $8i$ in the complex plane?
+opciones:
+- texto:
+    es: En el eje horizontal
+    en: On the horizontal axis
+  porque:
+    es: Ahí están los números reales.
+    en: That is where the real numbers are.
+- texto:
+    es: En el eje vertical
+    en: On the vertical axis
+  correcta: true
+  porque:
+    es: Su parte real es $0$.
+    en: Their real part is $0$.
+- texto:
+    es: En la diagonal del primer cuadrante
+    en: On the diagonal of the first quadrant
+  porque:
+    es: Ahí las dos partes son iguales.
+    en: There both parts are equal.
+- texto:
+    es: A distancia uno del origen
+    en: At distance one from the origin
+  porque:
+    es: Solo $-i$ está a esa distancia.
+    en: Only $-i$ is at that distance.
+pistas:
+- es: ¿Cuánto vale la parte real de los tres?
+  en: What is the real part of all three?
+explicacion:
+  es: 'Los imaginarios puros son los puntos $(0, b)$: forman el eje imaginario del [[plano-complejo|plano
+    complejo]].'
+  en: 'Pure imaginary numbers are the points $(0, b)$: they form the imaginary axis of the [[plano-complejo|complex
+    plane]].'

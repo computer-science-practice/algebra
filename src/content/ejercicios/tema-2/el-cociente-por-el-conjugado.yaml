@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modulo-de-un-complejo
+- conjugado
+enunciado:
+  es: Si $z \ne 0$, ¿qué se puede asegurar de $\frac{z}{\bar{z}}$?
+  en: If $z \ne 0$, what can be said for sure about $\frac{z}{\bar{z}}$?
+opciones:
+- texto:
+    es: Que es igual a $1$
+    en: It is equal to $1$
+  porque:
+    es: Solo si $z$ es real.
+    en: Only if $z$ is real.
+- texto:
+    es: Que es un número real
+    en: It is a real number
+  porque:
+    es: Con $z = 1 + i$ sale $i$.
+    en: With $z = 1 + i$ it is $i$.
+- texto:
+    es: Que es igual a $z^2$
+    en: It is equal to $z^2$
+  porque:
+    es: Es $\frac{z^2}{|z|^2}$.
+    en: It is $\frac{z^2}{|z|^2}$.
+- texto:
+    es: Que su módulo es $1$
+    en: Its modulus is $1$
+  correcta: true
+  porque:
+    es: $z$ y $\bar{z}$ están a la misma distancia del origen.
+    en: $z$ and $\bar{z}$ are at the same distance from the origin.
+pistas:
+- es: El módulo de un cociente es el cociente de los módulos.
+  en: The modulus of a quotient is the quotient of the moduli.
+explicacion:
+  es: $\left|\frac{z}{\bar{z}}\right| = \frac{|z|}{|\bar{z}|} = 1$, porque un número y su [[conjugado|conjugado]]
+    tienen el mismo [[modulo-de-un-complejo|módulo]].
+  en: $\left|\frac{z}{\bar{z}}\right| = \frac{|z|}{|\bar{z}|} = 1$, because a number and its [[conjugado|conjugate]]
+    have the same [[modulo-de-un-complejo|modulus]].

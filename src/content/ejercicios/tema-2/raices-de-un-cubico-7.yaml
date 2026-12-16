@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-fundamental-del-algebra
+- raices-conjugadas
+enunciado:
+  es: Encuentra las tres raíces complejas de $x^3 + x^2 - 4x + 6$.
+  en: Find the three complex roots of $x^3 + x^2 - 4x + 6$.
+respuesta:
+  soluciones:
+  - '-3'
+  - 1 + i
+  - 1 - i
+complejo: true
+pistas:
+- es: 'Alguna raíz es un número entero: prueba con los divisores del término independiente.'
+  en: 'One of the roots is an integer: try the divisors of the constant term.'
+- es: Divide el polinomio y resuelve la ecuación de segundo grado que queda.
+  en: Divide the polynomial and solve the quadratic equation that is left.
+explicacion:
+  es: $-3$ es raíz. Al dividir entre $x + 3$ queda $x^2 - 2x + 2$, con discriminante $-4$ y raíces $1
+    + i$ y $1 - i$. En total son tres, como dice el [[teorema-fundamental-del-algebra|teorema fundamental
+    del álgebra]].
+  en: $-3$ is a root. Dividing by $x + 3$ gives $x^2 - 2x + 2$, with discriminant $-4$ and roots $1 +
+    i$ and $1 - i$. There are three in all, as the [[teorema-fundamental-del-algebra|fundamental theorem
+    of algebra]] says.

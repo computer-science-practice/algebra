@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-binomica
+- numero-complejo
+enunciado:
+  es: Calcula $(2 + i)^2 - (1 - 3i)$ y escríbelo en forma binómica.
+  en: Work out $(2 + i)^2 - (1 - 3i)$ and write it in rectangular form.
+respuesta:
+  valor: 2 + 7i
+complejo: true
+forma: binomica
+pistas:
+- es: Primero las potencias, los productos y los cocientes; las sumas, al final.
+  en: Powers, products and quotients first; sums at the end.
+explicacion:
+  es: Queda $(3 + 4i) - (1 - 3i) = 2 + 7i$.
+  en: It becomes $(3 + 4i) - (1 - 3i) = 2 + 7i$.

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- modulo-de-un-complejo
+enunciado:
+  es: Calcula $\left|\frac{6 - 8i}{3 + 4i}\right|$.
+  en: Work out $\left|\frac{6 - 8i}{3 + 4i}\right|$.
+respuesta:
+  valor: '2'
+pistas:
+- es: 'No hace falta operar: el módulo de un producto o de un cociente sale de los dos módulos.'
+  en: 'There is no need to operate: the modulus of a product or a quotient comes from the two moduli.'
+explicacion:
+  es: $\frac{\sqrt{100}}{\sqrt{25}} = 2$. El [[modulo-de-un-complejo|módulo]] de un producto es el producto
+    de los módulos, y el de un cociente, su cociente.
+  en: $\frac{\sqrt{100}}{\sqrt{25}} = 2$. The [[modulo-de-un-complejo|modulus]] of a product is the product
+    of the moduli, and that of a quotient, their quotient.

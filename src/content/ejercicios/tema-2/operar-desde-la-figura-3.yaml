@@ -1,0 +1,45 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- plano-complejo
+- forma-binomica
+enunciado:
+  es: Con los complejos $z$ y $w$ de la figura, calcula $\frac{z}{w}$.
+  en: With the complex numbers $z$ and $w$ in the figure, work out $\frac{z}{w}$.
+figura:
+  grafica:
+    descripcion:
+      es: Dos flechas desde el origen del plano complejo. La punta de z está 4 a la derecha y 2 hacia
+        abajo del origen, y la de w, 1 a la derecha y 3 hacia arriba.
+      en: Two arrows from the origin of the complex plane. The tip of z is 4 to the right and 2 down from
+        the origin, and that of w, 1 to the right and 3 up.
+    x:
+    - -5
+    - 5
+    y:
+    - -5
+    - 5
+    igual: true
+    ejes:
+    - Re
+    - Im
+    vectores:
+    - hasta:
+      - 4
+      - -2
+      etiqueta: z
+      color: 1
+    - hasta:
+      - 1
+      - 3
+      etiqueta: w
+      color: 2
+respuesta:
+  valor: -1/5 - (7/5)i
+complejo: true
+pistas:
+- es: Lee primero las dos partes de cada número en los ejes.
+  en: First read the two parts of each number on the axes.
+explicacion:
+  es: En la figura, $z = 4 - 2i$ y $w = 1 + 3i$, así que $\frac{z}{w} = -\frac{1}{5} - \frac{7}{5}i$.
+  en: In the figure, $z = 4 - 2i$ and $w = 1 + 3i$, so $\frac{z}{w} = -\frac{1}{5} - \frac{7}{5}i$.

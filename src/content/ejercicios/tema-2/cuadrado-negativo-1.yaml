@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- numero-complejo
+enunciado:
+  es: Resuelve $x^2 = -25$ en los números complejos.
+  en: Solve $x^2 = -25$ in the complex numbers.
+respuesta:
+  soluciones:
+  - 5i
+  - -5i
+complejo: true
+pistas:
+- es: $5^2 = 25$. ¿Qué pasa al multiplicar $5$ por $i$ y elevar al cuadrado?
+  en: $5^2 = 25$. What happens if you multiply $5$ by $i$ and square it?
+explicacion:
+  es: $(5i)^2 = 25i^2 = -25$, y lo mismo pasa con $-5i$. Son las dos soluciones.
+  en: $(5i)^2 = 25i^2 = -25$, and the same happens with $-5i$. These are the two solutions.

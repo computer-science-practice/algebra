@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- potencias-de-i
+enunciado:
+  es: Calcula $i^{99}$.
+  en: Work out $i^{99}$.
+respuesta:
+  valor: -i
+complejo: true
+pistas:
+- es: Divide $99$ entre $4$ y mira el resto.
+  en: Divide $99$ by $4$ and look at the remainder.
+explicacion:
+  es: $99 = 4 \cdot 24 + 3$, así que el resto es $3$ y $i^{99} = i^{3} = -i$. Las [[potencias-de-i|potencias
+    de la unidad imaginaria]] se repiten de cuatro en cuatro.
+  en: $99 = 4 \cdot 24 + 3$, so the remainder is $3$ and $i^{99} = i^{3} = -i$. The [[potencias-de-i|powers
+    of the imaginary unit]] repeat every four.

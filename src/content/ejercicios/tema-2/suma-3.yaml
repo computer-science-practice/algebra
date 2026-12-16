@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-binomica
+enunciado:
+  es: Calcula $(5 + 2i) - (1 + 7i)$.
+  en: Work out $(5 + 2i) - (1 + 7i)$.
+respuesta:
+  valor: 4 - 5i
+complejo: true
+forma: binomica
+pistas:
+- es: Junta las partes reales por un lado y las imaginarias por otro.
+  en: Put the real parts together on one side and the imaginary parts on the other.
+explicacion:
+  es: La parte real es $5 - 1 = 4$, y la imaginaria, $2 - 7 = -5$. El resultado, en [[forma-binomica|forma
+    binómica]], es $4 - 5i$.
+  en: The real part is $5 - 1 = 4$, and the imaginary part, $2 - 7 = -5$. The result, in [[forma-binomica|rectangular
+    form]], is $4 - 5i$.

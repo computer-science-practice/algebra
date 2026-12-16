@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- potencias-de-i
+enunciado:
+  es: Simplifica $i^{5} + i^{10} + i^{15}$.
+  en: Simplify $i^{5} + i^{10} + i^{15}$.
+respuesta:
+  valor: '-1'
+complejo: true
+forma: binomica
+pistas:
+- es: Calcula cada potencia con el resto de dividir el exponente entre $4$.
+  en: Find each power from the remainder of the exponent divided by $4$.
+explicacion:
+  es: $i^{5} = i, i^{10} = -1, i^{15} = -i$. Al sustituir estas [[potencias-de-i|potencias]], queda $-1$.
+  en: $i^{5} = i, i^{10} = -1, i^{15} = -i$. Replacing these [[potencias-de-i|powers]] gives $-1$.

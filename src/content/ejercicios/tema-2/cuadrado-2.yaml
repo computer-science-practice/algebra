@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- numero-complejo
+enunciado:
+  es: Calcula $(4 - i)^2$.
+  en: Work out $(4 - i)^2$.
+respuesta:
+  valor: 15 - 8i
+complejo: true
+forma: binomica
+pistas:
+- es: 'Es el cuadrado de un binomio: tiene tres términos.'
+  en: 'It is the square of a binomial: it has three terms.'
+explicacion:
+  es: $(4 - i)^2 = 16 - 8i + i^2$. Con $i^2 = -1$ queda $15 - 8i$.
+  en: $(4 - i)^2 = 16 - 8i + i^2$. With $i^2 = -1$ this is $15 - 8i$.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conjugado
+- plano-complejo
+enunciado:
+  es: En el plano complejo, ¿cómo se llega de $z$ a su conjugado?
+  en: In the complex plane, how do you get from $z$ to its conjugate?
+opciones:
+- texto:
+    es: Con una simetría respecto al eje imaginario
+    en: By a reflection in the imaginary axis
+  porque:
+    es: Eso cambia la parte real.
+    en: That changes the real part.
+- texto:
+    es: Con un giro de un cuarto de vuelta
+    en: By a quarter-turn rotation
+  porque:
+    es: Un giro así cambia en general las dos partes.
+    en: Such a rotation generally changes both parts.
+- texto:
+    es: Con una simetría respecto al origen
+    en: By a reflection through the origin
+  porque:
+    es: Eso da el opuesto, $-z$.
+    en: That gives the opposite, $-z$.
+- texto:
+    es: Con una simetría respecto al eje real
+    en: By a reflection in the real axis
+  correcta: true
+  porque:
+    es: Cambia el signo de la segunda coordenada.
+    en: The sign of the second coordinate changes.
+pistas:
+- es: El punto $(a, b)$ pasa a $(a, -b)$.
+  en: The point $(a, b)$ goes to $(a, -b)$.
+explicacion:
+  es: 'El [[conjugado|conjugado]] de $a + bi$ es $a - bi$: misma parte real y la imaginaria, con el signo
+    cambiado. Es el reflejo en el eje horizontal.'
+  en: 'The [[conjugado|conjugate]] of $a + bi$ is $a - bi$: the same real part and the imaginary part
+    with its sign changed. It is the reflection in the horizontal axis.'

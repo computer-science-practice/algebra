@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- raices-conjugadas
+enunciado:
+  es: El número $i$ es raíz de $x^2 - (1 + i)x + i$. ¿Se puede afirmar, sin más cuentas, que $-i$ también
+    lo es?
+  en: The number $i$ is a root of $x^2 - (1 + i)x + i$. Can we say, with no more calculations, that $-i$
+    is one too?
+opciones:
+- texto:
+    es: Sí, porque las raíces van siempre por parejas
+    en: Yes, because roots always come in pairs
+  porque:
+    es: Solo con coeficientes reales.
+    en: Only with real coefficients.
+- texto:
+    es: No, porque $i$ no tiene conjugado
+    en: No, because $i$ has no conjugate
+  porque:
+    es: 'Sí lo tiene: es $-i$.'
+    en: 'It does: it is $-i$.'
+- texto:
+    es: No, porque hay coeficientes que no son reales
+    en: No, because some coefficients are not real
+  correcta: true
+  porque:
+    es: Las raíces son $i$ y $1$.
+    en: The roots are $i$ and $1$.
+- texto:
+    es: Sí, porque el grado del polinomio es par
+    en: Yes, because the degree of the polynomial is even
+  porque:
+    es: El grado no lo asegura.
+    en: The degree does not guarantee it.
+pistas:
+- es: Mira los coeficientes.
+  en: Look at the coefficients.
+explicacion:
+  es: El resultado de las [[raices-conjugadas|raíces conjugadas]] pide coeficientes reales. Aquí no lo
+    son, y de hecho el polinomio es $(x - 1)(x - i)$.
+  en: The result on [[raices-conjugadas|conjugate roots]] needs real coefficients. Here they are not,
+    and in fact the polynomial is $(x - 1)(x - i)$.

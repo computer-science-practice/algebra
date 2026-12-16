@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-complejo
+- raices-conjugadas
+enunciado:
+  es: Resuelve $x^2 - 4x + 29 = 0$ en los números complejos.
+  en: Solve $x^2 - 4x + 29 = 0$ in the complex numbers.
+respuesta:
+  soluciones:
+  - 2 + 5i
+  - 2 - 5i
+complejo: true
+pistas:
+- es: Usa la fórmula de siempre. El discriminante sale negativo.
+  en: Use the usual formula. The discriminant is negative.
+- es: $\sqrt{-100} = 10i$.
+  en: $\sqrt{-100} = 10i$.
+explicacion:
+  es: El discriminante es $-100$, y las soluciones, $\frac{4 \pm 10i}{2}$, es decir, $2 + 5i$ y $2 - 5i$.
+    Como los coeficientes son reales, son [[raices-conjugadas|conjugadas]].
+  en: The discriminant is $-100$, and the solutions are $\frac{4 \pm 10i}{2}$, that is, $2 + 5i$ and $2
+    - 5i$. Since the coefficients are real, they are [[raices-conjugadas|conjugates]].

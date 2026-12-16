@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-complejos
+- conjugado
+enunciado:
+  es: Escribe $\frac{2 - 3i}{4 + i}$ en forma binómica.
+  en: Write $\frac{2 - 3i}{4 + i}$ in rectangular form.
+respuesta:
+  valor: 5/17 - (14/17)i
+complejo: true
+forma: binomica
+pistas:
+- es: Multiplica arriba y abajo por el conjugado del denominador.
+  en: Multiply top and bottom by the conjugate of the denominator.
+- es: Abajo queda $17$.
+  en: The bottom becomes $17$.
+explicacion:
+  es: $\frac{2 - 3i}{4 + i} = \frac{(2 - 3i)(4 - i)}{(4 + i)(4 - i)} = \frac{5 - 14i}{17} = \frac{5}{17}
+    - \frac{14}{17}i$. Es la [[division-de-complejos|división con el conjugado]].
+  en: $\frac{2 - 3i}{4 + i} = \frac{(2 - 3i)(4 - i)}{(4 + i)(4 - i)} = \frac{5 - 14i}{17} = \frac{5}{17}
+    - \frac{14}{17}i$. This is the [[division-de-complejos|division with the conjugate]].

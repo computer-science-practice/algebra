@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- potencias-de-i
+enunciado:
+  es: Calcula $i^{30}$.
+  en: Work out $i^{30}$.
+respuesta:
+  valor: '-1'
+complejo: true
+pistas:
+- es: Divide $30$ entre $4$ y mira el resto.
+  en: Divide $30$ by $4$ and look at the remainder.
+explicacion:
+  es: $30 = 4 \cdot 7 + 2$, así que el resto es $2$ y $i^{30} = i^{2} = -1$. Las [[potencias-de-i|potencias
+    de la unidad imaginaria]] se repiten de cuatro en cuatro.
+  en: $30 = 4 \cdot 7 + 2$, so the remainder is $2$ and $i^{30} = i^{2} = -1$. The [[potencias-de-i|powers
+    of the imaginary unit]] repeat every four.

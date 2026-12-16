@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-complejos
+enunciado:
+  es: Resuelve la ecuación $(2 - i)z + 1 + 3i = 4 + 4i$.
+  en: Solve the equation $(2 - i)z + 1 + 3i = 4 + 4i$.
+respuesta:
+  valor: 1 + i
+complejo: true
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: 'Despeja $z$: pasa el término sin $z$ al otro lado.'
+  en: 'Isolate $z$: move the term without $z$ to the other side.'
+- es: Divide entre $2 - i$ con el conjugado.
+  en: Divide by $2 - i$ using the conjugate.
+explicacion:
+  es: Al despejar queda $z = \frac{3 + i}{2 - i} = \frac{5 + 5i}{5} = 1 + i$, con una [[division-de-complejos|división
+    de complejos]].
+  en: Isolating gives $z = \frac{3 + i}{2 - i} = \frac{5 + 5i}{5} = 1 + i$, by a [[division-de-complejos|division
+    of complex numbers]].

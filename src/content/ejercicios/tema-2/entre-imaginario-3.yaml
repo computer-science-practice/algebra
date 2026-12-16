@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- division-de-complejos
+enunciado:
+  es: Escribe $\frac{-8}{4i}$ en forma binómica.
+  en: Write $\frac{-8}{4i}$ in rectangular form.
+respuesta:
+  valor: 2i
+complejo: true
+forma: binomica
+pistas:
+- es: $\frac{1}{i} = -i$.
+  en: $\frac{1}{i} = -i$.
+explicacion:
+  es: $\frac{-8}{4i} = -2 \cdot \frac{1}{i} = -2 \cdot (-i) = 2i$.
+  en: $\frac{-8}{4i} = -2 \cdot \frac{1}{i} = -2 \cdot (-i) = 2i$.

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- potencias-de-i
+enunciado:
+  es: Simplifica $2i^{7} + 5i^{12} - i^{33}$.
+  en: Simplify $2i^{7} + 5i^{12} - i^{33}$.
+respuesta:
+  valor: 5 - 3i
+complejo: true
+forma: binomica
+pistas:
+- es: Calcula cada potencia con el resto de dividir el exponente entre $4$.
+  en: Find each power from the remainder of the exponent divided by $4$.
+explicacion:
+  es: $i^{7} = -i, i^{12} = 1, i^{33} = i$. Al sustituir estas [[potencias-de-i|potencias]], queda $5
+    - 3i$.
+  en: $i^{7} = -i, i^{12} = 1, i^{33} = i$. Replacing these [[potencias-de-i|powers]] gives $5 - 3i$.

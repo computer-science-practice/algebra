@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-binomica
+- numero-complejo
+enunciado:
+  es: Calcula $(1 - i)^2 (3 + i)$ y escríbelo en forma binómica.
+  en: Work out $(1 - i)^2 (3 + i)$ and write it in rectangular form.
+respuesta:
+  valor: 2 - 6i
+complejo: true
+forma: binomica
+pistas:
+- es: Primero las potencias, los productos y los cocientes; las sumas, al final.
+  en: Powers, products and quotients first; sums at the end.
+explicacion:
+  es: Queda $-2i (3 + i) = 2 - 6i$.
+  en: It becomes $-2i (3 + i) = 2 - 6i$.

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-complejo
+- raices-conjugadas
+enunciado:
+  es: Resuelve $x^2 - 8x + 25 = 0$ en los números complejos.
+  en: Solve $x^2 - 8x + 25 = 0$ in the complex numbers.
+respuesta:
+  soluciones:
+  - 4 + 3i
+  - 4 - 3i
+complejo: true
+pistas:
+- es: Usa la fórmula de siempre. El discriminante sale negativo.
+  en: Use the usual formula. The discriminant is negative.
+- es: $\sqrt{-36} = 6i$.
+  en: $\sqrt{-36} = 6i$.
+explicacion:
+  es: El discriminante es $-36$, y las soluciones, $\frac{8 \pm 6i}{2}$, es decir, $4 + 3i$ y $4 - 3i$.
+    Como los coeficientes son reales, son [[raices-conjugadas|conjugadas]].
+  en: The discriminant is $-36$, and the solutions are $\frac{8 \pm 6i}{2}$, that is, $4 + 3i$ and $4
+    - 3i$. Since the coefficients are real, they are [[raices-conjugadas|conjugates]].

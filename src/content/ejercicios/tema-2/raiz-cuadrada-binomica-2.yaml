@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- forma-binomica
+- modulo-de-un-complejo
+enunciado:
+  es: Encuentra las dos soluciones de $z^2 = 5 - 12i$, con $z = a + bi$.
+  en: Find the two solutions of $z^2 = 5 - 12i$, with $z = a + bi$.
+respuesta:
+  soluciones:
+  - 3 - 2i
+  - -3 + 2i
+complejo: true
+pistas:
+- es: Al igualar las partes, $a^2 - b^2 = 5$ y $2ab = -12$.
+  en: Matching the parts, $a^2 - b^2 = 5$ and $2ab = -12$.
+- es: Además, $a^2 + b^2 = |z|^2 = |5 - 12i| = 13$.
+  en: Also, $a^2 + b^2 = |z|^2 = |5 - 12i| = 13$.
+explicacion:
+  es: 'De $a^2 - b^2 = 5$ y $a^2 + b^2 = 13$ (por el [[modulo-de-un-complejo|módulo]]) sale $a^2 = 9$
+    y $b^2 = 4$. Como $2ab = -12$, los signos de $a$ y $b$ son distintos: $3 - 2i$ y $-3 + 2i$.'
+  en: 'From $a^2 - b^2 = 5$ and $a^2 + b^2 = 13$ (by the [[modulo-de-un-complejo|modulus]]) we get $a^2
+    = 9$ and $b^2 = 4$. Since $2ab = -12$, the signs of $a$ and $b$ are different: $3 - 2i$ and $-3 +
+    2i$.'

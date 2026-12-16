@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-complejos
+- conjugado
+enunciado:
+  es: Escribe $\frac{2 + 3i}{1 + i}$ en forma binómica.
+  en: Write $\frac{2 + 3i}{1 + i}$ in rectangular form.
+respuesta:
+  valor: 5/2 + (1/2)i
+complejo: true
+forma: binomica
+pistas:
+- es: Multiplica arriba y abajo por el conjugado del denominador.
+  en: Multiply top and bottom by the conjugate of the denominator.
+- es: Abajo queda $2$.
+  en: The bottom becomes $2$.
+explicacion:
+  es: $\frac{2 + 3i}{1 + i} = \frac{(2 + 3i)(1 - i)}{(1 + i)(1 - i)} = \frac{5 + i}{2} = \frac{5}{2} +
+    \frac{1}{2}i$. Es la [[division-de-complejos|división con el conjugado]].
+  en: $\frac{2 + 3i}{1 + i} = \frac{(2 + 3i)(1 - i)}{(1 + i)(1 - i)} = \frac{5 + i}{2} = \frac{5}{2} +
+    \frac{1}{2}i$. This is the [[division-de-complejos|division with the conjugate]].

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-fundamental-del-algebra
+- numero-complejo
+enunciado:
+  es: Encuentra las cuatro soluciones complejas de $x^4 + 17x^2 + 16 = 0$.
+  en: Find the four complex solutions of $x^4 + 17x^2 + 16 = 0$.
+respuesta:
+  soluciones:
+  - 1i
+  - -1i
+  - 4i
+  - -4i
+complejo: true
+pistas:
+- es: Cambia $x^2$ por $t$ y resuelve la ecuación de segundo grado.
+  en: Replace $x^2$ with $t$ and solve the quadratic equation.
+- es: Un valor negativo de $t$ también da dos soluciones.
+  en: A negative value of $t$ also gives two solutions.
+explicacion:
+  es: Con $t = x^2$ sale $t = -1$ o $t = -16$. De $x^2 = -1$ salen $1i$ y $-1i$; de $x^2 = -16$, $4i$
+    y $-4i$.
+  en: With $t = x^2$ we get $t = -1$ or $t = -16$. From $x^2 = -1$ we get $1i$ and $-1i$; from $x^2 =
+    -16$, $4i$ and $-4i$.

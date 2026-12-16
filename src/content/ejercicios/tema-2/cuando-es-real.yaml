@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- conjugado
+enunciado:
+  es: ¿Cuál de estas operaciones da un número real para **cualquier** complejo $z$?
+  en: Which of these operations gives a real number for **any** complex number $z$?
+opciones:
+- texto:
+    es: El cuadrado $z^2$
+    en: The square $z^2$
+  porque:
+    es: $(1 + i)^2 = 2i$ no es real.
+    en: $(1 + i)^2 = 2i$ is not real.
+- texto:
+    es: La suma $z + \bar{z}$
+    en: The sum $z + \bar{z}$
+  correcta: true
+  porque:
+    es: Vale $2a$, el doble de la parte real.
+    en: It is $2a$, twice the real part.
+- texto:
+    es: El producto $i \cdot z$
+    en: The product $i \cdot z$
+  porque:
+    es: Con $z = 1$ da $i$.
+    en: With $z = 1$ it gives $i$.
+- texto:
+    es: La resta $z - \bar{z}$
+    en: The difference $z - \bar{z}$
+  porque:
+    es: Vale $2bi$.
+    en: It is $2bi$.
+pistas:
+- es: Escribe $z = a + bi$ y opera.
+  en: Write $z = a + bi$ and operate.
+explicacion:
+  es: '$(a + bi) + (a - bi) = 2a$: al sumar un número y su [[conjugado|conjugado]], las partes imaginarias
+    se van.'
+  en: '$(a + bi) + (a - bi) = 2a$: when a number and its [[conjugado|conjugate]] are added, the imaginary
+    parts cancel.'

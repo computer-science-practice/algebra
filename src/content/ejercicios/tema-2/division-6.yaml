@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-complejos
+- conjugado
+enunciado:
+  es: Escribe $\frac{-6 + 2i}{2 + 4i}$ en forma binómica.
+  en: Write $\frac{-6 + 2i}{2 + 4i}$ in rectangular form.
+respuesta:
+  valor: -1/5 + (7/5)i
+complejo: true
+forma: binomica
+pistas:
+- es: Multiplica arriba y abajo por el conjugado del denominador.
+  en: Multiply top and bottom by the conjugate of the denominator.
+- es: Abajo queda $20$.
+  en: The bottom becomes $20$.
+explicacion:
+  es: $\frac{-6 + 2i}{2 + 4i} = \frac{(-6 + 2i)(2 - 4i)}{(2 + 4i)(2 - 4i)} = \frac{-4 + 28i}{20} = -\frac{1}{5}
+    + \frac{7}{5}i$. Es la [[division-de-complejos|división con el conjugado]].
+  en: $\frac{-6 + 2i}{2 + 4i} = \frac{(-6 + 2i)(2 - 4i)}{(2 + 4i)(2 - 4i)} = \frac{-4 + 28i}{20} = -\frac{1}{5}
+    + \frac{7}{5}i$. This is the [[division-de-complejos|division with the conjugate]].

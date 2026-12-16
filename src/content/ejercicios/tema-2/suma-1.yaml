@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-binomica
+enunciado:
+  es: Calcula $(4 - 3i) + (2 + 5i)$.
+  en: Work out $(4 - 3i) + (2 + 5i)$.
+respuesta:
+  valor: 6 + 2i
+complejo: true
+forma: binomica
+pistas:
+- es: Junta las partes reales por un lado y las imaginarias por otro.
+  en: Put the real parts together on one side and the imaginary parts on the other.
+explicacion:
+  es: La parte real es $4 + 2 = 6$, y la imaginaria, $-3 + 5 = 2$. El resultado, en [[forma-binomica|forma
+    binómica]], es $6 + 2i$.
+  en: The real part is $4 + 2 = 6$, and the imaginary part, $-3 + 5 = 2$. The result, in [[forma-binomica|rectangular
+    form]], is $6 + 2i$.

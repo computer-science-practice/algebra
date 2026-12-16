@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-complejos
+enunciado:
+  es: Resuelve la ecuación $iz + 3 + 2i = -2 + 6i$.
+  en: Solve the equation $iz + 3 + 2i = -2 + 6i$.
+respuesta:
+  valor: 4 + 5i
+complejo: true
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: 'Despeja $z$: pasa el término sin $z$ al otro lado.'
+  en: 'Isolate $z$: move the term without $z$ to the other side.'
+- es: Divide entre $i$ con el conjugado.
+  en: Divide by $i$ using the conjugate.
+explicacion:
+  es: Al despejar queda $z = \frac{-5 + 4i}{i} = \frac{4 + 5i}{1} = 4 + 5i$, con una [[division-de-complejos|división
+    de complejos]].
+  en: Isolating gives $z = \frac{-5 + 4i}{i} = \frac{4 + 5i}{1} = 4 + 5i$, by a [[division-de-complejos|division
+    of complex numbers]].

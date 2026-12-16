@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- forma-binomica
+- modulo-de-un-complejo
+enunciado:
+  es: Encuentra las dos soluciones de $z^2 = -15 + 8i$, con $z = a + bi$.
+  en: Find the two solutions of $z^2 = -15 + 8i$, with $z = a + bi$.
+respuesta:
+  soluciones:
+  - 1 + 4i
+  - -1 - 4i
+complejo: true
+pistas:
+- es: Al igualar las partes, $a^2 - b^2 = -15$ y $2ab = 8$.
+  en: Matching the parts, $a^2 - b^2 = -15$ and $2ab = 8$.
+- es: Además, $a^2 + b^2 = |z|^2 = |-15 + 8i| = 17$.
+  en: Also, $a^2 + b^2 = |z|^2 = |-15 + 8i| = 17$.
+explicacion:
+  es: 'De $a^2 - b^2 = -15$ y $a^2 + b^2 = 17$ (por el [[modulo-de-un-complejo|módulo]]) sale $a^2 = 1$
+    y $b^2 = 16$. Como $2ab = 8$, los signos de $a$ y $b$ son iguales: $1 + 4i$ y $-1 - 4i$.'
+  en: 'From $a^2 - b^2 = -15$ and $a^2 + b^2 = 17$ (by the [[modulo-de-un-complejo|modulus]]) we get $a^2
+    = 1$ and $b^2 = 16$. Since $2ab = 8$, the signs of $a$ and $b$ are equal: $1 + 4i$ and $-1 - 4i$.'

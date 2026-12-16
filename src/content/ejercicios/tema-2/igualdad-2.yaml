@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-binomica
+enunciado:
+  es: Encuentra los números reales $x$ e $y$ que cumplen $(3x + 2) + (-y + 4)i = -4 + i$. Escribe $(x,
+    y)$.
+  en: Find the real numbers $x$ and $y$ such that $(3x + 2) + (-y + 4)i = -4 + i$. Write $(x, y)$.
+respuesta:
+  punto:
+  - '-2'
+  - '3'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Iguala por separado las partes reales y las imaginarias.
+  en: Match the real parts and the imaginary parts separately.
+explicacion:
+  es: Las partes reales dan $3x + 2 = -4$, y $x = -2$. Las imaginarias, $-y + 4 = 1$, e $y = 3$.
+  en: The real parts give $3x + 2 = -4$, so $x = -2$. The imaginary parts give $-y + 4 = 1$, so $y = 3$.

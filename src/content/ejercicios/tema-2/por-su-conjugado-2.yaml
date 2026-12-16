@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- conjugado
+- modulo-de-un-complejo
+enunciado:
+  es: Si $z = -2 + 6i$, calcula $z \cdot \bar{z}$.
+  en: If $z = -2 + 6i$, work out $z \cdot \bar{z}$.
+respuesta:
+  valor: '40'
+pistas:
+- es: 'El resultado es un número real: $a^2 + b^2$.'
+  en: 'The result is a real number: $a^2 + b^2$.'
+explicacion:
+  es: $z \cdot \bar{z} = (-2 + 6i)(-2 - 6i) = (-2)^2 + 6^2 = 40$. Es el cuadrado del [[modulo-de-un-complejo|módulo]].
+  en: $z \cdot \bar{z} = (-2 + 6i)(-2 - 6i) = (-2)^2 + 6^2 = 40$. It is the square of the [[modulo-de-un-complejo|modulus]].

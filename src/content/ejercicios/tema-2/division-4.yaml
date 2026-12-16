@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-complejos
+- conjugado
+enunciado:
+  es: Escribe $\frac{4 + 2i}{1 - 3i}$ en forma binómica.
+  en: Write $\frac{4 + 2i}{1 - 3i}$ in rectangular form.
+respuesta:
+  valor: -1/5 + (7/5)i
+complejo: true
+forma: binomica
+pistas:
+- es: Multiplica arriba y abajo por el conjugado del denominador.
+  en: Multiply top and bottom by the conjugate of the denominator.
+- es: Abajo queda $10$.
+  en: The bottom becomes $10$.
+explicacion:
+  es: $\frac{4 + 2i}{1 - 3i} = \frac{(4 + 2i)(1 + 3i)}{(1 - 3i)(1 + 3i)} = \frac{-2 + 14i}{10} = -\frac{1}{5}
+    + \frac{7}{5}i$. Es la [[division-de-complejos|división con el conjugado]].
+  en: $\frac{4 + 2i}{1 - 3i} = \frac{(4 + 2i)(1 + 3i)}{(1 - 3i)(1 + 3i)} = \frac{-2 + 14i}{10} = -\frac{1}{5}
+    + \frac{7}{5}i$. This is the [[division-de-complejos|division with the conjugate]].

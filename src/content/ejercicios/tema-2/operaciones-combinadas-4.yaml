@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-binomica
+- numero-complejo
+enunciado:
+  es: Calcula $(3 - 2i)(1 + i) - 5i^3$ y escríbelo en forma binómica.
+  en: Work out $(3 - 2i)(1 + i) - 5i^3$ and write it in rectangular form.
+respuesta:
+  valor: 5 + 6i
+complejo: true
+forma: binomica
+pistas:
+- es: Primero las potencias, los productos y los cocientes; las sumas, al final.
+  en: Powers, products and quotients first; sums at the end.
+explicacion:
+  es: Queda $(5 + i) + 5i = 5 + 6i$.
+  en: It becomes $(5 + i) + 5i = 5 + 6i$.

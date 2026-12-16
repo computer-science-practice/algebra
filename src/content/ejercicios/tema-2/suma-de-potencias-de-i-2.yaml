@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- potencias-de-i
+enunciado:
+  es: Simplifica $3i^{21} - 2i^{42}$.
+  en: Simplify $3i^{21} - 2i^{42}$.
+respuesta:
+  valor: 2 + 3i
+complejo: true
+forma: binomica
+pistas:
+- es: Calcula cada potencia con el resto de dividir el exponente entre $4$.
+  en: Find each power from the remainder of the exponent divided by $4$.
+explicacion:
+  es: $i^{21} = i, i^{42} = -1$. Al sustituir estas [[potencias-de-i|potencias]], queda $2 + 3i$.
+  en: $i^{21} = i, i^{42} = -1$. Replacing these [[potencias-de-i|powers]] gives $2 + 3i$.

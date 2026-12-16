@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- forma-binomica
+enunciado:
+  es: Encuentra los números reales $x$ e $y$ que cumplen $(2x + 1) + (y + 3)i = 9 + i$. Escribe $(x, y)$.
+  en: Find the real numbers $x$ and $y$ such that $(2x + 1) + (y + 3)i = 9 + i$. Write $(x, y)$.
+respuesta:
+  punto:
+  - '4'
+  - '-2'
+etiqueta:
+  es: $(x, y) =$
+  en: $(x, y) =$
+pistas:
+- es: Iguala por separado las partes reales y las imaginarias.
+  en: Match the real parts and the imaginary parts separately.
+explicacion:
+  es: Las partes reales dan $2x + 1 = 9$, y $x = 4$. Las imaginarias, $y + 3 = 1$, e $y = -2$.
+  en: The real parts give $2x + 1 = 9$, so $x = 4$. The imaginary parts give $y + 3 = 1$, so $y = -2$.

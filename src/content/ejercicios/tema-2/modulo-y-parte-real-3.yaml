@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- modulo-de-un-complejo
+enunciado:
+  es: Encuentra todos los complejos $z$ con $|z| = 10$ y $z + \bar{z} = 12$.
+  en: Find all the complex numbers $z$ with $|z| = 10$ and $z + \bar{z} = 12$.
+respuesta:
+  soluciones:
+  - 6 + 8i
+  - 6 - 8i
+complejo: true
+pistas:
+- es: $z + \bar{z}$ es el doble de la parte real.
+  en: $z + \bar{z}$ is twice the real part.
+- es: 'Con la parte real y el módulo se calcula la imaginaria: hay dos posibilidades.'
+  en: 'The real part and the modulus give the imaginary part: there are two options.'
+explicacion:
+  es: $z + \bar{z} = 2a = 12$ da $a = 6$. Por el [[modulo-de-un-complejo|módulo]], $b^2 = 100 - 36 = 64$,
+    y $b = \pm 8$. Son $6 + 8i$ y $6 - 8i$.
+  en: $z + \bar{z} = 2a = 12$ gives $a = 6$. By the [[modulo-de-un-complejo|modulus]], $b^2 = 100 - 36
+    = 64$, and $b = \pm 8$. They are $6 + 8i$ and $6 - 8i$.

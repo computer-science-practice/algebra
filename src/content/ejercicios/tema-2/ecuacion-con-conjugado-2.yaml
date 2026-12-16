@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- conjugado
+- forma-binomica
+enunciado:
+  es: Encuentra el número complejo $z$ que cumple $z - 2\bar{z} = 3 + 6i$.
+  en: Find the complex number $z$ such that $z - 2\bar{z} = 3 + 6i$.
+respuesta:
+  valor: -3 + 2i
+complejo: true
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Escribe $z = a + bi$, con $a$ y $b$ reales.
+  en: Write $z = a + bi$, with $a$ and $b$ real.
+- es: Iguala las partes reales y las imaginarias.
+  en: Match the real parts and the imaginary parts.
+explicacion:
+  es: Con $z = a + bi$ y su [[conjugado|conjugado]], el lado izquierdo es $-a + (3b)i$. Al igualar, $a
+    = -3$ y $b = 2$, así que $z = -3 + 2i$.
+  en: With $z = a + bi$ and its [[conjugado|conjugate]], the left-hand side is $-a + (3b)i$. Matching,
+    $a = -3$ and $b = 2$, so $z = -3 + 2i$.

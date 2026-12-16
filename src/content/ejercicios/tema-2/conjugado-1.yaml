@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- conjugado
+enunciado:
+  es: Escribe el conjugado de $6 - 5i$.
+  en: Write the conjugate of $6 - 5i$.
+respuesta:
+  valor: 6 + 5i
+complejo: true
+pistas:
+- es: Solo cambia el signo de la parte imaginaria.
+  en: Only the sign of the imaginary part changes.
+explicacion:
+  es: 'La parte real, $6$, se queda igual y la imaginaria pasa de $-5$ a $5$: el [[conjugado|conjugado]]
+    es $6 + 5i$.'
+  en: 'The real part, $6$, stays the same and the imaginary part goes from $-5$ to $5$: the [[conjugado|conjugate]]
+    is $6 + 5i$.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-complejos
+- conjugado
+enunciado:
+  es: Escribe $\frac{7 + 4i}{2 - i}$ en forma binómica.
+  en: Write $\frac{7 + 4i}{2 - i}$ in rectangular form.
+respuesta:
+  valor: 2 + 3i
+complejo: true
+forma: binomica
+pistas:
+- es: Multiplica arriba y abajo por el conjugado del denominador.
+  en: Multiply top and bottom by the conjugate of the denominator.
+- es: Abajo queda $5$.
+  en: The bottom becomes $5$.
+explicacion:
+  es: $\frac{7 + 4i}{2 - i} = \frac{(7 + 4i)(2 + i)}{(2 - i)(2 + i)} = \frac{10 + 15i}{5} = 2 + 3i$. Es
+    la [[division-de-complejos|división con el conjugado]].
+  en: $\frac{7 + 4i}{2 - i} = \frac{(7 + 4i)(2 + i)}{(2 - i)(2 + i)} = \frac{10 + 15i}{5} = 2 + 3i$. This
+    is the [[division-de-complejos|division with the conjugate]].

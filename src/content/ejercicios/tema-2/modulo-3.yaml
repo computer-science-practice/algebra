@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- modulo-de-un-complejo
+enunciado:
+  es: Calcula $|2 - i|$.
+  en: Work out $|2 - i|$.
+respuesta:
+  valor: raiz(5)
+pistas:
+- es: 'Es la distancia al origen: usa las dos partes, sin la $i$.'
+  en: 'It is the distance to the origin: use the two parts, without the $i$.'
+explicacion:
+  es: El [[modulo-de-un-complejo|módulo]] es $\sqrt{2^2 + (-1)^2} = \sqrt{5}$.
+  en: The [[modulo-de-un-complejo|modulus]] is $\sqrt{2^2 + (-1)^2} = \sqrt{5}$.

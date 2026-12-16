@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- division-de-complejos
+enunciado:
+  es: Escribe $\frac{5}{-i}$ en forma binómica.
+  en: Write $\frac{5}{-i}$ in rectangular form.
+respuesta:
+  valor: 5i
+complejo: true
+forma: binomica
+pistas:
+- es: $\frac{1}{i} = -i$.
+  en: $\frac{1}{i} = -i$.
+explicacion:
+  es: $\frac{5}{-i} = -5 \cdot \frac{1}{i} = -5 \cdot (-i) = 5i$.
+  en: $\frac{5}{-i} = -5 \cdot \frac{1}{i} = -5 \cdot (-i) = 5i$.

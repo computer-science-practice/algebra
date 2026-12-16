@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- conjugado
+- forma-binomica
+enunciado:
+  es: Encuentra el número complejo $z$ que cumple $3z + \bar{z} = 8 - 2i$.
+  en: Find the complex number $z$ such that $3z + \bar{z} = 8 - 2i$.
+respuesta:
+  valor: 2 - i
+complejo: true
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Escribe $z = a + bi$, con $a$ y $b$ reales.
+  en: Write $z = a + bi$, with $a$ and $b$ real.
+- es: Iguala las partes reales y las imaginarias.
+  en: Match the real parts and the imaginary parts.
+explicacion:
+  es: Con $z = a + bi$ y su [[conjugado|conjugado]], el lado izquierdo es $4a + (2b)i$. Al igualar, $a
+    = 2$ y $b = -1$, así que $z = 2 - i$.
+  en: With $z = a + bi$ and its [[conjugado|conjugate]], the left-hand side is $4a + (2b)i$. Matching,
+    $a = 2$ and $b = -1$, so $z = 2 - i$.

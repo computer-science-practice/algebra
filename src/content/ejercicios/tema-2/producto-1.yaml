@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- numero-complejo
+- forma-binomica
+enunciado:
+  es: Calcula $(2 + 3i)(1 + 4i)$ y escríbelo en forma binómica.
+  en: Work out $(2 + 3i)(1 + 4i)$ and write it in rectangular form.
+respuesta:
+  valor: -10 + 11i
+complejo: true
+forma: binomica
+pistas:
+- es: Multiplica todo por todo y cambia $i^2$ por $-1$.
+  en: Multiply everything by everything and replace $i^2$ with $-1$.
+explicacion:
+  es: Al multiplicar sale $2 + 8i + 3i + 12i^2$. Como $i^2 = -1$, el último término vale $-12$, y queda
+    $-10 + 11i$.
+  en: Multiplying gives $2 + 8i + 3i + 12i^2$. Since $i^2 = -1$, the last term is $-12$, which leaves
+    $-10 + 11i$.

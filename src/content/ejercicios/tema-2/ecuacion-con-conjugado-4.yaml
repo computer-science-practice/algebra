@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- conjugado
+- forma-binomica
+enunciado:
+  es: Encuentra el número complejo $z$ que cumple $2z + 3\bar{z} = 15 - 4i$.
+  en: Find the complex number $z$ such that $2z + 3\bar{z} = 15 - 4i$.
+respuesta:
+  valor: 3 + 4i
+complejo: true
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Escribe $z = a + bi$, con $a$ y $b$ reales.
+  en: Write $z = a + bi$, with $a$ and $b$ real.
+- es: Iguala las partes reales y las imaginarias.
+  en: Match the real parts and the imaginary parts.
+explicacion:
+  es: Con $z = a + bi$ y su [[conjugado|conjugado]], el lado izquierdo es $5a + (-b)i$. Al igualar, $a
+    = 3$ y $b = 4$, así que $z = 3 + 4i$.
+  en: With $z = a + bi$ and its [[conjugado|conjugate]], the left-hand side is $5a + (-b)i$. Matching,
+    $a = 3$ and $b = 4$, so $z = 3 + 4i$.

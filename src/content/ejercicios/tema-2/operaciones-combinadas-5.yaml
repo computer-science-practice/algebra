@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-binomica
+- numero-complejo
+enunciado:
+  es: Calcula $\frac{(1 + i)(3 - i)}{1 - i}$ y escríbelo en forma binómica.
+  en: Work out $\frac{(1 + i)(3 - i)}{1 - i}$ and write it in rectangular form.
+respuesta:
+  valor: 1 + 3i
+complejo: true
+forma: binomica
+pistas:
+- es: Primero las potencias, los productos y los cocientes; las sumas, al final.
+  en: Powers, products and quotients first; sums at the end.
+explicacion:
+  es: Queda $\frac{4 + 2i}{1 - i} = 1 + 3i$.
+  en: It becomes $\frac{4 + 2i}{1 - i} = 1 + 3i$.

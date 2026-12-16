@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- numero-complejo
+enunciado:
+  es: Alguien calcula $\sqrt{-2} \cdot \sqrt{-8} = \sqrt{16} = 4$. ¿Qué hay de malo, si $\sqrt{-2}$ es
+    $\sqrt{2}\,i$ y $\sqrt{-8}$ es $\sqrt{8}\,i$?
+  en: Someone works out $\sqrt{-2} \cdot \sqrt{-8} = \sqrt{16} = 4$. What is wrong, if $\sqrt{-2}$ is
+    $\sqrt{2}\,i$ and $\sqrt{-8}$ is $\sqrt{8}\,i$?
+opciones:
+- texto:
+    es: 'Que las raíces no se pueden juntar así: el resultado es $-4$'
+    en: 'The roots cannot be joined like that: the result is $-4$'
+  correcta: true
+  porque:
+    es: $\sqrt{2}\,i \cdot \sqrt{8}\,i = 4i^2 = -4$.
+    en: $\sqrt{2}\,i \cdot \sqrt{8}\,i = 4i^2 = -4$.
+- texto:
+    es: 'Nada: el resultado está bien, es $4$'
+    en: 'Nothing: the result is right, it is $4$'
+  porque:
+    es: Compruébalo con $i$.
+    en: Check it with $i$.
+- texto:
+    es: 'Que falta la otra raíz: el resultado es $4$ y también $-4$'
+    en: 'The other root is missing: the result is both $4$ and $-4$'
+  porque:
+    es: Con los valores que da el enunciado solo hay un resultado.
+    en: With the values given there is only one result.
+- texto:
+    es: Que el producto de los radicandos no es $16$
+    en: The product of the numbers under the roots is not $16$
+  porque:
+    es: $(-2)(-8) = 16$ sí está bien.
+    en: $(-2)(-8) = 16$ is right.
+pistas:
+- es: Haz el producto con $\sqrt{2}\,i$ y $\sqrt{8}\,i$.
+  en: Do the product with $\sqrt{2}\,i$ and $\sqrt{8}\,i$.
+explicacion:
+  es: '$\sqrt{a} \cdot \sqrt{b} = \sqrt{ab}$ vale si $a$ y $b$ no son negativos. Con negativos, se escribe
+    cada raíz con la [[numero-complejo|unidad imaginaria]] antes de multiplicar: sale $-4$.'
+  en: '$\sqrt{a} \cdot \sqrt{b} = \sqrt{ab}$ holds if $a$ and $b$ are not negative. With negatives, write
+    each root with the [[numero-complejo|imaginary unit]] before multiplying: the result is $-4$.'

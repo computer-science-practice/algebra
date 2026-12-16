@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- division-de-complejos
+- forma-binomica
+enunciado:
+  es: ¿Para qué número real $k$ es $\frac{5 + ki}{4 + 2i}$ un imaginario puro?
+  en: For which real number $k$ is $\frac{5 + ki}{4 + 2i}$ pure imaginary?
+respuesta:
+  valor: '-10'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Haz la división con $k$ dentro y separa las dos partes.
+  en: Do the division with $k$ in it and separate the two parts.
+- es: La parte real tiene que ser $0$.
+  en: The real part must be $0$.
+explicacion:
+  es: Al multiplicar por el conjugado, el numerador es $(20 + 2k) + (4k - 10)i$, y el denominador, $20$.
+    La parte real es cero si $20 + 2k = 0$, es decir, $k = -10$. Es una [[division-de-complejos|división]]
+    con un parámetro.
+  en: Multiplying by the conjugate, the numerator is $(20 + 2k) + (4k - 10)i$, and the denominator, $20$.
+    The real part is zero if $20 + 2k = 0$, that is, $k = -10$. It is a [[division-de-complejos|division]]
+    with a parameter.

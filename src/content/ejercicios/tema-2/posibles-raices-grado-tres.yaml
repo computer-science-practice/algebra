@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- raices-conjugadas
+- teorema-fundamental-del-algebra
+enunciado:
+  es: Un polinomio de grado $3$ tiene coeficientes reales. ¿Cuáles pueden ser sus raíces?
+  en: A polynomial of degree $3$ has real coefficients. Which can be its roots?
+opciones:
+- texto:
+    es: El número $2$, junto con $1 + i$ y $1 - i$
+    en: The number $2$, together with $1 + i$ and $1 - i$
+  correcta: true
+  porque:
+    es: Una real y una pareja de conjugadas.
+    en: One real root and a pair of conjugates.
+- texto:
+    es: Los números $i$, $-i$ y $2i$
+    en: The numbers $i$, $-i$ and $2i$
+  porque:
+    es: $2i$ se queda sin su pareja, $-2i$.
+    en: $2i$ is left without its partner, $-2i$.
+- texto:
+    es: El número $2$, junto con $1 + i$ y $1 + 3i$
+    en: The number $2$, together with $1 + i$ and $1 + 3i$
+  porque:
+    es: Faltan los conjugados de las dos que no son reales.
+    en: The conjugates of the two non-real ones are missing.
+- texto:
+    es: Los números $1$, $2$ y $3 - i$
+    en: The numbers $1$, $2$ and $3 - i$
+  porque:
+    es: $3 - i$ se queda sin su pareja, $3 + i$.
+    en: $3 - i$ is left without its partner, $3 + i$.
+pistas:
+- es: Las raíces que no son reales tienen que ir por parejas.
+  en: Non-real roots must come in pairs.
+explicacion:
+  es: Con coeficientes reales, las [[raices-conjugadas|raíces no reales van por parejas de conjugadas]].
+    De tres raíces, o las tres son reales, o hay una real y una pareja.
+  en: With real coefficients, [[raices-conjugadas|non-real roots come in conjugate pairs]]. Out of three
+    roots, either all three are real, or there is one real root and a pair.

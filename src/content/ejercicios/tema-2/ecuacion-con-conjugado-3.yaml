@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- conjugado
+- forma-binomica
+enunciado:
+  es: Encuentra el número complejo $z$ que cumple $4z - \bar{z} = 3 + 15i$.
+  en: Find the complex number $z$ such that $4z - \bar{z} = 3 + 15i$.
+respuesta:
+  valor: 1 + 3i
+complejo: true
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Escribe $z = a + bi$, con $a$ y $b$ reales.
+  en: Write $z = a + bi$, with $a$ and $b$ real.
+- es: Iguala las partes reales y las imaginarias.
+  en: Match the real parts and the imaginary parts.
+explicacion:
+  es: Con $z = a + bi$ y su [[conjugado|conjugado]], el lado izquierdo es $3a + (5b)i$. Al igualar, $a
+    = 1$ y $b = 3$, así que $z = 1 + 3i$.
+  en: With $z = a + bi$ and its [[conjugado|conjugate]], the left-hand side is $3a + (5b)i$. Matching,
+    $a = 1$ and $b = 3$, so $z = 1 + 3i$.

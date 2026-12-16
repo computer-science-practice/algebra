@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-complejo
+- raices-conjugadas
+enunciado:
+  es: Resuelve $x^2 + 6x + 10 = 0$ en los números complejos.
+  en: Solve $x^2 + 6x + 10 = 0$ in the complex numbers.
+respuesta:
+  soluciones:
+  - -3 + i
+  - -3 - i
+complejo: true
+pistas:
+- es: Usa la fórmula de siempre. El discriminante sale negativo.
+  en: Use the usual formula. The discriminant is negative.
+- es: $\sqrt{-4} = 2i$.
+  en: $\sqrt{-4} = 2i$.
+explicacion:
+  es: El discriminante es $-4$, y las soluciones, $\frac{-6 \pm 2i}{2}$, es decir, $-3 + i$ y $-3 - i$.
+    Como los coeficientes son reales, son [[raices-conjugadas|conjugadas]].
+  en: The discriminant is $-4$, and the solutions are $\frac{-6 \pm 2i}{2}$, that is, $-3 + i$ and $-3
+    - i$. Since the coefficients are real, they are [[raices-conjugadas|conjugates]].

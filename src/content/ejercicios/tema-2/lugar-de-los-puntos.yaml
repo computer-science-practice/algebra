@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modulo-de-un-complejo
+- plano-complejo
+enunciado:
+  es: ¿Qué forman en el plano complejo los números que cumplen $|z - 2| = 3$?
+  en: What do the numbers that satisfy $|z - 2| = 3$ form in the complex plane?
+opciones:
+- texto:
+    es: La circunferencia de centro $-2$ y radio $3$
+    en: The circle with centre $-2$ and radius $3$
+  porque:
+    es: Esa es $|z + 2| = 3$.
+    en: That one is $|z + 2| = 3$.
+- texto:
+    es: Los dos puntos $5$ y $-1$
+    en: The two points $5$ and $-1$
+  porque:
+    es: Son solo los que están en el eje real.
+    en: Those are only the ones on the real axis.
+- texto:
+    es: La circunferencia de centro $2$ y radio $3$
+    en: The circle with centre $2$ and radius $3$
+  correcta: true
+  porque:
+    es: Son los puntos a distancia $3$ del punto $2$.
+    en: They are the points at distance $3$ from the point $2$.
+- texto:
+    es: La recta vertical que pasa por $5$
+    en: The vertical line through $5$
+  porque:
+    es: Sus puntos no están todos a la misma distancia de $2$.
+    en: Its points are not all at the same distance from $2$.
+pistas:
+- es: $|z - w|$ es la distancia entre $z$ y $w$.
+  en: $|z - w|$ is the distance between $z$ and $w$.
+explicacion:
+  es: $|z - 2|$ es la distancia de $z$ al punto $2$. Los puntos que están a distancia $3$ forman una circunferencia
+    en el [[plano-complejo|plano complejo]].
+  en: $|z - 2|$ is the distance from $z$ to the point $2$. The points at distance $3$ form a circle in
+    the [[plano-complejo|complex plane]].

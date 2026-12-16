@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-complejo
+enunciado:
+  es: Calcula $(1 + 2i)^3$.
+  en: Work out $(1 + 2i)^3$.
+respuesta:
+  valor: -11 - 2i
+complejo: true
+forma: binomica
+pistas:
+- es: Empieza por el cuadrado.
+  en: Start with the square.
+explicacion:
+  es: $(1 + 2i)^2 = -3 + 4i$, y $(1 + 2i)^3 = (-3 + 4i) \cdot (1 + 2i) = -11 - 2i$.
+  en: $(1 + 2i)^2 = -3 + 4i$, and $(1 + 2i)^3 = (-3 + 4i) \cdot (1 + 2i) = -11 - 2i$.

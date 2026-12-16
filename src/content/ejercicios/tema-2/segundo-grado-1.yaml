@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-complejo
+- raices-conjugadas
+enunciado:
+  es: Resuelve $x^2 - 2x + 5 = 0$ en los números complejos.
+  en: Solve $x^2 - 2x + 5 = 0$ in the complex numbers.
+respuesta:
+  soluciones:
+  - 1 + 2i
+  - 1 - 2i
+complejo: true
+pistas:
+- es: Usa la fórmula de siempre. El discriminante sale negativo.
+  en: Use the usual formula. The discriminant is negative.
+- es: $\sqrt{-16} = 4i$.
+  en: $\sqrt{-16} = 4i$.
+explicacion:
+  es: El discriminante es $-16$, y las soluciones, $\frac{2 \pm 4i}{2}$, es decir, $1 + 2i$ y $1 - 2i$.
+    Como los coeficientes son reales, son [[raices-conjugadas|conjugadas]].
+  en: The discriminant is $-16$, and the solutions are $\frac{2 \pm 4i}{2}$, that is, $1 + 2i$ and $1
+    - 2i$. Since the coefficients are real, they are [[raices-conjugadas|conjugates]].

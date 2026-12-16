@@ -1,0 +1,38 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- plano-complejo
+enunciado:
+  es: ¿Qué número complejo es el punto $A$?
+  en: Which complex number is the point $A$?
+figura:
+  grafica:
+    descripcion:
+      es: Plano complejo con un punto A. Desde el origen se llega a él avanzando 4 a la derecha y 1 hacia
+        abajo.
+      en: Complex plane with a point A. From the origin it is reached by moving 4 to the right and 1 down.
+    x:
+    - -5
+    - 5
+    y:
+    - -5
+    - 5
+    igual: true
+    ejes:
+    - Re
+    - Im
+    puntos:
+    - x: 4
+      y: -1
+      etiqueta: A
+respuesta:
+  valor: 4 - i
+complejo: true
+pistas:
+- es: La primera coordenada es la parte real y la segunda, la imaginaria.
+  en: The first coordinate is the real part and the second, the imaginary part.
+explicacion:
+  es: El punto $A$ tiene coordenadas $(4, -1)$. En el [[plano-complejo|plano complejo]] es el número $4
+    - i$.
+  en: The point $A$ has coordinates $(4, -1)$. In the [[plano-complejo|complex plane]] it is the number
+    $4 - i$.

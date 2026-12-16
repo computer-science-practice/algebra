@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- division-de-complejos
+- forma-binomica
+enunciado:
+  es: ¿Para qué número real $k$ es $\frac{3 + ki}{1 + 2i}$ un número real?
+  en: For which real number $k$ is $\frac{3 + ki}{1 + 2i}$ a real number?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Haz la división con $k$ dentro y separa las dos partes.
+  en: Do the division with $k$ in it and separate the two parts.
+- es: La parte imaginaria tiene que ser $0$.
+  en: The imaginary part must be $0$.
+explicacion:
+  es: Al multiplicar por el conjugado, el numerador es $(3 + 2k) + (k - 6)i$, y el denominador, $5$. La
+    parte imaginaria es cero si $k - 6 = 0$, es decir, $k = 6$. Es una [[division-de-complejos|división]]
+    con un parámetro.
+  en: Multiplying by the conjugate, the numerator is $(3 + 2k) + (k - 6)i$, and the denominator, $5$.
+    The imaginary part is zero if $k - 6 = 0$, that is, $k = 6$. It is a [[division-de-complejos|division]]
+    with a parameter.

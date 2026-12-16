@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- numero-complejo
+enunciado:
+  es: ¿Cuál de estas afirmaciones es cierta?
+  en: Which of these statements is true?
+opciones:
+- texto:
+    es: Ningún número real es un número complejo
+    en: No real number is a complex number
+  porque:
+    es: $7 = 7 + 0i$ sí lo es.
+    en: $7 = 7 + 0i$ is one.
+- texto:
+    es: Todo número real es también un número complejo
+    en: Every real number is also a complex number
+  correcta: true
+  porque:
+    es: Es $a + 0i$.
+    en: It is $a + 0i$.
+- texto:
+    es: Solo el cero es a la vez real y complejo
+    en: Only zero is both real and complex
+  porque:
+    es: Lo son todos los reales.
+    en: All the real numbers are.
+- texto:
+    es: Todo número complejo es también un número real
+    en: Every complex number is also a real number
+  porque:
+    es: $2 + i$ no es real.
+    en: $2 + i$ is not real.
+pistas:
+- es: ¿Se puede escribir $7$ como $a + bi$?
+  en: Can $7$ be written as $a + bi$?
+explicacion:
+  es: Los reales son los [[numero-complejo|complejos]] cuya parte imaginaria es $0$.
+  en: The real numbers are the [[numero-complejo|complex numbers]] whose imaginary part is $0$.

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- forma-binomica
+- modulo-de-un-complejo
+enunciado:
+  es: Encuentra las dos soluciones de $z^2 = 8 + 6i$, con $z = a + bi$.
+  en: Find the two solutions of $z^2 = 8 + 6i$, with $z = a + bi$.
+respuesta:
+  soluciones:
+  - 3 + i
+  - -3 - i
+complejo: true
+pistas:
+- es: Al igualar las partes, $a^2 - b^2 = 8$ y $2ab = 6$.
+  en: Matching the parts, $a^2 - b^2 = 8$ and $2ab = 6$.
+- es: Además, $a^2 + b^2 = |z|^2 = |8 + 6i| = 10$.
+  en: Also, $a^2 + b^2 = |z|^2 = |8 + 6i| = 10$.
+explicacion:
+  es: 'De $a^2 - b^2 = 8$ y $a^2 + b^2 = 10$ (por el [[modulo-de-un-complejo|módulo]]) sale $a^2 = 9$
+    y $b^2 = 1$. Como $2ab = 6$, los signos de $a$ y $b$ son iguales: $3 + i$ y $-3 - i$.'
+  en: 'From $a^2 - b^2 = 8$ and $a^2 + b^2 = 10$ (by the [[modulo-de-un-complejo|modulus]]) we get $a^2
+    = 9$ and $b^2 = 1$. Since $2ab = 6$, the signs of $a$ and $b$ are equal: $3 + i$ and $-3 - i$.'

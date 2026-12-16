@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-complejos
+- conjugado
+enunciado:
+  es: Escribe $\frac{1 + i}{3 + 4i}$ en forma binómica.
+  en: Write $\frac{1 + i}{3 + 4i}$ in rectangular form.
+respuesta:
+  valor: 7/25 - (1/25)i
+complejo: true
+forma: binomica
+pistas:
+- es: Multiplica arriba y abajo por el conjugado del denominador.
+  en: Multiply top and bottom by the conjugate of the denominator.
+- es: Abajo queda $25$.
+  en: The bottom becomes $25$.
+explicacion:
+  es: $\frac{1 + i}{3 + 4i} = \frac{(1 + i)(3 - 4i)}{(3 + 4i)(3 - 4i)} = \frac{7 - i}{25} = \frac{7}{25}
+    - \frac{1}{25}i$. Es la [[division-de-complejos|división con el conjugado]].
+  en: $\frac{1 + i}{3 + 4i} = \frac{(1 + i)(3 - 4i)}{(3 + 4i)(3 - 4i)} = \frac{7 - i}{25} = \frac{7}{25}
+    - \frac{1}{25}i$. This is the [[division-de-complejos|division with the conjugate]].

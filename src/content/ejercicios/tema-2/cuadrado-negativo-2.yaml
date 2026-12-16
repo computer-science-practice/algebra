@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- numero-complejo
+enunciado:
+  es: Resuelve $x^2 = -81$ en los números complejos.
+  en: Solve $x^2 = -81$ in the complex numbers.
+respuesta:
+  soluciones:
+  - 9i
+  - -9i
+complejo: true
+pistas:
+- es: $9^2 = 81$. ¿Qué pasa al multiplicar $9$ por $i$ y elevar al cuadrado?
+  en: $9^2 = 81$. What happens if you multiply $9$ by $i$ and square it?
+explicacion:
+  es: $(9i)^2 = 81i^2 = -81$, y lo mismo pasa con $-9i$. Son las dos soluciones.
+  en: $(9i)^2 = 81i^2 = -81$, and the same happens with $-9i$. These are the two solutions.

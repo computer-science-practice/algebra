@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- raices-conjugadas
+- teorema-fundamental-del-algebra
+enunciado:
+  es: El polinomio $x^3 + ax^2 + bx + c$ tiene coeficientes reales, y dos de sus raíces son $5$ y $1 +
+    i$. Encuentra $(a, b, c)$.
+  en: The polynomial $x^3 + ax^2 + bx + c$ has real coefficients, and two of its roots are $5$ and $1
+    + i$. Find $(a, b, c)$.
+respuesta:
+  punto:
+  - '-7'
+  - '12'
+  - '-10'
+etiqueta:
+  es: $(a, b, c) =$
+  en: $(a, b, c) =$
+pistas:
+- es: Falta una raíz, y se sabe cuál es.
+  en: One root is missing, and we know which one.
+- es: Multiplica primero los dos factores con raíces conjugadas.
+  en: First multiply the two factors with conjugate roots.
+explicacion:
+  es: La tercera raíz es la [[raices-conjugadas|conjugada]], $1 - i$. El polinomio es $(x - 5)(x^2 - 2x
+    + 2) = x^3 - 7x^2 + 12x - 10$.
+  en: The third root is the [[raices-conjugadas|conjugate]], $1 - i$. The polynomial is $(x - 5)(x^2 -
+    2x + 2) = x^3 - 7x^2 + 12x - 10$.

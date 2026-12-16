@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-complejo
+enunciado:
+  es: Calcula $(2 - i)^3$.
+  en: Work out $(2 - i)^3$.
+respuesta:
+  valor: 2 - 11i
+complejo: true
+forma: binomica
+pistas:
+- es: Empieza por el cuadrado.
+  en: Start with the square.
+explicacion:
+  es: $(2 - i)^2 = 3 - 4i$, y $(2 - i)^3 = (3 - 4i) \cdot (2 - i) = 2 - 11i$.
+  en: $(2 - i)^2 = 3 - 4i$, and $(2 - i)^3 = (3 - 4i) \cdot (2 - i) = 2 - 11i$.

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- division-de-complejos
+- forma-binomica
+enunciado:
+  es: ¿Para qué número real $k$ es $\frac{6 + ki}{3 + i}$ un número real?
+  en: For which real number $k$ is $\frac{6 + ki}{3 + i}$ a real number?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Haz la división con $k$ dentro y separa las dos partes.
+  en: Do the division with $k$ in it and separate the two parts.
+- es: La parte imaginaria tiene que ser $0$.
+  en: The imaginary part must be $0$.
+explicacion:
+  es: Al multiplicar por el conjugado, el numerador es $(18 + k) + (3k - 6)i$, y el denominador, $10$.
+    La parte imaginaria es cero si $3k - 6 = 0$, es decir, $k = 2$. Es una [[division-de-complejos|división]]
+    con un parámetro.
+  en: Multiplying by the conjugate, the numerator is $(18 + k) + (3k - 6)i$, and the denominator, $10$.
+    The imaginary part is zero if $3k - 6 = 0$, that is, $k = 2$. It is a [[division-de-complejos|division]]
+    with a parameter.

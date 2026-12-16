@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- raices-conjugadas
+enunciado:
+  es: Un polinomio de grado $2$ con coeficientes reales tiene la raíz $5 - 2i$. ¿Cuál es la otra?
+  en: A polynomial of degree $2$ with real coefficients has the root $5 - 2i$. What is the other one?
+opciones:
+- texto:
+    es: Su opuesto, $-5 + 2i$
+    en: Its opposite, $-5 + 2i$
+  porque:
+    es: Al cambiar las dos partes no tiene por qué ser raíz.
+    en: If both parts change, it need not be a root.
+- texto:
+    es: No se puede saber sin el polinomio
+    en: It cannot be known without the polynomial
+  porque:
+    es: Basta con saber que los coeficientes son reales.
+    en: Knowing that the coefficients are real is enough.
+- texto:
+    es: Su parte real, el número $5$
+    en: Its real part, the number $5$
+  porque:
+    es: Una raíz real no forma pareja con una que no lo es.
+    en: A real root does not pair with a non-real one.
+- texto:
+    es: Su conjugado, $5 + 2i$
+    en: Its conjugate, $5 + 2i$
+  correcta: true
+  porque:
+    es: Con coeficientes reales, las raíces van por parejas.
+    en: With real coefficients, the roots come in pairs.
+pistas:
+- es: Los coeficientes son reales.
+  en: The coefficients are real.
+explicacion:
+  es: 'Con coeficientes reales, las [[raices-conjugadas|raíces no reales van por parejas]] de conjugados:
+    la otra es $5 + 2i$.'
+  en: 'With real coefficients, [[raices-conjugadas|non-real roots come in pairs]] of conjugates: the other
+    one is $5 + 2i$.'

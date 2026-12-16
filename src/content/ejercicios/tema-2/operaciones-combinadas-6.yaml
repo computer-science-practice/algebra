@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-binomica
+- numero-complejo
+enunciado:
+  es: Calcula $\frac{2 + 4i}{1 + i} + \frac{1}{i}$ y escríbelo en forma binómica.
+  en: Work out $\frac{2 + 4i}{1 + i} + \frac{1}{i}$ and write it in rectangular form.
+respuesta:
+  valor: '3'
+complejo: true
+forma: binomica
+pistas:
+- es: Primero las potencias, los productos y los cocientes; las sumas, al final.
+  en: Powers, products and quotients first; sums at the end.
+explicacion:
+  es: Queda $(3 + i) - i = 3$.
+  en: It becomes $(3 + i) - i = 3$.

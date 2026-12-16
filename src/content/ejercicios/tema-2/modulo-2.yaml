@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- modulo-de-un-complejo
+enunciado:
+  es: Calcula $|-5 + 12i|$.
+  en: Work out $|-5 + 12i|$.
+respuesta:
+  valor: '13'
+pistas:
+- es: 'Es la distancia al origen: usa las dos partes, sin la $i$.'
+  en: 'It is the distance to the origin: use the two parts, without the $i$.'
+explicacion:
+  es: El [[modulo-de-un-complejo|módulo]] es $\sqrt{(-5)^2 + 12^2} = \sqrt{169} = 13$.
+  en: The [[modulo-de-un-complejo|modulus]] is $\sqrt{(-5)^2 + 12^2} = \sqrt{169} = 13$.

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- forma-binomica
+- numero-complejo
+enunciado:
+  es: Calcula $i(4 - i) + (2 + 3i)(2 - 3i)$ y escríbelo en forma binómica.
+  en: Work out $i(4 - i) + (2 + 3i)(2 - 3i)$ and write it in rectangular form.
+respuesta:
+  valor: 14 + 4i
+complejo: true
+forma: binomica
+pistas:
+- es: Primero las potencias, los productos y los cocientes; las sumas, al final.
+  en: Powers, products and quotients first; sums at the end.
+explicacion:
+  es: Queda $(1 + 4i) + 13 = 14 + 4i$.
+  en: It becomes $(1 + 4i) + 13 = 14 + 4i$.

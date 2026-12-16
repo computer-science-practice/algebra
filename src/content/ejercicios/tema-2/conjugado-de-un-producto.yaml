@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- conjugado
+enunciado:
+  es: Si $z$ y $w$ son complejos, ¿a qué es igual $\overline{z \cdot w}$?
+  en: If $z$ and $w$ are complex numbers, what is $\overline{z \cdot w}$ equal to?
+opciones:
+- texto:
+    es: Al producto $z \cdot \bar{w}$
+    en: To the product $z \cdot \bar{w}$
+  porque:
+    es: Con $z = i$ y $w = 1$ no se cumple.
+    en: It fails with $z = i$ and $w = 1$.
+- texto:
+    es: Al producto $|z| \cdot |w|$
+    en: To the product $|z| \cdot |w|$
+  porque:
+    es: Eso es el módulo del producto.
+    en: That is the modulus of the product.
+- texto:
+    es: Al producto $\bar{z} \cdot \bar{w}$
+    en: To the product $\bar{z} \cdot \bar{w}$
+  correcta: true
+  porque:
+    es: El conjugado se reparte en los productos.
+    en: The conjugate splits over products.
+- texto:
+    es: Al producto $-z \cdot w$
+    en: To the product $-z \cdot w$
+  porque:
+    es: El opuesto no es el conjugado.
+    en: The opposite is not the conjugate.
+pistas:
+- es: Prueba con $z = i$ y $w = 1 + i$.
+  en: Try $z = i$ and $w = 1 + i$.
+explicacion:
+  es: El [[conjugado|conjugado]] de un producto es el producto de los conjugados. Por ejemplo, $i(1 +
+    i) = -1 + i$, y $(-i)(1 - i) = -1 - i$.
+  en: The [[conjugado|conjugate]] of a product is the product of the conjugates. For example, $i(1 + i)
+    = -1 + i$, and $(-i)(1 - i) = -1 - i$.

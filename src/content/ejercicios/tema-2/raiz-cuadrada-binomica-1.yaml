@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- forma-binomica
+- modulo-de-un-complejo
+enunciado:
+  es: Encuentra las dos soluciones de $z^2 = 3 + 4i$, con $z = a + bi$.
+  en: Find the two solutions of $z^2 = 3 + 4i$, with $z = a + bi$.
+respuesta:
+  soluciones:
+  - 2 + i
+  - -2 - i
+complejo: true
+pistas:
+- es: Al igualar las partes, $a^2 - b^2 = 3$ y $2ab = 4$.
+  en: Matching the parts, $a^2 - b^2 = 3$ and $2ab = 4$.
+- es: Además, $a^2 + b^2 = |z|^2 = |3 + 4i| = 5$.
+  en: Also, $a^2 + b^2 = |z|^2 = |3 + 4i| = 5$.
+explicacion:
+  es: 'De $a^2 - b^2 = 3$ y $a^2 + b^2 = 5$ (por el [[modulo-de-un-complejo|módulo]]) sale $a^2 = 4$ y
+    $b^2 = 1$. Como $2ab = 4$, los signos de $a$ y $b$ son iguales: $2 + i$ y $-2 - i$.'
+  en: 'From $a^2 - b^2 = 3$ and $a^2 + b^2 = 5$ (by the [[modulo-de-un-complejo|modulus]]) we get $a^2
+    = 4$ and $b^2 = 1$. Since $2ab = 4$, the signs of $a$ and $b$ are equal: $2 + i$ and $-2 - i$.'

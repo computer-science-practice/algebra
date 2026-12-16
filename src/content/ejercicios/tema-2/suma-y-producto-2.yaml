@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-fundamental-del-algebra
+enunciado:
+  es: Una solución de $z^2 - (3 + 2i)z + 6i = 0$ es $z = 3$. Encuentra la otra.
+  en: One solution of $z^2 - (3 + 2i)z + 6i = 0$ is $z = 3$. Find the other one.
+respuesta:
+  valor: 2i
+complejo: true
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: Los coeficientes no son reales, así que no tiene por qué ser la conjugada.
+  en: The coefficients are not real, so it need not be the conjugate.
+- es: Si $r_1$ y $r_2$ son las soluciones, $(z - r_1)(z - r_2) = z^2 - (r_1 + r_2)z + r_1 r_2$.
+  en: If $r_1$ and $r_2$ are the solutions, $(z - r_1)(z - r_2) = z^2 - (r_1 + r_2)z + r_1 r_2$.
+explicacion:
+  es: Las dos soluciones suman $3 + 2i$, así que la otra es $(3 + 2i) - 3 = 2i$. Su producto es $6i$,
+    como tiene que ser.
+  en: The two solutions add up to $3 + 2i$, so the other one is $(3 + 2i) - 3 = 2i$. Their product is
+    $6i$, as it should be.

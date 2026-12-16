@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- potencias-de-i
+enunciado:
+  es: Calcula $i^{2032}$.
+  en: Work out $i^{2032}$.
+respuesta:
+  valor: '1'
+complejo: true
+pistas:
+- es: Divide $2032$ entre $4$ y mira el resto.
+  en: Divide $2032$ by $4$ and look at the remainder.
+explicacion:
+  es: $2032 = 4 \cdot 508 + 0$, así que el resto es $0$ y $i^{2032} = i^{0} = 1$. Las [[potencias-de-i|potencias
+    de la unidad imaginaria]] se repiten de cuatro en cuatro.
+  en: $2032 = 4 \cdot 508 + 0$, so the remainder is $0$ and $i^{2032} = i^{0} = 1$. The [[potencias-de-i|powers
+    of the imaginary unit]] repeat every four.

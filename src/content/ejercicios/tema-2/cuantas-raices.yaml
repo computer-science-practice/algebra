@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-fundamental-del-algebra
+enunciado:
+  es: ¿Cuántas raíces complejas tiene un polinomio de grado $5$, si cada una se cuenta tantas veces como
+    se repite?
+  en: How many complex roots does a polynomial of degree $5$ have, if each is counted as many times as
+    it is repeated?
+opciones:
+- texto:
+    es: Depende de los coeficientes
+    en: It depends on the coefficients
+  porque:
+    es: Contadas así, son siempre las mismas.
+    en: Counted this way, it is always the same number.
+- texto:
+    es: Al menos una, sin saber cuántas
+    en: At least one, but we cannot say how many
+  porque:
+    es: 'Se sabe más: dividiendo por cada raíz salen todas.'
+    en: 'We know more: dividing by each root gives them all.'
+- texto:
+    es: Como mucho cinco
+    en: At most five
+  porque:
+    es: Eso pasa con las raíces reales.
+    en: That is what happens with real roots.
+- texto:
+    es: Exactamente cinco
+    en: Exactly five
+  correcta: true
+  porque:
+    es: Tantas como el grado.
+    en: As many as the degree.
+pistas:
+- es: Al encontrar una raíz, el grado baja una unidad.
+  en: When a root is found, the degree goes down by one.
+explicacion:
+  es: Por el [[teorema-fundamental-del-algebra|teorema fundamental del álgebra]], un polinomio de grado
+    $n \ge 1$ tiene $n$ raíces complejas, contando las repetidas.
+  en: By the [[teorema-fundamental-del-algebra|fundamental theorem of algebra]], a polynomial of degree
+    $n \ge 1$ has $n$ complex roots, counting the repeated ones.

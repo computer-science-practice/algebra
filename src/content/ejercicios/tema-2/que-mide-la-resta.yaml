@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- modulo-de-un-complejo
+- plano-complejo
+enunciado:
+  es: En el plano complejo, ¿qué mide $|z - w|$?
+  en: In the complex plane, what does $|z - w|$ measure?
+opciones:
+- texto:
+    es: La distancia del origen al punto medio
+    en: The distance from the origin to the midpoint
+  porque:
+    es: El punto medio es $\frac{z + w}{2}$.
+    en: The midpoint is $\frac{z + w}{2}$.
+- texto:
+    es: La diferencia entre sus partes reales
+    en: The difference between their real parts
+  porque:
+    es: También cuenta la parte imaginaria.
+    en: The imaginary part counts too.
+- texto:
+    es: La distancia entre los puntos $z$ y $w$
+    en: The distance between the points $z$ and $w$
+  correcta: true
+  porque:
+    es: $z - w$ es la flecha que va de $w$ a $z$.
+    en: $z - w$ is the arrow from $w$ to $z$.
+- texto:
+    es: La diferencia entre sus distancias al origen
+    en: The difference between their distances to the origin
+  porque:
+    es: Eso es $|z| - |w|$.
+    en: That is $|z| - |w|$.
+pistas:
+- es: Si $z = a + bi$ y $w = c + di$, escribe $z - w$ y su módulo.
+  en: If $z = a + bi$ and $w = c + di$, write $z - w$ and its modulus.
+explicacion:
+  es: $|z - w| = \sqrt{(a - c)^2 + (b - d)^2}$, que es la distancia entre los puntos $(a, b)$ y $(c, d)$
+    del [[plano-complejo|plano complejo]].
+  en: $|z - w| = \sqrt{(a - c)^2 + (b - d)^2}$, which is the distance between the points $(a, b)$ and
+    $(c, d)$ of the [[plano-complejo|complex plane]].

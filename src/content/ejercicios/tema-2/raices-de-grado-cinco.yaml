@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- raices-conjugadas
+- teorema-fundamental-del-algebra
+enunciado:
+  es: Un polinomio de grado $5$ con coeficientes reales tiene las raíces $3i$ y $2 - i$. ¿Qué se sabe
+    de las otras tres?
+  en: A polynomial of degree $5$ with real coefficients has the roots $3i$ and $2 - i$. What do we know
+    about the other three?
+opciones:
+- texto:
+    es: Dos son $-3i$ y $2 + i$, y de la quinta no se sabe nada
+    en: Two are $-3i$ and $2 + i$, and nothing is known about the fifth
+  porque:
+    es: Si no fuera real, su conjugado sería una sexta raíz.
+    en: If it were not real, its conjugate would be a sixth root.
+- texto:
+    es: Dos son $-3i$ y $2 + i$, y la quinta es real
+    en: Two are $-3i$ and $2 + i$, and the fifth is real
+  correcta: true
+  porque:
+    es: La quinta no tiene con quién formar pareja.
+    en: The fifth has nothing to pair with.
+- texto:
+    es: Una es $-3i$ y las otras dos son reales
+    en: One is $-3i$ and the other two are real
+  porque:
+    es: Falta el conjugado de $2 - i$.
+    en: The conjugate of $2 - i$ is missing.
+- texto:
+    es: Las tres son números reales
+    en: All three are real numbers
+  porque:
+    es: Los conjugados de las dos conocidas también son raíces.
+    en: The conjugates of the two known ones are roots too.
+pistas:
+- es: Cuenta cuántas raíces hay y cuáles van en pareja.
+  en: Count how many roots there are and which ones go in pairs.
+explicacion:
+  es: Las [[raices-conjugadas|conjugadas]] $-3i$ y $2 + i$ también son raíces. Van cuatro; la quinta tiene
+    que ser real, porque si no lo fuera harían falta dos más.
+  en: The [[raices-conjugadas|conjugates]] $-3i$ and $2 + i$ are roots too. That makes four; the fifth
+    must be real, because otherwise two more would be needed.

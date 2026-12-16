@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- raices-conjugadas
+- teorema-fundamental-del-algebra
+enunciado:
+  es: ¿Por qué un polinomio de grado $7$ con coeficientes reales tiene siempre alguna raíz real?
+  en: Why does a polynomial of degree $7$ with real coefficients always have some real root?
+opciones:
+- texto:
+    es: Porque siete es un número primo, y no se puede repartir
+    en: Because seven is a prime number, and it cannot be split
+  porque:
+    es: 'Lo que cuenta es que sea impar: con grado $9$ pasa lo mismo.'
+    en: 'What matters is that it is odd: the same happens with degree $9$.'
+- texto:
+    es: Porque sus coeficientes son reales, y eso basta con cualquier grado
+    en: Because its coefficients are real, and that is enough for any degree
+  porque:
+    es: $x^2 + 1$ no tiene raíces reales.
+    en: $x^2 + 1$ has no real roots.
+- texto:
+    es: Porque todo polinomio tiene al menos una raíz real
+    en: Because every polynomial has at least one real root
+  porque:
+    es: $x^2 + 1$ no la tiene.
+    en: $x^2 + 1$ has none.
+- texto:
+    es: Porque las que no son reales van por parejas, y siete es impar
+    en: Because the non-real ones come in pairs, and seven is odd
+  correcta: true
+  porque:
+    es: Al menos una se queda sin pareja.
+    en: At least one is left without a partner.
+pistas:
+- es: ¿Cuántas raíces hay en total y cómo se agrupan?
+  en: How many roots are there in all, and how are they grouped?
+explicacion:
+  es: 'Tiene siete raíces por el [[teorema-fundamental-del-algebra|teorema fundamental del álgebra]],
+    y las no reales van de dos en dos. Un número par de ellas no puede llegar a siete: alguna es real.'
+  en: 'It has seven roots by the [[teorema-fundamental-del-algebra|fundamental theorem of algebra]], and
+    the non-real ones come in twos. An even number of them cannot add up to seven: some root is real.'

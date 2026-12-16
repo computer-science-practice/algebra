@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- numero-complejo
+- forma-binomica
+enunciado:
+  es: Calcula $2i(4 - 3i)$ y escríbelo en forma binómica.
+  en: Work out $2i(4 - 3i)$ and write it in rectangular form.
+respuesta:
+  valor: 6 + 8i
+complejo: true
+forma: binomica
+pistas:
+- es: Multiplica todo por todo y cambia $i^2$ por $-1$.
+  en: Multiply everything by everything and replace $i^2$ with $-1$.
+explicacion:
+  es: Al multiplicar sale $8i - 6i^2$. Como $i^2 = -1$, el último término vale $6$, y queda $6 + 8i$.
+  en: Multiplying gives $8i - 6i^2$. Since $i^2 = -1$, the last term is $6$, which leaves $6 + 8i$.

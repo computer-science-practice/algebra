@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- modulo-de-un-complejo
+enunciado:
+  es: Calcula $|-3 - 3i|$.
+  en: Work out $|-3 - 3i|$.
+respuesta:
+  valor: 3raiz(2)
+pistas:
+- es: 'Es la distancia al origen: usa las dos partes, sin la $i$.'
+  en: 'It is the distance to the origin: use the two parts, without the $i$.'
+explicacion:
+  es: El [[modulo-de-un-complejo|módulo]] es $\sqrt{(-3)^2 + (-3)^2} = \sqrt{18} = 3\sqrt{2}$.
+  en: The [[modulo-de-un-complejo|modulus]] is $\sqrt{(-3)^2 + (-3)^2} = \sqrt{18} = 3\sqrt{2}$.

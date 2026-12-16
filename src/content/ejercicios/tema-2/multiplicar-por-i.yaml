@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plano-complejo
+- numero-complejo
+enunciado:
+  es: Al multiplicar $z = a + bi$ por $i$, ¿qué le pasa a su flecha en el plano complejo?
+  en: When $z = a + bi$ is multiplied by $i$, what happens to its arrow in the complex plane?
+opciones:
+- texto:
+    es: Gira un cuarto de vuelta en el sentido de las agujas del reloj
+    en: It turns a quarter of a turn clockwise
+  porque:
+    es: Eso es multiplicar por $-i$.
+    en: That is multiplying by $-i$.
+- texto:
+    es: Se refleja en el eje real, sin cambiar de longitud
+    en: It is reflected in the real axis, with no change of length
+  porque:
+    es: Eso es conjugar.
+    en: That is conjugating.
+- texto:
+    es: Se refleja en el eje imaginario, sin cambiar de longitud
+    en: It is reflected in the imaginary axis, with no change of length
+  porque:
+    es: $1$ no pasaría a $i$.
+    en: $1$ would not go to $i$.
+- texto:
+    es: Gira un cuarto de vuelta en sentido contrario a las agujas del reloj
+    en: It turns a quarter of a turn anticlockwise
+  correcta: true
+  porque:
+    es: El punto $(a, b)$ pasa a $(-b, a)$.
+    en: The point $(a, b)$ goes to $(-b, a)$.
+pistas:
+- es: Calcula $i \cdot z$ y prueba con $z = 1$ y con $z = i$.
+  en: Work out $i \cdot z$ and try $z = 1$ and $z = i$.
+explicacion:
+  es: '$i(a + bi) = -b + ai$. El $1$ pasa a $i$, e $i$ pasa a $-1$: un cuarto de vuelta en el [[plano-complejo|plano
+    complejo]], y la longitud no cambia porque $|i| = 1$.'
+  en: '$i(a + bi) = -b + ai$. The number $1$ goes to $i$, and $i$ goes to $-1$: a quarter of a turn in
+    the [[plano-complejo|complex plane]], and the length does not change because $|i| = 1$.'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-complejo
+- raices-conjugadas
+enunciado:
+  es: Resuelve $x^2 + 49 = 0$ en los números complejos.
+  en: Solve $x^2 + 49 = 0$ in the complex numbers.
+respuesta:
+  soluciones:
+  - 7i
+  - -7i
+complejo: true
+pistas:
+- es: Usa la fórmula de siempre. El discriminante sale negativo.
+  en: Use the usual formula. The discriminant is negative.
+- es: $\sqrt{-196} = 14i$.
+  en: $\sqrt{-196} = 14i$.
+explicacion:
+  es: El discriminante es $-196$, y las soluciones, $\frac{0 \pm 14i}{2}$, es decir, $7i$ y $-7i$. Como
+    los coeficientes son reales, son [[raices-conjugadas|conjugadas]].
+  en: The discriminant is $-196$, and the solutions are $\frac{0 \pm 14i}{2}$, that is, $7i$ and $-7i$.
+    Since the coefficients are real, they are [[raices-conjugadas|conjugates]].

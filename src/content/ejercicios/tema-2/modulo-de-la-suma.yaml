@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modulo-de-un-complejo
+enunciado:
+  es: ¿Verdadero o falso? Para cualquier par de complejos, $|z + w| = |z| + |w|$.
+  en: True or false? For any pair of complex numbers, $|z + w| = |z| + |w|$.
+opciones:
+- texto:
+    es: 'Verdadero: las dos longitudes se suman'
+    en: 'True: the two lengths add up'
+  porque:
+    es: Solo si las dos flechas van en la misma dirección y sentido.
+    en: Only if both arrows point the same way.
+- texto:
+    es: 'Falso: nunca se cumple, para ningún par'
+    en: 'False: it never holds, for any pair'
+  porque:
+    es: 'A veces sí: $|1 + 2| = |1| + |2|$.'
+    en: 'Sometimes it does: $|1 + 2| = |1| + |2|$.'
+- texto:
+    es: 'Verdadero: como pasa con el producto'
+    en: 'True: as happens with the product'
+  porque:
+    es: Con el producto sí, pero con la suma no.
+    en: It does for products, but not for sums.
+- texto:
+    es: 'Falso: con $z = 1$ y $w = i$ ya falla'
+    en: 'False: it already fails with $z = 1$ and $w = i$'
+  correcta: true
+  porque:
+    es: $|1 + i| = \sqrt{2}$, y no $2$.
+    en: $|1 + i| = \sqrt{2}$, not $2$.
+pistas:
+- es: Prueba con $z = 1$ y $w = i$.
+  en: Try $z = 1$ and $w = i$.
+explicacion:
+  es: Lo que se cumple siempre es $|z + w| \le |z| + |w|$. El [[modulo-de-un-complejo|módulo]] se reparte
+    en los productos, no en las sumas.
+  en: What always holds is $|z + w| \le |z| + |w|$. The [[modulo-de-un-complejo|modulus]] splits over
+    products, not over sums.

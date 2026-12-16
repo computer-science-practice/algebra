@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- potencias-de-i
+- sumatorio
+enunciado:
+  es: Calcula $\displaystyle\sum_{k=1}^{101} i^k$.
+  en: Work out $\displaystyle\sum_{k=1}^{101} i^k$.
+respuesta:
+  valor: i
+complejo: true
+pistas:
+- es: ¿Cuánto suman cuatro potencias seguidas?
+  en: What is the sum of four powers in a row?
+- es: 'Agrupa de cuatro en cuatro: $101 = 4 \cdot 25 + 1$.'
+  en: 'Group them by fours: $101 = 4 \cdot 25 + 1$.'
+explicacion:
+  es: 'Cuatro [[potencias-de-i|potencias]] seguidas suman $i - 1 - i + 1 = 0$. Queda la última, que vale
+    lo mismo que la primera: $i$.'
+  en: 'Four consecutive [[potencias-de-i|powers]] add up to $i - 1 - i + 1 = 0$. The last one is left,
+    which is equal to the first: $i$.'

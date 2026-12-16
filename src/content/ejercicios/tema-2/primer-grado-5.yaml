@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-de-complejos
+enunciado:
+  es: Resuelve la ecuación $(2 + 3i)z + 5 - i = 13 - 2i$.
+  en: Solve the equation $(2 + 3i)z + 5 - i = 13 - 2i$.
+respuesta:
+  valor: 1 - 2i
+complejo: true
+etiqueta:
+  es: $z =$
+  en: $z =$
+pistas:
+- es: 'Despeja $z$: pasa el término sin $z$ al otro lado.'
+  en: 'Isolate $z$: move the term without $z$ to the other side.'
+- es: Divide entre $2 + 3i$ con el conjugado.
+  en: Divide by $2 + 3i$ using the conjugate.
+explicacion:
+  es: Al despejar queda $z = \frac{8 - i}{2 + 3i} = \frac{13 - 26i}{13} = 1 - 2i$, con una [[division-de-complejos|división
+    de complejos]].
+  en: Isolating gives $z = \frac{8 - i}{2 + 3i} = \frac{13 - 26i}{13} = 1 - 2i$, by a [[division-de-complejos|division
+    of complex numbers]].

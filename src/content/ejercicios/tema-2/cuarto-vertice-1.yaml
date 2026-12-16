@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- plano-complejo
+- forma-binomica
+enunciado:
+  es: Los puntos $0$, $z = 1 + i$ y $w = 4 + 5i$ son tres vértices de un paralelogramo en el plano complejo,
+    y $0$ es el vértice opuesto al que falta. ¿Qué número es el cuarto?
+  en: The points $0$, $z = 1 + i$ and $w = 4 + 5i$ are three vertices of a parallelogram in the complex
+    plane, and $0$ is opposite the missing one. Which number is the fourth vertex?
+respuesta:
+  valor: 5 + 6i
+complejo: true
+pistas:
+- es: Dibuja las dos flechas que salen del origen. ¿Qué operación da la esquina opuesta?
+  en: Draw the two arrows from the origin. Which operation gives the opposite corner?
+explicacion:
+  es: 'La esquina opuesta al origen es la suma de las dos flechas: $z + w = 5 + 6i$.'
+  en: 'The corner opposite the origin is the sum of the two arrows: $z + w = 5 + 6i$.'
