@@ -1,0 +1,13 @@
+nombre: { es: "Rango por menores", en: "Rank by minors" }
+tipo: metodo
+definicion:
+  es: 'Un menor de orden $k$ es el determinante de la matriz que forman $k$ filas y $k$ columnas. El rango es el orden del mayor menor distinto de cero.'
+  en: 'A minor of order $k$ is the determinant of the matrix formed by $k$ rows and $k$ columns. The rank is the order of the largest non-zero minor.'
+ejemplo:
+  es: 'Si una matriz de orden $3$ tiene determinante $0$ y algún menor de orden $2$ distinto de $0$, su rango es $2$.'
+  en: 'If a matrix of order $3$ has determinant $0$ and some non-zero minor of order $2$, its rank is $2$.'
+alias: { es: ["menor de orden k", "orlar un menor"], en: ["minor of order k", "bordering a minor"] }
+relacionados: [rango, determinante]
+errores:
+  - es: 'Ver un menor de orden $2$ igual a cero y decir que el rango es menor que $2$: hay que mirar los demás.'
+    en: 'Seeing a minor of order $2$ equal to zero and saying that the rank is less than $2$: the others must be checked.'

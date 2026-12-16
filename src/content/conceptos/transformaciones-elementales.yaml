@@ -1,0 +1,11 @@
+nombre: { es: "Transformaciones elementales", en: "Elementary row operations" }
+tipo: regla
+definicion:
+  es: 'Cambios en las filas de una matriz que no alteran su rango: cambiar dos filas de sitio, multiplicar una fila por un número distinto de cero y sumar a una fila un múltiplo de otra.'
+  en: 'Changes to the rows of a matrix that do not alter its rank: swapping two rows, multiplying a row by a non-zero number and adding a multiple of one row to another.'
+formula: '$F_i \leftrightarrow F_j, \quad k F_i \ (k \ne 0), \quad F_i + k F_j$'
+alias: { es: ["operaciones elementales por filas"], en: ["elementary operations"] }
+relacionados: [metodo-de-gauss, matriz-escalonada, propiedades-de-los-determinantes]
+errores:
+  - es: 'Multiplicar una fila por $0$, o por una expresión con un parámetro que puede valer $0$: se puede perder rango.'
+    en: 'Multiplying a row by $0$, or by an expression with a parameter that may be $0$: rank can be lost.'

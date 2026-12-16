@@ -1,0 +1,11 @@
+nombre: { es: "Inversa por el método de Gauss", en: "Inverse by Gaussian elimination" }
+tipo: metodo
+definicion:
+  es: 'Se escribe la identidad a la derecha de la matriz y se hacen transformaciones elementales en las filas completas hasta que la identidad queda a la izquierda. A la derecha aparece la inversa.'
+  en: 'Write the identity to the right of the matrix and apply elementary row operations to the whole rows until the identity is on the left. The inverse appears on the right.'
+formula: '$(A \mid I) \longrightarrow (I \mid A^{-1})$'
+alias: { es: ["método de Gauss-Jordan"], en: ["Gauss-Jordan method"] }
+relacionados: [metodo-de-gauss, matriz-inversa]
+errores:
+  - es: 'Mezclar transformaciones de filas con transformaciones de columnas: en este método, solo filas.'
+    en: 'Mixing row operations with column operations: in this method, only rows.'

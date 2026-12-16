@@ -1,0 +1,11 @@
+nombre: { es: "Combinación lineal", en: "Linear combination" }
+tipo: definicion
+definicion:
+  es: 'Una combinación lineal de varios vectores es el resultado de multiplicar cada uno por un número y sumarlo todo. Los números se llaman coeficientes.'
+  en: 'A linear combination of several vectors is the result of multiplying each one by a number and adding everything up. The numbers are called coefficients.'
+formula: '$c_1 \vec{v}_1 + c_2 \vec{v}_2 + \dots + c_k \vec{v}_k$'
+ejemplo:
+  es: '$(7, 4)$ es combinación lineal de $(1, 2)$ y $(3, 0)$, porque $(7, 4) = 2(1, 2) + \frac{5}{3}(3, 0)$.'
+  en: '$(7, 4)$ is a linear combination of $(1, 2)$ and $(3, 0)$, because $(7, 4) = 2(1, 2) + \frac{5}{3}(3, 0)$.'
+alias: { es: ["coeficientes"], en: ["coefficients"] }
+relacionados: [independencia-lineal, rango]

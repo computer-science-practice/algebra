@@ -1,0 +1,221 @@
+---
+title: 'Tema 5. Rango de una matriz'
+description: Qué es una combinación lineal, cuándo unos vectores son independientes, qué mide el rango y cómo se calcula por Gauss, por menores y con un parámetro.
+sidebar:
+  label: '5. Rango de una matriz'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+En una tienda apuntan, cada día, los cafés vendidos, los bocadillos vendidos y el total de las dos cosas. La
+tercera columna sobra: sale de las otras dos. La tabla tiene tres columnas de números, pero solo **dos** de
+información.
+
+El rango es el número que cuenta eso: cuánta información distinta hay de verdad en una matriz. Con él se
+sabe, sin resolverlo, cuántas soluciones tiene un sistema de ecuaciones.
+
+## Combinar filas
+
+Una fila de una matriz es una lista ordenada de números, y a las listas así se las llama **vectores**. Se
+suman y se multiplican por un número elemento a elemento, como las [[suma-de-matrices|matrices]]. El vector
+que solo tiene ceros se escribe $\vec{0}$.
+
+<Explica concepto="combinacion-lineal">
+
+Una **combinación lineal** de unos vectores es lo que sale al multiplicar cada uno por un número y sumar.
+Con $\vec{u} = (1, 2, 0)$ y $\vec{v} = (3, -1, 4)$:
+
+$$
+2\vec{u} - 3\vec{v} = (2, 4, 0) - (9, -3, 12) = (-7, 7, -12).
+$$
+
+Los números $2$ y $-3$ son los **coeficientes**. Para saber si un vector es combinación lineal de otros hay
+que buscar los coeficientes. ¿Lo es $(7, 0, 8)$ de los de antes? Se plantea
+$a\vec{u} + b\vec{v} = (7, 0, 8)$ y se iguala elemento a elemento:
+
+$$
+a + 3b = 7, \qquad 2a - b = 0, \qquad 4b = 8.
+$$
+
+De la última, $b = 2$; de la segunda, $a = 1$; y la primera se cumple: $1 + 6 = 7$. Sí lo es. Si la primera
+no se hubiera cumplido, no lo sería.
+
+</Explica>
+
+<Explica concepto="independencia-lineal">
+
+Unos vectores son **linealmente independientes** si ninguno sobra, es decir, si ninguno es combinación
+lineal de los demás. Si alguno lo es, son **dependientes**.
+
+Hay una forma de decirlo que trata a todos por igual y es la que se usa para comprobarlo. Son independientes
+si la **única** combinación que da $\vec{0}$ es la que tiene todos los coeficientes a cero:
+
+$$
+c_1 \vec{v}_1 + c_2 \vec{v}_2 + \dots + c_k \vec{v}_k = \vec{0} \implies c_1 = c_2 = \dots = c_k = 0.
+$$
+
+Algunos casos se ven a simple vista:
+
+- Dos vectores son dependientes si son proporcionales, es decir, si uno es un múltiplo del otro.
+- Si uno es $\vec{0}$, son dependientes.
+- Con tres o más no basta con mirar parejas. En $(1, 0)$, $(0, 1)$ y $(1, 1)$ no hay dos proporcionales,
+  pero el tercero es la suma de los otros.
+
+</Explica>
+
+## El rango
+
+<Explica concepto="rango">
+
+El **rango** de una matriz $A$, $\operatorname{rg}(A)$, es el mayor número de filas independientes que se
+pueden elegir en ella. En esta matriz, la tercera fila es la suma de las otras dos, que son independientes:
+
+$$
+A = \begin{pmatrix} 1 & 2 & 0 & 1 \\ 3 & -1 & 4 & 0 \\ 4 & 1 & 4 & 1 \end{pmatrix}, \qquad \operatorname{rg}(A) = 2.
+$$
+
+Ocurre algo sorprendente: si se cuentan **columnas** independientes sale siempre el mismo número. Por eso
+$\operatorname{rg}(A) = \operatorname{rg}(A^T)$, y el rango nunca pasa del número de filas ni del de
+columnas. Una matriz $3 \times 5$ tiene rango $3$ como mucho. Solo la matriz cero tiene rango $0$.
+
+Para una matriz **cuadrada** de orden $n$, tres cosas son la misma: tener rango $n$, tener determinante
+distinto de cero y tener inversa.
+
+</Explica>
+
+## El método de Gauss
+
+Buscar a ojo qué filas sobran no es práctico. La idea es transformar la matriz, sin cambiar su rango, hasta
+que se vea.
+
+<Explica concepto="transformaciones-elementales">
+
+Hay tres cambios que no alteran el rango. Se escribe $F_i$ para la fila $i$:
+
+- cambiar dos filas de sitio: $F_i \leftrightarrow F_j$;
+- multiplicar una fila por un número **distinto de cero**: $k F_i$;
+- sumar a una fila un múltiplo de **otra**: $F_i + k F_j$.
+
+Son las mismas de los determinantes, pero con otra consecuencia: allí las dos primeras cambian el resultado,
+y aquí ninguna cambia el rango. Todas se pueden deshacer, y por eso no se pierde información.
+
+</Explica>
+
+<Explica concepto="matriz-escalonada">
+
+Una matriz es **escalonada** si cada fila empieza con más ceros que la de encima y las filas de ceros están
+abajo del todo. El primer número no nulo de cada fila es su **pivote**.
+
+$$
+\begin{pmatrix} \mathbf{2} & 1 & 0 & 3 \\ 0 & \mathbf{5} & 1 & 1 \\ 0 & 0 & 0 & \mathbf{4} \\ 0 & 0 & 0 & 0 \end{pmatrix}
+$$
+
+Aquí el rango se ve: las filas con pivote son independientes, porque cada una empieza donde las de abajo
+tienen ceros. Hay tres, así que el rango es $3$.
+
+</Explica>
+
+<Explica concepto="metodo-de-gauss">
+
+El **método de Gauss** lleva cualquier matriz a una escalonada, columna a columna:
+
+1. Busca la primera columna que no sea de ceros y pon arriba una fila que tenga ahí un número distinto de
+   cero. Mejor si es $1$ o $-1$.
+2. Con esa fila, haz ceros debajo del pivote.
+3. Olvida esa fila y repite con las que quedan.
+
+**Ejemplo.**
+
+$$
+\begin{pmatrix} 1 & 2 & -1 & 3 \\ 2 & 5 & 1 & 4 \\ 3 & 7 & 0 & 7 \end{pmatrix} \xrightarrow[F_3 - 3F_1]{F_2 - 2F_1} \begin{pmatrix} 1 & 2 & -1 & 3 \\ 0 & 1 & 3 & -2 \\ 0 & 1 & 3 & -2 \end{pmatrix} \xrightarrow{F_3 - F_2} \begin{pmatrix} 1 & 2 & -1 & 3 \\ 0 & 1 & 3 & -2 \\ 0 & 0 & 0 & 0 \end{pmatrix}
+$$
+
+Quedan dos filas con pivote: el rango es $2$. La tercera fila era la suma de las otras dos, y Gauss lo ha
+descubierto solo.
+
+Para evitar fracciones se pueden multiplicar las dos filas: con pivote $2$ y un $3$ debajo, sirve
+$2F_2 - 3F_1$.
+
+</Explica>
+
+Con el mismo método se comprueba si unos vectores son independientes: se ponen como filas, y lo son si el
+rango es igual al número de vectores.
+
+### La inversa, otra vez
+
+<Explica concepto="inversa-por-gauss">
+
+Si en lugar de parar al escalonar se sigue hasta tener la identidad, sale la inversa. Se escribe la matriz
+con la identidad al lado, $(A \mid I)$, y se trabaja con las filas completas. Cuando a la izquierda queda
+$I$, a la derecha queda $A^{-1}$:
+
+$$
+\left(\begin{array}{rr|rr} 1 & 2 & 1 & 0 \\ 3 & 7 & 0 & 1 \end{array}\right) \xrightarrow{F_2 - 3F_1} \left(\begin{array}{rr|rr} 1 & 2 & 1 & 0 \\ 0 & 1 & -3 & 1 \end{array}\right) \xrightarrow{F_1 - 2F_2} \left(\begin{array}{rr|rr} 1 & 0 & 7 & -2 \\ 0 & 1 & -3 & 1 \end{array}\right)
+$$
+
+La inversa es $\begin{pmatrix} 7 & -2 \\ -3 & 1 \end{pmatrix}$. Si por el camino aparece a la izquierda una
+fila de ceros, el rango no llega a $n$ y no hay inversa. A partir de orden $3$ suele ser más rápido que los
+adjuntos.
+
+</Explica>
+
+## El rango con determinantes
+
+<Explica concepto="rango-por-menores">
+
+Si se eligen $k$ filas y $k$ columnas de una matriz, los números donde se cruzan forman una matriz cuadrada.
+Su determinante es un **menor de orden $k$**. El rango es el **orden del mayor menor distinto de cero**.
+
+Para no calcularlos todos, se va subiendo: se busca uno de orden $2$ que no sea cero y se **orla**, es
+decir, se le añade otra fila y otra columna. Si todos los de orden $3$ que lo contienen valen cero, el rango
+es $2$.
+
+**Ejemplo.** En la matriz del apartado anterior, $\begin{vmatrix} 1 & 2 \\ 2 & 5 \end{vmatrix} = 1 \ne 0$.
+Los dos menores de orden $3$ que lo contienen son
+
+$$
+\begin{vmatrix} 1 & 2 & -1 \\ 2 & 5 & 1 \\ 3 & 7 & 0 \end{vmatrix} = 0, \qquad \begin{vmatrix} 1 & 2 & 3 \\ 2 & 5 & 4 \\ 3 & 7 & 7 \end{vmatrix} = 0,
+$$
+
+y el rango es $2$, como por Gauss.
+
+</Explica>
+
+## Cuando hay un parámetro
+
+<Explica concepto="rango-con-parametro">
+
+Muchas veces la matriz lleva una letra, $k$, y hay que decir el rango **según su valor**. Si la matriz es
+cuadrada, lo más corto es el determinante:
+
+1. Se calcula $|A|$ y se resuelve $|A| = 0$.
+2. Para los demás valores, el rango es $n$.
+3. Para **cada** solución, se sustituye $k$ y se calcula el rango de esa matriz, que ya es de números.
+
+**Ejemplo.**
+
+$$
+A = \begin{pmatrix} 1 & 1 & k \\ 1 & k & 1 \\ k & 1 & 1 \end{pmatrix}, \qquad |A| = -k^3 + 3k - 2 = -(k - 1)^2(k + 2).
+$$
+
+- Si $k \ne 1$ y $k \ne -2$, $|A| \ne 0$ y el rango es $3$.
+- Si $k = 1$, las tres filas son $(1, 1, 1)$: el rango es $1$.
+- Si $k = -2$, el rango no es $3$, y el menor $\begin{vmatrix} 1 & 1 \\ 1 & -2 \end{vmatrix} = -3$ no es
+  cero: el rango es $2$.
+
+Si la matriz no es cuadrada, se elige un menor del mayor orden posible y se hace lo mismo con él. Donde vale
+cero, se miran los otros menores, o se sustituye y se aplica Gauss.
+
+Con Gauss también se puede, pero con cuidado: **no se divide ni se multiplica una fila por una expresión con
+$k$** sin separar antes el caso en que vale cero.
+
+</Explica>
+
+## Para practicar
+
+1. ¿Es $(5, 1, 4)$ combinación lineal de $(1, 1, 2)$ y $(3, -1, 0)$?
+2. Calcula por Gauss el rango de $\begin{pmatrix} 1 & 3 & 2 \\ 2 & 5 & 1 \\ 1 & 2 & -1 \end{pmatrix}$.
+3. Calcula el mismo rango por menores.
+4. Encuentra con Gauss la inversa de $\begin{pmatrix} 1 & 0 & 1 \\ 2 & 1 & 0 \\ 0 & 1 & -1 \end{pmatrix}$.
+5. Estudia el rango de $\begin{pmatrix} k & 1 & 0 \\ 1 & k & 0 \\ 0 & 2 & 3 \end{pmatrix}$ según $k$.

@@ -1,0 +1,14 @@
+nombre: { es: "Independencia lineal", en: "Linear independence" }
+tipo: definicion
+definicion:
+  es: 'Varios vectores son linealmente independientes si la única combinación lineal de ellos que da el vector cero es la que tiene todos los coeficientes iguales a cero. Si hay otra, son dependientes, y alguno es combinación lineal de los demás.'
+  en: 'Several vectors are linearly independent if the only linear combination of them that gives the zero vector is the one with all coefficients equal to zero. If there is another, they are dependent, and one of them is a linear combination of the others.'
+formula: '$c_1 \vec{v}_1 + \dots + c_k \vec{v}_k = \vec{0} \implies c_1 = \dots = c_k = 0$'
+ejemplo:
+  es: '$(1, 2)$ y $(2, 4)$ son dependientes, porque $2(1, 2) - (2, 4) = (0, 0)$.'
+  en: '$(1, 2)$ and $(2, 4)$ are dependent, because $2(1, 2) - (2, 4) = (0, 0)$.'
+alias: { es: ["vectores independientes", "vectores dependientes", "dependencia lineal"], en: ["independent vectors", "dependent vectors", "linear dependence"] }
+relacionados: [combinacion-lineal, rango]
+errores:
+  - es: 'Mirar solo si hay dos proporcionales: $(1, 0)$, $(0, 1)$ y $(1, 1)$ son dependientes y ningún par es proporcional.'
+    en: 'Only checking whether two are proportional: $(1, 0)$, $(0, 1)$ and $(1, 1)$ are dependent and no pair is proportional.'

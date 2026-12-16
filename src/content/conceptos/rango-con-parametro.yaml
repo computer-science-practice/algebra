@@ -1,0 +1,13 @@
+nombre: { es: "Rango según un parámetro", en: "Rank depending on a parameter" }
+tipo: metodo
+definicion:
+  es: 'En una matriz cuadrada, se iguala a cero el determinante. Para los valores del parámetro que no lo anulan, el rango es máximo; para cada uno de los que sí, se sustituye y se estudia aparte.'
+  en: 'In a square matrix, set the determinant equal to zero. For the values of the parameter that do not make it zero, the rank is maximum; for each of those that do, substitute and study it separately.'
+ejemplo:
+  es: '$\begin{pmatrix} k & 2 \\ 2 & 4 \end{pmatrix}$ tiene determinante $4k - 4$: rango $2$ si $k \ne 1$, y rango $1$ si $k = 1$.'
+  en: '$\begin{pmatrix} k & 2 \\ 2 & 4 \end{pmatrix}$ has determinant $4k - 4$: rank $2$ if $k \ne 1$, and rank $1$ if $k = 1$.'
+alias: { es: ["discutir el rango"], en: ["discussing the rank"] }
+relacionados: [rango, rango-por-menores, metodo-de-gauss]
+errores:
+  - es: 'Parar al encontrar los valores que anulan el determinante: falta calcular el rango en cada uno.'
+    en: 'Stopping after finding the values that make the determinant zero: the rank for each one is still missing.'

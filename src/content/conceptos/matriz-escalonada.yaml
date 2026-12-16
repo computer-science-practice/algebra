@@ -1,0 +1,10 @@
+nombre: { es: "Matriz escalonada", en: "Row echelon form" }
+tipo: definicion
+definicion:
+  es: 'Matriz en la que cada fila empieza con más ceros que la anterior, y las filas de ceros, si las hay, están al final. El primer número no nulo de cada fila se llama pivote.'
+  en: 'A matrix in which each row starts with more zeros than the previous one, with the rows of zeros, if any, at the end. The first non-zero number of each row is called a pivot.'
+ejemplo:
+  es: '$\begin{pmatrix} 2 & 1 & 3 \\ 0 & 0 & 5 \\ 0 & 0 & 0 \end{pmatrix}$ es escalonada, con pivotes $2$ y $5$: su rango es $2$.'
+  en: '$\begin{pmatrix} 2 & 1 & 3 \\ 0 & 0 & 5 \\ 0 & 0 & 0 \end{pmatrix}$ is in echelon form, with pivots $2$ and $5$: its rank is $2$.'
+alias: { es: ["pivote", "forma escalonada"], en: ["pivot", "echelon form"] }
+relacionados: [metodo-de-gauss, rango]

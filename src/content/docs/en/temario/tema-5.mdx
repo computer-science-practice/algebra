@@ -1,0 +1,222 @@
+---
+title: 'Topic 5. Rank of a matrix'
+description: What a linear combination is, when vectors are independent, what the rank measures and how to find it by Gaussian elimination, by minors and with a parameter.
+sidebar:
+  label: '5. Rank of a matrix'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Every day, a shop writes down the coffees sold, the sandwiches sold and the total of both. The third column
+is redundant: it comes from the other two. The table has three columns of numbers, but only **two** of
+information.
+
+The rank is the number that counts this: how much different information a matrix really holds. It tells us,
+without solving it, how many solutions a system of equations has.
+
+## Combining rows
+
+A row of a matrix is an ordered list of numbers, and such lists are called **vectors**. They are added and
+multiplied by a number entry by entry, like [[suma-de-matrices|matrices]]. The vector with only zeros is
+written $\vec{0}$.
+
+<Explica concepto="combinacion-lineal">
+
+A **linear combination** of some vectors is what we get by multiplying each one by a number and adding. With
+$\vec{u} = (1, 2, 0)$ and $\vec{v} = (3, -1, 4)$:
+
+$$
+2\vec{u} - 3\vec{v} = (2, 4, 0) - (9, -3, 12) = (-7, 7, -12).
+$$
+
+The numbers $2$ and $-3$ are the **coefficients**. To find out whether a vector is a linear combination of
+others, look for the coefficients. Is $(7, 0, 8)$ one of the vectors above? Write
+$a\vec{u} + b\vec{v} = (7, 0, 8)$ and match entry by entry:
+
+$$
+a + 3b = 7, \qquad 2a - b = 0, \qquad 4b = 8.
+$$
+
+The last one gives $b = 2$; the second, $a = 1$; and the first one holds: $1 + 6 = 7$. Yes, it is. If the
+first had not held, it would not be.
+
+</Explica>
+
+<Explica concepto="independencia-lineal">
+
+Vectors are **linearly independent** if none of them is redundant, that is, if none is a linear combination
+of the others. If one of them is, they are **dependent**.
+
+There is a way of saying it that treats them all equally, and it is the one used to check it. They are
+independent if the **only** combination that gives $\vec{0}$ is the one with all coefficients equal to zero:
+
+$$
+c_1 \vec{v}_1 + c_2 \vec{v}_2 + \dots + c_k \vec{v}_k = \vec{0} \implies c_1 = c_2 = \dots = c_k = 0.
+$$
+
+Some cases can be seen at a glance:
+
+- Two vectors are dependent if they are proportional, that is, if one is a multiple of the other.
+- If one of them is $\vec{0}$, they are dependent.
+- With three or more, checking pairs is not enough. In $(1, 0)$, $(0, 1)$ and $(1, 1)$ no two are
+  proportional, but the third is the sum of the others.
+
+</Explica>
+
+## The rank
+
+<Explica concepto="rango">
+
+The **rank** of a matrix $A$, $\operatorname{rg}(A)$, is the largest number of independent rows that can be
+chosen in it. In this matrix, the third row is the sum of the other two, which are independent:
+
+$$
+A = \begin{pmatrix} 1 & 2 & 0 & 1 \\ 3 & -1 & 4 & 0 \\ 4 & 1 & 4 & 1 \end{pmatrix}, \qquad \operatorname{rg}(A) = 2.
+$$
+
+Something surprising happens: counting independent **columns** always gives the same number. That is why
+$\operatorname{rg}(A) = \operatorname{rg}(A^T)$, and the rank is never larger than the number of rows or the
+number of columns. A $3 \times 5$ matrix has rank $3$ at most. Only the zero matrix has rank $0$.
+
+For a **square** matrix of order $n$, three things are the same: having rank $n$, having a non-zero
+determinant and having an inverse.
+
+</Explica>
+
+## Gaussian elimination
+
+Looking for redundant rows by eye is not practical. The idea is to transform the matrix, without changing
+its rank, until we can see it.
+
+<Explica concepto="transformaciones-elementales">
+
+There are three changes that do not alter the rank. We write $F_i$ for row $i$:
+
+- swapping two rows: $F_i \leftrightarrow F_j$;
+- multiplying a row by a **non-zero** number: $k F_i$;
+- adding a multiple of **another** row to a row: $F_i + k F_j$.
+
+They are the same as for determinants, but with a different consequence: there the first two change the
+result, and here none of them changes the rank. All of them can be undone, and that is why no information is
+lost.
+
+</Explica>
+
+<Explica concepto="matriz-escalonada">
+
+A matrix is in **row echelon form** if each row starts with more zeros than the one above and the rows of
+zeros are at the very bottom. The first non-zero number of each row is its **pivot**.
+
+$$
+\begin{pmatrix} \mathbf{2} & 1 & 0 & 3 \\ 0 & \mathbf{5} & 1 & 1 \\ 0 & 0 & 0 & \mathbf{4} \\ 0 & 0 & 0 & 0 \end{pmatrix}
+$$
+
+Here the rank can be seen: the rows with a pivot are independent, because each one starts where the ones
+below have zeros. There are three, so the rank is $3$.
+
+</Explica>
+
+<Explica concepto="metodo-de-gauss">
+
+**Gaussian elimination** takes any matrix to echelon form, column by column:
+
+1. Find the first column that is not all zeros and put at the top a row with a non-zero number there. Even
+   better if it is $1$ or $-1$.
+2. Using that row, make zeros below the pivot.
+3. Forget that row and repeat with the remaining ones.
+
+**Example.**
+
+$$
+\begin{pmatrix} 1 & 2 & -1 & 3 \\ 2 & 5 & 1 & 4 \\ 3 & 7 & 0 & 7 \end{pmatrix} \xrightarrow[F_3 - 3F_1]{F_2 - 2F_1} \begin{pmatrix} 1 & 2 & -1 & 3 \\ 0 & 1 & 3 & -2 \\ 0 & 1 & 3 & -2 \end{pmatrix} \xrightarrow{F_3 - F_2} \begin{pmatrix} 1 & 2 & -1 & 3 \\ 0 & 1 & 3 & -2 \\ 0 & 0 & 0 & 0 \end{pmatrix}
+$$
+
+Two rows with a pivot are left: the rank is $2$. The third row was the sum of the other two, and the method
+has found it on its own.
+
+To avoid fractions, both rows can be multiplied: with pivot $2$ and a $3$ below, $2F_2 - 3F_1$ works.
+
+</Explica>
+
+The same method checks whether some vectors are independent: write them as rows, and they are if the rank
+equals the number of vectors.
+
+### The inverse, again
+
+<Explica concepto="inversa-por-gauss">
+
+If, instead of stopping at the echelon form, we go on until we reach the identity, we get the inverse. Write
+the matrix with the identity next to it, $(A \mid I)$, and work with the whole rows. When $I$ is left on the
+left, $A^{-1}$ is left on the right:
+
+$$
+\left(\begin{array}{rr|rr} 1 & 2 & 1 & 0 \\ 3 & 7 & 0 & 1 \end{array}\right) \xrightarrow{F_2 - 3F_1} \left(\begin{array}{rr|rr} 1 & 2 & 1 & 0 \\ 0 & 1 & -3 & 1 \end{array}\right) \xrightarrow{F_1 - 2F_2} \left(\begin{array}{rr|rr} 1 & 0 & 7 & -2 \\ 0 & 1 & -3 & 1 \end{array}\right)
+$$
+
+The inverse is $\begin{pmatrix} 7 & -2 \\ -3 & 1 \end{pmatrix}$. If a row of zeros appears on the left along
+the way, the rank does not reach $n$ and there is no inverse. From order $3$ onwards it is usually faster
+than cofactors.
+
+</Explica>
+
+## The rank with determinants
+
+<Explica concepto="rango-por-menores">
+
+If we choose $k$ rows and $k$ columns of a matrix, the numbers where they cross form a square matrix. Its
+determinant is a **minor of order $k$**. The rank is the **order of the largest non-zero minor**.
+
+To avoid finding them all, go upwards: look for a non-zero one of order $2$ and **border** it, that is, add
+another row and another column. If all those of order $3$ that contain it are zero, the rank is $2$.
+
+**Example.** In the matrix of the previous section,
+$\begin{vmatrix} 1 & 2 \\ 2 & 5 \end{vmatrix} = 1 \ne 0$. The two minors of order $3$ that contain it are
+
+$$
+\begin{vmatrix} 1 & 2 & -1 \\ 2 & 5 & 1 \\ 3 & 7 & 0 \end{vmatrix} = 0, \qquad \begin{vmatrix} 1 & 2 & 3 \\ 2 & 5 & 4 \\ 3 & 7 & 7 \end{vmatrix} = 0,
+$$
+
+and the rank is $2$, as by Gaussian elimination.
+
+</Explica>
+
+## When there is a parameter
+
+<Explica concepto="rango-con-parametro">
+
+Often the matrix has a letter, $k$, and we must give the rank **depending on its value**. If the matrix is
+square, the determinant is the shortest way:
+
+1. Find $|A|$ and solve $|A| = 0$.
+2. For all other values, the rank is $n$.
+3. For **each** solution, substitute $k$ and find the rank of that matrix, which now only has numbers.
+
+**Example.**
+
+$$
+A = \begin{pmatrix} 1 & 1 & k \\ 1 & k & 1 \\ k & 1 & 1 \end{pmatrix}, \qquad |A| = -k^3 + 3k - 2 = -(k - 1)^2(k + 2).
+$$
+
+- If $k \ne 1$ and $k \ne -2$, $|A| \ne 0$ and the rank is $3$.
+- If $k = 1$, all three rows are $(1, 1, 1)$: the rank is $1$.
+- If $k = -2$, the rank is not $3$, and the minor $\begin{vmatrix} 1 & 1 \\ 1 & -2 \end{vmatrix} = -3$ is
+  not zero: the rank is $2$.
+
+If the matrix is not square, choose a minor of the largest possible order and do the same with it. Where it
+is zero, look at the other minors, or substitute and use Gaussian elimination.
+
+Gaussian elimination also works, but with care: **never divide or multiply a row by an expression with $k$**
+without first separating the case in which it is zero.
+
+</Explica>
+
+## Practice
+
+1. Is $(5, 1, 4)$ a linear combination of $(1, 1, 2)$ and $(3, -1, 0)$?
+2. Find by Gaussian elimination the rank of
+   $\begin{pmatrix} 1 & 3 & 2 \\ 2 & 5 & 1 \\ 1 & 2 & -1 \end{pmatrix}$.
+3. Find the same rank by minors.
+4. Use Gaussian elimination to find the inverse of
+   $\begin{pmatrix} 1 & 0 & 1 \\ 2 & 1 & 0 \\ 0 & 1 & -1 \end{pmatrix}$.
+5. Study the rank of $\begin{pmatrix} k & 1 & 0 \\ 1 & k & 0 \\ 0 & 2 & 3 \end{pmatrix}$ depending on $k$.

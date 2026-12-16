@@ -1,0 +1,14 @@
+nombre: { es: "Rango", en: "Rank" }
+tipo: definicion
+definicion:
+  es: 'El rango de una matriz es el mayor número de filas linealmente independientes que tiene. Coincide siempre con el de columnas independientes.'
+  en: 'The rank of a matrix is the largest number of linearly independent rows it has. It is always equal to the number of independent columns.'
+formula: '$\operatorname{rg}(A) = \operatorname{rg}(A^T) \le \min(m, n)$'
+ejemplo:
+  es: 'El rango de $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \end{pmatrix}$ es $1$: la segunda fila es el doble de la primera.'
+  en: 'The rank of $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \end{pmatrix}$ is $1$: the second row is twice the first.'
+alias: { es: ["característica de una matriz", "rg"], en: ["rk"] }
+relacionados: [independencia-lineal, metodo-de-gauss, rango-por-menores]
+errores:
+  - es: 'Contar las filas que no son de ceros sin escalonar antes la matriz.'
+    en: 'Counting the non-zero rows without first putting the matrix in echelon form.'

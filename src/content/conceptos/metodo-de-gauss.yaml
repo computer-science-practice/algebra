@@ -1,0 +1,10 @@
+nombre: { es: "Método de Gauss", en: "Gaussian elimination" }
+tipo: metodo
+definicion:
+  es: 'Consiste en hacer ceros debajo de cada pivote con transformaciones elementales hasta que la matriz queda escalonada. El rango es el número de filas que no son de ceros.'
+  en: 'It consists of making zeros below each pivot with elementary row operations until the matrix is in echelon form. The rank is the number of non-zero rows.'
+ejemplo:
+  es: '$\begin{pmatrix} 1 & 2 \\ 3 & 8 \end{pmatrix} \to \begin{pmatrix} 1 & 2 \\ 0 & 2 \end{pmatrix}$ con $F_2 - 3F_1$: el rango es $2$.'
+  en: '$\begin{pmatrix} 1 & 2 \\ 3 & 8 \end{pmatrix} \to \begin{pmatrix} 1 & 2 \\ 0 & 2 \end{pmatrix}$ with $F_2 - 3F_1$: the rank is $2$.'
+alias: { es: ["eliminación gaussiana", "escalonar"], en: ["row reduction"] }
+relacionados: [transformaciones-elementales, matriz-escalonada, rango, inversa-por-gauss]
