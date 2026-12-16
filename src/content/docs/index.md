@@ -44,6 +44,6 @@ ecuaciones, empieza por
 
 ### Aplicaciones lineales
 
-11. Aplicaciones lineales
+11. [Aplicaciones lineales](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
 12. Valores propios y diagonalización
 13. Transformaciones geométricas

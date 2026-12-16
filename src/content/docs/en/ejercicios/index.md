@@ -27,3 +27,7 @@ you write the result, which is checked by its value and not by how you write it.
 8. [Subspaces, bases and dimension](tema-8/) · [exam](tema-8/examen/)
 9. [Coordinates and change of basis](tema-9/) · [exam](tema-9/examen/)
 10. [Dot product and orthogonality](tema-10/) · [exam](tema-10/examen/)
+
+## Linear maps
+
+11. [Linear maps](tema-11/) · [exam](tema-11/examen/)
