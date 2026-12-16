@@ -14,10 +14,10 @@ Web: https://computer-science-practice.github.io/algebra/
 | Temario | Explicación completa de cada tema, con ejemplos propios. |
 | Conceptos | Una ficha por concepto: definiciones, propiedades, métodos… |
 | Resumen | Versión condensada de cada tema, para repasar. |
+| Ejercicios | Más de 1600, de tres niveles, con pistas, corrección al momento y explicación. Unos son de tipo test; en otros se escribe el resultado: un número, una matriz, una base o la ecuación de un plano. Cada tema tiene además un examen. |
 | Referencias | De dónde sale el material, con la bibliografía de la asignatura. |
 
-Todo está en español y en inglés. El español es la versión de referencia. Los temas se publican
-por bloques.
+Todo está en español y en inglés. El español es la versión de referencia.
 
 ## Temario
 
@@ -25,28 +25,28 @@ Trece temas en cuatro bloques:
 
 **Números**
 
-1. Demostrar por inducción
-2. Números complejos
-3. Forma polar y raíces
+1. [Demostrar por inducción](https://computer-science-practice.github.io/algebra/temario/tema-1/)
+2. [Números complejos](https://computer-science-practice.github.io/algebra/temario/tema-2/)
+3. [Forma polar y raíces](https://computer-science-practice.github.io/algebra/temario/tema-3/)
 
 **Matrices y sistemas**
 
-4. Matrices y determinantes
-5. Rango de una matriz
-6. Sistemas de ecuaciones lineales
-7. Rectas y planos
+4. [Matrices y determinantes](https://computer-science-practice.github.io/algebra/temario/tema-4/)
+5. [Rango de una matriz](https://computer-science-practice.github.io/algebra/temario/tema-5/)
+6. [Sistemas de ecuaciones lineales](https://computer-science-practice.github.io/algebra/temario/tema-6/)
+7. [Rectas y planos](https://computer-science-practice.github.io/algebra/temario/tema-7/)
 
 **Espacios vectoriales**
 
-8. Subespacios, bases y dimensión
-9. Coordenadas y cambio de base
-10. Producto escalar y ortogonalidad
+8. [Subespacios, bases y dimensión](https://computer-science-practice.github.io/algebra/temario/tema-8/)
+9. [Coordenadas y cambio de base](https://computer-science-practice.github.io/algebra/temario/tema-9/)
+10. [Producto escalar y ortogonalidad](https://computer-science-practice.github.io/algebra/temario/tema-10/)
 
 **Aplicaciones lineales**
 
-11. Aplicaciones lineales
-12. Valores propios y diagonalización
-13. Transformaciones geométricas
+11. [Aplicaciones lineales](https://computer-science-practice.github.io/algebra/temario/tema-11/)
+12. [Valores propios y diagonalización](https://computer-science-practice.github.io/algebra/temario/tema-12/)
+13. [Transformaciones geométricas](https://computer-science-practice.github.io/algebra/temario/tema-13/)
 
 ## Estructura
 

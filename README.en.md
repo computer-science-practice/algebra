@@ -13,10 +13,10 @@ Website: https://computer-science-practice.github.io/algebra/en/
 | Lessons | A full explanation of each topic, with original examples. |
 | Concepts | One card per concept: definitions, properties, methods… |
 | Summary | A condensed version of each topic, for revision. |
+| Exercises | Over 1,600 at three levels, with hints, instant checking and an explanation. Some are multiple choice; in others you write the result: a number, a matrix, a basis or the equation of a plane. Each topic also has an exam. |
 | References | Where the material comes from, with the subject bibliography. |
 
-Everything is in Spanish and English. Spanish is the reference version. Topics are published
-block by block.
+Everything is in Spanish and English. Spanish is the reference version.
 
 ## Syllabus
 
@@ -24,28 +24,28 @@ Thirteen topics in four blocks:
 
 **Numbers**
 
-1. Proof by induction
-2. Complex numbers
-3. Polar form and roots
+1. [Proof by induction](https://computer-science-practice.github.io/algebra/en/temario/tema-1/)
+2. [Complex numbers](https://computer-science-practice.github.io/algebra/en/temario/tema-2/)
+3. [Polar form and roots](https://computer-science-practice.github.io/algebra/en/temario/tema-3/)
 
 **Matrices and systems**
 
-4. Matrices and determinants
-5. Rank of a matrix
-6. Systems of linear equations
-7. Lines and planes
+4. [Matrices and determinants](https://computer-science-practice.github.io/algebra/en/temario/tema-4/)
+5. [Rank of a matrix](https://computer-science-practice.github.io/algebra/en/temario/tema-5/)
+6. [Systems of linear equations](https://computer-science-practice.github.io/algebra/en/temario/tema-6/)
+7. [Lines and planes](https://computer-science-practice.github.io/algebra/en/temario/tema-7/)
 
 **Vector spaces**
 
-8. Subspaces, bases and dimension
-9. Coordinates and change of basis
-10. Dot product and orthogonality
+8. [Subspaces, bases and dimension](https://computer-science-practice.github.io/algebra/en/temario/tema-8/)
+9. [Coordinates and change of basis](https://computer-science-practice.github.io/algebra/en/temario/tema-9/)
+10. [Dot product and orthogonality](https://computer-science-practice.github.io/algebra/en/temario/tema-10/)
 
 **Linear maps**
 
-11. Linear maps
-12. Eigenvalues and diagonalisation
-13. Geometric transformations
+11. [Linear maps](https://computer-science-practice.github.io/algebra/en/temario/tema-11/)
+12. [Eigenvalues and diagonalisation](https://computer-science-practice.github.io/algebra/en/temario/tema-12/)
+13. [Geometric transformations](https://computer-science-practice.github.io/algebra/en/temario/tema-13/)
 
 ## Structure
 
