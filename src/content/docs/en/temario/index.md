@@ -10,7 +10,7 @@ A full explanation of each topic of the subject. Topics are published block by b
 
 ## Numbers
 
-1. Proof by induction
+1. [Proof by induction](tema-1/)
 2. Complex numbers
 3. Polar form and roots
 

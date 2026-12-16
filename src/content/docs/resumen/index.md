@@ -10,7 +10,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Números
 
-1. Demostrar por inducción
+1. [Demostrar por inducción](tema-1/)
 2. Números complejos
 3. Forma polar y raíces
 

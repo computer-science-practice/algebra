@@ -10,7 +10,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 
 ## Números
 
-1. Demostrar por inducción
+1. [Demostrar por inducción](tema-1/)
 2. Números complejos
 3. Forma polar y raíces
 

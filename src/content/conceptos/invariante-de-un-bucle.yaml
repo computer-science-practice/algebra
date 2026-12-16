@@ -1,0 +1,13 @@
+nombre: { es: "Invariante de un bucle", en: "Loop invariant" }
+tipo: definicion
+definicion:
+  es: 'Propiedad de las variables de un algoritmo que se cumple antes de empezar un bucle y se sigue cumpliendo después de cada vuelta.'
+  en: 'A property of the variables of an algorithm that holds before a loop starts and still holds after each iteration.'
+ejemplo:
+  es: 'En un bucle que empieza con $r = 1$, $i = 0$ y en cada vuelta hace $r \leftarrow r \cdot a$, $i \leftarrow i + 1$, el invariante es $r = a^i$.'
+  en: 'In a loop that starts with $r = 1$, $i = 0$ and on each iteration does $r \leftarrow r \cdot a$, $i \leftarrow i + 1$, the invariant is $r = a^i$.'
+alias: { es: ["invariante"], en: ["invariant"] }
+relacionados: [correccion-de-un-algoritmo, principio-de-induccion]
+errores:
+  - es: 'Elegir una propiedad que es verdad pero no dice nada del resultado, como "$i \ge 0$": al acabar el bucle no sirve para concluir.'
+    en: 'Choosing a property that is true but says nothing about the result, such as "$i \ge 0$": when the loop ends it leads to no conclusion.'

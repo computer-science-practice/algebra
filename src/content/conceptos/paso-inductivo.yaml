@@ -1,0 +1,15 @@
+nombre: { es: "Paso inductivo", en: "Inductive step" }
+tipo: definicion
+definicion:
+  es: 'En una demostración por inducción, la prueba de que, si la propiedad se cumple para un entero cualquiera $k \ge n_0$ (la hipótesis de inducción), también se cumple para $k + 1$.'
+  en: 'In a proof by induction, the proof that, if the property holds for an arbitrary integer $k \ge n_0$ (the induction hypothesis), it also holds for $k + 1$.'
+ejemplo:
+  es: 'Si $1 + 3 + \dots + (2k - 1) = k^2$, al sumar el impar siguiente queda $k^2 + (2k + 1) = (k + 1)^2$.'
+  en: 'If $1 + 3 + \dots + (2k - 1) = k^2$, adding the next odd number gives $k^2 + (2k + 1) = (k + 1)^2$.'
+alias: { es: ["hipótesis de inducción", "paso de inducción"], en: ["induction hypothesis", "induction step"] }
+relacionados: [principio-de-induccion, caso-base]
+errores:
+  - es: 'Escribir como punto de partida la propiedad para $k + 1$: eso es lo que hay que demostrar, no lo que se sabe.'
+    en: 'Starting from the property for $k + 1$: that is what must be proved, not what is known.'
+  - es: 'No usar la hipótesis en ningún momento: suele indicar que falta algo en el razonamiento.'
+    en: 'Never using the hypothesis: it usually means that something is missing in the argument.'

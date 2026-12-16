@@ -1,0 +1,13 @@
+nombre: { es: "Caso base", en: "Base case" }
+tipo: definicion
+definicion:
+  es: 'En una demostración por inducción, la comprobación directa de que la propiedad se cumple para el primer entero, $n_0$. No tiene por qué ser $1$.'
+  en: 'In a proof by induction, the direct check that the property holds for the first integer, $n_0$. It does not have to be $1$.'
+ejemplo:
+  es: 'Para demostrar que $2^n > n^2$ si $n \ge 5$, el caso base es $2^5 = 32 > 25 = 5^2$.'
+  en: 'To prove that $2^n > n^2$ for $n \ge 5$, the base case is $2^5 = 32 > 25 = 5^2$.'
+alias: { es: ["paso base", "caso inicial"], en: ["base step", "initial case"] }
+relacionados: [principio-de-induccion, paso-inductivo]
+errores:
+  - es: 'Saltárselo: "$n(n + 1)$ es impar" supera el paso inductivo y, sin embargo, es falso para todos los enteros.'
+    en: 'Skipping it: "$n(n + 1)$ is odd" passes the inductive step and yet is false for every integer.'

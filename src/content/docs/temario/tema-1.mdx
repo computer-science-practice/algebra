@@ -1,0 +1,324 @@
+---
+title: 'Tema 1. Demostrar por inducción'
+description: Qué es una demostración por inducción, cómo se escribe el caso base y el paso inductivo, y cómo se usa con sumas, divisibilidad, desigualdades, sucesiones recurrentes y algoritmos.
+sidebar:
+  label: '1. Demostrar por inducción'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Calcula $n^2 + n + 41$ para $n = 1$, $n = 2$, $n = 3$… Salen $43$, $47$, $53$: todos primos. Y así sigue
+hasta $n = 39$. Con treinta y nueve aciertos seguidos parece una ley, pero en $n = 40$ falla:
+$40^2 + 40 + 41 = 1681 = 41 \cdot 41$.
+
+Comprobar casos no basta para asegurar que algo se cumple **siempre**. Este tema enseña una forma de
+demostrar que una propiedad vale para infinitos números con solo dos pasos: la inducción. Sirve para
+justificar fórmulas, aparecerá en otros temas de la asignatura y es la herramienta con la que se
+demuestra que un programa hace lo que debe.
+
+## Sumas abreviadas
+
+<Explica concepto="sumatorio">
+
+Muchas propiedades que se demuestran por inducción son sumas largas. Para no escribirlas con puntos
+suspensivos se usa el **sumatorio**, con la letra griega sigma:
+
+$$
+\sum_{k=m}^{n} a_k = a_m + a_{m+1} + \dots + a_n
+$$
+
+Se lee "suma de $a_k$ desde $k = m$ hasta $n$", con $m \le n$. La letra $k$ recorre los enteros de $m$ a $n$, y por cada
+uno se suma un término. Por ejemplo:
+
+$$
+\sum_{k=1}^{4} k^2 = 1^2 + 2^2 + 3^2 + 4^2 = 30, \qquad \sum_{k=2}^{5} 3 = 3 + 3 + 3 + 3 = 12.
+$$
+
+En la segunda suma, el término no depende de $k$: se suma $3$ una vez por cada valor, y de $2$ a $5$ hay
+cuatro valores.
+
+Con sumas se trabaja igual que con cualquier otra: los números que multiplican a todos los términos salen
+fuera, y una suma de dos partes se puede separar.
+
+$$
+\sum_{k=m}^{n} (c\,a_k + b_k) = c \sum_{k=m}^{n} a_k + \sum_{k=m}^{n} b_k
+$$
+
+En las demostraciones por inducción se usa sobre todo una idea: **separar el último término**.
+
+$$
+\sum_{k=1}^{n+1} a_k = \left(\sum_{k=1}^{n} a_k\right) + a_{n+1}
+$$
+
+</Explica>
+
+## El principio de inducción
+
+<Explica concepto="principio-de-induccion">
+
+Imagina una fila de fichas de dominó. Para estar seguro de que caen todas no hace falta mirarlas una a
+una. Basta con saber dos cosas: que cae la primera, y que cada ficha, al caer, tira a la siguiente.
+
+Con las propiedades de los números pasa lo mismo. Sea $P(n)$ una afirmación que depende de un entero $n$,
+como "la suma de los $n$ primeros impares es $n^2$". El **principio de inducción** dice que, si:
+
+1. $P(n_0)$ es verdadera para un primer entero $n_0$, y
+2. para cualquier entero $k \ge n_0$, **si** $P(k)$ es verdadera, **entonces** $P(k + 1)$ también lo es,
+
+entonces $P(n)$ es verdadera para **todos** los enteros $n \ge n_0$.
+
+El primer punto es el [[caso-base|caso base]] y el segundo, el [[paso-inductivo|paso inductivo]]. Hacen
+falta los dos: si no cae la primera ficha, o si alguna no llega a tirar a la siguiente, ya no hay garantía de
+que caigan todas.
+
+</Explica>
+
+### El caso base
+
+<Explica concepto="caso-base">
+
+El **caso base** es una comprobación directa: se sustituye $n$ por el primer valor, $n_0$, y se mira si la
+propiedad se cumple. Casi siempre es una cuenta corta.
+
+El primer valor no tiene por qué ser $1$. Lo dice el enunciado: si hay que demostrar algo "para todo
+$n \ge 5$", el caso base es $n = 5$.
+
+Aunque sea corto, no se puede saltar. Fíjate en esta afirmación, que es falsa: "$n(n + 1)$ es impar para
+todo $n \ge 1$". Si fuera cierta para $k$, también lo sería para $k + 1$, porque
+
+$$
+(k + 1)(k + 2) = k(k + 1) + 2(k + 1),
+$$
+
+y un impar más un par es impar. Cada ficha tiraría a la siguiente, pero la primera no cae:
+$1 \cdot 2 = 2$ es par. De hecho, la afirmación no se cumple para ningún entero, porque de dos números
+seguidos siempre hay uno par.
+
+</Explica>
+
+### El paso inductivo
+
+<Explica concepto="paso-inductivo">
+
+En el **paso inductivo** se toma un entero $k \ge n_0$ cualquiera y se **supone** que la propiedad se cumple
+para él. Esa suposición es la **hipótesis de inducción**. Con su ayuda hay que **demostrar** que la
+propiedad se cumple para $k + 1$.
+
+No es hacer trampa: no se afirma que $P(k)$ sea verdadera, sino que, si lo es, arrastra a la siguiente.
+
+Conviene trabajar siempre en el mismo orden:
+
+1. Escribe la **hipótesis**: la propiedad con $k$ en lugar de $n$.
+2. Escribe la **meta**: la propiedad con $k + 1$ en lugar de $n$. Todavía no se sabe si es cierta.
+3. Parte de un lado de la meta y busca dentro de él la hipótesis.
+4. Usa la hipótesis y opera hasta llegar al otro lado.
+
+El error más habitual está en el paso 2: al sustituir, $k + 1$ va **entre paréntesis**. Si la propiedad
+habla de $2n - 1$, para $k + 1$ es $2(k + 1) - 1 = 2k + 1$, y no $2k + 1 - 1$.
+
+</Explica>
+
+## Un ejemplo completo
+
+Vamos a demostrar que la suma de los $n$ primeros números impares es $n^2$, para todo $n \ge 1$:
+
+$$
+\sum_{i=1}^{n} (2i - 1) = 1 + 3 + 5 + \dots + (2n - 1) = n^2.
+$$
+
+**Caso base**, $n = 1$. A la izquierda hay un solo sumando, $1$. A la derecha, $1^2 = 1$. Coinciden.
+
+**Paso inductivo.** Sea $k \ge 1$.
+
+- Hipótesis: $1 + 3 + \dots + (2k - 1) = k^2$.
+- Meta: $1 + 3 + \dots + (2k - 1) + (2k + 1) = (k + 1)^2$.
+
+La izquierda de la meta es la de la hipótesis con un sumando más, así que:
+
+$$
+\underbrace{1 + 3 + \dots + (2k - 1)}_{k^2 \text{ por hipótesis}} + (2k + 1) = k^2 + 2k + 1 = (k + 1)^2.
+$$
+
+Es justo la meta. Por el [[principio-de-induccion|principio de inducción]], la fórmula vale para todo
+$n \ge 1$.
+
+Otra fórmula muy usada es la suma de los $n$ primeros enteros positivos, $\sum_{i=1}^{n} i = \frac{n(n + 1)}{2}$.
+El caso base es $1 = \frac{1 \cdot 2}{2}$, y el paso inductivo, sacando factor común $k + 1$:
+
+$$
+\frac{k(k + 1)}{2} + (k + 1) = (k + 1)\left(\frac{k}{2} + 1\right) = \frac{(k + 1)(k + 2)}{2}.
+$$
+
+## Divisibilidad
+
+Un entero $d \ne 0$ **divide** a otro, $m$, si $m = d \cdot q$ para algún entero $q$. Se dice también que $m$
+es múltiplo de $d$. La suma de dos múltiplos de $d$ es múltiplo de $d$, y al multiplicar un múltiplo de $d$
+por un entero se obtiene otro múltiplo. En estos problemas, el truco es reescribir la expresión de $k + 1$
+hasta que aparezca la de $k$.
+
+**Ejemplo.** Demostrar que $5^n + 3$ es múltiplo de $4$ para todo $n \ge 1$.
+
+- **Caso base**, $n = 1$: $5 + 3 = 8 = 4 \cdot 2$.
+- **Hipótesis:** $5^k + 3$ es múltiplo de $4$. **Meta:** $5^{k+1} + 3$ es múltiplo de $4$.
+- Como $5^{k+1} = 5 \cdot 5^k = 4 \cdot 5^k + 5^k$:
+
+$$
+5^{k+1} + 3 = 4 \cdot 5^k + (5^k + 3).
+$$
+
+El primer sumando es múltiplo de $4$ porque lleva un $4$ multiplicando, y el paréntesis, por hipótesis. Su
+suma también lo es.
+
+## Desigualdades
+
+Con una desigualdad, el paso inductivo suele tener dos partes: primero se usa la hipótesis y después se
+compara lo que queda con la meta.
+
+**Ejemplo.** Demostrar que $2^n > n^2$ para todo $n \ge 5$.
+
+La propiedad falla para $n = 2$, $3$ y $4$ ($2^4 = 16 = 4^2$), y por eso empieza en $5$.
+
+- **Caso base**, $n = 5$: $2^5 = 32 > 25 = 5^2$.
+- **Hipótesis:** $2^k > k^2$, con $k \ge 5$. **Meta:** $2^{k+1} > (k + 1)^2$.
+- Por hipótesis, $2^{k+1} = 2 \cdot 2^k > 2k^2$. Falta ver que $2k^2 \ge (k + 1)^2$.
+- La diferencia es $2k^2 - (k + 1)^2 = k^2 - 2k - 1 = k(k - 2) - 1$. Como $k \ge 5$, vale al menos
+  $5 \cdot 3 - 1 = 14$, que es positivo.
+
+Entonces $2^{k+1} > 2k^2 > (k + 1)^2$, que es la meta.
+
+## Sucesiones recurrentes
+
+<Explica concepto="sucesion-recurrente">
+
+Una **sucesión** es una lista infinita de números, $a_1, a_2, a_3, \dots$ Es **recurrente** si se da el
+primer término, o los primeros, y una regla para calcular cada uno de los siguientes a partir de los
+anteriores. Por ejemplo:
+
+$$
+a_1 = 1, \qquad a_{n+1} = 2a_n + 1 \quad \text{para } n \ge 1.
+$$
+
+Sus primeros términos son $1, 3, 7, 15, 31, \dots$ Para calcular $a_{100}$ así hay que pasar por los $99$
+anteriores. Un **término general**, es decir, una fórmula que dé $a_n$ directamente, lo evita. Se calculan
+unos cuantos términos, se busca un patrón y se demuestra por inducción, porque la propia regla lleva de un
+término al siguiente.
+
+Aquí cada término es una potencia de $2$ menos $1$, así que el candidato es $a_n = 2^n - 1$.
+
+- **Caso base**, $n = 1$: $2^1 - 1 = 1 = a_1$.
+- **Hipótesis:** $a_k = 2^k - 1$. **Meta:** $a_{k+1} = 2^{k+1} - 1$.
+- Con la regla y después con la hipótesis:
+
+$$
+a_{k+1} = 2a_k + 1 = 2(2^k - 1) + 1 = 2^{k+1} - 2 + 1 = 2^{k+1} - 1.
+$$
+
+</Explica>
+
+## Inducción completa
+
+<Explica concepto="induccion-completa">
+
+A veces, para llegar a $k + 1$ no basta con saber lo que pasa en $k$: hace falta algún caso anterior. La
+**inducción completa**, o inducción fuerte, permite usarlos todos. En el paso inductivo se supone que la
+propiedad se cumple para todos los enteros $n_0, n_0 + 1, \dots, k$, y se demuestra para $k + 1$.
+
+La conclusión es la misma: la propiedad se cumple para todo $n \ge n_0$. En la fila de fichas, cuando le
+llega el turno a una ya han caído todas las anteriores.
+
+**Ejemplo 1.** Todo entero $n \ge 2$ es primo o producto de primos.
+
+- **Caso base**, $n = 2$: es primo.
+- **Paso inductivo:** se supone cierto para todos los enteros desde $2$ hasta $k$. Si $k + 1$ es primo, ya está. Si no,
+  $k + 1 = a \cdot b$ con $a$ y $b$ entre $2$ y $k$. Por hipótesis, $a$ y $b$ son primos o productos de
+  primos, y al multiplicarlos sale un producto de primos.
+
+Saber que $k$ lo cumple no habría servido de nada: los factores de $k + 1$ no tienen relación con $k$.
+
+**Ejemplo 2.** La sucesión $a_1 = 3$, $a_2 = 5$, $a_{n} = 3a_{n-1} - 2a_{n-2}$ para $n \ge 3$ cumple
+$a_n = 2^n + 1$.
+
+- **Casos base:** como la regla usa los **dos** términos anteriores, hay que comprobar dos casos:
+  $2^1 + 1 = 3 = a_1$ y $2^2 + 1 = 5 = a_2$.
+- **Paso inductivo:** sea $k \ge 2$, y se supone la fórmula hasta $k$. Entonces:
+
+$$
+\begin{aligned}
+a_{k+1} &= 3a_k - 2a_{k-1} = 3(2^k + 1) - 2(2^{k-1} + 1) \\
+&= 3 \cdot 2^k - 2^k + 1 = 2 \cdot 2^k + 1 = 2^{k+1} + 1.
+\end{aligned}
+$$
+
+</Explica>
+
+## Algoritmos que hacen lo que deben
+
+<Explica concepto="correccion-de-un-algoritmo">
+
+Un algoritmo es **correcto** si, para cualquier entrada válida, termina y da el resultado esperado.
+Probarlo con datos concretos tiene el mismo problema que la fórmula del principio: puede funcionar treinta
+y nueve veces y fallar en la siguiente. La inducción cubre todas las entradas a la vez.
+
+Si el algoritmo se llama a sí mismo, la inducción se aplica directamente. Esta función calcula la suma
+$1 + 2 + \dots + n$:
+
+```
+función suma(n)
+    si n = 1 entonces
+        devolver 1
+    devolver suma(n − 1) + n
+```
+
+Veamos que, para todo $n \ge 1$, termina y devuelve $1 + 2 + \dots + n$.
+
+- **Caso base**, $n = 1$: devuelve $1$, que es la suma pedida.
+- **Paso inductivo:** si $\text{suma}(k)$ termina y devuelve $1 + \dots + k$, entonces $\text{suma}(k + 1)$ le suma
+  $k + 1$ a ese resultado, y devuelve $1 + \dots + k + (k + 1)$.
+
+</Explica>
+
+<Explica concepto="invariante-de-un-bucle">
+
+Si el algoritmo tiene un bucle, se busca un **invariante**: una propiedad de sus variables que se cumple
+antes de empezar y se sigue cumpliendo después de cada vuelta. Esta función calcula $a^n$ para $n \ge 0$:
+
+```
+función potencia(a, n)
+    r ← 1
+    i ← 0
+    mientras i < n
+        r ← r · a
+        i ← i + 1
+    devolver r
+```
+
+La flecha ← guarda un valor en una variable. Con $a = 3$ y $n = 4$, las variables van así:
+
+| Vueltas dadas | $i$ | $r$ |
+|---|---|---|
+| $0$ | $0$ | $1$ |
+| $1$ | $1$ | $3$ |
+| $2$ | $2$ | $9$ |
+| $3$ | $3$ | $27$ |
+| $4$ | $4$ | $81$ |
+
+En todas las filas $r = a^i$. Ese es el invariante, y se demuestra por inducción sobre el número de vueltas:
+
+- **Antes de empezar** (caso base): $i = 0$ y $r = 1 = a^0$.
+- **En cada vuelta** (paso inductivo): si al empezarla $r = a^i$, los valores nuevos son
+  $r' = r \cdot a = a^i \cdot a = a^{i+1}$ e $i' = i + 1$. Entonces $r' = a^{i'}$.
+
+Falta ver qué pasa al **acabar**. El bucle termina, porque $i$ aumenta de uno en uno hasta llegar a $n$. En
+ese momento $i = n$, y el invariante dice que $r = a^n$: el algoritmo es
+[[correccion-de-un-algoritmo|correcto]].
+
+</Explica>
+
+## Para practicar
+
+1. Calcula $\sum_{k=1}^{5} (2k + 1)$.
+2. Demuestra que $2 + 4 + 6 + \dots + 2n = n(n + 1)$ para todo $n \ge 1$.
+3. Demuestra que $7^n - 1$ es múltiplo de $6$ para todo $n \ge 1$.
+4. La sucesión $b_1 = 2$, $b_{n+1} = b_n + 3$ tiene un término general sencillo. Encuéntralo y demuéstralo.
+5. Escribe un bucle que calcule $1 + 2 + \dots + n$ y busca su invariante.

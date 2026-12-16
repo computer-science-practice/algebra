@@ -1,0 +1,13 @@
+nombre: { es: "Inducción completa", en: "Strong induction" }
+tipo: teorema
+definicion:
+  es: 'Variante de la inducción en la que, para demostrar $P(k + 1)$, se supone que la propiedad se cumple para todos los enteros desde $n_0$ hasta $k$, y no solo para $k$.'
+  en: 'A variant of induction in which, to prove $P(k + 1)$, the property is assumed to hold for all the integers from $n_0$ to $k$, not just for $k$.'
+ejemplo:
+  es: 'Así se demuestra que todo entero $n \ge 2$ es primo o producto de primos: si no es primo, es $a \cdot b$ con $a$ y $b$ menores, que ya lo cumplen.'
+  en: 'This proves that every integer $n \ge 2$ is prime or a product of primes: if it is not prime, it is $a \cdot b$ with $a$ and $b$ smaller, and those already satisfy it.'
+alias: { es: ["inducción fuerte"], en: ["complete induction"] }
+relacionados: [principio-de-induccion, sucesion-recurrente]
+errores:
+  - es: 'Comprobar un solo caso base cuando la regla usa los dos términos anteriores: hacen falta dos.'
+    en: 'Checking a single base case when the rule uses the two previous terms: two are needed.'

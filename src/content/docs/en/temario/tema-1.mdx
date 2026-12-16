@@ -1,0 +1,324 @@
+---
+title: 'Topic 1. Proof by induction'
+description: What a proof by induction is, how to write the base case and the inductive step, and how to use it with sums, divisibility, inequalities, recursive sequences and algorithms.
+sidebar:
+  label: '1. Proof by induction'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Work out $n^2 + n + 41$ for $n = 1$, $n = 2$, $n = 3$… You get $43$, $47$, $53$: all of them prime. And it goes on
+like this up to $n = 39$. After thirty-nine hits in a row it looks like a law, but at $n = 40$ it fails:
+$40^2 + 40 + 41 = 1681 = 41 \cdot 41$.
+
+Checking cases is not enough to be sure that something **always** holds. This topic teaches a way of
+proving that a property holds for infinitely many numbers in just two steps: induction. It is used to
+justify formulas, it will appear in other topics of the subject, and it is the tool used to prove that a
+program does what it should.
+
+## Sums in short form
+
+<Explica concepto="sumatorio">
+
+Many of the properties proved by induction are long sums. To avoid writing them with an ellipsis we use
+**summation** notation, with the Greek letter sigma:
+
+$$
+\sum_{k=m}^{n} a_k = a_m + a_{m+1} + \dots + a_n
+$$
+
+It reads "the sum of $a_k$ from $k = m$ to $n$", with $m \le n$. The letter $k$ runs through the integers from $m$ to $n$, and
+one term is added for each of them. For example:
+
+$$
+\sum_{k=1}^{4} k^2 = 1^2 + 2^2 + 3^2 + 4^2 = 30, \qquad \sum_{k=2}^{5} 3 = 3 + 3 + 3 + 3 = 12.
+$$
+
+In the second sum, the term does not depend on $k$: $3$ is added once for each value, and there are four values
+from $2$ to $5$.
+
+These sums work like any other: a number that multiplies every term can be taken out, and a sum of two
+parts can be split.
+
+$$
+\sum_{k=m}^{n} (c\,a_k + b_k) = c \sum_{k=m}^{n} a_k + \sum_{k=m}^{n} b_k
+$$
+
+In proofs by induction, one idea is used above all: **splitting off the last term**.
+
+$$
+\sum_{k=1}^{n+1} a_k = \left(\sum_{k=1}^{n} a_k\right) + a_{n+1}
+$$
+
+</Explica>
+
+## The principle of induction
+
+<Explica concepto="principio-de-induccion">
+
+Imagine a row of dominoes. To be sure that they all fall you do not need to look at them one by one. It is
+enough to know two things: that the first one falls, and that each domino, when it falls, knocks over the
+next one.
+
+The same happens with properties of numbers. Let $P(n)$ be a statement that depends on an integer $n$, such as
+"the sum of the first $n$ odd numbers is $n^2$". The **principle of induction** says that, if:
+
+1. $P(n_0)$ is true for a first integer $n_0$, and
+2. for any integer $k \ge n_0$, **if** $P(k)$ is true, **then** $P(k + 1)$ is true as well,
+
+then $P(n)$ is true for **all** the integers $n \ge n_0$.
+
+The first point is the [[caso-base|base case]] and the second is the [[paso-inductivo|inductive step]]. Both
+are needed: if the first domino does not fall, or if one of them does not knock over the next, there is
+no longer any guarantee that they all fall.
+
+</Explica>
+
+### The base case
+
+<Explica concepto="caso-base">
+
+The **base case** is a direct check: replace $n$ with the first value, $n_0$, and see whether the property
+holds. It is almost always a short calculation.
+
+The first value does not have to be $1$. The statement tells you: if something must be proved "for every
+$n \ge 5$", the base case is $n = 5$.
+
+Short as it is, it cannot be skipped. Look at this statement, which is false: "$n(n + 1)$ is odd for every
+$n \ge 1$". If it were true for $k$, it would also be true for $k + 1$, because
+
+$$
+(k + 1)(k + 2) = k(k + 1) + 2(k + 1),
+$$
+
+and an odd number plus an even number is odd. Each domino would knock over the next, but the first one does
+not fall: $1 \cdot 2 = 2$ is even. In fact, the statement does not hold for any integer, because one of any two
+consecutive numbers is always even.
+
+</Explica>
+
+### The inductive step
+
+<Explica concepto="paso-inductivo">
+
+In the **inductive step** we take an arbitrary integer $k \ge n_0$ and **assume** that the property holds for
+it. That assumption is the **induction hypothesis**. With its help we must **prove** that the property holds
+for $k + 1$.
+
+This is not cheating: we do not claim that $P(k)$ is true, only that, if it is, it carries the next one with it.
+
+It is a good idea to always work in the same order:
+
+1. Write the **hypothesis**: the property with $k$ in place of $n$.
+2. Write the **goal**: the property with $k + 1$ in place of $n$. We do not know yet whether it is true.
+3. Start from one side of the goal and look for the hypothesis inside it.
+4. Use the hypothesis and simplify until you reach the other side.
+
+The most common mistake is in step 2: when substituting, $k + 1$ goes **in parentheses**. If the property
+involves $2n - 1$, for $k + 1$ it is $2(k + 1) - 1 = 2k + 1$, and not $2k + 1 - 1$.
+
+</Explica>
+
+## A full example
+
+We are going to prove that the sum of the first $n$ odd numbers is $n^2$, for every $n \ge 1$:
+
+$$
+\sum_{i=1}^{n} (2i - 1) = 1 + 3 + 5 + \dots + (2n - 1) = n^2.
+$$
+
+**Base case**, $n = 1$. On the left there is a single term, $1$. On the right, $1^2 = 1$. They match.
+
+**Inductive step.** Let $k \ge 1$.
+
+- Hypothesis: $1 + 3 + \dots + (2k - 1) = k^2$.
+- Goal: $1 + 3 + \dots + (2k - 1) + (2k + 1) = (k + 1)^2$.
+
+The left-hand side of the goal is that of the hypothesis with one more term, so:
+
+$$
+\underbrace{1 + 3 + \dots + (2k - 1)}_{k^2 \text{ by hypothesis}} + (2k + 1) = k^2 + 2k + 1 = (k + 1)^2.
+$$
+
+This is exactly the goal. By the [[principio-de-induccion|principle of induction]], the formula holds for every
+$n \ge 1$.
+
+Another widely used formula is the sum of the first $n$ positive integers, $\sum_{i=1}^{n} i = \frac{n(n + 1)}{2}$.
+The base case is $1 = \frac{1 \cdot 2}{2}$, and the inductive step, taking out the common factor $k + 1$:
+
+$$
+\frac{k(k + 1)}{2} + (k + 1) = (k + 1)\left(\frac{k}{2} + 1\right) = \frac{(k + 1)(k + 2)}{2}.
+$$
+
+## Divisibility
+
+An integer $d \ne 0$ **divides** another one, $m$, if $m = d \cdot q$ for some integer $q$. We also say that $m$ is
+a multiple of $d$. The sum of two multiples of $d$ is a multiple of $d$, and multiplying a multiple of $d$ by an
+integer gives another multiple. In these problems, the trick is to rewrite the expression for $k + 1$ until the
+one for $k$ appears.
+
+**Example.** Prove that $5^n + 3$ is a multiple of $4$ for every $n \ge 1$.
+
+- **Base case**, $n = 1$: $5 + 3 = 8 = 4 \cdot 2$.
+- **Hypothesis:** $5^k + 3$ is a multiple of $4$. **Goal:** $5^{k+1} + 3$ is a multiple of $4$.
+- Since $5^{k+1} = 5 \cdot 5^k = 4 \cdot 5^k + 5^k$:
+
+$$
+5^{k+1} + 3 = 4 \cdot 5^k + (5^k + 3).
+$$
+
+The first term is a multiple of $4$ because it has a factor of $4$, and the parenthesis is one by hypothesis. So is
+their sum.
+
+## Inequalities
+
+With an inequality, the inductive step usually has two parts: first the hypothesis is used, and then what is
+left is compared with the goal.
+
+**Example.** Prove that $2^n > n^2$ for every $n \ge 5$.
+
+The property fails for $n = 2$, $3$ and $4$ ($2^4 = 16 = 4^2$), which is why it starts at $5$.
+
+- **Base case**, $n = 5$: $2^5 = 32 > 25 = 5^2$.
+- **Hypothesis:** $2^k > k^2$, with $k \ge 5$. **Goal:** $2^{k+1} > (k + 1)^2$.
+- By hypothesis, $2^{k+1} = 2 \cdot 2^k > 2k^2$. It remains to see that $2k^2 \ge (k + 1)^2$.
+- The difference is $2k^2 - (k + 1)^2 = k^2 - 2k - 1 = k(k - 2) - 1$. Since $k \ge 5$, it is at least
+  $5 \cdot 3 - 1 = 14$, which is positive.
+
+So $2^{k+1} > 2k^2 > (k + 1)^2$, which is the goal.
+
+## Recursive sequences
+
+<Explica concepto="sucesion-recurrente">
+
+A **sequence** is an infinite list of numbers, $a_1, a_2, a_3, \dots$ It is **recursive** if it is given by its
+first term, or first few terms, and a rule to compute each of the following ones from the previous ones. For
+example:
+
+$$
+a_1 = 1, \qquad a_{n+1} = 2a_n + 1 \quad \text{for } n \ge 1.
+$$
+
+Its first terms are $1, 3, 7, 15, 31, \dots$ To compute $a_{100}$ this way you have to go through the $99$ previous
+ones. A **general term**, that is, a formula that gives $a_n$ directly, avoids it. Work out a few terms, look for
+a pattern and prove it by induction, because the rule itself leads from one term to the next.
+
+Here each term is a power of $2$ minus $1$, so the candidate is $a_n = 2^n - 1$.
+
+- **Base case**, $n = 1$: $2^1 - 1 = 1 = a_1$.
+- **Hypothesis:** $a_k = 2^k - 1$. **Goal:** $a_{k+1} = 2^{k+1} - 1$.
+- Using the rule and then the hypothesis:
+
+$$
+a_{k+1} = 2a_k + 1 = 2(2^k - 1) + 1 = 2^{k+1} - 2 + 1 = 2^{k+1} - 1.
+$$
+
+</Explica>
+
+## Strong induction
+
+<Explica concepto="induccion-completa">
+
+Sometimes, to reach $k + 1$ it is not enough to know what happens at $k$: some earlier case is needed.
+**Strong induction**, or complete induction, lets you use all of them. In the inductive step the property is
+assumed for all the integers $n_0, n_0 + 1, \dots, k$, and it is proved for $k + 1$.
+
+The conclusion is the same: the property holds for every $n \ge n_0$. In the row of dominoes, by the time it is
+one domino's turn, all the previous ones have already fallen.
+
+**Example 1.** Every integer $n \ge 2$ is prime or a product of primes.
+
+- **Base case**, $n = 2$: it is prime.
+- **Inductive step:** assume it is true for all the integers from $2$ to $k$. If $k + 1$ is prime, we are done. If not,
+  $k + 1 = a \cdot b$ with $a$ and $b$ between $2$ and $k$. By hypothesis, $a$ and $b$ are primes or products of
+  primes, and multiplying them gives a product of primes.
+
+Knowing that $k$ satisfies it would have been of no use: the factors of $k + 1$ are unrelated to $k$.
+
+**Example 2.** The sequence $a_1 = 3$, $a_2 = 5$, $a_{n} = 3a_{n-1} - 2a_{n-2}$ for $n \ge 3$ satisfies
+$a_n = 2^n + 1$.
+
+- **Base cases:** since the rule uses the **two** previous terms, two cases must be checked:
+  $2^1 + 1 = 3 = a_1$ and $2^2 + 1 = 5 = a_2$.
+- **Inductive step:** let $k \ge 2$, and assume the formula up to $k$. Then:
+
+$$
+\begin{aligned}
+a_{k+1} &= 3a_k - 2a_{k-1} = 3(2^k + 1) - 2(2^{k-1} + 1) \\
+&= 3 \cdot 2^k - 2^k + 1 = 2 \cdot 2^k + 1 = 2^{k+1} + 1.
+\end{aligned}
+$$
+
+</Explica>
+
+## Algorithms that do what they should
+
+<Explica concepto="correccion-de-un-algoritmo">
+
+An algorithm is **correct** if, for every valid input, it finishes and gives the expected result. Testing it
+with particular data has the same problem as the formula at the beginning: it may work thirty-nine times and
+fail the next one. Induction covers all the inputs at once.
+
+If the algorithm calls itself, induction applies directly. This function computes the sum
+$1 + 2 + \dots + n$:
+
+```
+function sum(n)
+    if n = 1 then
+        return 1
+    return sum(n − 1) + n
+```
+
+Let us see that, for every $n \ge 1$, it finishes and returns $1 + 2 + \dots + n$.
+
+- **Base case**, $n = 1$: it returns $1$, which is the required sum.
+- **Inductive step:** if $\text{sum}(k)$ finishes and returns $1 + \dots + k$, then $\text{sum}(k + 1)$ adds
+  $k + 1$ to that result, and returns $1 + \dots + k + (k + 1)$.
+
+</Explica>
+
+<Explica concepto="invariante-de-un-bucle">
+
+If the algorithm has a loop, we look for an **invariant**: a property of its variables that holds before the
+loop starts and still holds after each iteration. This function computes $a^n$ for $n \ge 0$:
+
+```
+function power(a, n)
+    r ← 1
+    i ← 0
+    while i < n
+        r ← r · a
+        i ← i + 1
+    return r
+```
+
+The arrow ← stores a value in a variable. With $a = 3$ and $n = 4$, the variables go like this:
+
+| Iterations done | $i$ | $r$ |
+|---|---|---|
+| $0$ | $0$ | $1$ |
+| $1$ | $1$ | $3$ |
+| $2$ | $2$ | $9$ |
+| $3$ | $3$ | $27$ |
+| $4$ | $4$ | $81$ |
+
+In every row $r = a^i$. That is the invariant, and it is proved by induction on the number of iterations:
+
+- **Before the loop** (base case): $i = 0$ and $r = 1 = a^0$.
+- **In each iteration** (inductive step): if $r = a^i$ at the start, the new values are
+  $r' = r \cdot a = a^i \cdot a = a^{i+1}$ and $i' = i + 1$. So $r' = a^{i'}$.
+
+What happens at the **end** is still missing. The loop finishes, because $i$ goes up one by one until it reaches
+$n$. At that moment $i = n$, and the invariant says that $r = a^n$: the algorithm is
+[[correccion-de-un-algoritmo|correct]].
+
+</Explica>
+
+## Practice
+
+1. Work out $\sum_{k=1}^{5} (2k + 1)$.
+2. Prove that $2 + 4 + 6 + \dots + 2n = n(n + 1)$ for every $n \ge 1$.
+3. Prove that $7^n - 1$ is a multiple of $6$ for every $n \ge 1$.
+4. The sequence $b_1 = 2$, $b_{n+1} = b_n + 3$ has a simple general term. Find it and prove it.
+5. Write a loop that computes $1 + 2 + \dots + n$ and find its invariant.

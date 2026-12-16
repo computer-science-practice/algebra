@@ -1,0 +1,14 @@
+nombre: { es: "Sumatorio", en: "Summation" }
+tipo: definicion
+definicion:
+  es: 'Forma abreviada de escribir una suma: $\sum_{k=m}^{n} a_k$ es la suma de los términos $a_k$ para todos los enteros $k$ desde $m$ hasta $n$.'
+  en: 'A short way of writing a sum: $\sum_{k=m}^{n} a_k$ is the sum of the terms $a_k$ for all integers $k$ from $m$ to $n$.'
+formula: '$\displaystyle\sum_{k=m}^{n} a_k = a_m + a_{m+1} + \dots + a_n$'
+ejemplo:
+  es: '$\sum_{k=1}^{4} k^2 = 1 + 4 + 9 + 16 = 30$.'
+  en: '$\sum_{k=1}^{4} k^2 = 1 + 4 + 9 + 16 = 30$.'
+alias: { es: ["suma con sigma", "notación sigma"], en: ["sigma notation", "sum"] }
+relacionados: [principio-de-induccion]
+errores:
+  - es: 'Pensar que $\sum_{k=1}^{n} 3$ vale $3$: se suma $3$ una vez por cada valor de $k$, así que vale $3n$.'
+    en: 'Thinking that $\sum_{k=1}^{n} 3$ equals $3$: the $3$ is added once for each value of $k$, so it equals $3n$.'
