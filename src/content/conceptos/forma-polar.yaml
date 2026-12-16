@@ -1,0 +1,14 @@
+nombre: { es: "Forma polar", en: "Polar form" }
+tipo: definicion
+definicion:
+  es: 'Forma de escribir un número complejo distinto de cero con su módulo $r$ y su argumento $\theta$: $z = r_\theta$.'
+  en: 'The way of writing a non-zero complex number with its modulus $r$ and its argument $\theta$: $z = r_\theta$.'
+formula: '$z = r_\theta, \quad r = |z| > 0$'
+ejemplo:
+  es: '$1 + i = (\sqrt{2})_{45^\circ}$.'
+  en: '$1 + i = (\sqrt{2})_{45^\circ}$.'
+alias: { es: ["módulo-argumental"], en: ["modulus-argument form"] }
+relacionados: [argumento, forma-trigonometrica, forma-exponencial, forma-binomica]
+errores:
+  - es: 'Dejar un módulo negativo: $-2_{30^\circ}$ no está en forma polar. Es $2_{210^\circ}$, porque cambiar el signo es girar $180^\circ$.'
+    en: 'Leaving a negative modulus: $-2_{30^\circ}$ is not in polar form. It is $2_{210^\circ}$, because changing the sign is a rotation of $180^\circ$.'

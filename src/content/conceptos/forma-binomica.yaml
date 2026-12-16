@@ -8,7 +8,7 @@ ejemplo:
   es: 'En $z = 4 - 3i$, la parte real es $4$ y la imaginaria, $-3$.'
   en: 'In $z = 4 - 3i$, the real part is $4$ and the imaginary part is $-3$.'
 alias: { es: ["parte real", "parte imaginaria", "forma cartesiana"], en: ["real part", "imaginary part", "Cartesian form", "binomial form"] }
-relacionados: [numero-complejo, plano-complejo]
+relacionados: [numero-complejo, plano-complejo, forma-polar]
 errores:
   - es: 'Decir que la parte imaginaria de $4 - 3i$ es $-3i$: es el número real $-3$, sin la $i$.'
     en: 'Saying that the imaginary part of $4 - 3i$ is $-3i$: it is the real number $-3$, without the $i$.'

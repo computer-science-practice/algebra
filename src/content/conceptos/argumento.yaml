@@ -1,0 +1,14 @@
+nombre: { es: "Argumento", en: "Argument" }
+tipo: definicion
+definicion:
+  es: 'Ángulo que forma la flecha de un número complejo distinto de cero con la parte positiva del eje real, medido en sentido contrario a las agujas del reloj. Sumarle vueltas enteras da el mismo número.'
+  en: 'The angle between the arrow of a non-zero complex number and the positive part of the real axis, measured anticlockwise. Adding whole turns gives the same number.'
+formula: '$\cos \theta = \dfrac{a}{|z|}, \quad \operatorname{sen} \theta = \dfrac{b}{|z|}$'
+ejemplo:
+  es: 'El argumento de $-1 + i$ es $135^\circ$.'
+  en: 'The argument of $-1 + i$ is $135^\circ$.'
+alias: { es: ["ángulo de un complejo", "fase"], en: ["angle of a complex number", "phase"] }
+relacionados: [forma-polar, plano-complejo, modulo-de-un-complejo]
+errores:
+  - es: 'Quedarse con el ángulo que da $\operatorname{arctg} \frac{b}{a}$ sin mirar el cuadrante: para $-1 - i$ la calculadora dice $45^\circ$, y es $225^\circ$.'
+    en: 'Keeping the angle given by $\operatorname{arctg} \frac{b}{a}$ without checking the quadrant: for $-1 - i$ the calculator says $45^\circ$, and it is $225^\circ$.'

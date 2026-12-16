@@ -1,0 +1,249 @@
+---
+title: 'Tema 3. Forma polar y raíces'
+description: Cómo se escribe un número complejo con su módulo y su ángulo, por qué multiplicar es girar, y cómo se calculan potencias y raíces.
+sidebar:
+  label: '3. Forma polar y raíces'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Para decirle a alguien dónde está una farola hay dos formas. Una es "avanza tres metros y luego cuatro a la
+izquierda". La otra es "gira hacia allí y camina cinco metros". La [[forma-binomica|forma binómica]] es la
+primera. En este tema se ve la segunda: una dirección y una distancia.
+
+Con ella, multiplicar complejos pasa a ser sumar ángulos, y calcular $(1 + i)^{20}$ cuesta una línea en
+lugar de una página.
+
+## El ángulo de un complejo
+
+<Explica concepto="argumento">
+
+El **argumento** de un complejo $z \ne 0$ es el ángulo $\theta$ que forma su flecha con la parte positiva
+del eje real. Se mide en sentido contrario a las agujas del reloj, en grados o en radianes.
+
+<Grafica
+  descripcion="El complejo 4 + 3i como una flecha desde el origen, de longitud 5. Un arco marca el ángulo theta entre el eje real y la flecha."
+  x={[-1, 6]} y={[-1, 4]} igual ejes={['Re', 'Im']}
+  vectores={[{ hasta: [4, 3], etiqueta: '4 + 3i', color: 1 }]}
+  segmentos={[{ desde: [4, 0], hasta: [4, 3], color: 3 }, { desde: [0, 0], hasta: [4, 0], color: 3 }]}
+  angulos={[{ desde: 0, hasta: 36.87, radio: 1.3, color: 2, etiqueta: 'θ' }]}
+/>
+
+Dar una vuelta entera deja la flecha en el mismo sitio, así que $30^\circ$, $390^\circ$ y $-330^\circ$ son
+el mismo argumento. Lo normal es dar el que está entre $0^\circ$ y $360^\circ$. El número $0$ no tiene
+argumento, porque no tiene flecha.
+
+### Cómo se calcula
+
+En el triángulo del dibujo, $\operatorname{tg} \theta = \frac{b}{a}$. Pero la tangente no basta, porque $z$
+y $-z$ tienen la misma y apuntan en sentidos opuestos. Por eso conviene seguir siempre los mismos pasos:
+
+1. Mira en qué **cuadrante** está el punto $(a, b)$. Si está en un eje, el ángulo se ve sin cuentas:
+   $0^\circ$, $90^\circ$, $180^\circ$ o $270^\circ$.
+2. Calcula el ángulo agudo $\alpha$ que cumple $\operatorname{tg} \alpha = \frac{|b|}{|a|}$. Es el que forma
+   la flecha con el eje horizontal.
+3. Coloca $\alpha$ en su cuadrante:
+
+| Cuadrante | Signos de $a$ y $b$ | $\theta$ |
+|---|---|---|
+| Primero | $+$, $+$ | $\alpha$ |
+| Segundo | $-$, $+$ | $180^\circ - \alpha$ |
+| Tercero | $-$, $-$ | $180^\circ + \alpha$ |
+| Cuarto | $+$, $-$ | $360^\circ - \alpha$ |
+
+**Ejemplo.** Para $z = -1 - \sqrt{3}\,i$, las dos partes son negativas: tercer cuadrante. Como
+$\operatorname{tg} \alpha = \sqrt{3}$, el ángulo agudo es $\alpha = 60^\circ$, y el argumento,
+$\theta = 180^\circ + 60^\circ = 240^\circ$.
+
+</Explica>
+
+Estos son los ángulos que más aparecen, con su valor en radianes ($180^\circ = \pi$):
+
+| $\theta$ | $0^\circ$ | $30^\circ$ | $45^\circ$ | $60^\circ$ | $90^\circ$ |
+|---|---|---|---|---|---|
+| Radianes | $0$ | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ |
+| $\operatorname{sen} \theta$ | $0$ | $\frac{1}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{3}}{2}$ | $1$ |
+| $\cos \theta$ | $1$ | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{1}{2}$ | $0$ |
+| $\operatorname{tg} \theta$ | $0$ | $\frac{\sqrt{3}}{3}$ | $1$ | $\sqrt{3}$ | – |
+
+## Tres formas de escribirlo
+
+Con el [[modulo-de-un-complejo|módulo]] $r$ y el argumento $\theta$ el número queda fijado. Hay tres maneras
+de escribirlo, y dicen lo mismo.
+
+<Explica concepto="forma-polar">
+
+La **forma polar** pone el argumento como subíndice del módulo: $z = r_\theta$. Por ejemplo, el módulo de
+$-1 - \sqrt{3}\,i$ es $\sqrt{1 + 3} = 2$ y su argumento, $240^\circ$, así que
+
+$$
+-1 - \sqrt{3}\,i = 2_{240^\circ}.
+$$
+
+El módulo es una longitud: nunca lleva signo menos. El número $-5$ es $5_{180^\circ}$, y $-2i$ es
+$2_{270^\circ}$.
+
+</Explica>
+
+<Explica concepto="forma-trigonometrica">
+
+Por la definición de seno y coseno, el punto que está a distancia $r$ con ángulo $\theta$ es
+$(r \cos \theta, r \operatorname{sen} \theta)$. Escrito como complejo, es la **forma trigonométrica**:
+
+$$
+z = r(\cos \theta + i \operatorname{sen} \theta).
+$$
+
+Es el puente para volver a la forma binómica: basta con calcular el coseno y el seno. Por ejemplo,
+
+$$
+4_{150^\circ} = 4(\cos 150^\circ + i \operatorname{sen} 150^\circ) = 4\left(-\frac{\sqrt{3}}{2} + \frac{1}{2}i\right) = -2\sqrt{3} + 2i.
+$$
+
+En el segundo cuadrante el coseno es negativo y el seno, positivo. Los valores salen del ángulo agudo,
+$30^\circ$, y los signos, del cuadrante.
+
+</Explica>
+
+<Explica concepto="forma-exponencial">
+
+La **fórmula de Euler** relaciona la exponencial con las funciones trigonométricas. Con $\theta$ en
+**radianes**:
+
+$$
+e^{i\theta} = \cos \theta + i \operatorname{sen} \theta.
+$$
+
+Con ella, la forma trigonométrica se acorta y queda la **forma exponencial**, $z = r e^{i\theta}$. Por
+ejemplo, $240^\circ$ son $\frac{4\pi}{3}$ radianes, y por tanto $-1 - \sqrt{3}\,i = 2e^{i\,4\pi/3}$.
+
+Para pasar de grados a radianes se multiplica por $\frac{\pi}{180^\circ}$, y para volver, por
+$\frac{180^\circ}{\pi}$. Con $\theta = \pi$ sale una igualdad famosa, $e^{i\pi} = -1$.
+
+</Explica>
+
+## Multiplicar es girar
+
+<Explica concepto="producto-en-forma-polar">
+
+En forma exponencial, el producto sale con las propiedades de las potencias:
+$r e^{i\alpha} \cdot s e^{i\beta} = rs\, e^{i(\alpha + \beta)}$. Es decir, **los módulos se multiplican y
+los argumentos se suman**. Al dividir, los módulos se dividen y los argumentos se restan:
+
+$$
+r_\alpha \cdot s_\beta = (r \cdot s)_{\alpha + \beta}, \qquad \frac{r_\alpha}{s_\beta} = \left(\frac{r}{s}\right)_{\alpha - \beta}.
+$$
+
+Por ejemplo, $6_{200^\circ} \cdot 2_{190^\circ} = 12_{390^\circ} = 12_{30^\circ}$, quitando una vuelta, y
+$\frac{6_{20^\circ}}{2_{50^\circ}} = 3_{-30^\circ} = 3_{330^\circ}$, añadiéndola.
+
+En el plano esto se ve muy bien: multiplicar por $s_\beta$ **gira** la flecha un ángulo $\beta$ y
+**multiplica** su longitud por $s$. Multiplicar por $i = 1_{90^\circ}$ es girar un cuarto de vuelta sin
+cambiar la longitud.
+
+<Grafica
+  descripcion="El complejo 3 + i y el resultado de multiplicarlo por i, −1 + 3i: la misma flecha girada 90 grados en sentido contrario a las agujas del reloj."
+  x={[-4, 4]} y={[-1, 4]} igual ejes={['Re', 'Im']}
+  vectores={[{ hasta: [3, 1], etiqueta: 'z = 3 + i', color: 1, lado: 'n' }, { hasta: [-1, 3], etiqueta: 'iz = −1 + 3i', color: 2, lado: 'no' }]}
+  angulos={[{ desde: 18.43, hasta: 108.43, radio: 1.2, color: 3, etiqueta: '90°' }]}
+/>
+
+</Explica>
+
+Cada forma tiene su trabajo: para **sumar y restar**, la binómica; para **multiplicar, dividir y elevar**,
+la polar.
+
+## Potencias
+
+<Explica concepto="formula-de-de-moivre">
+
+Elevar es multiplicar varias veces por lo mismo. Cada vez, el módulo se multiplica por $r$ y el argumento
+aumenta $\theta$. Para cualquier entero $n$:
+
+$$
+(r_\theta)^n = (r^n)_{n\theta}.
+$$
+
+Con $r = 1$ y en forma trigonométrica es la **fórmula de De Moivre**:
+$(\cos \theta + i \operatorname{sen} \theta)^n = \cos n\theta + i \operatorname{sen} n\theta$. Para
+$n \ge 1$ se demuestra por [[principio-de-induccion|inducción]], y el paso es justo el producto en forma
+polar.
+
+**Ejemplo.** Para calcular $(1 + i)^{20}$, se pasa a forma polar, se eleva y se vuelve:
+
+$$
+(1 + i)^{20} = \left((\sqrt{2})_{45^\circ}\right)^{20} = \left(2^{10}\right)_{900^\circ} = 1024_{180^\circ} = -1024.
+$$
+
+De $900^\circ$ se han quitado dos vueltas: $900^\circ - 720^\circ = 180^\circ$.
+
+</Explica>
+
+## Raíces
+
+<Explica concepto="raices-n-esimas">
+
+Una **raíz $n$-ésima** de $w$ es un complejo $z$ que cumple $z^n = w$. Si $w = r_\theta$ y $z = s_\beta$, la
+fórmula de la potencia dice que $(s^n)_{n\beta} = r_\theta$. Entonces:
+
+- $s^n = r$, y $s = \sqrt[n]{r}$, la raíz real de siempre.
+- $n\beta$ es $\theta$ **más un número entero de vueltas**: $n\beta = \theta + 360^\circ k$.
+
+Al dividir entre $n$, cada vuelta añadida da un ángulo distinto, hasta que con $k = n$ se vuelve a empezar.
+Por eso todo complejo distinto de cero tiene exactamente $n$ raíces $n$-ésimas:
+
+$$
+\sqrt[n]{r_\theta} = \left(\sqrt[n]{r}\right)_{\frac{\theta + 360^\circ k}{n}}, \qquad k = 0, 1, \dots, n - 1.
+$$
+
+En esta fórmula, la raíz de la izquierda, la de un complejo, representa a las $n$ raíces a la vez.
+
+**Ejemplo.** Las raíces cúbicas de $8i$. En forma polar, $8i = 8_{90^\circ}$. El módulo de todas es
+$\sqrt[3]{8} = 2$, y los argumentos son:
+
+$$
+\frac{90^\circ}{3} = 30^\circ, \qquad \frac{90^\circ + 360^\circ}{3} = 150^\circ, \qquad \frac{90^\circ + 720^\circ}{3} = 270^\circ.
+$$
+
+Son $2_{30^\circ} = \sqrt{3} + i$, $2_{150^\circ} = -\sqrt{3} + i$ y $2_{270^\circ} = -2i$.
+
+<Grafica
+  descripcion="Las tres raíces cúbicas de 8i, a distancia 2 del origen y con ángulos de 30, 150 y 270 grados. Son los vértices de un triángulo equilátero."
+  x={[-3, 3]} y={[-3, 3]} igual ejes={['Re', 'Im']}
+  vectores={[
+    { hasta: [1.732, 1], etiqueta: '2₃₀°', color: 1 },
+    { hasta: [-1.732, 1], etiqueta: '2₁₅₀°', color: 1, lado: 'no' },
+    { hasta: [0, -2], etiqueta: '2₂₇₀°', color: 1, lado: 'se' },
+  ]}
+  poligonos={[{ vertices: [[1.732, 1], [-1.732, 1], [0, -2]], color: 2 }, { vertices: Array.from({ length: 90 }, (_, k) => [2 * Math.cos(k * Math.PI / 45), 2 * Math.sin(k * Math.PI / 45)]), color: 3, vacio: true }]}
+/>
+
+Entre cada raíz y la siguiente hay $\frac{360^\circ}{n}$. Así, todas están en una circunferencia y, si
+$n \ge 3$, son los vértices de un **polígono regular** de $n$ lados. Si conoces una, las demás salen
+girándola.
+
+</Explica>
+
+### Las raíces de 1
+
+Las raíces $n$-ésimas de $1 = 1_{0^\circ}$ se llaman **raíces de la unidad**. Tienen módulo $1$ y argumentos
+$0^\circ, \frac{360^\circ}{n}, 2 \cdot \frac{360^\circ}{n}, \dots$ Las raíces cuartas, por ejemplo, son $1$,
+$i$, $-1$ y $-i$. Con ellas trabaja la transformada de Fourier, y una variante suya está detrás de formatos
+como MP3 y JPEG.
+
+### Ecuaciones con potencias
+
+La ecuación $z^4 + 16 = 0$ se despeja, $z^4 = -16 = 16_{180^\circ}$, y sus soluciones son las cuatro raíces
+cuartas. El módulo es $\sqrt[4]{16} = 2$ y los argumentos, $\frac{180^\circ}{4} = 45^\circ$ y los que salen
+al sumar $90^\circ$ cada vez: $135^\circ$, $225^\circ$ y $315^\circ$. Son cuatro, como dice el
+[[teorema-fundamental-del-algebra|teorema fundamental del álgebra]].
+
+## Para practicar
+
+1. Escribe en forma polar $2 - 2i$, $-3$ y $-\sqrt{3} + i$.
+2. Pasa $6_{120^\circ}$ a forma binómica y a forma exponencial.
+3. Calcula $\frac{10_{80^\circ}}{5_{20^\circ}}$ y $2_{100^\circ} \cdot 3_{300^\circ}$.
+4. Calcula $(1 - i)^{10}$.
+5. Encuentra las raíces cúbicas de $-27$ y dibújalas.

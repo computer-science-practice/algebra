@@ -1,0 +1,14 @@
+nombre: { es: "Raíces n-ésimas de un complejo", en: "nth roots of a complex number" }
+tipo: metodo
+definicion:
+  es: 'Todo complejo $r_\theta$ distinto de cero tiene exactamente $n$ raíces $n$-ésimas. Todas tienen módulo $\sqrt[n]{r}$, y sus argumentos son $\frac{\theta + 360^\circ k}{n}$ para $k = 0, 1, \dots, n - 1$.'
+  en: 'Every non-zero complex number $r_\theta$ has exactly $n$ $n$th roots. They all have modulus $\sqrt[n]{r}$, and their arguments are $\frac{\theta + 360^\circ k}{n}$ for $k = 0, 1, \dots, n - 1$.'
+formula: '$\left(\sqrt[n]{r}\right)_{\frac{\theta + 360^\circ k}{n}}, \quad k = 0, 1, \dots, n - 1$'
+ejemplo:
+  es: 'Las raíces cúbicas de $8$ son $2_{0^\circ}$, $2_{120^\circ}$ y $2_{240^\circ}$.'
+  en: 'The cube roots of $8$ are $2_{0^\circ}$, $2_{120^\circ}$ and $2_{240^\circ}$.'
+alias: { es: ["raíces de un complejo", "raíces de la unidad"], en: ["roots of a complex number", "roots of unity"] }
+relacionados: [formula-de-de-moivre, forma-polar, teorema-fundamental-del-algebra]
+errores:
+  - es: 'Dar solo una raíz, la de dividir $\theta$ entre $n$: faltan las otras $n - 1$.'
+    en: 'Giving only one root, the one from dividing $\theta$ by $n$: the other $n - 1$ are missing.'

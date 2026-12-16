@@ -1,0 +1,14 @@
+nombre: { es: "Fórmula de De Moivre", en: "De Moivre's formula" }
+tipo: teorema
+definicion:
+  es: 'Para elevar un complejo a un entero $n$, se eleva el módulo a $n$ y se multiplica el argumento por $n$.'
+  en: 'To raise a complex number to an integer $n$, raise the modulus to $n$ and multiply the argument by $n$.'
+formula: '$(r_\theta)^n = (r^n)_{n\theta}$'
+ejemplo:
+  es: '$(1 + i)^8 = \left((\sqrt{2})_{45^\circ}\right)^8 = 16_{360^\circ} = 16$.'
+  en: '$(1 + i)^8 = \left((\sqrt{2})_{45^\circ}\right)^8 = 16_{360^\circ} = 16$.'
+alias: { es: ["potencia en forma polar", "Moivre"], en: ["power in polar form"] }
+relacionados: [producto-en-forma-polar, raices-n-esimas]
+errores:
+  - es: 'Elevar también el argumento: $(2_{30^\circ})^3$ es $8_{90^\circ}$, porque $3 \cdot 30^\circ = 90^\circ$.'
+    en: 'Raising the argument to the power too: $(2_{30^\circ})^3$ is $8_{90^\circ}$, because $3 \cdot 30^\circ = 90^\circ$.'

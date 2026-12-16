@@ -1,0 +1,11 @@
+nombre: { es: "Forma exponencial", en: "Exponential form" }
+tipo: definicion
+definicion:
+  es: 'Forma de escribir un número complejo como $z = r e^{i\theta}$, con el argumento $\theta$ en radianes. Viene de la fórmula de Euler, $e^{i\theta} = \cos \theta + i \operatorname{sen} \theta$.'
+  en: 'The way of writing a complex number as $z = r e^{i\theta}$, with the argument $\theta$ in radians. It comes from Euler''s formula, $e^{i\theta} = \cos \theta + i \operatorname{sen} \theta$.'
+formula: '$e^{i\theta} = \cos \theta + i \operatorname{sen} \theta$'
+ejemplo:
+  es: '$3i = 3e^{i\pi/2}$ y $-1 = e^{i\pi}$.'
+  en: '$3i = 3e^{i\pi/2}$ and $-1 = e^{i\pi}$.'
+alias: { es: ["fórmula de Euler"], en: ["Euler's formula"] }
+relacionados: [forma-polar, forma-trigonometrica]

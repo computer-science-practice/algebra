@@ -12,7 +12,7 @@ A condensed version of each topic, meant for revision.
 
 1. [Proof by induction](tema-1/)
 2. [Complex numbers](tema-2/)
-3. Polar form and roots
+3. [Polar form and roots](tema-3/)
 
 ## Matrices and systems
 

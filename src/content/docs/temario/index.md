@@ -12,7 +12,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 
 1. [Demostrar por inducción](tema-1/)
 2. [Números complejos](tema-2/)
-3. Forma polar y raíces
+3. [Forma polar y raíces](tema-3/)
 
 ## Matrices y sistemas
 

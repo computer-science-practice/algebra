@@ -1,0 +1,14 @@
+nombre: { es: "Producto y cociente en forma polar", en: "Product and quotient in polar form" }
+tipo: regla
+definicion:
+  es: 'Para multiplicar dos complejos en forma polar se multiplican los módulos y se suman los argumentos. Para dividirlos, se dividen los módulos y se restan los argumentos.'
+  en: 'To multiply two complex numbers in polar form, multiply the moduli and add the arguments. To divide them, divide the moduli and subtract the arguments.'
+formula: '$r_\alpha \cdot s_\beta = (r \cdot s)_{\alpha + \beta}, \quad \dfrac{r_\alpha}{s_\beta} = \left(\dfrac{r}{s}\right)_{\alpha - \beta}$'
+ejemplo:
+  es: '$2_{40^\circ} \cdot 3_{50^\circ} = 6_{90^\circ} = 6i$.'
+  en: '$2_{40^\circ} \cdot 3_{50^\circ} = 6_{90^\circ} = 6i$.'
+alias: { es: ["giro con complejos"], en: ["rotation with complex numbers"] }
+relacionados: [forma-polar, formula-de-de-moivre]
+errores:
+  - es: 'Sumar los módulos, o multiplicar los argumentos: es al revés.'
+    en: 'Adding the moduli or multiplying the arguments: it is the other way round.'

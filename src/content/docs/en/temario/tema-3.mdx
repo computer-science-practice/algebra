@@ -1,0 +1,249 @@
+---
+title: 'Topic 3. Polar form and roots'
+description: How to write a complex number with its modulus and its angle, why multiplying means rotating, and how to find powers and roots.
+sidebar:
+  label: '3. Polar form and roots'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+There are two ways to tell someone where a lamp post is. One is "go forward three metres and then four to
+the left". The other is "turn that way and walk five metres". [[forma-binomica|Rectangular form]] is the
+first. This topic covers the second: a direction and a distance.
+
+With it, multiplying complex numbers becomes adding angles, and working out $(1 + i)^{20}$ takes one line
+instead of a page.
+
+## The angle of a complex number
+
+<Explica concepto="argumento">
+
+The **argument** of a complex number $z \ne 0$ is the angle $\theta$ between its arrow and the positive part
+of the real axis. It is measured anticlockwise, in degrees or in radians.
+
+<Grafica
+  descripcion="The complex number 4 + 3i as an arrow from the origin, of length 5. An arc marks the angle theta between the real axis and the arrow."
+  x={[-1, 6]} y={[-1, 4]} igual ejes={['Re', 'Im']}
+  vectores={[{ hasta: [4, 3], etiqueta: '4 + 3i', color: 1 }]}
+  segmentos={[{ desde: [4, 0], hasta: [4, 3], color: 3 }, { desde: [0, 0], hasta: [4, 0], color: 3 }]}
+  angulos={[{ desde: 0, hasta: 36.87, radio: 1.3, color: 2, etiqueta: 'θ' }]}
+/>
+
+A whole turn leaves the arrow in the same place, so $30^\circ$, $390^\circ$ and $-330^\circ$ are the same
+argument. It is usual to give the one between $0^\circ$ and $360^\circ$. The number $0$ has no argument,
+because it has no arrow.
+
+### How to find it
+
+In the triangle of the figure, $\operatorname{tg} \theta = \frac{b}{a}$. But the tangent is not enough,
+because $z$ and $-z$ have the same one and point in opposite directions. That is why it is best to follow
+always the same steps:
+
+1. See which **quadrant** the point $(a, b)$ is in. If it is on an axis, the angle can be seen with no
+   calculations: $0^\circ$, $90^\circ$, $180^\circ$ or $270^\circ$.
+2. Find the acute angle $\alpha$ with $\operatorname{tg} \alpha = \frac{|b|}{|a|}$. It is the angle between
+   the arrow and the horizontal axis.
+3. Place $\alpha$ in its quadrant:
+
+| Quadrant | Signs of $a$ and $b$ | $\theta$ |
+|---|---|---|
+| First | $+$, $+$ | $\alpha$ |
+| Second | $-$, $+$ | $180^\circ - \alpha$ |
+| Third | $-$, $-$ | $180^\circ + \alpha$ |
+| Fourth | $+$, $-$ | $360^\circ - \alpha$ |
+
+**Example.** For $z = -1 - \sqrt{3}\,i$, both parts are negative: third quadrant. Since
+$\operatorname{tg} \alpha = \sqrt{3}$, the acute angle is $\alpha = 60^\circ$, and the argument is
+$\theta = 180^\circ + 60^\circ = 240^\circ$.
+
+</Explica>
+
+These are the angles that appear most often, with their value in radians ($180^\circ = \pi$):
+
+| $\theta$ | $0^\circ$ | $30^\circ$ | $45^\circ$ | $60^\circ$ | $90^\circ$ |
+|---|---|---|---|---|---|
+| Radians | $0$ | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ |
+| $\operatorname{sen} \theta$ | $0$ | $\frac{1}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{3}}{2}$ | $1$ |
+| $\cos \theta$ | $1$ | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{1}{2}$ | $0$ |
+| $\operatorname{tg} \theta$ | $0$ | $\frac{\sqrt{3}}{3}$ | $1$ | $\sqrt{3}$ | – |
+
+## Three ways of writing it
+
+The [[modulo-de-un-complejo|modulus]] $r$ and the argument $\theta$ determine the number. There are three
+ways of writing it, and they all say the same.
+
+<Explica concepto="forma-polar">
+
+The **polar form** writes the argument as a subscript of the modulus: $z = r_\theta$. For example, the
+modulus of $-1 - \sqrt{3}\,i$ is $\sqrt{1 + 3} = 2$ and its argument is $240^\circ$, so
+
+$$
+-1 - \sqrt{3}\,i = 2_{240^\circ}.
+$$
+
+The modulus is a length: it never has a minus sign. The number $-5$ is $5_{180^\circ}$, and $-2i$ is
+$2_{270^\circ}$.
+
+</Explica>
+
+<Explica concepto="forma-trigonometrica">
+
+By the definition of sine and cosine, the point at distance $r$ with angle $\theta$ is
+$(r \cos \theta, r \operatorname{sen} \theta)$. Written as a complex number, this is the **trigonometric
+form**:
+
+$$
+z = r(\cos \theta + i \operatorname{sen} \theta).
+$$
+
+It is the bridge back to rectangular form: just work out the cosine and the sine. For example,
+
+$$
+4_{150^\circ} = 4(\cos 150^\circ + i \operatorname{sen} 150^\circ) = 4\left(-\frac{\sqrt{3}}{2} + \frac{1}{2}i\right) = -2\sqrt{3} + 2i.
+$$
+
+In the second quadrant the cosine is negative and the sine is positive. The values come from the acute
+angle, $30^\circ$, and the signs, from the quadrant.
+
+</Explica>
+
+<Explica concepto="forma-exponencial">
+
+**Euler's formula** connects the exponential with the trigonometric functions. With $\theta$ in **radians**:
+
+$$
+e^{i\theta} = \cos \theta + i \operatorname{sen} \theta.
+$$
+
+With it, the trigonometric form gets shorter and becomes the **exponential form**, $z = r e^{i\theta}$. For
+example, $240^\circ$ is $\frac{4\pi}{3}$ radians, and so $-1 - \sqrt{3}\,i = 2e^{i\,4\pi/3}$.
+
+To go from degrees to radians, multiply by $\frac{\pi}{180^\circ}$, and to go back, by
+$\frac{180^\circ}{\pi}$. With $\theta = \pi$ we get a famous equality, $e^{i\pi} = -1$.
+
+</Explica>
+
+## Multiplying means rotating
+
+<Explica concepto="producto-en-forma-polar">
+
+In exponential form, the product follows from the properties of powers:
+$r e^{i\alpha} \cdot s e^{i\beta} = rs\, e^{i(\alpha + \beta)}$. That is, **the moduli are multiplied and
+the arguments are added**. When dividing, the moduli are divided and the arguments are subtracted:
+
+$$
+r_\alpha \cdot s_\beta = (r \cdot s)_{\alpha + \beta}, \qquad \frac{r_\alpha}{s_\beta} = \left(\frac{r}{s}\right)_{\alpha - \beta}.
+$$
+
+For example, $6_{200^\circ} \cdot 2_{190^\circ} = 12_{390^\circ} = 12_{30^\circ}$, taking off one turn, and
+$\frac{6_{20^\circ}}{2_{50^\circ}} = 3_{-30^\circ} = 3_{330^\circ}$, adding one.
+
+In the plane this is easy to see: multiplying by $s_\beta$ **rotates** the arrow by an angle $\beta$ and
+**multiplies** its length by $s$. Multiplying by $i = 1_{90^\circ}$ is a quarter turn with no change of
+length.
+
+<Grafica
+  descripcion="The complex number 3 + i and the result of multiplying it by i, −1 + 3i: the same arrow rotated 90 degrees anticlockwise."
+  x={[-4, 4]} y={[-1, 4]} igual ejes={['Re', 'Im']}
+  vectores={[{ hasta: [3, 1], etiqueta: 'z = 3 + i', color: 1, lado: 'n' }, { hasta: [-1, 3], etiqueta: 'iz = −1 + 3i', color: 2, lado: 'no' }]}
+  angulos={[{ desde: 18.43, hasta: 108.43, radio: 1.2, color: 3, etiqueta: '90°' }]}
+/>
+
+</Explica>
+
+Each form has its job: to **add and subtract**, rectangular form; to **multiply, divide and raise to
+powers**, polar form.
+
+## Powers
+
+<Explica concepto="formula-de-de-moivre">
+
+Raising to a power is multiplying by the same number several times. Each time, the modulus is multiplied by
+$r$ and the argument increases by $\theta$. For any integer $n$:
+
+$$
+(r_\theta)^n = (r^n)_{n\theta}.
+$$
+
+With $r = 1$ and in trigonometric form it is **De Moivre's formula**:
+$(\cos \theta + i \operatorname{sen} \theta)^n = \cos n\theta + i \operatorname{sen} n\theta$. For $n \ge 1$
+it is proved by [[principio-de-induccion|induction]], and the step is precisely the product in polar form.
+
+**Example.** To work out $(1 + i)^{20}$, go to polar form, raise to the power and come back:
+
+$$
+(1 + i)^{20} = \left((\sqrt{2})_{45^\circ}\right)^{20} = \left(2^{10}\right)_{900^\circ} = 1024_{180^\circ} = -1024.
+$$
+
+Two turns have been taken off $900^\circ$: $900^\circ - 720^\circ = 180^\circ$.
+
+</Explica>
+
+## Roots
+
+<Explica concepto="raices-n-esimas">
+
+An **$n$th root** of $w$ is a complex number $z$ with $z^n = w$. If $w = r_\theta$ and $z = s_\beta$, the
+formula for powers says that $(s^n)_{n\beta} = r_\theta$. So:
+
+- $s^n = r$, so $s = \sqrt[n]{r}$, the usual real root.
+- $n\beta$ is $\theta$ **plus a whole number of turns**: $n\beta = \theta + 360^\circ k$.
+
+When dividing by $n$, each added turn gives a different angle, until with $k = n$ it starts again. That is
+why every non-zero complex number has exactly $n$ $n$th roots:
+
+$$
+\sqrt[n]{r_\theta} = \left(\sqrt[n]{r}\right)_{\frac{\theta + 360^\circ k}{n}}, \qquad k = 0, 1, \dots, n - 1.
+$$
+
+In this formula, the root on the left, that of a complex number, stands for all $n$ roots at once.
+
+**Example.** The cube roots of $8i$. In polar form, $8i = 8_{90^\circ}$. All of them have modulus
+$\sqrt[3]{8} = 2$, and the arguments are:
+
+$$
+\frac{90^\circ}{3} = 30^\circ, \qquad \frac{90^\circ + 360^\circ}{3} = 150^\circ, \qquad \frac{90^\circ + 720^\circ}{3} = 270^\circ.
+$$
+
+They are $2_{30^\circ} = \sqrt{3} + i$, $2_{150^\circ} = -\sqrt{3} + i$ and $2_{270^\circ} = -2i$.
+
+<Grafica
+  descripcion="The three cube roots of 8i, at distance 2 from the origin and with angles of 30, 150 and 270 degrees. They are the vertices of an equilateral triangle."
+  x={[-3, 3]} y={[-3, 3]} igual ejes={['Re', 'Im']}
+  vectores={[
+    { hasta: [1.732, 1], etiqueta: '2₃₀°', color: 1 },
+    { hasta: [-1.732, 1], etiqueta: '2₁₅₀°', color: 1, lado: 'no' },
+    { hasta: [0, -2], etiqueta: '2₂₇₀°', color: 1, lado: 'se' },
+  ]}
+  poligonos={[{ vertices: [[1.732, 1], [-1.732, 1], [0, -2]], color: 2 }, { vertices: Array.from({ length: 90 }, (_, k) => [2 * Math.cos(k * Math.PI / 45), 2 * Math.sin(k * Math.PI / 45)]), color: 3, vacio: true }]}
+/>
+
+Between each root and the next there are $\frac{360^\circ}{n}$. So they all lie on a circle and, if
+$n \ge 3$, they are the vertices of a **regular polygon** with $n$ sides. If you know one, the others come
+from rotating it.
+
+</Explica>
+
+### The roots of 1
+
+The $n$th roots of $1 = 1_{0^\circ}$ are called **roots of unity**. They have modulus $1$ and arguments
+$0^\circ, \frac{360^\circ}{n}, 2 \cdot \frac{360^\circ}{n}, \dots$ The fourth roots, for example, are $1$,
+$i$, $-1$ and $-i$. They are the working material of the Fourier transform, and a variant of it is behind
+formats such as MP3 and JPEG.
+
+### Equations with powers
+
+The equation $z^4 + 16 = 0$ becomes $z^4 = -16 = 16_{180^\circ}$, and its solutions are the four fourth
+roots. The modulus is $\sqrt[4]{16} = 2$ and the arguments are $\frac{180^\circ}{4} = 45^\circ$ and the ones
+obtained by adding $90^\circ$ each time: $135^\circ$, $225^\circ$ and $315^\circ$. There are four, as the
+[[teorema-fundamental-del-algebra|fundamental theorem of algebra]] says.
+
+## Practice
+
+1. Write $2 - 2i$, $-3$ and $-\sqrt{3} + i$ in polar form.
+2. Write $6_{120^\circ}$ in rectangular form and in exponential form.
+3. Work out $\frac{10_{80^\circ}}{5_{20^\circ}}$ and $2_{100^\circ} \cdot 3_{300^\circ}$.
+4. Work out $(1 - i)^{10}$.
+5. Find the cube roots of $-27$ and draw them.

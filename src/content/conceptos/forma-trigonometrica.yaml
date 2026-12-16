@@ -1,0 +1,10 @@
+nombre: { es: "Forma trigonométrica", en: "Trigonometric form" }
+tipo: definicion
+definicion:
+  es: 'Forma de escribir un número complejo como $z = r(\cos \theta + i \operatorname{sen} \theta)$, donde $r$ es el módulo y $\theta$, el argumento. Al calcular el coseno y el seno se llega a la forma binómica.'
+  en: 'The way of writing a complex number as $z = r(\cos \theta + i \operatorname{sen} \theta)$, where $r$ is the modulus and $\theta$ is the argument. Working out the cosine and the sine gives the rectangular form.'
+formula: '$z = r(\cos \theta + i \operatorname{sen} \theta)$'
+ejemplo:
+  es: '$2(\cos 60^\circ + i \operatorname{sen} 60^\circ) = 1 + \sqrt{3}\,i$.'
+  en: '$2(\cos 60^\circ + i \operatorname{sen} 60^\circ) = 1 + \sqrt{3}\,i$.'
+relacionados: [forma-polar, forma-binomica, forma-exponencial]
