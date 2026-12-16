@@ -30,5 +30,5 @@ A full explanation of each topic of the subject.
 ## Linear maps
 
 11. [Linear maps](tema-11/)
-12. [Eigenvalues and diagonalisation](tema-12/)
+12. [Eigenvalues and diagonalization](tema-12/)
 13. [Geometric transformations](tema-13/)

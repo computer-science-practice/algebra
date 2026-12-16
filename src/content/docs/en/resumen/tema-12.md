@@ -1,8 +1,8 @@
 ---
-title: 'Topic 12. Eigenvalues and diagonalisation'
+title: 'Topic 12. Eigenvalues and diagonalization'
 description: Summary of Algebra topic 12 for revision.
 sidebar:
-  label: '12. Eigenvalues and diagonalisation'
+  label: '12. Eigenvalues and diagonalization'
   order: 12
 ---
 

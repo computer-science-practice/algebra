@@ -47,7 +47,7 @@ Thirteen topics in four blocks:
 **Linear maps**
 
 11. [Linear maps](https://computer-science-practice.github.io/algebra/en/temario/tema-11/)
-12. [Eigenvalues and diagonalisation](https://computer-science-practice.github.io/algebra/en/temario/tema-12/)
+12. [Eigenvalues and diagonalization](https://computer-science-practice.github.io/algebra/en/temario/tema-12/)
 13. [Geometric transformations](https://computer-science-practice.github.io/algebra/en/temario/tema-13/)
 
 ## Structure
