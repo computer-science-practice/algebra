@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aplicacion-lineal
+enunciado:
+  es: ¿Cuál de estas aplicaciones es lineal?
+  en: Which of these maps is linear?
+opciones:
+- texto:
+    es: La aplicación $f(x, y) = (3y, x - y)$
+    en: The map $f(x, y) = (3y, x - y)$
+  correcta: true
+  porque:
+    es: Solo hay incógnitas por números.
+    en: There are only unknowns times numbers.
+- texto:
+    es: La aplicación $f(x, y) = (3y, x - 1)$
+    en: The map $f(x, y) = (3y, x - 1)$
+  porque:
+    es: $f(0, 0) = (0, -1)$.
+    en: $f(0, 0) = (0, -1)$.
+- texto:
+    es: La aplicación $f(x, y) = (y^2, x)$
+    en: The map $f(x, y) = (y^2, x)$
+  porque:
+    es: Tiene un cuadrado.
+    en: It has a square.
+- texto:
+    es: La aplicación $f(x, y) = (xy, x - y)$
+    en: The map $f(x, y) = (xy, x - y)$
+  porque:
+    es: Multiplica dos incógnitas.
+    en: It multiplies two unknowns.
+pistas:
+- es: Busca términos independientes, cuadrados y productos de incógnitas.
+  en: Look for constant terms, squares and products of unknowns.
+explicacion:
+  es: En una [[aplicacion-lineal|aplicación lineal]], cada coordenada es una suma de incógnitas multiplicadas
+    por números.
+  en: In a [[aplicacion-lineal|linear map]], each coordinate is a sum of unknowns multiplied by numbers.

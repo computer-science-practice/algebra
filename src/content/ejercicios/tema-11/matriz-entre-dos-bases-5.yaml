@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- matriz-en-otras-bases
+enunciado:
+  es: Escribe la matriz de $f(x, y) = (x + 2y, y, x)$ con la base $B = \{(1, 1), (1, 0)\}$ a la entrada
+    y $B' = \{(1, 0, 0), (1, 1, 0), (1, 1, 1)\}$ a la salida.
+  en: Write the matrix of $f(x, y) = (x + 2y, y, x)$ with the basis $B = \{(1, 1), (1, 0)\}$ for input
+    and $B' = \{(1, 0, 0), (1, 1, 0), (1, 1, 1)\}$ for output.
+respuesta:
+  matriz:
+  - - '2'
+    - '1'
+  - - '0'
+    - '-1'
+  - - '1'
+    - '1'
+pistas:
+- es: Las columnas son las imágenes de los vectores de $B$, escritas en $B'$.
+  en: The columns are the images of the vectors of $B$, written in $B'$.
+- es: 'Con matrices: $M_{C \to B''} \, A \, M_{B \to C}$.'
+  en: 'With matrices: $M_{C \to B''} \, A \, M_{B \to C}$.'
+explicacion:
+  es: Las imágenes de los vectores de $B$ son $(3, 1, 1)$, $(1, 0, 1)$, y en $B'$ tienen coordenadas $(2,
+    0, 1)$, $(1, -1, 1)$. En columnas, $\begin{pmatrix} 2 & 1 \\ 0 & -1 \\ 1 & 1 \end{pmatrix}$. Es la
+    [[matriz-en-otras-bases|matriz en otras bases]].
+  en: The images of the vectors of $B$ are $(3, 1, 1)$, $(1, 0, 1)$, and in $B'$ they have coordinates
+    $(2, 0, 1)$, $(1, -1, 1)$. As columns, $\begin{pmatrix} 2 & 1 \\ 0 & -1 \\ 1 & 1 \end{pmatrix}$. It
+    is the [[matriz-en-otras-bases|matrix in other bases]].

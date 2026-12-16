@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz-de-una-aplicacion
+enunciado:
+  es: ¿Verdadero o falso? La matriz de la aplicación que no cambia ningún vector, $f(\vec{x}) = \vec{x}$,
+    es la identidad.
+  en: True or false? The matrix of the map that changes no vector, $f(\vec{x}) = \vec{x}$, is the identity.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: ¿Cuáles son las imágenes de los vectores de la base canónica?
+  en: What are the images of the vectors of the standard basis?
+explicacion:
+  es: Las columnas son los propios vectores de la base canónica, y eso es $I$. Es la [[matriz-de-una-aplicacion|matriz]]
+    de la aplicación identidad.
+  en: The columns are the vectors of the standard basis themselves, and that is $I$. It is the [[matriz-de-una-aplicacion|matrix]]
+    of the identity map.

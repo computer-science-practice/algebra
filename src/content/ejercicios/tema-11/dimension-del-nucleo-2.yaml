@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-de-la-dimension
+enunciado:
+  es: 'La matriz de $f : \mathbb{R}^3 \to \mathbb{R}^5$ tiene rango $3$. ¿Qué dimensión tiene el núcleo?'
+  en: 'The matrix of $f : \mathbb{R}^3 \to \mathbb{R}^5$ has rank $3$. What is the dimension of the kernel?'
+respuesta:
+  valor: '0'
+pistas:
+- es: Las dos dimensiones suman la del espacio de partida.
+  en: The two dimensions add up to that of the starting space.
+explicacion:
+  es: $\dim \operatorname{Ker}(f) = 3 - 3 = 0$, por el [[teorema-de-la-dimension|teorema de la dimensión]].
+  en: $\dim \operatorname{Ker}(f) = 3 - 3 = 0$, by the [[teorema-de-la-dimension|dimension theorem]].

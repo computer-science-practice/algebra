@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- imagen
+- teorema-de-rouche-frobenius
+enunciado:
+  es: El sistema $A\vec{x} = \vec{b}$ es compatible. ¿Qué significa para $f(\vec{x}) = A\vec{x}$?
+  en: The system $A\vec{x} = \vec{b}$ is consistent. What does it mean for $f(\vec{x}) = A\vec{x}$?
+opciones:
+- texto:
+    es: Que $\vec{b}$ está en el núcleo
+    en: $\vec{b}$ is in the kernel
+  porque:
+    es: El núcleo tiene que ver con $A\vec{x} = \vec{0}$.
+    en: The kernel has to do with $A\vec{x} = \vec{0}$.
+- texto:
+    es: Que $\vec{b}$ está en la imagen
+    en: $\vec{b}$ is in the image
+  correcta: true
+  porque:
+    es: Hay un $\vec{x}$ que llega a $\vec{b}$.
+    en: There is an $\vec{x}$ that reaches $\vec{b}$.
+- texto:
+    es: Que $f$ es sobreyectiva
+    en: $f$ is surjective
+  porque:
+    es: Eso sería si fuera compatible con cualquier $\vec{b}$.
+    en: That would be if it were consistent for every $\vec{b}$.
+- texto:
+    es: Que $f$ es inyectiva
+    en: $f$ is injective
+  porque:
+    es: Eso haría que la solución fuera única.
+    en: That would make the solution unique.
+pistas:
+- es: Una solución es un vector con $f(\vec{x}) = \vec{b}$.
+  en: A solution is a vector with $f(\vec{x}) = \vec{b}$.
+explicacion:
+  es: $\vec{b}$ es el resultado de aplicar $f$ a una solución, así que está en la [[imagen|imagen]].
+  en: $\vec{b}$ is the result of applying $f$ to a solution, so it is in the [[imagen|image]].

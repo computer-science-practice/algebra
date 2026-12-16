@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tipos-de-aplicaciones
+- determinante
+enunciado:
+  es: ¿Qué valor de $k$ hace que $f(x, y, z) = (x + y, y + z, kx + z)$ **no** sea biyectiva?
+  en: Which value of $k$ makes $f(x, y, z) = (x + y, y + z, kx + z)$ **not** bijective?
+respuesta:
+  valor: '-1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Escribe la matriz y calcula el determinante.
+  en: Write the matrix and find the determinant.
+- es: Tiene que ser cero.
+  en: It must be zero.
+explicacion:
+  es: El determinante es $1 + k$, que se anula con $k = -1$. Con cualquier otro valor, $f$ es [[tipos-de-aplicaciones|biyectiva]].
+  en: The determinant is $1 + k$, which is zero for $k = -1$. For any other value, $f$ is [[tipos-de-aplicaciones|bijective]].

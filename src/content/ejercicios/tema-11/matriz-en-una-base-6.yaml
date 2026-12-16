@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matrices-semejantes
+- matriz-en-otras-bases
+enunciado:
+  es: Escribe la matriz de $f(x, y) = (x + 2y, 3y)$ en la base $B = \{(1, 0), (1, 1)\}$, a la entrada
+    y a la salida.
+  en: Write the matrix of $f(x, y) = (x + 2y, 3y)$ in the basis $B = \{(1, 0), (1, 1)\}$, for both input
+    and output.
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+  - - '0'
+    - '3'
+pistas:
+- es: Calcula las imágenes de los vectores de $B$ y escríbelas en $B$.
+  en: Find the images of the vectors of $B$ and write them in $B$.
+- es: O usa $P^{-1}AP$, con los vectores de $B$ en las columnas de $P$.
+  en: Or use $P^{-1}AP$, with the vectors of $B$ as the columns of $P$.
+explicacion:
+  es: $f(1, 0) = (1, 0)$, con coordenadas $(1, 0)$ en $B$, y $f(1, 1) = (3, 3)$, con $(0, 3)$. En columnas,
+    $\begin{pmatrix} 1 & 0 \\ 0 & 3 \end{pmatrix}$. Es [[matrices-semejantes|semejante]] a la de partida.
+  en: $f(1, 0) = (1, 0)$, with coordinates $(1, 0)$ in $B$, and $f(1, 1) = (3, 3)$, with $(0, 3)$. As
+    columns, $\begin{pmatrix} 1 & 0 \\ 0 & 3 \end{pmatrix}$. It is [[matrices-semejantes|similar]] to
+    the original one.

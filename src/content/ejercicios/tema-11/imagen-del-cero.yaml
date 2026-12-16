@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aplicacion-lineal
+enunciado:
+  es: ¿Verdadero o falso? Si $f$ es lineal, $f(\vec{0}) = \vec{0}$.
+  en: True or false? If $f$ is linear, $f(\vec{0}) = \vec{0}$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Escribe $\vec{0}$ como $0\vec{u}$.
+  en: Write $\vec{0}$ as $0\vec{u}$.
+explicacion:
+  es: $f(\vec{0}) = f(0\vec{u}) = 0 f(\vec{u}) = \vec{0}$. Lo cumplen todas las [[aplicacion-lineal|aplicaciones
+    lineales]].
+  en: $f(\vec{0}) = f(0\vec{u}) = 0 f(\vec{u}) = \vec{0}$. It holds for all [[aplicacion-lineal|linear
+    maps]].

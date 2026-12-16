@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- aplicacion-lineal
+- combinacion-lineal
+enunciado:
+  es: $f$ es lineal, con $f(1, 1) = (2, 0, 1)$ y $f(1, 2) = (1, 1, 0)$. Calcula $f(3, 4)$.
+  en: $f$ is linear, with $f(1, 1) = (2, 0, 1)$ and $f(1, 2) = (1, 1, 0)$. Find $f(3, 4)$.
+respuesta:
+  punto:
+  - '5'
+  - '1'
+  - '2'
+pistas:
+- es: Escribe $(3, 4)$ como combinación de los vectores cuya imagen conoces.
+  en: Write $(3, 4)$ as a combination of the vectors whose image you know.
+- es: Haz la misma combinación con las imágenes.
+  en: Take the same combination of the images.
+explicacion:
+  es: Los coeficientes son $(2, 1)$, y con las imágenes sale $(5, 1, 2)$. La [[aplicacion-lineal|aplicación
+    lineal]] respeta la combinación.
+  en: The coefficients are $(2, 1)$, and with the images we get $(5, 1, 2)$. The [[aplicacion-lineal|linear
+    map]] respects the combination.

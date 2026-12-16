@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- nucleo
+enunciado:
+  es: ¿Qué dimensión tiene el núcleo de $f(x, y) = (x + 2y, x + 3y)$?
+  en: What is the dimension of the kernel of $f(x, y) = (x + 2y, x + 3y)$?
+respuesta:
+  valor: '0'
+pistas:
+- es: Resuelve $A\vec{x} = \vec{0}$.
+  en: Solve $A\vec{x} = \vec{0}$.
+explicacion:
+  es: 'El determinante es $1$, distinto de cero: la única solución es $\vec{0}$, y el [[nucleo|núcleo]]
+    tiene dimensión $0$.'
+  en: 'The determinant is $1$, not zero: the only solution is $\vec{0}$, and the [[nucleo|kernel]] has
+    dimension $0$.'

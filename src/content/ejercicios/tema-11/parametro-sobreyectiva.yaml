@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- tipos-de-aplicaciones
+- rango-con-parametro
+enunciado:
+  es: ¿Para qué valor de $k$ **no** es sobreyectiva $f(x, y, z) = (x + 2y + z, 2x + 4y + kz)$?
+  en: For which value of $k$ is $f(x, y, z) = (x + 2y + z, 2x + 4y + kz)$ **not** surjective?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Tiene que tener rango menor que $2$.
+  en: Its rank must be less than $2$.
+- es: Las dos filas tienen que ser proporcionales.
+  en: The two rows must be proportional.
+explicacion:
+  es: 'La segunda fila tiene que ser el doble de la primera: $k = 2$. Entonces el rango es $1$, y la imagen,
+    una recta: no es [[tipos-de-aplicaciones|sobreyectiva]].'
+  en: 'The second row must be twice the first: $k = 2$. Then the rank is $1$, and the image, a line: it
+    is not [[tipos-de-aplicaciones|surjective]].'

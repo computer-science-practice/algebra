@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-aplicaciones
+- matriz-inversa
+enunciado:
+  es: Escribe la matriz de la aplicación inversa de $f(x, y) = (2x + y, x + y)$.
+  en: Write the matrix of the inverse map of $f(x, y) = (2x + y, x + y)$.
+respuesta:
+  matriz:
+  - - '1'
+    - '-1'
+  - - '-1'
+    - '2'
+pistas:
+- es: Escribe la matriz de $f$.
+  en: Write the matrix of $f$.
+- es: Calcula su inversa.
+  en: Find its inverse.
+explicacion:
+  es: 'La matriz de $f$ es $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$, y la de $f^{-1}$, su [[matriz-inversa|inversa]]:
+    $\begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$.'
+  en: 'The matrix of $f$ is $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$, and that of $f^{-1}$, its
+    [[matriz-inversa|inverse]]: $\begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$.'

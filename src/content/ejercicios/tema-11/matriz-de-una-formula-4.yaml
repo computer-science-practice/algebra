@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz-de-una-aplicacion
+enunciado:
+  es: Escribe la matriz de $f(x, y) = (y, 2x, x - y)$.
+  en: Write the matrix of $f(x, y) = (y, 2x, x - y)$.
+respuesta:
+  matriz:
+  - - '0'
+    - '1'
+  - - '2'
+    - '0'
+  - - '1'
+    - '-1'
+etiqueta:
+  es: $A =$
+  en: $A =$
+pistas:
+- es: Las columnas son las imágenes de los vectores de la base canónica. Cada fila tiene los coeficientes
+    de una coordenada del resultado.
+  en: The columns are the images of the vectors of the standard basis. Each row holds the coefficients
+    of one coordinate of the result.
+explicacion:
+  es: Es $\begin{pmatrix} 0 & 1 \\ 2 & 0 \\ 1 & -1 \end{pmatrix}$. La primera columna es $f(1, 0) = (0,
+    2, 1)$, y así con las demás. Es la [[matriz-de-una-aplicacion|matriz]] de $f$.
+  en: It is $\begin{pmatrix} 0 & 1 \\ 2 & 0 \\ 1 & -1 \end{pmatrix}$. The first column is $f(1, 0) = (0,
+    2, 1)$, and so on. It is the [[matriz-de-una-aplicacion|matrix]] of $f$.

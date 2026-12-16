@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- nucleo
+enunciado:
+  es: Escribe una base del núcleo de $f(x, y) = (2x + 4y, -x - 2y)$.
+  en: Write a basis of the kernel of $f(x, y) = (2x + 4y, -x - 2y)$.
+respuesta:
+  base:
+  - - '2'
+    - '-1'
+pistas:
+- es: Iguala a cero todas las coordenadas del resultado.
+  en: Set all the coordinates of the result equal to zero.
+explicacion:
+  es: 'Las soluciones de $\left\{\begin{aligned} 2x + 4y &= 0 \\ -x - 2y &= 0 \end{aligned}\right.$ son
+    los múltiplos de $(2, -1)$: el [[nucleo|núcleo]] es una recta.'
+  en: 'The solutions of $\left\{\begin{aligned} 2x + 4y &= 0 \\ -x - 2y &= 0 \end{aligned}\right.$ are
+    the multiples of $(2, -1)$: the [[nucleo|kernel]] is a line.'

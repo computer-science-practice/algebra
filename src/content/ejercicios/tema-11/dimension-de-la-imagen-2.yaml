@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- imagen
+enunciado:
+  es: ¿Qué dimensión tiene la imagen de $f(x, y, z) = (x + 2z, y + z)$?
+  en: What is the dimension of the image of $f(x, y, z) = (x + 2z, y + z)$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Es el rango de la matriz.
+  en: It is the rank of the matrix.
+explicacion:
+  es: 'La matriz tiene rango $2$, que es la dimensión de la [[imagen|imagen]]: es todo $\mathbb{R}^2$.'
+  en: 'The matrix has rank $2$, which is the dimension of the [[imagen|image]]: it is the whole of $\mathbb{R}^2$.'

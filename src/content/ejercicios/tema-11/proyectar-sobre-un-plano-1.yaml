@@ -1,0 +1,38 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- matriz-de-una-aplicacion
+- proyeccion-ortogonal
+enunciado:
+  es: $f$ proyecta cada vector de $\mathbb{R}^3$ en perpendicular sobre el plano $x + y + z = 0$. Escribe
+    su matriz.
+  en: $f$ projects each vector of $\mathbb{R}^3$ perpendicularly onto the plane $x + y + z = 0$. Write
+    its matrix.
+respuesta:
+  matriz:
+  - - 2/3
+    - -1/3
+    - -1/3
+  - - -1/3
+    - 2/3
+    - -1/3
+  - - -1/3
+    - -1/3
+    - 2/3
+etiqueta:
+  es: $A =$
+  en: $A =$
+pistas:
+- es: Los vectores del plano no cambian, y el normal, $(1, 1, 1)$, va a $\vec{0}$.
+  en: The vectors of the plane do not change, and the normal one, $(1, 1, 1)$, goes to $\vec{0}$.
+- es: $f(\vec{x}) = \vec{x} - \operatorname{proy}_{\vec{n}}(\vec{x})$. Aplícalo a la base canónica.
+  en: $f(\vec{x}) = \vec{x} - \operatorname{proy}_{\vec{n}}(\vec{x})$. Apply it to the standard basis.
+explicacion:
+  es: Por ejemplo, $f(1, 0, 0) = (1, 0, 0) - \frac{1}{3}(1, 1, 1) = (\frac{2}{3}, -\frac{1}{3}, -\frac{1}{3})$.
+    Con las tres imágenes en columnas, la [[matriz-de-una-aplicacion|matriz]] es $\begin{pmatrix} \frac{2}{3}
+    & -\frac{1}{3} & -\frac{1}{3} \\ -\frac{1}{3} & \frac{2}{3} & -\frac{1}{3} \\ -\frac{1}{3} & -\frac{1}{3}
+    & \frac{2}{3} \end{pmatrix}$.
+  en: For example, $f(1, 0, 0) = (1, 0, 0) - \frac{1}{3}(1, 1, 1) = (\frac{2}{3}, -\frac{1}{3}, -\frac{1}{3})$.
+    With the three images as columns, the [[matriz-de-una-aplicacion|matrix]] is $\begin{pmatrix} \frac{2}{3}
+    & -\frac{1}{3} & -\frac{1}{3} \\ -\frac{1}{3} & \frac{2}{3} & -\frac{1}{3} \\ -\frac{1}{3} & -\frac{1}{3}
+    & \frac{2}{3} \end{pmatrix}$.

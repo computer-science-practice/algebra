@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-aplicaciones
+enunciado:
+  es: ¿Verdadero o falso? Una aplicación lineal de $\mathbb{R}^4$ a $\mathbb{R}^3$ puede ser inyectiva.
+  en: True or false? A linear map from $\mathbb{R}^4$ to $\mathbb{R}^3$ can be injective.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Cuánto puede valer el rango, como mucho?
+  en: What is the largest possible rank?
+explicacion:
+  es: El rango es como mucho $3$, así que el núcleo tiene dimensión $1$ o más. Para ser [[tipos-de-aplicaciones|inyectiva]]
+    haría falta rango $4$.
+  en: The rank is at most $3$, so the kernel has dimension $1$ or more. To be [[tipos-de-aplicaciones|injective]]
+    it would need rank $4$.

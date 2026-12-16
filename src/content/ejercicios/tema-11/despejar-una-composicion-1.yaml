@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- composicion-de-aplicaciones
+- ecuacion-matricial
+enunciado:
+  es: $g$ tiene matriz $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$, y $g \circ f$, $\begin{pmatrix}
+    3 & 1 \\ 2 & 0 \end{pmatrix}$. Escribe la matriz de $f$.
+  en: $g$ has matrix $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$, and $g \circ f$, $\begin{pmatrix}
+    3 & 1 \\ 2 & 0 \end{pmatrix}$. Write the matrix of $f$.
+respuesta:
+  matriz:
+  - - '1'
+    - '1'
+  - - '1'
+    - '-1'
+pistas:
+- es: $M_g M_f = M_{g \circ f}$.
+  en: $M_g M_f = M_{g \circ f}$.
+- es: Despeja multiplicando por la inversa, por el lado que toca.
+  en: Solve by multiplying by the inverse, on the correct side.
+explicacion:
+  es: $M_f = M_g^{-1} \, M_{g \circ f} = \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$. El lado importa,
+    porque en la [[composicion-de-aplicaciones|composición]] el producto no es conmutativo.
+  en: $M_f = M_g^{-1} \, M_{g \circ f} = \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$. The side matters,
+    because the product in a [[composicion-de-aplicaciones|composition]] is not commutative.

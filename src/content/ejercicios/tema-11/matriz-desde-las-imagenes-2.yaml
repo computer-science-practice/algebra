@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-en-otras-bases
+enunciado:
+  es: En una base $B = \{\vec{v}_1, \vec{v}_2\}$, $f(\vec{v}_1) = \vec{v}_1 + 4\vec{v}_2$ y $f(\vec{v}_2)
+    = -\vec{v}_1$. Escribe la matriz de $f$ en $B$.
+  en: In a basis $B = \{\vec{v}_1, \vec{v}_2\}$, $f(\vec{v}_1) = \vec{v}_1 + 4\vec{v}_2$ and $f(\vec{v}_2)
+    = -\vec{v}_1$. Write the matrix of $f$ in $B$.
+respuesta:
+  matriz:
+  - - '1'
+    - '-1'
+  - - '4'
+    - '0'
+pistas:
+- es: No hace falta saber cuáles son los vectores.
+  en: You do not need to know what the vectors are.
+- es: Las coordenadas de las imágenes van en columnas.
+  en: The coordinates of the images go in columns.
+explicacion:
+  es: 'Las coordenadas en $B$ son $(1, 4)$ y $(-1, 0)$, en columnas: $\begin{pmatrix} 1 & -1 \\ 4 & 0
+    \end{pmatrix}$. Es la [[matriz-en-otras-bases|matriz en esa base]].'
+  en: 'The coordinates in $B$ are $(1, 4)$ and $(-1, 0)$, as columns: $\begin{pmatrix} 1 & -1 \\ 4 & 0
+    \end{pmatrix}$. It is the [[matriz-en-otras-bases|matrix in that basis]].'

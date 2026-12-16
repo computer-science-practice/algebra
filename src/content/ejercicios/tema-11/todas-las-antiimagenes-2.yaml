@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- nucleo
+- solucion-con-parametros
+enunciado:
+  es: Escribe todos los vectores cuya imagen es $(1, 2)$ con $f(x, y, z) = (x - y + 2z, 2x - 2y + 4z)$,
+    con parámetros $s$ y $t$.
+  en: Write all the vectors whose image is $(1, 2)$ under $f(x, y, z) = (x - y + 2z, 2x - 2y + 4z)$, with
+    parameters $s$ and $t$.
+respuesta:
+  parametrica:
+  - 1 + s - 2t
+  - s
+  - t
+variables:
+- s
+- t
+pistas:
+- es: Resuelve $f(\vec{x}) = \vec{b}$.
+  en: Solve $f(\vec{x}) = \vec{b}$.
+- es: Las soluciones son una cualquiera más los vectores del núcleo.
+  en: The solutions are any one of them plus the vectors of the kernel.
+explicacion:
+  es: 'Una solución es $(1, 0, 0)$, y el [[nucleo|núcleo]], $\langle (1, 1, 0), (-2, 0, 1) \rangle$. La
+    respuesta es la suma: $(1, 0, 0) + s(1, 1, 0) + t(-2, 0, 1)$.'
+  en: 'One solution is $(1, 0, 0)$, and the [[nucleo|kernel]], $\langle (1, 1, 0), (-2, 0, 1) \rangle$.
+    The answer is the sum: $(1, 0, 0) + s(1, 1, 0) + t(-2, 0, 1)$.'

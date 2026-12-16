@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tipos-de-aplicaciones
+- nucleo
+enunciado:
+  es: ¿Qué valor de $k$ hace que la aplicación de matriz $\begin{pmatrix} 1 & 2 \\ 3 & k \end{pmatrix}$
+    no sea biyectiva?
+  en: Which value of $k$ makes the map with matrix $\begin{pmatrix} 1 & 2 \\ 3 & k \end{pmatrix}$ not
+    bijective?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Como la matriz es cuadrada, mira el determinante.
+  en: Since the matrix is square, look at the determinant.
+- es: Tiene que valer cero.
+  en: It must be zero.
+explicacion:
+  es: El determinante es $k - 6$, que se anula con $k = 6$. Entonces $f$ no es [[tipos-de-aplicaciones|biyectiva]]
+    y su núcleo no es solo $\vec{0}$.
+  en: The determinant is $k - 6$, which is zero for $k = 6$. Then $f$ is not [[tipos-de-aplicaciones|bijective]]
+    and its kernel is not just $\vec{0}$.

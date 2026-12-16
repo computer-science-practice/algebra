@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- imagen
+- nucleo
+enunciado:
+  es: La matriz de $f$ se reduce con Gauss a $\begin{pmatrix} 1 & 2 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}$.
+    ¿Qué columnas de la matriz **original** forman una base de la imagen?
+  en: Gaussian elimination reduces the matrix of $f$ to $\begin{pmatrix} 1 & 2 & 0 \\ 0 & 0 & 1 \\ 0 &
+    0 & 0 \end{pmatrix}$. Which columns of the **original** matrix form a basis of the image?
+opciones:
+- texto:
+    es: La segunda y la tercera
+    en: The second and the third
+  porque:
+    es: 'También son base, pero no lo dice el método: la segunda no tiene pivote.'
+    en: 'They also form a basis, but the method does not give them: the second has no pivot.'
+- texto:
+    es: La primera y la tercera
+    en: The first and the third
+  correcta: true
+  porque:
+    es: Son las de los pivotes.
+    en: They are the ones with the pivots.
+- texto:
+    es: Las tres
+    en: All three
+  porque:
+    es: El rango es $2$.
+    en: The rank is $2$.
+- texto:
+    es: La primera y la segunda
+    en: The first and the second
+  porque:
+    es: La segunda es el doble de la primera.
+    en: The second is twice the first.
+pistas:
+- es: Busca los pivotes.
+  en: Look for the pivots.
+explicacion:
+  es: Los pivotes están en las columnas primera y tercera, y esas columnas de la matriz original son una
+    base de la [[imagen|imagen]].
+  en: The pivots are in the first and third columns, and those columns of the original matrix are a basis
+    of the [[imagen|image]].

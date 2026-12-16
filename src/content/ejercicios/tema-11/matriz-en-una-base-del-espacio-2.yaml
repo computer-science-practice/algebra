@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- matrices-semejantes
+- matriz-en-otras-bases
+enunciado:
+  es: Escribe la matriz de $f(x, y, z) = (y, z, x)$ en la base $B = \{(1, 1, 1), (0, 1, 1), (0, 0, 1)\}$,
+    a la entrada y a la salida.
+  en: Write the matrix of $f(x, y, z) = (y, z, x)$ in the basis $B = \{(1, 1, 1), (0, 1, 1), (0, 0, 1)\}$,
+    for both input and output.
+respuesta:
+  matriz:
+  - - '1'
+    - '1'
+    - '0'
+  - - '0'
+    - '0'
+    - '1'
+  - - '0'
+    - '-1'
+    - '-1'
+pistas:
+- es: Calcula las tres imágenes y escribe cada una en $B$.
+  en: Find the three images and write each one in $B$.
+- es: O $P^{-1}AP$, con los vectores de $B$ en las columnas de $P$.
+  en: Or $P^{-1}AP$, with the vectors of $B$ as the columns of $P$.
+explicacion:
+  es: Las imágenes son $(1, 1, 1)$, $(1, 1, 0)$, $(0, 1, 0)$, con coordenadas en $B$ $(1, 0, 0)$, $(1,
+    0, -1)$, $(0, 1, -1)$. En columnas, $\begin{pmatrix} 1 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & -1 & -1 \end{pmatrix}$,
+    [[matrices-semejantes|semejante]] a la de partida.
+  en: The images are $(1, 1, 1)$, $(1, 1, 0)$, $(0, 1, 0)$, with coordinates in $B$ $(1, 0, 0)$, $(1,
+    0, -1)$, $(0, 1, -1)$. As columns, $\begin{pmatrix} 1 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & -1 & -1 \end{pmatrix}$,
+    [[matrices-semejantes|similar]] to the original one.

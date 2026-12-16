@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- imagen
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: Escribe las ecuaciones de la imagen de $f(x, y, z) = (x + y + z, y + 2z, x + 2y + 3z)$, con incógnitas
+    $x$, $y$, $z$.
+  en: Write the equations of the image of $f(x, y, z) = (x + y + z, y + 2z, x + 2y + 3z)$, with unknowns
+    $x$, $y$, $z$.
+respuesta:
+  ecuaciones:
+  - x + y - z = 0
+variables:
+- x
+- y
+- z
+pistas:
+- es: Primero, una base de la imagen.
+  en: First, a basis of the image.
+- es: Como tiene dimensión $2$, hacen falta $1$ ecuación.
+  en: Since its dimension is $2$, $1$ equation is needed.
+explicacion:
+  es: La [[imagen|imagen]] es $\langle (1, 0, 1), (1, 1, 2) \rangle$, y sus ecuaciones, $x + y - z = 0$.
+  en: The [[imagen|image]] is $\langle (1, 0, 1), (1, 1, 2) \rangle$, and its equations, $x + y - z =
+    0$.

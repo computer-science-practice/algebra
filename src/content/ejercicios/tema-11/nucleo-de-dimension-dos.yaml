@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- nucleo
+- ecuaciones-de-un-subespacio
+enunciado:
+  es: Calcula una base de los vectores del núcleo de $f(x, y, z, t) = (x + y + z, y + z + t)$ que cumplen
+    además $x = t$.
+  en: Find a basis of the vectors in the kernel of $f(x, y, z, t) = (x + y + z, y + z + t)$ that also
+    satisfy $x = t$.
+respuesta:
+  base:
+  - - '0'
+    - '1'
+    - '-1'
+    - '0'
+  - - '1'
+    - '-1'
+    - '0'
+    - '1'
+pistas:
+- es: Añade la condición al sistema $A\vec{x} = \vec{0}$.
+  en: Add the condition to the system $A\vec{x} = \vec{0}$.
+- es: Quizá no quite ningún vector.
+  en: It may not remove any vector.
+explicacion:
+  es: 'Al restar las dos ecuaciones sale $x - t = 0$: la condición ya se cumplía, y la respuesta es todo
+    el [[nucleo|núcleo]], $\langle (0, 1, -1, 0), (1, -1, 0, 1) \rangle$.'
+  en: 'Subtracting the two equations gives $x - t = 0$: the condition already held, and the answer is
+    the whole [[nucleo|kernel]], $\langle (0, 1, -1, 0), (1, -1, 0, 1) \rangle$.'

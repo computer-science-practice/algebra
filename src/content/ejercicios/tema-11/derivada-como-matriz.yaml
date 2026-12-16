@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- matriz-en-otras-bases
+- aplicacion-lineal
+enunciado:
+  es: En los polinomios de grado menor o igual que $2$, $f(a + bx + cx^2) = b + 2cx$ es lineal (es la
+    derivada). Escribe su matriz en la base $\{1, x, x^2\}$.
+  en: On the polynomials of degree at most $2$, $f(a + bx + cx^2) = b + 2cx$ is linear (it is the derivative).
+    Write its matrix in the basis $\{1, x, x^2\}$.
+respuesta:
+  matriz:
+  - - '0'
+    - '1'
+    - '0'
+  - - '0'
+    - '0'
+    - '2'
+  - - '0'
+    - '0'
+    - '0'
+pistas:
+- es: Calcula $f(1)$, $f(x)$ y $f(x^2)$.
+  en: Find $f(1)$, $f(x)$ and $f(x^2)$.
+- es: Las columnas son sus coordenadas en la base.
+  en: The columns are their coordinates in the basis.
+explicacion:
+  es: $f(1) = 0$, $f(x) = 1$ y $f(x^2) = 2x$, con coordenadas $(0, 0, 0)$, $(1, 0, 0)$ y $(0, 2, 0)$.
+    En columnas, $\begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 2 \\ 0 & 0 & 0 \end{pmatrix}$. Es la [[matriz-en-otras-bases|matriz
+    en esa base]].
+  en: $f(1) = 0$, $f(x) = 1$ and $f(x^2) = 2x$, with coordinates $(0, 0, 0)$, $(1, 0, 0)$ and $(0, 2,
+    0)$. As columns, $\begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 2 \\ 0 & 0 & 0 \end{pmatrix}$. It is the [[matriz-en-otras-bases|matrix
+    in that basis]].

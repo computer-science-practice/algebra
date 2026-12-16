@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-aplicaciones
+enunciado:
+  es: El núcleo de $f$ es $\{\vec{0}\}$. ¿Qué se puede asegurar?
+  en: The kernel of $f$ is $\{\vec{0}\}$. What can be said for sure?
+opciones:
+- texto:
+    es: Que $f$ es biyectiva
+    en: $f$ is bijective
+  porque:
+    es: Falta saber si es sobreyectiva.
+    en: We still need to know whether it is surjective.
+- texto:
+    es: Que $f$ lo lleva todo a $\vec{0}$
+    en: $f$ takes everything to $\vec{0}$
+  porque:
+    es: Entonces el núcleo sería todo el espacio.
+    en: Then the kernel would be the whole space.
+- texto:
+    es: Que $f$ es inyectiva
+    en: $f$ is injective
+  correcta: true
+  porque:
+    es: Vectores distintos dan resultados distintos.
+    en: Different vectors give different results.
+- texto:
+    es: Que $f$ es sobreyectiva
+    en: $f$ is surjective
+  porque:
+    es: Puede no serlo, como $f(x) = (x, 0)$.
+    en: It may not be, like $f(x) = (x, 0)$.
+pistas:
+- es: Si $f(\vec{u}) = f(\vec{v})$, ¿dónde está $\vec{u} - \vec{v}$?
+  en: If $f(\vec{u}) = f(\vec{v})$, where is $\vec{u} - \vec{v}$?
+explicacion:
+  es: '$\vec{u} - \vec{v}$ estaría en el núcleo, así que $\vec{u} = \vec{v}$: es [[tipos-de-aplicaciones|inyectiva]].'
+  en: '$\vec{u} - \vec{v}$ would be in the kernel, so $\vec{u} = \vec{v}$: it is [[tipos-de-aplicaciones|injective]].'

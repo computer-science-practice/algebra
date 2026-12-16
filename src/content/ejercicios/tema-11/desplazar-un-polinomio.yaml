@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- matriz-en-otras-bases
+enunciado:
+  es: $f(p(x)) = p(x + 1)$ es lineal en los polinomios de grado menor o igual que $2$. Escribe su matriz
+    en la base $\{1, x, x^2\}$.
+  en: $f(p(x)) = p(x + 1)$ is linear on the polynomials of degree at most $2$. Write its matrix in the
+    basis $\{1, x, x^2\}$.
+respuesta:
+  matriz:
+  - - '1'
+    - '1'
+    - '1'
+  - - '0'
+    - '1'
+    - '2'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: Cambia $x$ por $x + 1$ en cada polinomio de la base.
+  en: Replace $x$ by $x + 1$ in each polynomial of the basis.
+- es: $(x + 1)^2 = 1 + 2x + x^2$.
+  en: $(x + 1)^2 = 1 + 2x + x^2$.
+explicacion:
+  es: '$f(1) = 1$, $f(x) = 1 + x$ y $f(x^2) = 1 + 2x + x^2$. Sus coordenadas, en columnas: $\begin{pmatrix}
+    1 & 1 & 1 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}$, la [[matriz-en-otras-bases|matriz en esa base]].'
+  en: '$f(1) = 1$, $f(x) = 1 + x$ and $f(x^2) = 1 + 2x + x^2$. Their coordinates, as columns: $\begin{pmatrix}
+    1 & 1 & 1 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{pmatrix}$, the [[matriz-en-otras-bases|matrix in that basis]].'

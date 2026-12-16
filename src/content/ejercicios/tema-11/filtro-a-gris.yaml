@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- nucleo
+- matriz-de-una-aplicacion
+enunciado:
+  es: Un filtro convierte cada color $(r, g, b)$ en un gris, con las tres coordenadas iguales a $\frac{r
+    + 2g + b}{4}$. ¿Qué dimensión tiene su núcleo, visto como aplicación lineal de $\mathbb{R}^3$?
+  en: A filter turns each colour $(r, g, b)$ into a grey, with all three coordinates equal to $\frac{r
+    + 2g + b}{4}$. What is the dimension of its kernel, seen as a linear map on $\mathbb{R}^3$?
+respuesta:
+  valor: '2'
+pistas:
+- es: 'Escribe la matriz: las tres filas son iguales.'
+  en: 'Write the matrix: the three rows are equal.'
+- es: Calcula el rango y usa el teorema de la dimensión.
+  en: Find the rank and use the dimension theorem.
+explicacion:
+  es: 'Las tres filas son iguales, así que el rango es $1$ y el [[nucleo|núcleo]] tiene dimensión $3 -
+    1 = 2$. Por eso un filtro así no se puede deshacer: muchos colores dan el mismo gris.'
+  en: 'The three rows are equal, so the rank is $1$ and the [[nucleo|kernel]] has dimension $3 - 1 = 2$.
+    That is why such a filter cannot be undone: many colours give the same grey.'

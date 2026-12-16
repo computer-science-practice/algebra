@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- nucleo
+- imagen
+- interseccion-de-subespacios
+enunciado:
+  es: Calcula una base de $\operatorname{Ker}(f) \cap \operatorname{Im}(f)$ para $f(x, y, z) = (y, z,
+    0)$.
+  en: Find a basis of $\operatorname{Ker}(f) \cap \operatorname{Im}(f)$ for $f(x, y, z) = (y, z, 0)$.
+respuesta:
+  base:
+  - - '1'
+    - '0'
+    - '0'
+pistas:
+- es: Calcula los dos subespacios por separado.
+  en: Find both subspaces separately.
+- es: Después, busca los vectores comunes.
+  en: Then look for the common vectors.
+explicacion:
+  es: $\operatorname{Ker}(f) = \langle (1, 0, 0) \rangle$ e $\operatorname{Im}(f) = \langle (1, 0, 0),
+    (0, 1, 0) \rangle$, así que la intersección es $\langle (1, 0, 0) \rangle$. El [[nucleo|núcleo]] y
+    la imagen pueden compartir vectores.
+  en: $\operatorname{Ker}(f) = \langle (1, 0, 0) \rangle$ and $\operatorname{Im}(f) = \langle (1, 0, 0),
+    (0, 1, 0) \rangle$, so the intersection is $\langle (1, 0, 0) \rangle$. The [[nucleo|kernel]] and
+    the image can share vectors.

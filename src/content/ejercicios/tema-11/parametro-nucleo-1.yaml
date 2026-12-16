@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- nucleo
+- rango-con-parametro
+enunciado:
+  es: ¿Para qué valores de $k$ el núcleo de la aplicación de matriz $\begin{pmatrix} 1 & 1 & k \\ 1 &
+    k & 1 \\ k & 1 & 1 \end{pmatrix}$ tiene dimensión mayor que $0$?
+  en: For which values of $k$ does the kernel of the map with matrix $\begin{pmatrix} 1 & 1 & k \\ 1 &
+    k & 1 \\ k & 1 & 1 \end{pmatrix}$ have dimension greater than $0$?
+respuesta:
+  soluciones:
+  - '1'
+  - '-2'
+pistas:
+- es: El rango tiene que ser menor que $3$.
+  en: The rank must be less than $3$.
+- es: Iguala a cero el determinante.
+  en: Set the determinant equal to zero.
+explicacion:
+  es: El determinante es $-(k - 1)^2(k + 2)$, que se anula con $k = 1$ (rango $1$, [[nucleo|núcleo]] de
+    dimensión $2$) y con $k = -2$ (rango $2$, núcleo de dimensión $1$).
+  en: The determinant is $-(k - 1)^2(k + 2)$, which is zero for $k = 1$ (rank $1$, [[nucleo|kernel]] of
+    dimension $2$) and $k = -2$ (rank $2$, kernel of dimension $1$).

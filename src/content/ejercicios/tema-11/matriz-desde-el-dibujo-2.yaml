@@ -1,0 +1,51 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz-de-una-aplicacion
+enunciado:
+  es: La figura muestra las imágenes de los vectores de la base canónica, $f(\vec{e}_1)$ y $f(\vec{e}_2)$.
+    Escribe la matriz de $f$.
+  en: The figure shows the images of the vectors of the standard basis, $f(\vec{e}_1)$ and $f(\vec{e}_2)$.
+    Write the matrix of $f$.
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos vectores desde el origen: f(e₁) llega a (1, -1) y f(e₂), a (-2, 1).'
+      en: 'Two vectors from the origin: f(e₁) reaches (1, -1) and f(e₂), (-2, 1).'
+    igual: true
+    x:
+    - -3
+    - 4
+    y:
+    - -2
+    - 3
+    vectores:
+    - hasta:
+      - 1.0
+      - -1.0
+      color: 2
+      etiqueta: f(e₁)
+      lado: se
+    - hasta:
+      - -2.0
+      - 1.0
+      color: 3
+      etiqueta: f(e₂)
+      lado: 'no'
+respuesta:
+  matriz:
+  - - '1'
+    - '-2'
+  - - '-1'
+    - '1'
+etiqueta:
+  es: $A =$
+  en: $A =$
+pistas:
+- es: Lee los dos vectores y ponlos en columnas.
+  en: Read the two vectors and write them as columns.
+explicacion:
+  es: '$f(\vec{e}_1) = (1, -1)$ y $f(\vec{e}_2) = (-2, 1)$, en columnas: $\begin{pmatrix} 1 & -2 \\ -1
+    & 1 \end{pmatrix}$. Es la [[matriz-de-una-aplicacion|matriz]] de $f$.'
+  en: '$f(\vec{e}_1) = (1, -1)$ and $f(\vec{e}_2) = (-2, 1)$, as columns: $\begin{pmatrix} 1 & -2 \\ -1
+    & 1 \end{pmatrix}$. It is the [[matriz-de-una-aplicacion|matrix]] of $f$.'

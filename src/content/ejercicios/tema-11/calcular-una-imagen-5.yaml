@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz-de-una-aplicacion
+enunciado:
+  es: La matriz de $f$ es $\begin{pmatrix} 1 & -1 & 2 & 0 \\ 0 & 1 & 1 & 1 \end{pmatrix}$. Calcula $f(2,
+    1, 0, 3)$.
+  en: The matrix of $f$ is $\begin{pmatrix} 1 & -1 & 2 & 0 \\ 0 & 1 & 1 & 1 \end{pmatrix}$. Find $f(2,
+    1, 0, 3)$.
+respuesta:
+  punto:
+  - '1'
+  - '4'
+pistas:
+- es: Multiplica la matriz por el vector en columna.
+  en: Multiply the matrix by the vector as a column.
+explicacion:
+  es: $f(\vec{x}) = A\vec{x} = \begin{pmatrix} 1 \\ 4 \end{pmatrix}$, es decir, $(1, 4)$. Eso es lo que
+    hace la [[matriz-de-una-aplicacion|matriz]] de $f$.
+  en: $f(\vec{x}) = A\vec{x} = \begin{pmatrix} 1 \\ 4 \end{pmatrix}$, that is, $(1, 4)$. That is what
+    the [[matriz-de-una-aplicacion|matrix]] of $f$ does.

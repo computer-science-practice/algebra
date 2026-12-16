@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tipos-de-aplicaciones
+- nucleo
+enunciado:
+  es: ¿Para qué valores de $k$ no es inyectiva $f(x, y) = (kx + 2y, 8x + ky)$?
+  en: For which values of $k$ is $f(x, y) = (kx + 2y, 8x + ky)$ not injective?
+respuesta:
+  soluciones:
+  - '4'
+  - '-4'
+pistas:
+- es: No es inyectiva si el núcleo no es solo $\vec{0}$.
+  en: It is not injective if the kernel is not just $\vec{0}$.
+- es: El determinante tiene que ser cero.
+  en: The determinant must be zero.
+explicacion:
+  es: El determinante es $k^2 - 16$, que se anula con $k = 4$ y $k = -4$. Con esos valores el rango es
+    $1$ y $f$ no es [[tipos-de-aplicaciones|inyectiva]].
+  en: The determinant is $k^2 - 16$, which is zero for $k = 4$ and $k = -4$. For those values the rank
+    is $1$ and $f$ is not [[tipos-de-aplicaciones|injective]].

@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz-de-una-aplicacion
+enunciado:
+  es: '$f : \mathbb{R}^2 \to \mathbb{R}^2$ es lineal, con $f(1, 0) = (3, -1)$ y $f(0, 1) = (2, 5)$. Escribe
+    su matriz.'
+  en: '$f : \mathbb{R}^2 \to \mathbb{R}^2$ is linear, with $f(1, 0) = (3, -1)$ and $f(0, 1) = (2, 5)$.
+    Write its matrix.'
+respuesta:
+  matriz:
+  - - '3'
+    - '2'
+  - - '-1'
+    - '5'
+etiqueta:
+  es: $A =$
+  en: $A =$
+pistas:
+- es: Las imágenes van en columnas.
+  en: The images go in columns.
+explicacion:
+  es: '$\begin{pmatrix} 3 & 2 \\ -1 & 5 \end{pmatrix}$: cada columna de la [[matriz-de-una-aplicacion|matriz]]
+    es una imagen.'
+  en: '$\begin{pmatrix} 3 & 2 \\ -1 & 5 \end{pmatrix}$: each column of the [[matriz-de-una-aplicacion|matrix]]
+    is an image.'

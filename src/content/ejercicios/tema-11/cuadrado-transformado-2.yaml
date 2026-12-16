@@ -1,0 +1,69 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-de-una-aplicacion
+- aplicacion-lineal
+enunciado:
+  es: $f$ lleva el cuadrado a trazos al paralelogramo, con $f(1, 0) = P$ y $f(0, 1) = Q$. Calcula $f(1,
+    1)$.
+  en: $f$ takes the dashed square to the parallelogram, with $f(1, 0) = P$ and $f(0, 1) = Q$. Find $f(1,
+    1)$.
+figura:
+  grafica:
+    descripcion:
+      es: Un cuadrado de lado 1 a trazos, con un vértice en el origen, y un paralelogramo con vértices
+        en el origen, P = (1, 1), (0, 3) y Q = (-1, 2).
+      en: A dashed unit square with a vertex at the origin, and a parallelogram with vertices at the origin,
+        P = (1, 1), (0, 3) and Q = (-1, 2).
+    igual: true
+    x:
+    - -2
+    - 4
+    y:
+    - -1
+    - 4
+    poligonos:
+    - vertices:
+      - - 0
+        - 0
+      - - 1
+        - 0
+      - - 1
+        - 1
+      - - 0
+        - 1
+      color: 3
+      discontinuo: true
+    - vertices:
+      - - 0
+        - 0
+      - - 1.0
+        - 1.0
+      - - 0.0
+        - 3.0
+      - - -1.0
+        - 2.0
+      color: 1
+    puntos:
+    - x: 1.0
+      y: 1.0
+      etiqueta: P
+      lado: se
+    - x: -1.0
+      y: 2.0
+      etiqueta: Q
+      lado: 'no'
+respuesta:
+  punto:
+  - '0'
+  - '3'
+pistas:
+- es: 'Lee $P$ y $Q$: son las columnas de la matriz.'
+  en: 'Read $P$ and $Q$: they are the columns of the matrix.'
+- es: Multiplica la matriz por el vector.
+  en: Multiply the matrix by the vector.
+explicacion:
+  es: $P = (1, 1)$ y $Q = (-1, 2)$, así que la [[matriz-de-una-aplicacion|matriz]] es $\begin{pmatrix}
+    1 & -1 \\ 1 & 2 \end{pmatrix}$ y $f(1, 1) = (0, 3)$.
+  en: $P = (1, 1)$ and $Q = (-1, 2)$, so the [[matriz-de-una-aplicacion|matrix]] is $\begin{pmatrix} 1
+    & -1 \\ 1 & 2 \end{pmatrix}$ and $f(1, 1) = (0, 3)$.

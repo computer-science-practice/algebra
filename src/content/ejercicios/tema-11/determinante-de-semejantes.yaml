@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- matrices-semejantes
+enunciado:
+  es: ¿Qué comparten siempre dos matrices semejantes?
+  en: What do two similar matrices always share?
+opciones:
+- texto:
+    es: El determinante
+    en: The determinant
+  correcta: true
+  porque:
+    es: $|P^{-1}| \, |A| \, |P| = |A|$.
+    en: $|P^{-1}| \, |A| \, |P| = |A|$.
+- texto:
+    es: Las columnas
+    en: The columns
+  porque:
+    es: Son las imágenes de bases distintas.
+    en: They are the images of different bases.
+- texto:
+    es: La inversa
+    en: The inverse
+  porque:
+    es: Las inversas también son semejantes, no iguales.
+    en: The inverses are also similar, not equal.
+- texto:
+    es: El núcleo, con las mismas coordenadas
+    en: The kernel, with the same coordinates
+  porque:
+    es: Tiene la misma dimensión, pero en otra base las coordenadas cambian.
+    en: It has the same dimension, but in another basis the coordinates change.
+pistas:
+- es: Toma determinantes en $P^{-1}AP$.
+  en: Take determinants in $P^{-1}AP$.
+explicacion:
+  es: Las [[matrices-semejantes|matrices semejantes]] son la misma aplicación en bases distintas.
+  en: '[[matrices-semejantes|Similar matrices]] are the same map in different bases.'

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-de-la-dimension
+enunciado:
+  es: 'El núcleo de $f : \mathbb{R}^5 \to \mathbb{R}^4$ tiene dimensión $2$. ¿Qué dimensión tiene la imagen?'
+  en: 'The kernel of $f : \mathbb{R}^5 \to \mathbb{R}^4$ has dimension $2$. What is the dimension of the
+    image?'
+respuesta:
+  valor: '3'
+pistas:
+- es: Las dos suman la del espacio de partida.
+  en: The two add up to that of the starting space.
+explicacion:
+  es: $5 - 2 = 3$, por el [[teorema-de-la-dimension|teorema de la dimensión]]. El $4$ no interviene.
+  en: $5 - 2 = 3$, by the [[teorema-de-la-dimension|dimension theorem]]. The $4$ plays no part.

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aplicacion-lineal
+enunciado:
+  es: ¿Verdadero o falso? Si $f(\vec{0}) = \vec{0}$, entonces $f$ es lineal.
+  en: True or false? If $f(\vec{0}) = \vec{0}$, then $f$ is linear.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Prueba con $f(x) = x^2$.
+  en: Try $f(x) = x^2$.
+explicacion:
+  es: $f(x) = x^2$ lleva $0$ a $0$, pero $f(2) = 4$ no es $2 f(1) = 2$. Es necesario para ser [[aplicacion-lineal|lineal]],
+    pero no suficiente.
+  en: $f(x) = x^2$ takes $0$ to $0$, but $f(2) = 4$ is not $2 f(1) = 2$. It is necessary to be [[aplicacion-lineal|linear]],
+    but not sufficient.

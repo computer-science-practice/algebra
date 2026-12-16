@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- composicion-de-aplicaciones
+- nucleo
+- imagen
+enunciado:
+  es: $g \circ f$ lleva todos los vectores a $\vec{0}$. ¿Qué se puede asegurar?
+  en: $g \circ f$ takes every vector to $\vec{0}$. What can be said for sure?
+opciones:
+- texto:
+    es: Que $f \circ g$ también da siempre $\vec{0}$
+    en: $f \circ g$ also always gives $\vec{0}$
+  porque:
+    es: 'El orden importa: puede no ser así.'
+    en: 'The order matters: it may not be so.'
+- texto:
+    es: Que el núcleo de $f$ está en la imagen de $g$
+    en: The kernel of $f$ is inside the image of $g$
+  porque:
+    es: El núcleo de $f$ y la imagen de $g$ ni siquiera tienen por qué estar en el mismo espacio.
+    en: The kernel of $f$ and the image of $g$ need not even be in the same space.
+- texto:
+    es: Que la imagen de $f$ está en el núcleo de $g$
+    en: The image of $f$ is inside the kernel of $g$
+  correcta: true
+  porque:
+    es: $g$ anula todos los resultados de $f$.
+    en: $g$ sends all the results of $f$ to zero.
+- texto:
+    es: Que $f$ o $g$ lo llevan todo a $\vec{0}$
+    en: $f$ or $g$ takes everything to $\vec{0}$
+  porque:
+    es: Con $f(x, y) = (x, 0)$ y $g(x, y) = (0, y)$ no es así.
+    en: Not so with $f(x, y) = (x, 0)$ and $g(x, y) = (0, y)$.
+pistas:
+- es: $g(f(\vec{x})) = \vec{0}$ para todos los $\vec{x}$.
+  en: $g(f(\vec{x})) = \vec{0}$ for every $\vec{x}$.
+explicacion:
+  es: Cada resultado $f(\vec{x})$ está en el núcleo de $g$, y los resultados de $f$ son su [[imagen|imagen]].
+  en: Each result $f(\vec{x})$ is in the kernel of $g$, and the results of $f$ are its [[imagen|image]].

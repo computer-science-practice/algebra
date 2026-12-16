@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-aplicaciones
+enunciado:
+  es: $f$ tiene matriz $\begin{pmatrix} 1 & 0 & 1 \\ 0 & 1 & -1 \end{pmatrix}$ y $g$, $\begin{pmatrix}
+    2 & 1 \\ 1 & 1 \\ 0 & 3 \end{pmatrix}$. Calcula $g(f(1, 2, 1))$.
+  en: $f$ has matrix $\begin{pmatrix} 1 & 0 & 1 \\ 0 & 1 & -1 \end{pmatrix}$ and $g$, $\begin{pmatrix}
+    2 & 1 \\ 1 & 1 \\ 0 & 3 \end{pmatrix}$. Find $g(f(1, 2, 1))$.
+respuesta:
+  punto:
+  - '5'
+  - '3'
+  - '3'
+pistas:
+- es: Empieza por $f$.
+  en: Start with $f$.
+- es: Aplica $g$ al resultado.
+  en: Apply $g$ to the result.
+explicacion:
+  es: $f(1, 2, 1) = (2, 1)$ y $g(2, 1) = (5, 3, 3)$. Para un solo vector no hace falta multiplicar las
+    matrices de la [[composicion-de-aplicaciones|composición]].
+  en: $f(1, 2, 1) = (2, 1)$ and $g(2, 1) = (5, 3, 3)$. For a single vector there is no need to multiply
+    the matrices of the [[composicion-de-aplicaciones|composition]].

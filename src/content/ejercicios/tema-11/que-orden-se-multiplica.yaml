@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- composicion-de-aplicaciones
+enunciado:
+  es: Se aplica primero $f$, con matriz $A$, y después $g$, con matriz $B$. ¿Cuál es la matriz de todo?
+  en: First $f$, with matrix $A$, is applied, and then $g$, with matrix $B$. What is the overall matrix?
+opciones:
+- texto:
+    es: La suma $A + B$
+    en: The sum $A + B$
+  porque:
+    es: Eso suma los resultados, no los encadena.
+    en: That adds the results, it does not chain them.
+- texto:
+    es: El producto $BA$
+    en: The product $BA$
+  correcta: true
+  porque:
+    es: '$B(A\vec{x})$: la primera va pegada al vector.'
+    en: '$B(A\vec{x})$: the first goes next to the vector.'
+- texto:
+    es: El producto $AB$
+    en: The product $AB$
+  porque:
+    es: Así se aplicaría primero $g$.
+    en: That would apply $g$ first.
+- texto:
+    es: Cualquiera de los dos productos
+    en: Either product
+  porque:
+    es: El producto de matrices no es conmutativo.
+    en: Matrix multiplication is not commutative.
+pistas:
+- es: Escribe $g(f(\vec{x}))$ con las matrices.
+  en: Write $g(f(\vec{x}))$ with the matrices.
+explicacion:
+  es: '$g(f(\vec{x})) = B(A\vec{x}) = (BA)\vec{x}$: en una [[composicion-de-aplicaciones|composición]],
+    la primera va a la derecha.'
+  en: '$g(f(\vec{x})) = B(A\vec{x}) = (BA)\vec{x}$: in a [[composicion-de-aplicaciones|composition]],
+    the first goes on the right.'

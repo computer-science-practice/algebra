@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- matriz-de-una-aplicacion
+- determinante
+enunciado:
+  es: $f$ tiene matriz $\begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$. ¿En qué se convierte el área de
+    una figura al aplicarle $f$?
+  en: $f$ has matrix $\begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$. What happens to the area of a shape
+    when $f$ is applied to it?
+opciones:
+- texto:
+    es: Se multiplica por $6$
+    en: It is multiplied by $6$
+  porque:
+    es: Falta restar el otro producto.
+    en: The other product must be subtracted.
+- texto:
+    es: No cambia
+    en: It does not change
+  porque:
+    es: Solo si el determinante fuera $1$ o $-1$.
+    en: Only if the determinant were $1$ or $-1$.
+- texto:
+    es: Se multiplica por $5$
+    en: It is multiplied by $5$
+  correcta: true
+  porque:
+    es: El determinante es $6 - 1 = 5$.
+    en: The determinant is $6 - 1 = 5$.
+- texto:
+    es: Se multiplica por $7$
+    en: It is multiplied by $7$
+  porque:
+    es: 'En el determinante se resta: $6 - 1$.'
+    en: 'In the determinant you subtract: $6 - 1$.'
+pistas:
+- es: Es el valor absoluto de un número de la matriz.
+  en: It is the absolute value of a number of the matrix.
+explicacion:
+  es: El cuadrado de lado $1$ pasa a un paralelogramo de área $|\det A| = 5$, y a las demás figuras les
+    pasa lo mismo. Se lee en la [[matriz-de-una-aplicacion|matriz]].
+  en: The unit square becomes a parallelogram of area $|\det A| = 5$, and the same happens to all other
+    shapes. It can be read in the [[matriz-de-una-aplicacion|matrix]].

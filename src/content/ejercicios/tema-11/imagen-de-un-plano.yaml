@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- aplicacion-lineal
+- subespacio-generado
+enunciado:
+  es: ¿En qué se convierte el plano $x - y = 0$ al aplicarle $f(x, y, z) = (x + 2y - z, y + z, x + 3y)$?
+    Escribe una base.
+  en: What does the plane $x - y = 0$ become under $f(x, y, z) = (x + 2y - z, y + z, x + 3y)$? Write a
+    basis.
+respuesta:
+  base:
+  - - '3'
+    - '1'
+    - '4'
+  - - '-1'
+    - '1'
+    - '0'
+pistas:
+- es: Busca una base del plano.
+  en: Find a basis of the plane.
+- es: 'Aplica $f$ a sus vectores: las imágenes generan el resultado.'
+  en: 'Apply $f$ to its vectors: the images span the result.'
+explicacion:
+  es: 'Una base del plano es $\langle (1, 1, 0), (0, 0, 1) \rangle$. Sus imágenes son $(3, 1, 4)$ y $(-1,
+    1, 0)$, independientes: es otro plano. Una [[aplicacion-lineal|aplicación lineal]] lleva subespacios
+    a subespacios.'
+  en: 'A basis of the plane is $\langle (1, 1, 0), (0, 0, 1) \rangle$. Its images are $(3, 1, 4)$ and
+    $(-1, 1, 0)$, which are independent: it is another plane. A [[aplicacion-lineal|linear map]] takes
+    subspaces to subspaces.'

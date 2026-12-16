@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- aplicacion-lineal
+enunciado:
+  es: $f$ es lineal, con $f(\vec{u}) = (1, -1, 2)$ y $f(\vec{v}) = (4, 0, 1)$. Calcula $f(2\vec{u} + \vec{v})$.
+  en: $f$ is linear, with $f(\vec{u}) = (1, -1, 2)$ and $f(\vec{v}) = (4, 0, 1)$. Find $f(2\vec{u} + \vec{v})$.
+respuesta:
+  punto:
+  - '6'
+  - '-2'
+  - '5'
+pistas:
+- es: Haz la misma combinación con las imágenes.
+  en: Take the same combination of the images.
+explicacion:
+  es: $2f(\vec{u}) + f(\vec{v}) = (6, -2, 5)$. Una [[aplicacion-lineal|aplicación lineal]] respeta sumas
+    y productos por números.
+  en: $2f(\vec{u}) + f(\vec{v}) = (6, -2, 5)$. A [[aplicacion-lineal|linear map]] respects sums and products
+    by numbers.

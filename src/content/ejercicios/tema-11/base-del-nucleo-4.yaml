@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- nucleo
+- sistema-homogeneo
+enunciado:
+  es: Calcula una base del núcleo de la aplicación de matriz $\begin{pmatrix} 1 & 0 & 1 & 2 \\ 0 & 1 &
+    1 & -1 \end{pmatrix}$.
+  en: Find a basis of the kernel of the map with matrix $\begin{pmatrix} 1 & 0 & 1 & 2 \\ 0 & 1 & 1 &
+    -1 \end{pmatrix}$.
+respuesta:
+  base:
+  - - '1'
+    - '1'
+    - '-1'
+    - '0'
+  - - '2'
+    - '-1'
+    - '0'
+    - '-1'
+pistas:
+- es: Resuelve $A\vec{x} = \vec{0}$ con Gauss.
+  en: Solve $A\vec{x} = \vec{0}$ by Gaussian elimination.
+- es: El rango es $2$, así que hay $2$ incógnitas libres.
+  en: The rank is $2$, so there are $2$ free unknowns.
+explicacion:
+  es: Con Gauss queda $\begin{pmatrix} 1 & 0 & 1 & 2 \\ 0 & 1 & 1 & -1 \end{pmatrix}$, y el [[nucleo|núcleo]]
+    es $\langle (1, 1, -1, 0), (2, -1, 0, -1) \rangle$.
+  en: Gaussian elimination gives $\begin{pmatrix} 1 & 0 & 1 & 2 \\ 0 & 1 & 1 & -1 \end{pmatrix}$, and
+    the [[nucleo|kernel]] is $\langle (1, 1, -1, 0), (2, -1, 0, -1) \rangle$.

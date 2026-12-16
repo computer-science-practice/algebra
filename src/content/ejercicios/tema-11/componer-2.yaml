@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-aplicaciones
+enunciado:
+  es: $f$ tiene matriz $\begin{pmatrix} 2 & 0 \\ 1 & 1 \end{pmatrix}$ y $g$, $\begin{pmatrix} 1 & -1 \\
+    0 & 3 \end{pmatrix}$. Escribe la matriz de $g \circ f$.
+  en: $f$ has matrix $\begin{pmatrix} 2 & 0 \\ 1 & 1 \end{pmatrix}$ and $g$, $\begin{pmatrix} 1 & -1 \\
+    0 & 3 \end{pmatrix}$. Write the matrix of $g \circ f$.
+respuesta:
+  matriz:
+  - - '1'
+    - '-1'
+  - - '3'
+    - '3'
+pistas:
+- es: $g \circ f$ aplica primero $f$.
+  en: $g \circ f$ applies $f$ first.
+- es: La primera que actúa va a la derecha.
+  en: The first to act goes on the right.
+explicacion:
+  es: '$M_g M_f = \begin{pmatrix} 1 & -1 \\ 3 & 3 \end{pmatrix}$: en una [[composicion-de-aplicaciones|composición]],
+    la primera va a la derecha.'
+  en: '$M_g M_f = \begin{pmatrix} 1 & -1 \\ 3 & 3 \end{pmatrix}$: in a [[composicion-de-aplicaciones|composition]],
+    the first goes on the right.'

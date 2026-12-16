@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- nucleo
+enunciado:
+  es: Escribe una base del núcleo de $f(x, y) = (x - 3y, 2x - 6y)$.
+  en: Write a basis of the kernel of $f(x, y) = (x - 3y, 2x - 6y)$.
+respuesta:
+  base:
+  - - '3'
+    - '1'
+pistas:
+- es: Iguala a cero todas las coordenadas del resultado.
+  en: Set all the coordinates of the result equal to zero.
+explicacion:
+  es: 'Las soluciones de $\left\{\begin{aligned} x - 3y &= 0 \\ 2x - 6y &= 0 \end{aligned}\right.$ son
+    los múltiplos de $(3, 1)$: el [[nucleo|núcleo]] es una recta.'
+  en: 'The solutions of $\left\{\begin{aligned} x - 3y &= 0 \\ 2x - 6y &= 0 \end{aligned}\right.$ are
+    the multiples of $(3, 1)$: the [[nucleo|kernel]] is a line.'

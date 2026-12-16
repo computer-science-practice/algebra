@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- imagen
+enunciado:
+  es: ¿Qué valor de $k$ hace que $(3, k)$ esté en la imagen de $f(x, y) = (x + 2y, 2x + 4y)$?
+  en: Which value of $k$ puts $(3, k)$ in the image of $f(x, y) = (x + 2y, 2x + 4y)$?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Tiene que existir algún $\vec{x}$ con esa imagen.
+  en: There must be some $\vec{x}$ with that image.
+- es: Escribe el sistema y mira cuándo es compatible.
+  en: Write the system and see when it is consistent.
+explicacion:
+  es: 'El sistema solo es compatible con $k = 6$: en la matriz, la última fila es el doble de la primera.
+    Así el vector está en la [[imagen|imagen]].'
+  en: 'The system is only consistent for $k = 6$: in the matrix, the last row is twice the first. Then
+    the vector is in the [[imagen|image]].'

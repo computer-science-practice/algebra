@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- imagen
+- rango
+enunciado:
+  es: Calcula una base de la imagen de la aplicación de matriz $\begin{pmatrix} 1 & 2 \\ 0 & 1 \\ 1 &
+    3 \end{pmatrix}$.
+  en: Find a basis of the image of the map with matrix $\begin{pmatrix} 1 & 2 \\ 0 & 1 \\ 1 & 3 \end{pmatrix}$.
+respuesta:
+  base:
+  - - '1'
+    - '0'
+    - '1'
+  - - '2'
+    - '1'
+    - '3'
+pistas:
+- es: La generan las columnas, pero puede que sobre alguna.
+  en: It is spanned by the columns, but some may be redundant.
+- es: Quédate con las columnas de la matriz original donde hay pivotes.
+  en: Keep the columns of the original matrix where there are pivots.
+explicacion:
+  es: Los pivotes están en las columnas 1 y 2, así que la [[imagen|imagen]] es $\langle (1, 0, 1), (2,
+    1, 3) \rangle$.
+  en: The pivots are in columns 1 and 2, so the [[imagen|image]] is $\langle (1, 0, 1), (2, 1, 3) \rangle$.

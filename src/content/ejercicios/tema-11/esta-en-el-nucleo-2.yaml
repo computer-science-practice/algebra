@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nucleo
+enunciado:
+  es: ¿Verdadero o falso? El vector $(1, 2)$ está en el núcleo de $f(x, y) = (2x + y, 4x + 2y)$.
+  en: True or false? The vector $(1, 2)$ is in the kernel of $f(x, y) = (2x + y, 4x + 2y)$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Calcula su imagen.
+  en: Find its image.
+explicacion:
+  es: '$f(1, 2) = (4, 8)$: no es $\vec{0}$, así que no está en el [[nucleo|núcleo]].'
+  en: '$f(1, 2) = (4, 8)$: it is not $\vec{0}$, so it is not in the [[nucleo|kernel]].'

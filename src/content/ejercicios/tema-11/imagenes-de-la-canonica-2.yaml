@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- matriz-de-una-aplicacion
+- aplicacion-lineal
+enunciado:
+  es: $f$ es lineal, con $f(1, 0, 0) = (1, 2)$, $f(0, 1, 0) = (0, -1)$ y $f(0, 0, 1) = (4, 3)$. Calcula
+    $f(2, 1, 1)$.
+  en: $f$ is linear, with $f(1, 0, 0) = (1, 2)$, $f(0, 1, 0) = (0, -1)$ and $f(0, 0, 1) = (4, 3)$. Find
+    $f(2, 1, 1)$.
+respuesta:
+  punto:
+  - '6'
+  - '6'
+pistas:
+- es: Escribe el vector como combinación de los de la base canónica.
+  en: Write the vector as a combination of those of the standard basis.
+explicacion:
+  es: $2(1, 2) + (0, -1) + (4, 3) = (6, 6)$, porque una [[aplicacion-lineal|aplicación lineal]] respeta
+    las combinaciones.
+  en: $2(1, 2) + (0, -1) + (4, 3) = (6, 6)$, because a [[aplicacion-lineal|linear map]] respects combinations.

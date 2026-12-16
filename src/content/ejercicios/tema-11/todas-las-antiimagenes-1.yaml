@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- nucleo
+- solucion-con-parametros
+enunciado:
+  es: Escribe todos los vectores cuya imagen es $(3, 4)$ con $f(x, y, z) = (x + y + z, x + 2y)$, con parámetro
+    $t$.
+  en: Write all the vectors whose image is $(3, 4)$ under $f(x, y, z) = (x + y + z, x + 2y)$, with parameter
+    $t$.
+respuesta:
+  parametrica:
+  - 2 - 2t
+  - 1 + t
+  - t
+variables:
+- t
+pistas:
+- es: Resuelve $f(\vec{x}) = \vec{b}$.
+  en: Solve $f(\vec{x}) = \vec{b}$.
+- es: Las soluciones son una cualquiera más los vectores del núcleo.
+  en: The solutions are any one of them plus the vectors of the kernel.
+explicacion:
+  es: 'Una solución es $(2, 1, 0)$, y el [[nucleo|núcleo]], $\langle (-2, 1, 1) \rangle$. La respuesta
+    es la suma: $(2, 1, 0) + t(-2, 1, 1)$.'
+  en: 'One solution is $(2, 1, 0)$, and the [[nucleo|kernel]], $\langle (-2, 1, 1) \rangle$. The answer
+    is the sum: $(2, 1, 0) + t(-2, 1, 1)$.'

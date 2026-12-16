@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-la-dimension
+- nucleo
+enunciado:
+  es: ¿Qué dimensión tiene el núcleo de la aplicación de matriz $\begin{pmatrix} 1 & 2 & 0 & 1 \\ 0 &
+    1 & 1 & 0 \end{pmatrix}$?
+  en: What is the dimension of the kernel of the map with matrix $\begin{pmatrix} 1 & 2 & 0 & 1 \\ 0 &
+    1 & 1 & 0 \end{pmatrix}$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Calcula el rango.
+  en: Find the rank.
+- es: La aplicación sale de $\mathbb{R}^4$.
+  en: The map starts from $\mathbb{R}^4$.
+explicacion:
+  es: El rango es $2$, así que el núcleo tiene dimensión $4 - 2 = 2$, por el [[teorema-de-la-dimension|teorema
+    de la dimensión]].
+  en: The rank is $2$, so the kernel has dimension $4 - 2 = 2$, by the [[teorema-de-la-dimension|dimension
+    theorem]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz-de-una-aplicacion
+enunciado:
+  es: ¿Qué orden tiene la matriz de una aplicación lineal de $\mathbb{R}^4$ a $\mathbb{R}^2$?
+  en: What is the order of the matrix of a linear map from $\mathbb{R}^4$ to $\mathbb{R}^2$?
+opciones:
+- texto:
+    es: El orden $4 \times 2$
+    en: Order $4 \times 2$
+  porque:
+    es: No se podría multiplicar por un vector de $\mathbb{R}^4$.
+    en: It could not be multiplied by a vector of $\mathbb{R}^4$.
+- texto:
+    es: El orden $2 \times 2$
+    en: Order $2 \times 2$
+  porque:
+    es: Solo hay dos columnas para cuatro vectores.
+    en: There are only two columns for four vectors.
+- texto:
+    es: El orden $2 \times 4$
+    en: Order $2 \times 4$
+  correcta: true
+  porque:
+    es: Cuatro columnas, una por vector de la base, con dos números cada una.
+    en: Four columns, one per basis vector, with two numbers each.
+- texto:
+    es: El orden $4 \times 4$
+    en: Order $4 \times 4$
+  porque:
+    es: El resultado tendría cuatro coordenadas.
+    en: The result would have four coordinates.
+pistas:
+- es: Las columnas son las imágenes de los vectores de la base de partida.
+  en: The columns are the images of the vectors of the starting basis.
+explicacion:
+  es: Una [[matriz-de-una-aplicacion|matriz]] de $\mathbb{R}^n$ a $\mathbb{R}^m$ tiene $m$ filas y $n$
+    columnas.
+  en: A [[matriz-de-una-aplicacion|matrix]] from $\mathbb{R}^n$ to $\mathbb{R}^m$ has $m$ rows and $n$
+    columns.

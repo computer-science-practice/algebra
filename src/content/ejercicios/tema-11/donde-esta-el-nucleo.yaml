@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nucleo
+- imagen
+enunciado:
+  es: '$f : \mathbb{R}^5 \to \mathbb{R}^3$. ¿Dónde están el núcleo y la imagen?'
+  en: '$f : \mathbb{R}^5 \to \mathbb{R}^3$. Where are the kernel and the image?'
+opciones:
+- texto:
+    es: El núcleo en $\mathbb{R}^5$ y la imagen en $\mathbb{R}^3$
+    en: The kernel in $\mathbb{R}^5$ and the image in $\mathbb{R}^3$
+  correcta: true
+  porque:
+    es: El núcleo, donde se sale; la imagen, donde se llega.
+    en: The kernel, where we start; the image, where we arrive.
+- texto:
+    es: Los dos en $\mathbb{R}^5$
+    en: Both in $\mathbb{R}^5$
+  porque:
+    es: Los resultados tienen tres coordenadas.
+    en: The results have three coordinates.
+- texto:
+    es: El núcleo en $\mathbb{R}^3$ y la imagen en $\mathbb{R}^5$
+    en: The kernel in $\mathbb{R}^3$ and the image in $\mathbb{R}^5$
+  porque:
+    es: Está al revés.
+    en: It is the wrong way round.
+- texto:
+    es: Los dos en $\mathbb{R}^3$
+    en: Both in $\mathbb{R}^3$
+  porque:
+    es: Los vectores a los que se aplica $f$ tienen cinco coordenadas.
+    en: The vectors $f$ is applied to have five coordinates.
+pistas:
+- es: El núcleo son vectores a los que se aplica $f$; la imagen, resultados.
+  en: The kernel is made of vectors $f$ is applied to; the image, of results.
+explicacion:
+  es: El [[nucleo|núcleo]] es un subespacio del espacio de partida, y la [[imagen|imagen]], del de llegada.
+  en: The [[nucleo|kernel]] is a subspace of the starting space, and the [[imagen|image]], of the target
+    space.

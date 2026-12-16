@@ -1,0 +1,32 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-aplicaciones
+- independencia-lineal
+enunciado:
+  es: ¿Verdadero o falso? Si $f$ es inyectiva y $\vec{u}$, $\vec{v}$ son independientes, $f(\vec{u})$
+    y $f(\vec{v})$ también lo son.
+  en: True or false? If $f$ is injective and $\vec{u}$, $\vec{v}$ are independent, so are $f(\vec{u})$
+    and $f(\vec{v})$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Supón que $a f(\vec{u}) + b f(\vec{v}) = \vec{0}$.
+  en: Suppose $a f(\vec{u}) + b f(\vec{v}) = \vec{0}$.
+explicacion:
+  es: Entonces $f(a\vec{u} + b\vec{v}) = \vec{0}$, y como es [[tipos-de-aplicaciones|inyectiva]], $a\vec{u}
+    + b\vec{v} = \vec{0}$. Por ser independientes, $a = b = 0$.
+  en: Then $f(a\vec{u} + b\vec{v}) = \vec{0}$, and since it is [[tipos-de-aplicaciones|injective]], $a\vec{u}
+    + b\vec{v} = \vec{0}$. As they are independent, $a = b = 0$.

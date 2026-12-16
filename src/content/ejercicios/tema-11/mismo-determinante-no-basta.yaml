@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- matrices-semejantes
+enunciado:
+  es: ¿Verdadero o falso? Si dos matrices tienen el mismo determinante, son semejantes.
+  en: True or false? If two matrices have the same determinant, they are similar.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Prueba con la identidad y $\begin{pmatrix} 2 & 0 \\ 0 & \frac{1}{2} \end{pmatrix}$.
+  en: Try the identity and $\begin{pmatrix} 2 & 0 \\ 0 & \frac{1}{2} \end{pmatrix}$.
+explicacion:
+  es: $P^{-1} I P = I$ siempre, así que la identidad solo es [[matrices-semejantes|semejante]] a sí misma,
+    aunque haya otras con determinante $1$.
+  en: $P^{-1} I P = I$ always, so the identity is only [[matrices-semejantes|similar]] to itself, even
+    though other matrices have determinant $1$.

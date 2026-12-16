@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- imagen
+enunciado:
+  es: ¿Qué valor de $k$ hace que $(2, 5, k)$ esté en la imagen de $f(x, y, z) = (x + z, y + z, x + y +
+    2z)$?
+  en: Which value of $k$ puts $(2, 5, k)$ in the image of $f(x, y, z) = (x + z, y + z, x + y + 2z)$?
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Tiene que existir algún $\vec{x}$ con esa imagen.
+  en: There must be some $\vec{x}$ with that image.
+- es: Escribe el sistema y mira cuándo es compatible.
+  en: Write the system and see when it is consistent.
+explicacion:
+  es: 'El sistema solo es compatible con $k = 7$: en la matriz, la última fila es la suma de las otras
+    dos. Así el vector está en la [[imagen|imagen]].'
+  en: 'The system is only consistent for $k = 7$: in the matrix, the last row is the sum of the other
+    two. Then the vector is in the [[imagen|image]].'

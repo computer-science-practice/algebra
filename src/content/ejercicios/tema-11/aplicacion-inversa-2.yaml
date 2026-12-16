@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-aplicaciones
+- matriz-inversa
+enunciado:
+  es: Escribe la matriz de la aplicación inversa de $f(x, y) = (3x - y, -5x + 2y)$.
+  en: Write the matrix of the inverse map of $f(x, y) = (3x - y, -5x + 2y)$.
+respuesta:
+  matriz:
+  - - '2'
+    - '1'
+  - - '5'
+    - '3'
+pistas:
+- es: Escribe la matriz de $f$.
+  en: Write the matrix of $f$.
+- es: Calcula su inversa.
+  en: Find its inverse.
+explicacion:
+  es: 'La matriz de $f$ es $\begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$, y la de $f^{-1}$, su [[matriz-inversa|inversa]]:
+    $\begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix}$.'
+  en: 'The matrix of $f$ is $\begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$, and that of $f^{-1}$, its
+    [[matriz-inversa|inverse]]: $\begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix}$.'

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-de-una-aplicacion
+- sistema-lineal
+enunciado:
+  es: ¿Qué vector tiene como imagen $(3, 5, 4)$ con $f(x, y, z) = (x + y, y + z, x + z)$?
+  en: Which vector has $(3, 5, 4)$ as its image under $f(x, y, z) = (x + y, y + z, x + z)$?
+respuesta:
+  punto:
+  - '1'
+  - '2'
+  - '3'
+pistas:
+- es: Iguala $f(\vec{x})$ a ese vector.
+  en: Set $f(\vec{x})$ equal to that vector.
+- es: Es un sistema.
+  en: It is a system.
+explicacion:
+  es: El sistema $\left\{\begin{aligned} x + y &= 3 \\ y + z &= 5 \\ x + z &= 4 \end{aligned}\right.$
+    tiene la solución $(1, 2, 3)$. La [[matriz-de-una-aplicacion|matriz]] de $f$ es la del sistema.
+  en: The system $\left\{\begin{aligned} x + y &= 3 \\ y + z &= 5 \\ x + z &= 4 \end{aligned}\right.$
+    has the solution $(1, 2, 3)$. The [[matriz-de-una-aplicacion|matrix]] of $f$ is that of the system.

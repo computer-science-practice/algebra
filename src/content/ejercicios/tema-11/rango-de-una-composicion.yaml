@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- composicion-de-aplicaciones
+- imagen
+enunciado:
+  es: $f$ tiene rango $2$ y $g$, rango $3$. ¿Qué rango **no** puede tener $g \circ f$?
+  en: $f$ has rank $2$ and $g$, rank $3$. Which rank **cannot** $g \circ f$ have?
+opciones:
+- texto:
+    es: Rango $0$
+    en: Rank $0$
+  porque:
+    es: Pasa si $\operatorname{Im}(f)$ está en el núcleo de $g$.
+    en: It happens if $\operatorname{Im}(f)$ is inside the kernel of $g$.
+- texto:
+    es: Rango $1$
+    en: Rank $1$
+  porque:
+    es: Pasa si el núcleo de $g$ tiene una recta dentro de $\operatorname{Im}(f)$.
+    en: It happens if the kernel of $g$ has a line inside $\operatorname{Im}(f)$.
+- texto:
+    es: Rango $3$
+    en: Rank $3$
+  correcta: true
+  porque:
+    es: $g$ solo recibe los vectores de un plano.
+    en: $g$ only receives the vectors of a plane.
+- texto:
+    es: Rango $2$
+    en: Rank $2$
+  porque:
+    es: Si $g$ es inyectiva, es justo ese.
+    en: If $g$ is injective, it is exactly that.
+pistas:
+- es: ¿Qué dimensión tiene lo que $f$ le entrega a $g$?
+  en: What is the dimension of what $f$ hands to $g$?
+explicacion:
+  es: $g$ se aplica a la [[imagen|imagen]] de $f$, que tiene dimensión $2$, y una aplicación lineal no
+    puede aumentarla.
+  en: $g$ is applied to the [[imagen|image]] of $f$, which has dimension $2$, and a linear map cannot
+    increase it.

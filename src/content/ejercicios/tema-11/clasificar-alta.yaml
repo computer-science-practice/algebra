@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-aplicaciones
+enunciado:
+  es: ¿Cómo es $f(x, y) = (x + y, x - y, 2x)$?
+  en: What is $f(x, y) = (x + y, x - y, 2x)$ like?
+opciones:
+- texto:
+    es: Sobreyectiva, pero no inyectiva
+    en: Surjective, but not injective
+  porque:
+    es: La imagen es un plano de $\mathbb{R}^3$.
+    en: The image is a plane of $\mathbb{R}^3$.
+- texto:
+    es: Biyectiva
+    en: Bijective
+  porque:
+    es: Va de $\mathbb{R}^2$ a $\mathbb{R}^3$.
+    en: It goes from $\mathbb{R}^2$ to $\mathbb{R}^3$.
+- texto:
+    es: Inyectiva, pero no sobreyectiva
+    en: Injective, but not surjective
+  correcta: true
+  porque:
+    es: 'El rango es $2$: hay $2$ columnas y $3$ filas.'
+    en: 'The rank is $2$: there are $2$ columns and $3$ rows.'
+- texto:
+    es: Ni inyectiva ni sobreyectiva
+    en: Neither injective nor surjective
+  porque:
+    es: El núcleo es solo $\vec{0}$.
+    en: The kernel is just $\vec{0}$.
+pistas:
+- es: Calcula el rango de la matriz.
+  en: Find the rank of the matrix.
+explicacion:
+  es: 'Las dos columnas son independientes: rango $2$. Es [[tipos-de-aplicaciones|inyectiva]], pero la
+    imagen tiene dimensión $2$ y no llena $\mathbb{R}^3$.'
+  en: 'The two columns are independent: rank $2$. It is [[tipos-de-aplicaciones|injective]], but the image
+    has dimension $2$ and does not fill $\mathbb{R}^3$.'

@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- matrices-semejantes
+- matriz-en-otras-bases
+enunciado:
+  es: En la base $B = \{(1, 1), (1, 2)\}$, la matriz de $f$ es $\begin{pmatrix} 2 & 0 \\ 0 & -1 \end{pmatrix}$.
+    Escribe su matriz en la canónica.
+  en: In the basis $B = \{(1, 1), (1, 2)\}$, the matrix of $f$ is $\begin{pmatrix} 2 & 0 \\ 0 & -1 \end{pmatrix}$.
+    Write its matrix in the standard basis.
+respuesta:
+  matriz:
+  - - '5'
+    - '-3'
+  - - '6'
+    - '-4'
+etiqueta:
+  es: $A =$
+  en: $A =$
+pistas:
+- es: 'Es el camino contrario: de la canónica a $B$, la matriz, y de $B$ a la canónica.'
+  en: 'It is the opposite way: from the standard basis to $B$, the matrix, and from $B$ to the standard
+    basis.'
+- es: $A = P D P^{-1}$.
+  en: $A = P D P^{-1}$.
+explicacion:
+  es: $\begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} \begin{pmatrix} 2 & 0 \\ 0 & -1 \end{pmatrix} \begin{pmatrix}
+    1 & 1 \\ 1 & 2 \end{pmatrix}^{-1} = \begin{pmatrix} 5 & -3 \\ 6 & -4 \end{pmatrix}$. Son [[matrices-semejantes|semejantes]].
+  en: $\begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} \begin{pmatrix} 2 & 0 \\ 0 & -1 \end{pmatrix} \begin{pmatrix}
+    1 & 1 \\ 1 & 2 \end{pmatrix}^{-1} = \begin{pmatrix} 5 & -3 \\ 6 & -4 \end{pmatrix}$. They are [[matrices-semejantes|similar]].

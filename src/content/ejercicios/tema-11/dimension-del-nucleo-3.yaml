@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-de-la-dimension
+enunciado:
+  es: 'La matriz de $f : \mathbb{R}^6 \to \mathbb{R}^4$ tiene rango $4$. ¿Qué dimensión tiene el núcleo?'
+  en: 'The matrix of $f : \mathbb{R}^6 \to \mathbb{R}^4$ has rank $4$. What is the dimension of the kernel?'
+respuesta:
+  valor: '2'
+pistas:
+- es: Las dos dimensiones suman la del espacio de partida.
+  en: The two dimensions add up to that of the starting space.
+explicacion:
+  es: $\dim \operatorname{Ker}(f) = 6 - 4 = 2$, por el [[teorema-de-la-dimension|teorema de la dimensión]].
+  en: $\dim \operatorname{Ker}(f) = 6 - 4 = 2$, by the [[teorema-de-la-dimension|dimension theorem]].

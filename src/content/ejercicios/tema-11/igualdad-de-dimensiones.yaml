@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-de-la-dimension
+enunciado:
+  es: '$f : \mathbb{R}^7 \to \mathbb{R}^7$. ¿Pueden tener la misma dimensión el núcleo y la imagen?'
+  en: '$f : \mathbb{R}^7 \to \mathbb{R}^7$. Can the kernel and the image have the same dimension?'
+opciones:
+- texto:
+    es: No, porque el núcleo siempre es menor
+    en: No, because the kernel is always smaller
+  porque:
+    es: 'Puede ser mayor: si $f$ es la aplicación cero, es todo.'
+    en: 'It can be larger: if $f$ is the zero map, it is everything.'
+- texto:
+    es: Sí, siempre que el rango sea $3$
+    en: Yes, whenever the rank is $3$
+  porque:
+    es: Entonces el núcleo tiene dimensión $4$.
+    en: Then the kernel has dimension $4$.
+- texto:
+    es: Sí, si $f$ es biyectiva
+    en: Yes, if $f$ is bijective
+  porque:
+    es: Entonces son $0$ y $7$.
+    en: Then they are $0$ and $7$.
+- texto:
+    es: No, porque $7$ es impar
+    en: No, because $7$ is odd
+  correcta: true
+  porque:
+    es: Sumarían un número par.
+    en: They would add up to an even number.
+pistas:
+- es: Las dos suman $7$.
+  en: They add up to $7$.
+explicacion:
+  es: 'Por el [[teorema-de-la-dimension|teorema de la dimensión]] suman $7$, que es impar: no pueden ser
+    iguales.'
+  en: 'By the [[teorema-de-la-dimension|dimension theorem]] they add up to $7$, which is odd: they cannot
+    be equal.'

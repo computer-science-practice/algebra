@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nucleo
+enunciado:
+  es: ¿Verdadero o falso? El vector $(2, 2, 2)$ está en el núcleo de $f(x, y, z) = (x - y, y - z)$.
+  en: True or false? The vector $(2, 2, 2)$ is in the kernel of $f(x, y, z) = (x - y, y - z)$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Calcula su imagen.
+  en: Find its image.
+explicacion:
+  es: '$f(2, 2, 2) = (0, 0)$: sí está en el [[nucleo|núcleo]].'
+  en: '$f(2, 2, 2) = (0, 0)$: it is in the [[nucleo|kernel]].'

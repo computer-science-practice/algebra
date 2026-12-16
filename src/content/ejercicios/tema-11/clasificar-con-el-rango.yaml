@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-aplicaciones
+enunciado:
+  es: La matriz de $f$ es $\begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & 3 \end{pmatrix}$. ¿Cómo es $f$?
+  en: The matrix of $f$ is $\begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & 3 \end{pmatrix}$. What is $f$ like?
+opciones:
+- texto:
+    es: Biyectiva
+    en: Bijective
+  porque:
+    es: La matriz no es cuadrada.
+    en: The matrix is not square.
+- texto:
+    es: Sobreyectiva, pero no inyectiva
+    en: Surjective, but not injective
+  correcta: true
+  porque:
+    es: 'El rango es $2$: el de llegada, no el de partida.'
+    en: 'The rank is $2$: that of the target space, not of the starting one.'
+- texto:
+    es: Inyectiva, pero no sobreyectiva
+    en: Injective, but not surjective
+  porque:
+    es: 'Va de $\mathbb{R}^3$ a $\mathbb{R}^2$: está al revés.'
+    en: 'It goes from $\mathbb{R}^3$ to $\mathbb{R}^2$: it is the other way round.'
+- texto:
+    es: Ni inyectiva ni sobreyectiva
+    en: Neither injective nor surjective
+  porque:
+    es: El rango es $2$, la dimensión de llegada.
+    en: The rank is $2$, the dimension of the target space.
+pistas:
+- es: Compara el rango con las filas y con las columnas.
+  en: Compare the rank with the rows and with the columns.
+explicacion:
+  es: El rango es $2 = m$, así que es [[tipos-de-aplicaciones|sobreyectiva]], y menor que $n = 3$, así
+    que no es inyectiva.
+  en: The rank is $2 = m$, so it is [[tipos-de-aplicaciones|surjective]], and less than $n = 3$, so it
+    is not injective.

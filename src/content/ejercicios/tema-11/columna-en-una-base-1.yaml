@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-en-otras-bases
+- coordenadas
+enunciado:
+  es: ¿Cuál es la **segunda columna** de la matriz de $f(x, y, z) = (x + z, x + y, y + z)$ en la base
+    $B = \{(1, 0, 0), (1, 1, 0), (0, 0, 1)\}$?
+  en: What is the **second column** of the matrix of $f(x, y, z) = (x + z, x + y, y + z)$ in the basis
+    $B = \{(1, 0, 0), (1, 1, 0), (0, 0, 1)\}$?
+respuesta:
+  punto:
+  - '-1'
+  - '2'
+  - '1'
+pistas:
+- es: Solo depende del segundo vector de $B$.
+  en: It only depends on the second vector of $B$.
+- es: Calcula su imagen y escríbela en $B$.
+  en: Find its image and write it in $B$.
+explicacion:
+  es: '$f(1, 1, 0) = (1, 2, 1)$, y sus coordenadas en $B$ son $(-1, 2, 1)$: son la segunda columna de
+    la [[matriz-en-otras-bases|matriz en esa base]].'
+  en: '$f(1, 1, 0) = (1, 2, 1)$, and its coordinates in $B$ are $(-1, 2, 1)$: they are the second column
+    of the [[matriz-en-otras-bases|matrix in that basis]].'
