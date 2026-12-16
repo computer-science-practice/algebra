@@ -38,7 +38,7 @@ ecuaciones, empieza por
 
 ### Espacios vectoriales
 
-8. Subespacios, bases y dimensión
+8. [Subespacios, bases y dimensión](temario/tema-8/) · [resumen](resumen/tema-8/) · [ejercicios](ejercicios/tema-8/) · [examen](ejercicios/tema-8/examen/)
 9. Coordenadas y cambio de base
 10. Producto escalar y ortogonalidad
 

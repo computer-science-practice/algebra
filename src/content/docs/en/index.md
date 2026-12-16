@@ -38,7 +38,7 @@ fractions, powers or equations, start with
 
 ### Vector spaces
 
-8. Subspaces, bases and dimension
+8. [Subspaces, bases and dimension](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/) · [exam](ejercicios/tema-8/examen/)
 9. Coordinates and change of basis
 10. Dot product and orthogonality
 

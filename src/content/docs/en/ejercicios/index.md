@@ -21,3 +21,7 @@ you write the result, which is checked by its value and not by how you write it.
 5. [Rank of a matrix](tema-5/) · [exam](tema-5/examen/)
 6. [Systems of linear equations](tema-6/) · [exam](tema-6/examen/)
 7. [Lines and planes](tema-7/) · [exam](tema-7/examen/)
+
+## Vector spaces
+
+8. [Subspaces, bases and dimension](tema-8/) · [exam](tema-8/examen/)
