@@ -1,0 +1,29 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- subespacio-propio
+- nucleo
+enunciado:
+  es: Calcula una base del subespacio propio del valor propio $3$ de $\begin{pmatrix} 3 & 1 & 0 \\ 0 &
+    3 & 0 \\ 0 & 0 & 3 \end{pmatrix}$.
+  en: Find a basis of the eigenspace of the eigenvalue $3$ of $\begin{pmatrix} 3 & 1 & 0 \\ 0 & 3 & 0
+    \\ 0 & 0 & 3 \end{pmatrix}$.
+respuesta:
+  base:
+  - - '1'
+    - '0'
+    - '0'
+  - - '0'
+    - '0'
+    - '1'
+pistas:
+- es: Resuelve $(A - 3I)\vec{v} = \vec{0}$.
+  en: Solve $(A - 3I)\vec{v} = \vec{0}$.
+- es: $\operatorname{rg}(A - 3I) = 1$. ¿Cuántas incógnitas quedan libres?
+  en: $\operatorname{rg}(A - 3I) = 1$. How many unknowns are free?
+explicacion:
+  es: $A - 3I \sim \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$, así que $E_3 =
+    \langle (1, 0, 0), (0, 0, 1) \rangle$. El [[subespacio-propio|subespacio propio]] tiene dimensión
+    $2$.
+  en: $A - 3I \sim \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$, so $E_3 = \langle
+    (1, 0, 0), (0, 0, 1) \rangle$. The [[subespacio-propio|eigenspace]] has dimension $2$.

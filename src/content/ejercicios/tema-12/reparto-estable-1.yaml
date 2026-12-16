@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- vector-propio
+- subespacio-propio
+enunciado:
+  es: Cada día, el $10\,\%$ de los usuarios de la aplicación $X$ se pasa a la $Y$, y el $20\,\%$ de los
+    de la $Y$, a la $X$. ¿Con qué reparto $(x, y)$, con $x + y = 1$, las proporciones ya no cambian?
+  en: Each day, $10\,\%$ of the users of app $X$ switch to $Y$, and $20\,\%$ of those of $Y$, to $X$.
+    For which split $(x, y)$, with $x + y = 1$, do the proportions no longer change?
+respuesta:
+  punto:
+  - 2/3
+  - 1/3
+pistas:
+- es: Escribe la matriz del cambio de un paso. Las columnas suman $1$.
+  en: Write the matrix of one step. Its columns add up to $1$.
+- es: Que no cambie es ser un vector propio de valor propio $1$.
+  en: Not changing means being an eigenvector with eigenvalue $1$.
+explicacion:
+  es: La matriz es $\begin{pmatrix} \frac{9}{10} & \frac{1}{5} \\ \frac{1}{10} & \frac{4}{5} \end{pmatrix}$,
+    y los [[vector-propio|vectores propios]] de $1$ son los múltiplos de $(2, 1)$. El que suma $1$ es
+    $(\frac{2}{3}, \frac{1}{3})$. Se llega a él desde cualquier reparto inicial.
+  en: The matrix is $\begin{pmatrix} \frac{9}{10} & \frac{1}{5} \\ \frac{1}{10} & \frac{4}{5} \end{pmatrix}$,
+    and the [[vector-propio|eigenvectors]] of $1$ are the multiples of $(2, 1)$. The one that adds up
+    to $1$ is $(\frac{2}{3}, \frac{1}{3})$. It is approached from any initial split.

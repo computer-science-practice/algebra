@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- vector-propio
+enunciado:
+  es: $(3, 1)$ es un vector propio de $\begin{pmatrix} 2 & a \\ b & 6 \end{pmatrix}$ con valor propio
+    $3$. Calcula $(a, b)$.
+  en: $(3, 1)$ is an eigenvector of $\begin{pmatrix} 2 & a \\ b & 6 \end{pmatrix}$ with eigenvalue $3$.
+    Find $(a, b)$.
+respuesta:
+  punto:
+  - '3'
+  - '-1'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Escribe $A\vec{v} = 3\vec{v}$.
+  en: Write $A\vec{v} = 3\vec{v}$.
+- es: Cada fila da una ecuación.
+  en: Each row gives an equation.
+explicacion:
+  es: $6 + a = 9$ y $3b + 6 = 3$, así que $a = 3$ y $b = -1$. Es la definición de [[vector-propio|vector
+    propio]].
+  en: $6 + a = 9$ and $3b + 6 = 3$, so $a = 3$ and $b = -1$. It is the definition of [[vector-propio|eigenvector]].

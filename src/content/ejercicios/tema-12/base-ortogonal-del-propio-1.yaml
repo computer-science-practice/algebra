@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- diagonalizacion-ortogonal
+- gram-schmidt
+enunciado:
+  es: Escribe una base **ortogonal** del subespacio propio del valor propio $0$ de $\begin{pmatrix} 2
+    & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$.
+  en: Write an **orthogonal** basis of the eigenspace of the eigenvalue $0$ of $\begin{pmatrix} 2 & 2
+    & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$.
+respuesta:
+  base:
+  - - '1'
+    - '-1'
+    - '0'
+  - - '1'
+    - '1'
+    - '-2'
+condicion: ortogonal
+pistas:
+- es: Primero, una base cualquiera del subespacio propio.
+  en: First, any basis of the eigenspace.
+- es: Si no es ortogonal, usa Gram-Schmidt.
+  en: If it is not orthogonal, use Gram-Schmidt.
+explicacion:
+  es: $E_{0}$ es el plano $x + y + z = 0$, y $(1, -1, 0)$, $(1, 1, -2)$ es una base ortogonal. Con $(1,
+    1, 1)$, del otro valor propio, se [[diagonalizacion-ortogonal|diagonaliza con una matriz ortogonal]]
+    al dividir entre las normas.
+  en: $E_{0}$ is the plane $x + y + z = 0$, and $(1, -1, 0)$, $(1, 1, -2)$ is an orthogonal basis. With
+    $(1, 1, 1)$, from the other eigenvalue, it is [[diagonalizacion-ortogonal|diagonalized with an orthogonal
+    matrix]] after dividing by the norms.

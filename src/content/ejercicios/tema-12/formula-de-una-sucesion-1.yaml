@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- potencia-de-una-matriz
+- sucesion-recurrente
+enunciado:
+  es: $a_0 = 0$, $a_1 = 1$ y $a_{n+2} = 5a_{n+1} - 6a_n$. Calcula una fórmula para $a_n$.
+  en: $a_0 = 0$, $a_1 = 1$ and $a_{n+2} = 5a_{n+1} - 6a_n$. Find a formula for $a_n$.
+respuesta:
+  valor: 3^n - 2^n
+variables:
+- n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+pistas:
+- es: $\begin{pmatrix} a_{n+2} \\ a_{n+1} \end{pmatrix} = \begin{pmatrix} 5 & -6 \\ 1 & 0 \end{pmatrix}
+    \begin{pmatrix} a_{n+1} \\ a_n \end{pmatrix}$. Calcula los valores propios.
+  en: $\begin{pmatrix} a_{n+2} \\ a_{n+1} \end{pmatrix} = \begin{pmatrix} 5 & -6 \\ 1 & 0 \end{pmatrix}
+    \begin{pmatrix} a_{n+1} \\ a_n \end{pmatrix}$. Find the eigenvalues.
+- es: La fórmula es $a_n = c_1 \cdot 3^n + c_2 \cdot 2^n$. Usa los dos primeros términos.
+  en: The formula is $a_n = c_1 \cdot 3^n + c_2 \cdot 2^n$. Use the first two terms.
+explicacion:
+  es: Los valores propios son $3$ y $2$, así que $a_n = c_1 \cdot 3^n + c_2 \cdot 2^n$. Con $0$ y $1$
+    sale $a_n = 3^n - 2^n$. Es una aplicación de las [[potencia-de-una-matriz|potencias de una matriz]].
+  en: The eigenvalues are $3$ and $2$, so $a_n = c_1 \cdot 3^n + c_2 \cdot 2^n$. With $0$ and $1$ we get
+    $a_n = 3^n - 2^n$. It is an application of the [[potencia-de-una-matriz|powers of a matrix]].

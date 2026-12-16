@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- polinomio-caracteristico
+- traza
+enunciado:
+  es: Dos de los valores propios de una matriz real $3 \times 3$ son $2$ y $1 + 3i$. ¿Cuánto vale el determinante?
+  en: Two of the eigenvalues of a real $3 \times 3$ matrix are $2$ and $1 + 3i$. What is its determinant?
+respuesta:
+  valor: '20'
+pistas:
+- es: El polinomio tiene coeficientes reales. ¿Cuál es la otra raíz?
+  en: The polynomial has real coefficients. What is the other root?
+- es: El determinante es el producto de los tres.
+  en: The determinant is the product of the three.
+explicacion:
+  es: El tercero es el conjugado, $1 - 3i$. El producto es $2(1 + 3i)(1 - 3i) = 2 \cdot 10 = 20$. La [[traza|traza]]
+    sería $2 + 1 + 1 = 4$.
+  en: The third one is the conjugate, $1 - 3i$. The product is $2(1 + 3i)(1 - 3i) = 2 \cdot 10 = 20$.
+    The [[traza|trace]] would be $2 + 1 + 1 = 4$.

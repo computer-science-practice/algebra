@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- criterio-de-diagonalizacion
+- multiplicidad
+enunciado:
+  es: ¿Para qué valor de $k$ es diagonalizable $\begin{pmatrix} 2 & 0 & 0 \\ 1 & 2 & k \\ 3 & 0 & 5 \end{pmatrix}$?
+  en: For which value of $k$ is $\begin{pmatrix} 2 & 0 & 0 \\ 1 & 2 & k \\ 3 & 0 & 5 \end{pmatrix}$ diagonalizable?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: 'Calcula los valores propios: uno es doble.'
+  en: 'Find the eigenvalues: one is double.'
+- es: Su subespacio propio tiene que tener dimensión $2$.
+  en: Its eigenspace must have dimension $2$.
+explicacion:
+  es: El valor propio $2$ es doble. $A - 2I$ tiene filas $(0, 0, 0)$, $(1, 0, k)$ y $(3, 0, 3)$, y su
+    rango es $1$ solo si son proporcionales, es decir, si $k = 1$. Entonces se cumple el [[criterio-de-diagonalizacion|criterio]].
+  en: The eigenvalue $2$ is double. $A - 2I$ has rows $(0, 0, 0)$, $(1, 0, k)$ and $(3, 0, 3)$, and its
+    rank is $1$ only if they are proportional, that is, if $k = 1$. Then the [[criterio-de-diagonalizacion|criterion]]
+    holds.

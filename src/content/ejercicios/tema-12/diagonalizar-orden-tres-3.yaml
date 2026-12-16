@@ -1,0 +1,44 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- matriz-diagonalizable
+- subespacio-propio
+enunciado:
+  es: Escribe una matriz $P$ que diagonalice a $\begin{pmatrix} 1 & 0 & 2 \\ 0 & 3 & 0 \\ 2 & 0 & 1 \end{pmatrix}$.
+  en: Write a matrix $P$ that diagonalizes $\begin{pmatrix} 1 & 0 & 2 \\ 0 & 3 & 0 \\ 2 & 0 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - '0'
+    - '1'
+    - '1'
+  - - '1'
+    - '0'
+    - '0'
+  - - '0'
+    - '1'
+    - '-1'
+diagonaliza:
+- - '1'
+  - '0'
+  - '2'
+- - '0'
+  - '3'
+  - '0'
+- - '2'
+  - '0'
+  - '1'
+etiqueta:
+  es: $P =$
+  en: $P =$
+pistas:
+- es: El polinomio característico es $-(\lambda + 1)(\lambda - 3)^2$.
+  en: The characteristic polynomial is $-(\lambda + 1)(\lambda - 3)^2$.
+- es: Busca una base de cada subespacio propio y ponlas en columnas.
+  en: Find a basis of each eigenspace and write them as columns.
+explicacion:
+  es: $E_{3} = \langle (0, 1, 0), (1, 0, 1) \rangle$; $E_{-1} = \langle (1, 0, -1) \rangle$. Con esos
+    vectores en columnas, $P = \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & -1 \end{pmatrix}$. Vale
+    cualquier otra que [[matriz-diagonalizable|diagonalice]] a la matriz.
+  en: $E_{3} = \langle (0, 1, 0), (1, 0, 1) \rangle$; $E_{-1} = \langle (1, 0, -1) \rangle$. With those
+    vectors as columns, $P = \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & -1 \end{pmatrix}$. Any
+    other matrix that [[matriz-diagonalizable|diagonalizes]] it is also right.

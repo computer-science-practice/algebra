@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- potencia-de-una-matriz
+- vector-propio
+enunciado:
+  es: $\vec{v} = (1, 3)$ es un vector propio de $A$ con valor propio $2$. Calcula $A^5\vec{v}$.
+  en: $\vec{v} = (1, 3)$ is an eigenvector of $A$ with eigenvalue $2$. Find $A^5\vec{v}$.
+respuesta:
+  punto:
+  - '32'
+  - '96'
+pistas:
+- es: Cada vez que se aplica $A$, el vector se multiplica por $2$.
+  en: Each time $A$ is applied, the vector is multiplied by $2$.
+explicacion:
+  es: $A^5\vec{v} = 2^5\vec{v} = 32(1, 3) = (32, 96)$. Un [[vector-propio|vector propio]] lo es también
+    de las potencias.
+  en: $A^5\vec{v} = 2^5\vec{v} = 32(1, 3) = (32, 96)$. An [[vector-propio|eigenvector]] is also one for
+    the powers.

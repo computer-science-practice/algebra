@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-caracteristico
+enunciado:
+  es: Calcula los valores propios de $\begin{pmatrix} 1 & 4 \\ 2 & 3 \end{pmatrix}$.
+  en: Find the eigenvalues of $\begin{pmatrix} 1 & 4 \\ 2 & 3 \end{pmatrix}$.
+respuesta:
+  soluciones:
+  - '-1'
+  - '5'
+pistas:
+- es: Resuelve $|A - \lambda I| = 0$.
+  en: Solve $|A - \lambda I| = 0$.
+explicacion:
+  es: El [[polinomio-caracteristico|polinomio característico]] es $\lambda^2 - 4\lambda - 5$, con raíces
+    $-1$ y $5$.
+  en: The [[polinomio-caracteristico|characteristic polynomial]] is $\lambda^2 - 4\lambda - 5$, with roots
+    $-1$ and $5$.

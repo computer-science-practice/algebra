@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- traza
+- polinomio-caracteristico
+enunciado:
+  es: Una matriz $2 \times 2$ tiene traza $5$ y determinante $-6$. ¿Cuáles son sus valores propios?
+  en: A $2 \times 2$ matrix has trace $5$ and determinant $-6$. What are its eigenvalues?
+respuesta:
+  soluciones:
+  - '6'
+  - '-1'
+pistas:
+- es: Busca dos números con esa suma y ese producto.
+  en: Look for two numbers with that sum and that product.
+- es: Son las raíces de $\lambda^2 - \operatorname{tr}(A)\lambda + |A|$.
+  en: They are the roots of $\lambda^2 - \operatorname{tr}(A)\lambda + |A|$.
+explicacion:
+  es: 'Las raíces de $\lambda^2 - 5\lambda - 6$ son $6$ y $-1$: suman la [[traza|traza]] y su producto
+    es el determinante.'
+  en: 'The roots of $\lambda^2 - 5\lambda - 6$ are $6$ and $-1$: they add up to the [[traza|trace]] and
+    their product is the determinant.'

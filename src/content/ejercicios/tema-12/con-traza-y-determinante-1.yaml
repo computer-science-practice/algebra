@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- traza
+- polinomio-caracteristico
+enunciado:
+  es: Una matriz $2 \times 2$ tiene traza $7$ y determinante $12$. ¿Cuáles son sus valores propios?
+  en: A $2 \times 2$ matrix has trace $7$ and determinant $12$. What are its eigenvalues?
+respuesta:
+  soluciones:
+  - '3'
+  - '4'
+pistas:
+- es: Busca dos números con esa suma y ese producto.
+  en: Look for two numbers with that sum and that product.
+- es: Son las raíces de $\lambda^2 - \operatorname{tr}(A)\lambda + |A|$.
+  en: They are the roots of $\lambda^2 - \operatorname{tr}(A)\lambda + |A|$.
+explicacion:
+  es: 'Las raíces de $\lambda^2 - 7\lambda + 12$ son $3$ y $4$: suman la [[traza|traza]] y su producto
+    es el determinante.'
+  en: 'The roots of $\lambda^2 - 7\lambda + 12$ are $3$ and $4$: they add up to the [[traza|trace]] and
+    their product is the determinant.'

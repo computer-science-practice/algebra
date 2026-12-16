@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-caracteristico
+enunciado:
+  es: Escribe el polinomio característico de $\begin{pmatrix} 3 & 2 \\ 1 & 5 \end{pmatrix}$. Usa $x$ en
+    lugar de $\lambda$.
+  en: Write the characteristic polynomial of $\begin{pmatrix} 3 & 2 \\ 1 & 5 \end{pmatrix}$. Use $x$ instead
+    of $\lambda$.
+respuesta:
+  valor: x^2 - 8x + 13
+variables:
+- x
+etiqueta:
+  es: $p(x) =$
+  en: $p(x) =$
+pistas:
+- es: Es el determinante de $A - xI$.
+  en: It is the determinant of $A - xI$.
+explicacion:
+  es: '$(3 - x)(5 - x) - 2 = x^2 - 8x + 13$. Es el [[polinomio-caracteristico|polinomio característico]]:
+    traza $8$ y determinante $13$.'
+  en: '$(3 - x)(5 - x) - 2 = x^2 - 8x + 13$. It is the [[polinomio-caracteristico|characteristic polynomial]]:
+    trace $8$ and determinant $13$.'

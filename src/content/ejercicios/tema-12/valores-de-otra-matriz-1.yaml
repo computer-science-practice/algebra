@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vector-propio
+enunciado:
+  es: Los valores propios de $A$ son $1$ y $3$. ¿Cuáles son los de $A^2$?
+  en: The eigenvalues of $A$ are $1$ and $3$. What are those of $A^2$?
+respuesta:
+  soluciones:
+  - '1'
+  - '9'
+pistas:
+- es: Aplica esa matriz a un vector propio de $A$.
+  en: Apply that matrix to an eigenvector of $A$.
+- es: Los vectores propios son los mismos.
+  en: The eigenvectors are the same.
+explicacion:
+  es: Si $A\vec{v} = \lambda\vec{v}$, $(A^2)\vec{v} = \lambda^2\vec{v}$. Los [[vector-propio|vectores
+    propios]] no cambian, y los valores propios son $1$ y $9$.
+  en: If $A\vec{v} = \lambda\vec{v}$, $(A^2)\vec{v} = \lambda^2\vec{v}$. The [[vector-propio|eigenvectors]]
+    do not change, and the eigenvalues are $1$ and $9$.

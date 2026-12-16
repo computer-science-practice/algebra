@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- criterio-de-diagonalizacion
+enunciado:
+  es: ¿Verdadero o falso? Una matriz $3 \times 3$ con valores propios $1$, $2$ y $5$ es diagonalizable.
+  en: True or false? A $3 \times 3$ matrix with eigenvalues $1$, $2$ and $5$ is diagonalizable.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: ¿Cuántos valores propios distintos hay?
+  en: How many different eigenvalues are there?
+explicacion:
+  es: 'Hay tres valores propios reales distintos, cada uno con un vector propio, y son independientes:
+    el [[criterio-de-diagonalizacion|criterio]] se cumple.'
+  en: 'There are three different real eigenvalues, each with an eigenvector, and these are independent:
+    the [[criterio-de-diagonalizacion|criterion]] holds.'

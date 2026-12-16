@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- subespacio-propio
+enunciado:
+  es: $4$ es un valor propio de $\begin{pmatrix} 0 & 2 \\ 2 & 3 \end{pmatrix}$. Escribe un vector propio
+    suyo.
+  en: $4$ is an eigenvalue of $\begin{pmatrix} 0 & 2 \\ 2 & 3 \end{pmatrix}$. Write one of its eigenvectors.
+respuesta:
+  base:
+  - - '1'
+    - '2'
+pistas:
+- es: Resuelve $(A - 4I)\vec{v} = \vec{0}$.
+  en: Solve $(A - 4I)\vec{v} = \vec{0}$.
+explicacion:
+  es: '$\begin{pmatrix} -4 & 2 \\ 2 & -1 \end{pmatrix}\vec{v} = \vec{0}$ tiene como soluciones los múltiplos
+    de $(1, 2)$: es el [[subespacio-propio|subespacio propio]].'
+  en: '$\begin{pmatrix} -4 & 2 \\ 2 & -1 \end{pmatrix}\vec{v} = \vec{0}$ has as solutions the multiples
+    of $(1, 2)$: it is the [[subespacio-propio|eigenspace]].'

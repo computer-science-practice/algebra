@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vector-propio
+enunciado:
+  es: Los valores propios de $A$ son $2$ y $5$. ¿Cuáles son los de $A + 3I$?
+  en: The eigenvalues of $A$ are $2$ and $5$. What are those of $A + 3I$?
+respuesta:
+  soluciones:
+  - '5'
+  - '8'
+pistas:
+- es: Aplica esa matriz a un vector propio de $A$.
+  en: Apply that matrix to an eigenvector of $A$.
+- es: Los vectores propios son los mismos.
+  en: The eigenvectors are the same.
+explicacion:
+  es: Si $A\vec{v} = \lambda\vec{v}$, $(A + 3I)\vec{v} = (\lambda + 3)\vec{v}$. Los [[vector-propio|vectores
+    propios]] no cambian, y los valores propios son $5$ y $8$.
+  en: If $A\vec{v} = \lambda\vec{v}$, $(A + 3I)\vec{v} = (\lambda + 3)\vec{v}$. The [[vector-propio|eigenvectors]]
+    do not change, and the eigenvalues are $5$ and $8$.

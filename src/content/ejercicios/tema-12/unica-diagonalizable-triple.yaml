@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- criterio-de-diagonalizacion
+enunciado:
+  es: $A$ es $3 \times 3$, diagonalizable y con un único valor propio, $5$. ¿Qué matriz es?
+  en: $A$ is $3 \times 3$, diagonalizable and with a single eigenvalue, $5$. Which matrix is it?
+opciones:
+- texto:
+    es: Cualquier triangular con $5$ en la diagonal
+    en: Any triangular one with $5$ on the diagonal
+  porque:
+    es: Casi ninguna de esas es diagonalizable.
+    en: Almost none of those are diagonalizable.
+- texto:
+    es: Solo puede ser $5I$
+    en: It can only be $5I$
+  correcta: true
+  porque:
+    es: $P(5I)P^{-1} = 5I$.
+    en: $P(5I)P^{-1} = 5I$.
+- texto:
+    es: Cualquier simétrica con traza $15$
+    en: Any symmetric one with trace $15$
+  porque:
+    es: Puede tener otros valores propios que sumen $15$.
+    en: It may have other eigenvalues that add up to $15$.
+- texto:
+    es: No existe ninguna
+    en: There is none
+  porque:
+    es: $5I$ ya es diagonal.
+    en: $5I$ is already diagonal.
+pistas:
+- es: Escribe $A = PDP^{-1}$ con la $D$ que toca.
+  en: Write $A = PDP^{-1}$ with the corresponding $D$.
+explicacion:
+  es: $D = 5I$, y $A = P(5I)P^{-1} = 5PP^{-1} = 5I$. Por eso una matriz como $\begin{pmatrix} 5 & 1 \\
+    0 & 5 \end{pmatrix}$ no cumple el [[criterio-de-diagonalizacion|criterio]].
+  en: $D = 5I$, and $A = P(5I)P^{-1} = 5PP^{-1} = 5I$. That is why a matrix such as $\begin{pmatrix} 5
+    & 1 \\ 0 & 5 \end{pmatrix}$ does not satisfy the [[criterio-de-diagonalizacion|criterion]].

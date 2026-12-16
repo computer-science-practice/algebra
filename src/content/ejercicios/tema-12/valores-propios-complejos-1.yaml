@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-caracteristico
+- numero-complejo
+enunciado:
+  es: Calcula los valores propios **complejos** de $\begin{pmatrix} 0 & -4 \\ 1 & 0 \end{pmatrix}$.
+  en: Find the **complex** eigenvalues of $\begin{pmatrix} 0 & -4 \\ 1 & 0 \end{pmatrix}$.
+respuesta:
+  soluciones:
+  - 2i
+  - -2i
+complejo: true
+pistas:
+- es: Escribe el polinomio característico.
+  en: Write the characteristic polynomial.
+- es: 'El discriminante es negativo: salen dos números conjugados.'
+  en: 'The discriminant is negative: you get two conjugate numbers.'
+explicacion:
+  es: El [[polinomio-caracteristico|polinomio característico]] es $\lambda^2 + 4$, con raíces $2i$ y $-2i$.
+    Como no hay raíces reales, ningún vector de $\mathbb{R}^2$ conserva su dirección.
+  en: The [[polinomio-caracteristico|characteristic polynomial]] is $\lambda^2 + 4$, with roots $2i$ and
+    $-2i$. Since there are no real roots, no vector of $\mathbb{R}^2$ keeps its direction.

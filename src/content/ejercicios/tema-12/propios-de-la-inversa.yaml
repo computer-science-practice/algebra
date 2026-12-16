@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- vector-propio
+- matriz-inversa
+enunciado:
+  es: $2$ es un valor propio de $A$, que tiene inversa. ¿Cuál lo es seguro de $A^{-1}$?
+  en: $2$ is an eigenvalue of $A$, which has an inverse. Which one is certainly an eigenvalue of $A^{-1}$?
+opciones:
+- texto:
+    es: El número $\frac{1}{2}$
+    en: The number $\frac{1}{2}$
+  correcta: true
+  porque:
+    es: $A^{-1}$ deshace el estiramiento.
+    en: $A^{-1}$ undoes the stretching.
+- texto:
+    es: El número $0$
+    en: The number $0$
+  porque:
+    es: '$A^{-1}$ tiene inversa: no puede serlo.'
+    en: '$A^{-1}$ has an inverse: it cannot be one.'
+- texto:
+    es: El número $-2$
+    en: The number $-2$
+  porque:
+    es: Deshacer es dividir, no cambiar de signo.
+    en: Undoing means dividing, not changing the sign.
+- texto:
+    es: El número $2$
+    en: The number $2$
+  porque:
+    es: Entonces $A$ y $A^{-1}$ lo estirarían los dos.
+    en: Then both $A$ and $A^{-1}$ would stretch it.
+pistas:
+- es: Multiplica $A\vec{v} = 2\vec{v}$ por $A^{-1}$.
+  en: Multiply $A\vec{v} = 2\vec{v}$ by $A^{-1}$.
+explicacion:
+  es: '$\vec{v} = 2A^{-1}\vec{v}$, así que $A^{-1}\vec{v} = \frac{1}{2}\vec{v}$: mismo [[vector-propio|vector
+    propio]], valor propio inverso.'
+  en: '$\vec{v} = 2A^{-1}\vec{v}$, so $A^{-1}\vec{v} = \frac{1}{2}\vec{v}$: same [[vector-propio|eigenvector]],
+    inverse eigenvalue.'

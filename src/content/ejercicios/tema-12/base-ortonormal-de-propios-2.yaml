@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- diagonalizacion-ortogonal
+- base-ortonormal
+enunciado:
+  es: Los valores propios de $\begin{pmatrix} 3 & 4 \\ 4 & -3 \end{pmatrix}$ son $5$ y $-5$. Escribe un
+    vector propio **unitario** de $5$, con la primera coordenada positiva.
+  en: The eigenvalues of $\begin{pmatrix} 3 & 4 \\ 4 & -3 \end{pmatrix}$ are $5$ and $-5$. Write a **unit**
+    eigenvector of $5$, with the first coordinate positive.
+respuesta:
+  punto:
+  - 2/raiz(5)
+  - 1/raiz(5)
+pistas:
+- es: Calcula un vector propio.
+  en: Find an eigenvector.
+- es: Divídelo entre su norma.
+  en: Divide it by its norm.
+explicacion:
+  es: 'Un vector propio es $(2, 1)$, de norma $\sqrt{5}$: el unitario es $\frac{1}{\sqrt{5}}(2, 1)$. Como
+    la matriz es [[diagonalizacion-ortogonal|simétrica]], es ortogonal a los de $-5$.'
+  en: 'An eigenvector is $(2, 1)$, with norm $\sqrt{5}$: the unit one is $\frac{1}{\sqrt{5}}(2, 1)$. Since
+    the matrix is [[diagonalizacion-ortogonal|symmetric]], it is orthogonal to those of $-5$.'

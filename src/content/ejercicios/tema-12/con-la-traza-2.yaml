@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- traza
+enunciado:
+  es: Una matriz $3 \times 3$ tiene traza $3$, y dos de sus valores propios son $1$ y $4$. ¿Cuál es el
+    otro?
+  en: A $3 \times 3$ matrix has trace $3$, and two of its eigenvalues are $1$ and $4$. What is the other
+    one?
+respuesta:
+  valor: '-2'
+pistas:
+- es: La traza es la suma de los valores propios.
+  en: The trace is the sum of the eigenvalues.
+explicacion:
+  es: $3 - 1 - 4 = -2$, porque la [[traza|traza]] es la suma de todos.
+  en: $3 - 1 - 4 = -2$, because the [[traza|trace]] is the sum of them all.

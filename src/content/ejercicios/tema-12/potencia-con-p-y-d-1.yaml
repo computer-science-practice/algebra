@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- potencia-de-una-matriz
+enunciado:
+  es: $A = PDP^{-1}$, con $P = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}$ y $D = \begin{pmatrix} 2
+    & 0 \\ 0 & 1 \end{pmatrix}$. Calcula $A^4$.
+  en: $A = PDP^{-1}$, with $P = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}$ and $D = \begin{pmatrix}
+    2 & 0 \\ 0 & 1 \end{pmatrix}$. Find $A^4$.
+respuesta:
+  matriz:
+  - - '31'
+    - '-15'
+  - - '30'
+    - '-14'
+etiqueta:
+  es: $A^4 =$
+  en: $A^4 =$
+pistas:
+- es: 'No hace falta calcular $A$: $A^4 = P D^4 P^{-1}$.'
+  en: 'There is no need to find $A$: $A^4 = P D^4 P^{-1}$.'
+- es: $D^4 = \begin{pmatrix} 16 & 0 \\ 0 & 1 \end{pmatrix}$.
+  en: $D^4 = \begin{pmatrix} 16 & 0 \\ 0 & 1 \end{pmatrix}$.
+explicacion:
+  es: $P D^4 P^{-1} = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} \begin{pmatrix} 16 & 0 \\ 0 & 1 \end{pmatrix}
+    \begin{pmatrix} 2 & -1 \\ -1 & 1 \end{pmatrix} = \begin{pmatrix} 31 & -15 \\ 30 & -14 \end{pmatrix}$.
+    La [[potencia-de-una-matriz|potencia]] solo cambia $D$.
+  en: $P D^4 P^{-1} = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} \begin{pmatrix} 16 & 0 \\ 0 & 1 \end{pmatrix}
+    \begin{pmatrix} 2 & -1 \\ -1 & 1 \end{pmatrix} = \begin{pmatrix} 31 & -15 \\ 30 & -14 \end{pmatrix}$.
+    The [[potencia-de-una-matriz|power]] only changes $D$.

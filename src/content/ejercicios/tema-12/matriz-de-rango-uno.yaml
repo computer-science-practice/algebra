@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- traza
+- subespacio-propio
+enunciado:
+  es: $\begin{pmatrix} 1 & 1 & 1 \\ 2 & 2 & 2 \\ 3 & 3 & 3 \end{pmatrix}$ tiene rango $1$. ¿Cuáles son
+    sus valores propios?
+  en: $\begin{pmatrix} 1 & 1 & 1 \\ 2 & 2 & 2 \\ 3 & 3 & 3 \end{pmatrix}$ has rank $1$. What are its eigenvalues?
+respuesta:
+  soluciones:
+  - '0'
+  - '6'
+pistas:
+- es: ¿Qué dimensión tiene el núcleo? Son los vectores propios de $0$.
+  en: What is the dimension of the kernel? Those are the eigenvectors of $0$.
+- es: El otro sale con la traza.
+  en: The other one comes from the trace.
+explicacion:
+  es: El núcleo tiene dimensión $2$, así que $0$ es un valor propio doble. La [[traza|traza]] es $6$,
+    y tiene que ser el que falta.
+  en: The kernel has dimension $2$, so $0$ is a double eigenvalue. The [[traza|trace]] is $6$, which must
+    be the missing one.

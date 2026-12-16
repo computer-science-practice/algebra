@@ -1,0 +1,52 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vector-propio
+enunciado:
+  es: $f$ refleja cada vector en la recta de la figura, como si fuera un espejo. ¿Cuáles son sus valores
+    propios?
+  en: $f$ reflects each vector in the line in the figure, as if it were a mirror. What are its eigenvalues?
+figura:
+  grafica:
+    descripcion:
+      es: Recta y = x, a trazos, y un vector x que llega a (2, 1) con su reflejo f(x), que llega a (1,
+        2).
+      en: The dashed line y = x, and a vector x reaching (2, 1) with its reflection f(x), reaching (1,
+        2).
+    igual: true
+    vectores:
+    - hasta:
+      - 2.0
+      - 1.0
+      color: 1
+      etiqueta: x
+      lado: e
+    - hasta:
+      - 1.0
+      - 2.0
+      color: 3
+      etiqueta: f(x)
+      lado: n
+    x:
+    - -3
+    - 3
+    y:
+    - -3
+    - 3
+    curvas:
+    - f: x
+      discontinua: true
+respuesta:
+  soluciones:
+  - '1'
+  - '-1'
+pistas:
+- es: ¿Qué vectores se quedan igual?
+  en: Which vectors stay the same?
+- es: Y uno perpendicular a la recta, ¿adónde va?
+  en: And one perpendicular to the line, where does it go?
+explicacion:
+  es: 'Los vectores de la recta no cambian: valor propio $1$. Los perpendiculares van a su opuesto: $-1$.
+    Los demás cambian de dirección: no son [[vector-propio|vectores propios]].'
+  en: 'The vectors on the line do not change: eigenvalue $1$. The perpendicular ones go to their opposite:
+    $-1$. The others change direction: they are not [[vector-propio|eigenvectors]].'

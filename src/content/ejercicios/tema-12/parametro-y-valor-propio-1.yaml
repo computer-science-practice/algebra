@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-caracteristico
+enunciado:
+  es: ¿Para qué valor de $k$ es $5$ un valor propio de $\begin{pmatrix} 2 & k \\ 1 & 4 \end{pmatrix}$?
+  en: For which value of $k$ is $5$ an eigenvalue of $\begin{pmatrix} 2 & k \\ 1 & 4 \end{pmatrix}$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Pon $\lambda = 5$ en el polinomio característico.
+  en: Put $\lambda = 5$ in the characteristic polynomial.
+- es: $|A - 5I|$ tiene que ser cero.
+  en: $|A - 5I|$ must be zero.
+explicacion:
+  es: $|A - 5I| = 3 - k$, que se anula con $k = 3$. Los valores propios son las raíces del [[polinomio-caracteristico|polinomio
+    característico]].
+  en: $|A - 5I| = 3 - k$, which is zero for $k = 3$. The eigenvalues are the roots of the [[polinomio-caracteristico|characteristic
+    polynomial]].

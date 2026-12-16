@@ -1,0 +1,62 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-diagonalizable
+- vector-propio
+enunciado:
+  es: La figura muestra dos vectores propios de $A$, $\vec{v}$ y $\vec{w}$, y sus imágenes. Escribe los
+    valores propios.
+  en: The figure shows two eigenvectors of $A$, $\vec{v}$ and $\vec{w}$, and their images. Write the eigenvalues.
+figura:
+  grafica:
+    descripcion:
+      es: Desde el origen, v llega a (1, 1) y Av, a (2, 2); w llega a (1, -1) y Aw, a (-2, 2), en sentido
+        contrario.
+      en: From the origin, v reaches (1, 1) and Av, (2, 2); w reaches (1, -1) and Aw, (-2, 2), in the
+        opposite direction.
+    igual: true
+    vectores:
+    - hasta:
+      - 2.0
+      - 2.0
+      color: 2
+      etiqueta: Av
+      lado: ne
+    - hasta:
+      - 1.0
+      - 1.0
+      color: 2
+      etiqueta: v
+      lado: 'no'
+    - hasta:
+      - -2.0
+      - 2.0
+      color: 3
+      etiqueta: Aw
+      lado: 'no'
+    - hasta:
+      - 1.0
+      - -1.0
+      color: 3
+      etiqueta: w
+      lado: se
+    x:
+    - -3
+    - 3
+    y:
+    - -2
+    - 3
+respuesta:
+  soluciones:
+  - '-2'
+  - '2'
+pistas:
+- es: Compara cada vector con su imagen.
+  en: Compare each vector with its image.
+- es: Una de las imágenes va en sentido contrario.
+  en: One of the images points the opposite way.
+explicacion:
+  es: '$A\vec{v} = 2\vec{v}$ y $A\vec{w} = -2\vec{w}$: los valores propios son $2$ y $-2$. Con esos [[vector-propio|vectores
+    propios]] se puede escribir la matriz.'
+  en: '$A\vec{v} = 2\vec{v}$ and $A\vec{w} = -2\vec{w}$: the eigenvalues are $2$ and $-2$. With those
+    [[vector-propio|eigenvectors]] the matrix can be written.'

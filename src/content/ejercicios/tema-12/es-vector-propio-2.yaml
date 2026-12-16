@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vector-propio
+enunciado:
+  es: ¿Verdadero o falso? $(3, 1)$ es un vector propio de $\begin{pmatrix} 2 & 3 \\ 1 & 4 \end{pmatrix}$.
+  en: True or false? $(3, 1)$ is an eigenvector of $\begin{pmatrix} 2 & 3 \\ 1 & 4 \end{pmatrix}$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Multiplica y mira si el resultado es un múltiplo.
+  en: Multiply and see whether the result is a multiple.
+explicacion:
+  es: '$A\vec{v} = (9, 7)$, que no es un múltiplo de $(3, 1)$: no es un [[vector-propio|vector propio]].'
+  en: '$A\vec{v} = (9, 7)$, which is not a multiple of $(3, 1)$: it is not an [[vector-propio|eigenvector]].'

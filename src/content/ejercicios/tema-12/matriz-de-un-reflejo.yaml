@@ -1,0 +1,57 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- matriz-diagonalizable
+- vector-propio
+enunciado:
+  es: $f$ refleja cada vector en la recta de la figura, como si fuera un espejo. Escribe su matriz.
+  en: $f$ reflects each vector in the line in the figure, as if it were a mirror. Write its matrix.
+figura:
+  grafica:
+    descripcion:
+      es: Recta a trazos que pasa por el origen y por (2, 1), y un vector x que llega a (3, −1).
+      en: Dashed line through the origin and (2, 1), and a vector x reaching (3, −1).
+    igual: true
+    vectores:
+    - hasta:
+      - 2.0
+      - 1.0
+      color: 2
+      etiqueta: u
+      lado: 'no'
+    - hasta:
+      - 3.0
+      - -1.0
+      color: 1
+      etiqueta: x
+      lado: e
+    x:
+    - -4
+    - 4
+    y:
+    - -3
+    - 3
+    curvas:
+    - f: 0.5*x
+      discontinua: true
+respuesta:
+  matriz:
+  - - 3/5
+    - 4/5
+  - - 4/5
+    - -3/5
+etiqueta:
+  es: $A =$
+  en: $A =$
+pistas:
+- es: Busca un vector que no cambie y otro que vaya a su opuesto.
+  en: Find a vector that does not change and another that goes to its opposite.
+- es: 'Son los vectores propios: $A = PDP^{-1}$.'
+  en: 'They are the eigenvectors: $A = PDP^{-1}$.'
+explicacion:
+  es: '$(2, 1)$ tiene valor propio $1$, y $(-1, 2)$, perpendicular, $-1$. $PDP^{-1} = \begin{pmatrix}
+    \frac{3}{5} & \frac{4}{5} \\ \frac{4}{5} & -\frac{3}{5} \end{pmatrix}$: se obtiene la matriz con la
+    [[matriz-diagonalizable|diagonalización]] al revés.'
+  en: '$(2, 1)$ has eigenvalue $1$, and $(-1, 2)$, perpendicular, $-1$. $PDP^{-1} = \begin{pmatrix} \frac{3}{5}
+    & \frac{4}{5} \\ \frac{4}{5} & -\frac{3}{5} \end{pmatrix}$: the matrix comes from the [[matriz-diagonalizable|diagonalization]]
+    in reverse.'

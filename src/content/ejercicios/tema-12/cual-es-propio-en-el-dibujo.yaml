@@ -1,0 +1,80 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vector-propio
+enunciado:
+  es: La figura muestra dos vectores, $\vec{v}$ y $\vec{w}$, y sus imágenes. ¿Cuál es un vector propio?
+  en: The figure shows two vectors, $\vec{v}$ and $\vec{w}$, and their images. Which one is an eigenvector?
+figura:
+  grafica:
+    descripcion:
+      es: El vector v llega a (−1, 1) y su imagen Av, a (−2, 2), en la misma recta. El vector w llega
+        a (1, 1) y su imagen Aw, a (3, 1), en otra dirección.
+      en: The vector v reaches (−1, 1) and its image Av, (−2, 2), on the same line. The vector w reaches
+        (1, 1) and its image Aw, (3, 1), in another direction.
+    igual: true
+    vectores:
+    - hasta:
+      - -2.0
+      - 2.0
+      color: 2
+      etiqueta: Av
+      lado: 'no'
+    - hasta:
+      - -1.0
+      - 1.0
+      color: 2
+      etiqueta: v
+      lado: so
+    - hasta:
+      - 1.0
+      - 1.0
+      color: 3
+      etiqueta: w
+      lado: 'no'
+    - hasta:
+      - 3.0
+      - 1.0
+      color: 3
+      etiqueta: Aw
+      lado: e
+    x:
+    - -3
+    - 4
+    y:
+    - -1
+    - 3
+opciones:
+- texto:
+    es: Solo $\vec{v}$
+    en: Only $\vec{v}$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Solo $\vec{w}$
+    en: Only $\vec{w}$
+  porque:
+    es: La imagen de $\vec{w}$ va en otra dirección.
+    en: The image of $\vec{w}$ goes in another direction.
+- texto:
+    es: Los dos
+    en: Both
+  porque:
+    es: $\vec{w}$ cambia de dirección.
+    en: $\vec{w}$ changes direction.
+- texto:
+    es: Ninguno
+    en: Neither
+  porque:
+    es: Uno de ellos no cambia de dirección.
+    en: One of them does not change direction.
+pistas:
+- es: Un vector propio no se sale de su recta.
+  en: An eigenvector does not leave its line.
+explicacion:
+  es: $A\vec{v}$ está en la recta de $\vec{v}$, así que es un [[vector-propio|vector propio]], con valor
+    propio $2$. $A\vec{w}$ no está en la de $\vec{w}$.
+  en: $A\vec{v}$ lies on the line of $\vec{v}$, so it is an [[vector-propio|eigenvector]], with eigenvalue
+    $2$. $A\vec{w}$ is not on that of $\vec{w}$.

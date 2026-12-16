@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-caracteristico
+enunciado:
+  es: ¿Para qué valor de $k$ es $1$ un valor propio de $\begin{pmatrix} k & 1 & 0 \\ 2 & 3 & 0 \\ 1 &
+    1 & 7 \end{pmatrix}$?
+  en: For which value of $k$ is $1$ an eigenvalue of $\begin{pmatrix} k & 1 & 0 \\ 2 & 3 & 0 \\ 1 & 1
+    & 7 \end{pmatrix}$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Pon $\lambda = 1$ en el polinomio característico.
+  en: Put $\lambda = 1$ in the characteristic polynomial.
+- es: $|A - I|$ tiene que ser cero.
+  en: $|A - I|$ must be zero.
+explicacion:
+  es: $|A - I| = 6(2k - 4)$, que se anula con $k = 2$. Los valores propios son las raíces del [[polinomio-caracteristico|polinomio
+    característico]].
+  en: $|A - I| = 6(2k - 4)$, which is zero for $k = 2$. The eigenvalues are the roots of the [[polinomio-caracteristico|characteristic
+    polynomial]].

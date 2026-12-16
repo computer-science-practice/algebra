@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- potencia-de-una-matriz
+enunciado:
+  es: Calcula $A^n$ con $A = \begin{pmatrix} 4 & 3 \\ 0 & 1 \end{pmatrix}$.
+  en: Find $A^n$ with $A = \begin{pmatrix} 4 & 3 \\ 0 & 1 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - 4^n
+    - 4^n - 1
+  - - '0'
+    - '1'
+variables:
+- n
+etiqueta:
+  es: $A^n =$
+  en: $A^n =$
+pistas:
+- es: 'Diagonaliza: los valores propios están en la diagonal.'
+  en: 'Diagonalize: the eigenvalues are on the diagonal.'
+- es: $A^n = P D^n P^{-1}$.
+  en: $A^n = P D^n P^{-1}$.
+explicacion:
+  es: $A^n = \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} 4^n & 0 \\ 0 & 1 \end{pmatrix}
+    \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix}^{-1} = \begin{pmatrix} 4^n & 4^n - 1 \\ 0 & 1 \end{pmatrix}$.
+    Es la [[potencia-de-una-matriz|potencia]] por diagonalización.
+  en: $A^n = \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} 4^n & 0 \\ 0 & 1 \end{pmatrix}
+    \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix}^{-1} = \begin{pmatrix} 4^n & 4^n - 1 \\ 0 & 1 \end{pmatrix}$.
+    It is the [[potencia-de-una-matriz|power]] by diagonalization.

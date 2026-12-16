@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- potencia-de-una-matriz
+enunciado:
+  es: Calcula $\begin{pmatrix} 2 & 0 \\ 0 & -1 \end{pmatrix}^5$.
+  en: Find $\begin{pmatrix} 2 & 0 \\ 0 & -1 \end{pmatrix}^5$.
+respuesta:
+  matriz:
+  - - '32'
+    - '0'
+  - - '0'
+    - '-1'
+pistas:
+- es: Eleva cada elemento de la diagonal.
+  en: Raise each diagonal entry.
+explicacion:
+  es: Es $\begin{pmatrix} 32 & 0 \\ 0 & -1 \end{pmatrix}$. Con una matriz diagonal, la [[potencia-de-una-matriz|potencia]]
+    se hace elemento a elemento.
+  en: It is $\begin{pmatrix} 32 & 0 \\ 0 & -1 \end{pmatrix}$. With a diagonal matrix, the [[potencia-de-una-matriz|power]]
+    is taken entry by entry.

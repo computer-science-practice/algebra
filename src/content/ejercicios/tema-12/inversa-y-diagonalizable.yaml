@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- criterio-de-diagonalizacion
+- matriz-inversa
+enunciado:
+  es: ¿Qué relación hay entre tener inversa y ser diagonalizable?
+  en: What is the relation between having an inverse and being diagonalizable?
+opciones:
+- texto:
+    es: Si es diagonalizable, tiene inversa
+    en: If it is diagonalizable, it has an inverse
+  porque:
+    es: $\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ es diagonal y no tiene.
+    en: $\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ is diagonal and has none.
+- texto:
+    es: Si tiene inversa, es diagonalizable
+    en: If it has an inverse, it is diagonalizable
+  porque:
+    es: $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ tiene inversa y no lo es.
+    en: $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ has an inverse and is not.
+- texto:
+    es: 'Ninguna: puede darse una sin la otra'
+    en: 'None: either can happen without the other'
+  correcta: true
+  porque:
+    es: Hay ejemplos de los cuatro casos.
+    en: There are examples of all four cases.
+- texto:
+    es: Son lo mismo
+    en: They are the same
+  porque:
+    es: Fallan los dos sentidos.
+    en: Both directions fail.
+pistas:
+- es: Una depende de si $0$ es un valor propio; la otra, de cuántos vectores propios hay.
+  en: One depends on whether $0$ is an eigenvalue; the other, on how many eigenvectors there are.
+explicacion:
+  es: Tener inversa es que $0$ no sea valor propio; ser diagonalizable es cumplir el [[criterio-de-diagonalizacion|criterio]]
+    de las dimensiones. Son preguntas distintas.
+  en: Having an inverse means that $0$ is not an eigenvalue; being diagonalizable means satisfying the
+    [[criterio-de-diagonalizacion|criterion]] on the dimensions. They are different questions.

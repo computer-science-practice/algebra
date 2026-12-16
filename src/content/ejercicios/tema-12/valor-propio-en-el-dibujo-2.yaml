@@ -1,0 +1,45 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- vector-propio
+enunciado:
+  es: En la figura, $A\vec{v}$ es la imagen de $\vec{v}$. ¿Qué valor propio tiene $\vec{v}$?
+  en: In the figure, $A\vec{v}$ is the image of $\vec{v}$. What is the eigenvalue of $\vec{v}$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos vectores sobre la misma recta, en sentidos contrarios: v llega a (1, 1) y Av, a (-2, -2).'
+      en: 'Two vectors on the same line, in opposite directions: v reaches (1, 1) and Av, (-2, -2).'
+    igual: true
+    vectores:
+    - hasta:
+      - -2.0
+      - -2.0
+      color: 3
+      etiqueta: Av
+      lado: 'no'
+    - hasta:
+      - 1.0
+      - 1.0
+      color: 2
+      etiqueta: v
+      lado: 'no'
+    x:
+    - -3
+    - 3
+    y:
+    - -3
+    - 3
+respuesta:
+  valor: '-2'
+etiqueta:
+  es: $\lambda =$
+  en: $\lambda =$
+pistas:
+- es: 'La imagen va en sentido contrario: ¿qué signo tiene?'
+  en: 'The image points the opposite way: what is its sign?'
+explicacion:
+  es: '$\vec{v} = (1, 1)$ y $A\vec{v} = (-2, -2) = -2\vec{v}$: sigue siendo un [[vector-propio|vector
+    propio]], con valor propio negativo.'
+  en: '$\vec{v} = (1, 1)$ and $A\vec{v} = (-2, -2) = -2\vec{v}$: it is still an [[vector-propio|eigenvector]],
+    with a negative eigenvalue.'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vector-propio
+enunciado:
+  es: $\vec{v}$ y $\vec{w}$ son vectores propios de $A$ con valores propios **distintos**. ¿Lo es $\vec{v}
+    + \vec{w}$?
+  en: $\vec{v}$ and $\vec{w}$ are eigenvectors of $A$ with **different** eigenvalues. Is $\vec{v} + \vec{w}$
+    one?
+opciones:
+- texto:
+    es: Solo si $A$ es simétrica
+    en: Only if $A$ is symmetric
+  porque:
+    es: Con $\begin{pmatrix} 1 & 0 \\ 0 & 2 \end{pmatrix}$, $(1, 1)$ no lo es.
+    en: With $\begin{pmatrix} 1 & 0 \\ 0 & 2 \end{pmatrix}$, $(1, 1)$ is not one.
+- texto:
+    es: Solo si son ortogonales
+    en: Only if they are orthogonal
+  porque:
+    es: No depende del ángulo.
+    en: It does not depend on the angle.
+- texto:
+    es: Nunca
+    en: Never
+  correcta: true
+  porque:
+    es: Las dos partes se estiran de forma distinta.
+    en: The two parts are stretched differently.
+- texto:
+    es: Siempre
+    en: Always
+  porque:
+    es: Eso pasa si comparten el valor propio.
+    en: That happens if they share the eigenvalue.
+pistas:
+- es: Calcula $A(\vec{v} + \vec{w})$.
+  en: Work out $A(\vec{v} + \vec{w})$.
+explicacion:
+  es: $A(\vec{v} + \vec{w}) = \lambda\vec{v} + \mu\vec{w}$. Para que fuera un múltiplo de $\vec{v} + \vec{w}$
+    haría falta $\lambda = \mu$, porque son independientes. Solo se pueden sumar [[vector-propio|vectores
+    propios]] del mismo valor.
+  en: $A(\vec{v} + \vec{w}) = \lambda\vec{v} + \mu\vec{w}$. To be a multiple of $\vec{v} + \vec{w}$ we
+    would need $\lambda = \mu$, because they are independent. Only [[vector-propio|eigenvectors]] of the
+    same eigenvalue can be added.

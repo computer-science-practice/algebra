@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- vector-propio
+enunciado:
+  es: $(1, 1, 0)$ es un vector propio de $\begin{pmatrix} 1 & 1 & 1 \\ 0 & 2 & 1 \\ 0 & 0 & 3 \end{pmatrix}$.
+    ¿Con qué valor propio?
+  en: $(1, 1, 0)$ is an eigenvector of $\begin{pmatrix} 1 & 1 & 1 \\ 0 & 2 & 1 \\ 0 & 0 & 3 \end{pmatrix}$.
+    What is its eigenvalue?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $\lambda =$
+  en: $\lambda =$
+pistas:
+- es: Multiplica la matriz por el vector y compara.
+  en: Multiply the matrix by the vector and compare.
+explicacion:
+  es: '$A\vec{v} = (2, 2, 0) = 2(1, 1, 0)$: el valor propio es $2$, el número por el que se multiplica
+    el [[vector-propio|vector propio]].'
+  en: '$A\vec{v} = (2, 2, 0) = 2(1, 1, 0)$: the eigenvalue is $2$, the number the [[vector-propio|eigenvector]]
+    is multiplied by.'

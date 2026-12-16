@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- matriz-diagonalizable
+enunciado:
+  es: En $D = \begin{pmatrix} 7 & 0 \\ 0 & 4 \end{pmatrix}$, ¿qué va en la primera columna de $P$?
+  en: With $D = \begin{pmatrix} 7 & 0 \\ 0 & 4 \end{pmatrix}$, what goes in the first column of $P$?
+opciones:
+- texto:
+    es: Los valores propios $7$ y $4$
+    en: The eigenvalues $7$ and $4$
+  porque:
+    es: Los valores van en $D$.
+    en: The eigenvalues go in $D$.
+- texto:
+    es: Un vector propio de $7$
+    en: An eigenvector of $7$
+  correcta: true
+  porque:
+    es: El orden es el mismo en las dos.
+    en: The order is the same in both.
+- texto:
+    es: Un vector propio de $4$
+    en: An eigenvector of $4$
+  porque:
+    es: Ese va en la segunda.
+    en: That one goes in the second.
+- texto:
+    es: Cualquiera de los dos vectores propios
+    en: Either of the two eigenvectors
+  porque:
+    es: Hay que respetar el orden de $D$.
+    en: The order of $D$ must be respected.
+pistas:
+- es: Mira la primera columna de $AP = PD$.
+  en: Look at the first column of $AP = PD$.
+explicacion:
+  es: La primera columna de $AP = PD$ dice $A\vec{v}_1 = 7\vec{v}_1$. En una [[matriz-diagonalizable|diagonalización]],
+    cada columna de $P$ va con su elemento de $D$.
+  en: The first column of $AP = PD$ says $A\vec{v}_1 = 7\vec{v}_1$. In a [[matriz-diagonalizable|diagonalization]],
+    each column of $P$ goes with its entry of $D$.

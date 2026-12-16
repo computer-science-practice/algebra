@@ -1,0 +1,56 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vector-propio
+- subespacio-propio
+enunciado:
+  es: $f$ proyecta cada vector en perpendicular sobre la recta de la figura. Escribe un vector propio
+    de valor propio $0$.
+  en: $f$ projects each vector perpendicularly onto the line in the figure. Write an eigenvector with
+    eigenvalue $0$.
+figura:
+  grafica:
+    descripcion:
+      es: Recta y = x/2, a trazos, que pasa por el origen y por (2, 1), y un vector x que llega a (1,
+        3) con su proyección p, que llega a (2, 1).
+      en: The dashed line y = x/2, through the origin and (2, 1), and a vector x reaching (1, 3) with
+        its projection p, reaching (2, 1).
+    igual: true
+    vectores:
+    - hasta:
+      - 1.0
+      - 3.0
+      color: 1
+      etiqueta: x
+      lado: n
+    - hasta:
+      - 2.0
+      - 1.0
+      color: 3
+      etiqueta: p
+      lado: se
+    x:
+    - -3
+    - 4
+    y:
+    - -2
+    - 4
+    curvas:
+    - f: 0.5*x
+      discontinua: true
+respuesta:
+  base:
+  - - '1'
+    - '-2'
+pistas:
+- es: Con valor propio $0$, la imagen es $\vec{0}$.
+  en: With eigenvalue $0$, the image is $\vec{0}$.
+- es: ¿Qué vectores se proyectan sobre el origen?
+  en: Which vectors are projected onto the origin?
+explicacion:
+  es: 'Se proyectan sobre $\vec{0}$ los vectores perpendiculares a la recta, de dirección $(2, 1)$: los
+    múltiplos de $(1, -2)$. Son los [[vector-propio|vectores propios]] de $0$; los de $1$ están en la
+    recta.'
+  en: 'The vectors projected onto $\vec{0}$ are those perpendicular to the line, whose direction is $(2,
+    1)$: the multiples of $(1, -2)$. They are the [[vector-propio|eigenvectors]] of $0$; those of $1$
+    lie on the line.'

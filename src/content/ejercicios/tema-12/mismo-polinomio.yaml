@@ -1,0 +1,30 @@
+tipo: test
+dificultad: alta
+conceptos:
+- matrices-semejantes
+- polinomio-caracteristico
+enunciado:
+  es: ¿Verdadero o falso? Dos matrices semejantes tienen el mismo polinomio característico.
+  en: True or false? Two similar matrices have the same characteristic polynomial.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: $P^{-1}AP - \lambda I = P^{-1}(A - \lambda I)P$.
+  en: $P^{-1}AP - \lambda I = P^{-1}(A - \lambda I)P$.
+explicacion:
+  es: 'Al tomar determinantes, $|P^{-1}| \, |A - \lambda I| \, |P| = |A - \lambda I|$. Tiene sentido:
+    los [[vector-propio|valores propios]] son de la aplicación, no de la base.'
+  en: 'Taking determinants, $|P^{-1}| \, |A - \lambda I| \, |P| = |A - \lambda I|$. It makes sense: the
+    [[vector-propio|eigenvalues]] belong to the map, not to the basis.'

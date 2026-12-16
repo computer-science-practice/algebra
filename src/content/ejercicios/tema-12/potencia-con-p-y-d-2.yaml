@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- potencia-de-una-matriz
+enunciado:
+  es: $A = PDP^{-1}$, con $P = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ y $D = \begin{pmatrix} 1
+    & 0 \\ 0 & -1 \end{pmatrix}$. Calcula $A^7$.
+  en: $A = PDP^{-1}$, with $P = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ and $D = \begin{pmatrix}
+    1 & 0 \\ 0 & -1 \end{pmatrix}$. Find $A^7$.
+respuesta:
+  matriz:
+  - - '1'
+    - '-2'
+  - - '0'
+    - '-1'
+etiqueta:
+  es: $A^7 =$
+  en: $A^7 =$
+pistas:
+- es: 'No hace falta calcular $A$: $A^7 = P D^7 P^{-1}$.'
+  en: 'There is no need to find $A$: $A^7 = P D^7 P^{-1}$.'
+- es: $D^7 = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$.
+  en: $D^7 = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$.
+explicacion:
+  es: $P D^7 P^{-1} = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}
+    \begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & -2 \\ 0 & -1 \end{pmatrix}$. La
+    [[potencia-de-una-matriz|potencia]] solo cambia $D$.
+  en: $P D^7 P^{-1} = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}
+    \begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & -2 \\ 0 & -1 \end{pmatrix}$. The
+    [[potencia-de-una-matriz|power]] only changes $D$.

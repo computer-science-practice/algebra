@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- polinomio-caracteristico
+enunciado:
+  es: ¿Verdadero o falso? Toda matriz real $3 \times 3$ tiene al menos un valor propio real.
+  en: True or false? Every real $3 \times 3$ matrix has at least one real eigenvalue.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: ¿Qué grado tiene el polinomio característico?
+  en: What is the degree of the characteristic polynomial?
+explicacion:
+  es: El [[polinomio-caracteristico|polinomio característico]] tiene grado $3$ y coeficientes reales.
+    Las raíces no reales van por parejas conjugadas, así que al menos una es real.
+  en: The [[polinomio-caracteristico|characteristic polynomial]] has degree $3$ and real coefficients.
+    Non-real roots come in conjugate pairs, so at least one is real.

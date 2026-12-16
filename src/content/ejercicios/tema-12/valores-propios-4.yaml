@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-caracteristico
+enunciado:
+  es: Calcula los valores propios de $\begin{pmatrix} 5 & 0 \\ 7 & 1 \end{pmatrix}$.
+  en: Find the eigenvalues of $\begin{pmatrix} 5 & 0 \\ 7 & 1 \end{pmatrix}$.
+respuesta:
+  soluciones:
+  - '1'
+  - '5'
+pistas:
+- es: 'Es triangular: mira la diagonal.'
+  en: 'It is triangular: look at the diagonal.'
+explicacion:
+  es: 'Es triangular, así que los valores propios son los de la diagonal: $1$ y $5$. El [[polinomio-caracteristico|polinomio
+    característico]] es $(\lambda - 1)(\lambda - 5)$.'
+  en: 'It is triangular, so the eigenvalues are those on the diagonal: $1$ and $5$. The [[polinomio-caracteristico|characteristic
+    polynomial]] is $(\lambda - 1)(\lambda - 5)$.'

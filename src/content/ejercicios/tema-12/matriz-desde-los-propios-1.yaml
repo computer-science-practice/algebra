@@ -1,0 +1,60 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-diagonalizable
+- vector-propio
+enunciado:
+  es: La figura muestra dos vectores propios de $A$, $\vec{v}$ y $\vec{w}$, y sus imágenes. La de $\vec{w}$
+    es el propio $\vec{w}$. Escribe la matriz $A$.
+  en: The figure shows two eigenvectors of $A$, $\vec{v}$ and $\vec{w}$, and their images. That of $\vec{w}$
+    is $\vec{w}$ itself. Write the matrix $A$.
+figura:
+  grafica:
+    descripcion:
+      es: Desde el origen, v llega a (1, 0) y Av, a (2, 0); w llega a (1, -1), igual que Aw.
+      en: From the origin, v reaches (1, 0) and Av, (2, 0); w reaches (1, -1), the same as Aw.
+    igual: true
+    vectores:
+    - hasta:
+      - 2.0
+      - 0.0
+      color: 2
+      etiqueta: Av
+      lado: n
+    - hasta:
+      - 1.0
+      - 0.0
+      color: 2
+      etiqueta: v
+      lado: n
+    - hasta:
+      - 1.0
+      - -1.0
+      color: 3
+      etiqueta: w = Aw
+      lado: e
+    x:
+    - -2
+    - 4
+    y:
+    - -2
+    - 2
+respuesta:
+  matriz:
+  - - '2'
+    - '1'
+  - - '0'
+    - '1'
+etiqueta:
+  es: $A =$
+  en: $A =$
+pistas:
+- es: 'Lee los valores propios: ¿cuánto se estira cada vector?'
+  en: 'Read the eigenvalues: how much is each vector stretched?'
+- es: $A = PDP^{-1}$.
+  en: $A = PDP^{-1}$.
+explicacion:
+  es: $\vec{v} = (1, 0)$ tiene valor propio $2$, y $\vec{w} = (1, -1)$, $1$. $PDP^{-1} = \begin{pmatrix}
+    2 & 1 \\ 0 & 1 \end{pmatrix}$, la [[matriz-diagonalizable|diagonalización]] al revés.
+  en: $\vec{v} = (1, 0)$ has eigenvalue $2$, and $\vec{w} = (1, -1)$, $1$. $PDP^{-1} = \begin{pmatrix}
+    2 & 1 \\ 0 & 1 \end{pmatrix}$, the [[matriz-diagonalizable|diagonalization]] in reverse.

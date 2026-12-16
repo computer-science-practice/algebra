@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- criterio-de-diagonalizacion
+- multiplicidad
+enunciado:
+  es: ¿Es diagonalizable en $\mathbb{R}$ la matriz $\begin{pmatrix} 4 & 0 & 0 \\ 0 & 1 & -2 \\ 0 & 3 &
+    1 \end{pmatrix}$?
+  en: Is the matrix $\begin{pmatrix} 4 & 0 & 0 \\ 0 & 1 & -2 \\ 0 & 3 & 1 \end{pmatrix}$ diagonalizable
+    over $\mathbb{R}$?
+opciones:
+- texto:
+    es: 'Sí: sus valores propios son reales y distintos'
+    en: 'Yes: its eigenvalues are real and different'
+  porque:
+    es: Mira si se repite alguno o si falta alguno real.
+    en: Check whether any is repeated or not real.
+- texto:
+    es: 'Sí: el valor propio doble tiene subespacio propio de dimensión $2$'
+    en: 'Yes: the double eigenvalue has an eigenspace of dimension $2$'
+  porque:
+    es: Calcula los valores propios y el rango de $A - \lambda I$.
+    en: Find the eigenvalues and the rank of $A - \lambda I$.
+- texto:
+    es: 'No: el valor propio doble tiene subespacio propio de dimensión $1$'
+    en: 'No: the double eigenvalue has an eigenspace of dimension $1$'
+  porque:
+    es: Calcula los valores propios y el rango de $A - \lambda I$.
+    en: Find the eigenvalues and the rank of $A - \lambda I$.
+- texto:
+    es: 'No: no todas las raíces del polinomio son reales'
+    en: 'No: not all the roots of the polynomial are real'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Calcula los valores propios. Si alguno es doble, mira su subespacio propio.
+  en: Find the eigenvalues. If any is double, check its eigenspace.
+explicacion:
+  es: 'El polinomio es $(4 - \lambda)((\lambda - 1)^2 + 6)$, y el segundo factor nunca se anula: solo
+    hay una raíz real. No cumple el [[criterio-de-diagonalizacion|criterio]].'
+  en: 'The polynomial is $(4 - \lambda)((\lambda - 1)^2 + 6)$, and the second factor is never zero: there
+    is only one real root. It does not satisfy the [[criterio-de-diagonalizacion|criterion]].'

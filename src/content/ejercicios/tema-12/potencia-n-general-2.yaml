@@ -1,0 +1,31 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- potencia-de-una-matriz
+- matriz-diagonalizable
+enunciado:
+  es: Calcula $A^n$, con $n \ge 1$, para $A = \begin{pmatrix} 1 & 2 \\ -1 & 4 \end{pmatrix}$.
+  en: Find $A^n$, with $n \ge 1$, for $A = \begin{pmatrix} 1 & 2 \\ -1 & 4 \end{pmatrix}$.
+respuesta:
+  matriz:
+  - - -3^n + 2*2^n
+    - 2*3^n - 2*2^n
+  - - -3^n + 2^n
+    - 2*3^n - 2^n
+variables:
+- n
+etiqueta:
+  es: $A^n =$
+  en: $A^n =$
+pistas:
+- es: Los valores propios son $3$ y $2$.
+  en: The eigenvalues are $3$ and $2$.
+- es: Con $P = \begin{pmatrix} 1 & 2 \\ 1 & 1 \end{pmatrix}$, $A^n = P D^n P^{-1}$.
+  en: With $P = \begin{pmatrix} 1 & 2 \\ 1 & 1 \end{pmatrix}$, $A^n = P D^n P^{-1}$.
+explicacion:
+  es: $A^n = \begin{pmatrix} -3^n + 2 \cdot 2^n & 2 \cdot 3^n - 2 \cdot 2^n \\ -3^n + 2^n & 2 \cdot 3^n
+    - 2^n \end{pmatrix}$. Con $n = 1$ sale $A$, como tiene que ser. Es la [[potencia-de-una-matriz|potencia]]
+    por diagonalización.
+  en: $A^n = \begin{pmatrix} -3^n + 2 \cdot 2^n & 2 \cdot 3^n - 2 \cdot 2^n \\ -3^n + 2^n & 2 \cdot 3^n
+    - 2^n \end{pmatrix}$. With $n = 1$ we get $A$, as we should. It is the [[potencia-de-una-matriz|power]]
+    by diagonalization.

@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- traza
+- polinomio-caracteristico
+enunciado:
+  es: ¿Qué valores de $a$ y $b$ hacen que $\begin{pmatrix} a & 1 \\ b & 2 \end{pmatrix}$ tenga valores
+    propios $1$ y $4$? Escribe $(a, b)$.
+  en: Which values of $a$ and $b$ give $\begin{pmatrix} a & 1 \\ b & 2 \end{pmatrix}$ the eigenvalues
+    $1$ and $4$? Write $(a, b)$.
+respuesta:
+  punto:
+  - '3'
+  - '2'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: La traza tiene que ser $5$.
+  en: The trace must be $5$.
+- es: Y el determinante, $4$.
+  en: And the determinant, $4$.
+explicacion:
+  es: $a + 2 = 5$ da $a = 3$, y $2a - b = 4$ da $b = 2$. Con la [[traza|traza y el determinante]] no hace
+    falta el polinomio.
+  en: $a + 2 = 5$ gives $a = 3$, and $2a - b = 4$ gives $b = 2$. With the [[traza|trace and the determinant]]
+    the polynomial is not needed.

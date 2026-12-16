@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- criterio-de-diagonalizacion
+- multiplicidad
+enunciado:
+  es: ¿Para qué valor de $k$ es diagonalizable $\begin{pmatrix} 1 & k & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 2 \end{pmatrix}$?
+  en: For which value of $k$ is $\begin{pmatrix} 1 & k & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 2 \end{pmatrix}$ diagonalizable?
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: 'Calcula los valores propios: uno es doble.'
+  en: 'Find the eigenvalues: one is double.'
+- es: Su subespacio propio tiene que tener dimensión $2$.
+  en: Its eigenspace must have dimension $2$.
+explicacion:
+  es: El valor propio $1$ es doble, y $\operatorname{rg}(A - I) = 1$ solo si $k = 0$. Entonces se cumple
+    el [[criterio-de-diagonalizacion|criterio]].
+  en: The eigenvalue $1$ is double, and $\operatorname{rg}(A - I) = 1$ only if $k = 0$. Then the [[criterio-de-diagonalizacion|criterion]]
+    holds.

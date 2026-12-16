@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- criterio-de-diagonalizacion
+- multiplicidad
+enunciado:
+  es: ¿Para qué valores de $k$ **no** es diagonalizable $\begin{pmatrix} 1 & 0 & 0 \\ 5 & k & 0 \\ 2 &
+    3 & 4 \end{pmatrix}$?
+  en: For which values of $k$ is $\begin{pmatrix} 1 & 0 & 0 \\ 5 & k & 0 \\ 2 & 3 & 4 \end{pmatrix}$ **not**
+    diagonalizable?
+respuesta:
+  soluciones:
+  - '1'
+  - '4'
+pistas:
+- es: Los valores propios son $1$, $k$ y $4$. Si son distintos, siempre lo es.
+  en: The eigenvalues are $1$, $k$ and $4$. If they are different, it always is.
+- es: 'Mira los casos en que se repite alguno: $k = 1$ y $k = 4$.'
+  en: 'Check the cases where one is repeated: $k = 1$ and $k = 4$.'
+explicacion:
+  es: Con $k = 1$, $\operatorname{rg}(A - I) = 2$, y con $k = 4$, $\operatorname{rg}(A - 4I) = 2$. En
+    los dos casos el valor propio doble solo tiene un vector propio independiente, y falla el [[criterio-de-diagonalizacion|criterio]].
+  en: With $k = 1$, $\operatorname{rg}(A - I) = 2$, and with $k = 4$, $\operatorname{rg}(A - 4I) = 2$.
+    In both cases the double eigenvalue only has one independent eigenvector, and the [[criterio-de-diagonalizacion|criterion]]
+    fails.

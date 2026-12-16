@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- traza
+enunciado:
+  es: Una matriz $2 \times 2$ tiene traza $8$, y uno de sus valores propios es $3$. ¿Cuál es el otro?
+  en: A $2 \times 2$ matrix has trace $8$, and one of its eigenvalues is $3$. What is the other one?
+respuesta:
+  valor: '5'
+pistas:
+- es: La traza es la suma de los valores propios.
+  en: The trace is the sum of the eigenvalues.
+explicacion:
+  es: $8 - 3 = 5$, porque la [[traza|traza]] es la suma de todos.
+  en: $8 - 3 = 5$, because the [[traza|trace]] is the sum of them all.

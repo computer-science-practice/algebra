@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- criterio-de-diagonalizacion
+- multiplicidad
+enunciado:
+  es: El polinomio característico de una matriz $A$ de orden $5$ es $(2 - \lambda)^3(7 - \lambda)(1 -
+    \lambda)$. ¿Qué rango tiene que tener $A - 2I$ para que $A$ sea diagonalizable?
+  en: The characteristic polynomial of a matrix $A$ of order $5$ is $(2 - \lambda)^3(7 - \lambda)(1 -
+    \lambda)$. What must the rank of $A - 2I$ be for $A$ to be diagonalizable?
+respuesta:
+  valor: '2'
+pistas:
+- es: El valor propio $2$ es triple.
+  en: The eigenvalue $2$ is triple.
+- es: $\dim E_2 = 5 - \operatorname{rg}(A - 2I)$.
+  en: $\dim E_2 = 5 - \operatorname{rg}(A - 2I)$.
+explicacion:
+  es: Hace falta $\dim E_2 = 3$, es decir, $\operatorname{rg}(A - 2I) = 5 - 3 = 2$. Los otros dos son
+    simples y cumplen el [[criterio-de-diagonalizacion|criterio]] siempre.
+  en: We need $\dim E_2 = 3$, that is, $\operatorname{rg}(A - 2I) = 5 - 3 = 2$. The other two are simple
+    and always satisfy the [[criterio-de-diagonalizacion|criterion]].

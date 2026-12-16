@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- subespacio-propio
+- nucleo
+enunciado:
+  es: Calcula una base del subespacio propio del valor propio $0$ de $\begin{pmatrix} 1 & 1 & 1 \\ 1 &
+    1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$.
+  en: Find a basis of the eigenspace of the eigenvalue $0$ of $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1
+    \\ 1 & 1 & 1 \end{pmatrix}$.
+respuesta:
+  base:
+  - - '1'
+    - '-1'
+    - '0'
+  - - '1'
+    - '0'
+    - '-1'
+pistas:
+- es: Resuelve $A\vec{v} = \vec{0}$.
+  en: Solve $A\vec{v} = \vec{0}$.
+- es: $\operatorname{rg}(A) = 1$. ¿Cuántas incógnitas quedan libres?
+  en: $\operatorname{rg}(A) = 1$. How many unknowns are free?
+explicacion:
+  es: $A \sim \begin{pmatrix} 1 & 1 & 1 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$, así que $E_0 = \langle
+    (1, -1, 0), (1, 0, -1) \rangle$. El [[subespacio-propio|subespacio propio]] tiene dimensión $2$.
+  en: $A \sim \begin{pmatrix} 1 & 1 & 1 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$, so $E_0 = \langle (1,
+    -1, 0), (1, 0, -1) \rangle$. The [[subespacio-propio|eigenspace]] has dimension $2$.

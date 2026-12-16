@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagonalizacion-ortogonal
+enunciado:
+  es: ¿Verdadero o falso? La matriz $\begin{pmatrix} 1 & 4 & 0 \\ 4 & 2 & 7 \\ 0 & 7 & 3 \end{pmatrix}$
+    es diagonalizable.
+  en: True or false? The matrix $\begin{pmatrix} 1 & 4 & 0 \\ 4 & 2 & 7 \\ 0 & 7 & 3 \end{pmatrix}$ is
+    diagonalizable.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: 'No hace falta calcular nada: mira su forma.'
+  en: 'Nothing needs to be calculated: look at its shape.'
+explicacion:
+  es: Es simétrica, y toda [[diagonalizacion-ortogonal|matriz real simétrica]] es diagonalizable.
+  en: It is symmetric, and every [[diagonalizacion-ortogonal|real symmetric matrix]] is diagonalizable.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vector-propio
+enunciado:
+  es: ¿Por qué no se admite $\vec{0}$ como vector propio?
+  en: Why is $\vec{0}$ not accepted as an eigenvector?
+opciones:
+- texto:
+    es: Porque cumple $A\vec{0} = \lambda\vec{0}$ con cualquier número
+    en: Because it satisfies $A\vec{0} = \lambda\vec{0}$ for any number
+  correcta: true
+  porque:
+    es: Entonces todos los números serían valores propios.
+    en: Then every number would be an eigenvalue.
+- texto:
+    es: Porque su valor propio sería siempre $0$
+    en: Because its eigenvalue would always be $0$
+  porque:
+    es: Serviría cualquier número, no solo $0$.
+    en: Any number would do, not just $0$.
+- texto:
+    es: Porque no está en ningún subespacio propio
+    en: Because it is in no eigenspace
+  porque:
+    es: 'Está en todos: son subespacios.'
+    en: 'It is in all of them: they are subspaces.'
+- texto:
+    es: Porque $A\vec{0}$ no se puede calcular con ninguna matriz
+    en: Because $A\vec{0}$ cannot be computed for any matrix
+  porque:
+    es: Da siempre $\vec{0}$.
+    en: It always gives $\vec{0}$.
+pistas:
+- es: Prueba la igualdad con varios valores de $\lambda$.
+  en: Try the equality with several values of $\lambda$.
+explicacion:
+  es: Con $\vec{0}$ la igualdad no dice nada de la matriz. Por eso se pide que el [[vector-propio|vector
+    propio]] sea distinto de cero.
+  en: With $\vec{0}$ the equality says nothing about the matrix. That is why an [[vector-propio|eigenvector]]
+    must be non-zero.

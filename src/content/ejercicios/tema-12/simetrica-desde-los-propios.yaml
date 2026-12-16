@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- diagonalizacion-ortogonal
+- matriz-diagonalizable
+enunciado:
+  es: Una matriz simétrica $3 \times 3$ tiene valor propio $4$ con vector propio $(1, 1, 1)$, y $1$ como
+    valor propio doble. Escríbela.
+  en: A symmetric $3 \times 3$ matrix has eigenvalue $4$ with eigenvector $(1, 1, 1)$, and $1$ as a double
+    eigenvalue. Write it.
+respuesta:
+  matriz:
+  - - '2'
+    - '1'
+    - '1'
+  - - '1'
+    - '2'
+    - '1'
+  - - '1'
+    - '1'
+    - '2'
+etiqueta:
+  es: $A =$
+  en: $A =$
+pistas:
+- es: Por ser simétrica, los vectores propios de $1$ son los ortogonales a $(1, 1, 1)$.
+  en: Since it is symmetric, the eigenvectors of $1$ are those orthogonal to $(1, 1, 1)$.
+- es: $A - I$ anula a esos vectores, así que sus filas son múltiplos de $(1, 1, 1)$.
+  en: $A - I$ sends those vectors to zero, so its rows are multiples of $(1, 1, 1)$.
+explicacion:
+  es: '$A - I$ tiene rango $1$ y lleva $(1, 1, 1)$ a $3(1, 1, 1)$: todos sus elementos son $1$, y $A =
+    \begin{pmatrix} 2 & 1 & 1 \\ 1 & 2 & 1 \\ 1 & 1 & 2 \end{pmatrix}$. Se usa que, en una [[diagonalizacion-ortogonal|matriz
+    simétrica]], los subespacios propios son ortogonales.'
+  en: '$A - I$ has rank $1$ and takes $(1, 1, 1)$ to $3(1, 1, 1)$: all its entries are $1$, and $A = \begin{pmatrix}
+    2 & 1 & 1 \\ 1 & 2 & 1 \\ 1 & 1 & 2 \end{pmatrix}$. We use that, in a [[diagonalizacion-ortogonal|symmetric
+    matrix]], the eigenspaces are orthogonal.'

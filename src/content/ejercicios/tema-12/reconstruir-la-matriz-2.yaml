@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-diagonalizable
+enunciado:
+  es: Escribe la matriz que tiene como vectores propios $(1, 0)$, con valor propio $2$, y $(1, 1)$, con
+    valor propio $-1$.
+  en: Write the matrix with eigenvectors $(1, 0)$, with eigenvalue $2$, and $(1, 1)$, with eigenvalue
+    $-1$.
+respuesta:
+  matriz:
+  - - '2'
+    - '-3'
+  - - '0'
+    - '-1'
+etiqueta:
+  es: $A =$
+  en: $A =$
+pistas:
+- es: Escribe $P$ y $D$.
+  en: Write $P$ and $D$.
+- es: $A = PDP^{-1}$.
+  en: $A = PDP^{-1}$.
+explicacion:
+  es: $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} \begin{pmatrix} 2 & 0 \\ 0 & -1 \end{pmatrix}
+    \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}^{-1} = \begin{pmatrix} 2 & -3 \\ 0 & -1 \end{pmatrix}$.
+    Es la [[matriz-diagonalizable|diagonalización]] al revés.
+  en: $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} \begin{pmatrix} 2 & 0 \\ 0 & -1 \end{pmatrix}
+    \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}^{-1} = \begin{pmatrix} 2 & -3 \\ 0 & -1 \end{pmatrix}$.
+    It is the [[matriz-diagonalizable|diagonalization]] in reverse.

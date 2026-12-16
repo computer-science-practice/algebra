@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- potencia-de-una-matriz
+enunciado:
+  es: ¿Verdadero o falso? $\begin{pmatrix} 1 & 1 \\ 0 & 2 \end{pmatrix}^3 = \begin{pmatrix} 1 & 1 \\ 0
+    & 8 \end{pmatrix}$.
+  en: True or false? $\begin{pmatrix} 1 & 1 \\ 0 & 2 \end{pmatrix}^3 = \begin{pmatrix} 1 & 1 \\ 0 & 8
+    \end{pmatrix}$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Haz el producto, o calcula el elemento de arriba a la derecha.
+  en: Work out the product, or just the top right entry.
+explicacion:
+  es: Solo las matrices diagonales se elevan elemento a elemento. El resultado es $\begin{pmatrix} 1 &
+    7 \\ 0 & 8 \end{pmatrix}$. Se puede calcular con la [[potencia-de-una-matriz|diagonalización]].
+  en: Only diagonal matrices are raised entry by entry. The result is $\begin{pmatrix} 1 & 7 \\ 0 & 8
+    \end{pmatrix}$. It can be found with the [[potencia-de-una-matriz|diagonalization]].

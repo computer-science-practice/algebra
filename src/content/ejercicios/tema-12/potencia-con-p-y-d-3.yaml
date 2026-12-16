@@ -1,0 +1,30 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- potencia-de-una-matriz
+enunciado:
+  es: $A = PDP^{-1}$, con $P = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ y $D = \begin{pmatrix} 3
+    & 0 \\ 0 & 0 \end{pmatrix}$. Calcula $A^2$.
+  en: $A = PDP^{-1}$, with $P = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ and $D = \begin{pmatrix}
+    3 & 0 \\ 0 & 0 \end{pmatrix}$. Find $A^2$.
+respuesta:
+  matriz:
+  - - '18'
+    - '-18'
+  - - '9'
+    - '-9'
+etiqueta:
+  es: $A^2 =$
+  en: $A^2 =$
+pistas:
+- es: 'No hace falta calcular $A$: $A^2 = P D^2 P^{-1}$.'
+  en: 'There is no need to find $A$: $A^2 = P D^2 P^{-1}$.'
+- es: $D^2 = \begin{pmatrix} 9 & 0 \\ 0 & 0 \end{pmatrix}$.
+  en: $D^2 = \begin{pmatrix} 9 & 0 \\ 0 & 0 \end{pmatrix}$.
+explicacion:
+  es: $P D^2 P^{-1} = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} \begin{pmatrix} 9 & 0 \\ 0 & 0 \end{pmatrix}
+    \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix} = \begin{pmatrix} 18 & -18 \\ 9 & -9 \end{pmatrix}$.
+    La [[potencia-de-una-matriz|potencia]] solo cambia $D$.
+  en: $P D^2 P^{-1} = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} \begin{pmatrix} 9 & 0 \\ 0 & 0 \end{pmatrix}
+    \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix} = \begin{pmatrix} 18 & -18 \\ 9 & -9 \end{pmatrix}$.
+    The [[potencia-de-una-matriz|power]] only changes $D$.

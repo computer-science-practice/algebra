@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- multiplicidad
+enunciado:
+  es: ¿Qué multiplicidad geométrica tiene el valor propio $1$ de $\begin{pmatrix} 1 & 2 & 0 \\ 0 & 1 &
+    0 \\ 0 & 0 & 1 \end{pmatrix}$?
+  en: What is the geometric multiplicity of the eigenvalue $1$ of $\begin{pmatrix} 1 & 2 & 0 \\ 0 & 1
+    & 0 \\ 0 & 0 & 1 \end{pmatrix}$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Es la dimensión de su subespacio propio.
+  en: It is the dimension of its eigenspace.
+- es: Calcula $3 - \operatorname{rg}(A - I)$.
+  en: Find $3 - \operatorname{rg}(A - I)$.
+explicacion:
+  es: $\operatorname{rg}(A - I) = 1$, y $3 - 1 = 2$. La [[multiplicidad|algebraica]] es $3$.
+  en: $\operatorname{rg}(A - I) = 1$, and $3 - 1 = 2$. The [[multiplicidad|algebraic one]] is $3$.

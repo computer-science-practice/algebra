@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- subespacio-propio
+enunciado:
+  es: $5$ es un valor propio de $\begin{pmatrix} 1 & 4 \\ 2 & 3 \end{pmatrix}$. Escribe un vector propio
+    suyo.
+  en: $5$ is an eigenvalue of $\begin{pmatrix} 1 & 4 \\ 2 & 3 \end{pmatrix}$. Write one of its eigenvectors.
+respuesta:
+  base:
+  - - '1'
+    - '1'
+pistas:
+- es: Resuelve $(A - 5I)\vec{v} = \vec{0}$.
+  en: Solve $(A - 5I)\vec{v} = \vec{0}$.
+explicacion:
+  es: '$\begin{pmatrix} -4 & 4 \\ 2 & -2 \end{pmatrix}\vec{v} = \vec{0}$ tiene como soluciones los múltiplos
+    de $(1, 1)$: es el [[subespacio-propio|subespacio propio]].'
+  en: '$\begin{pmatrix} -4 & 4 \\ 2 & -2 \end{pmatrix}\vec{v} = \vec{0}$ has as solutions the multiples
+    of $(1, 1)$: it is the [[subespacio-propio|eigenspace]].'

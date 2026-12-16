@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- matriz-diagonalizable
+enunciado:
+  es: Las columnas de $P$ son vectores propios de $A$ con valores propios $-1$ y $6$, en ese orden. ¿Cuánto
+    vale $P^{-1}AP$?
+  en: The columns of $P$ are eigenvectors of $A$ with eigenvalues $-1$ and $6$, in that order. What is
+    $P^{-1}AP$?
+opciones:
+- texto:
+    es: La matriz $A$
+    en: The matrix $A$
+  porque:
+    es: Es semejante a $A$, pero en otra base.
+    en: It is similar to $A$, but in another basis.
+- texto:
+    es: La matriz $\begin{pmatrix} 0 & -1 \\ 6 & 0 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 0 & -1 \\ 6 & 0 \end{pmatrix}$
+  porque:
+    es: Los valores van en la diagonal principal.
+    en: The eigenvalues go on the main diagonal.
+- texto:
+    es: La matriz $\begin{pmatrix} 6 & 0 \\ 0 & -1 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 6 & 0 \\ 0 & -1 \end{pmatrix}$
+  porque:
+    es: Saldría con las columnas al revés.
+    en: It would come out with the columns swapped.
+- texto:
+    es: La matriz $\begin{pmatrix} -1 & 0 \\ 0 & 6 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} -1 & 0 \\ 0 & 6 \end{pmatrix}$
+  correcta: true
+  porque:
+    es: Mismo orden que las columnas.
+    en: Same order as the columns.
+pistas:
+- es: Es la matriz de la aplicación en la base de vectores propios.
+  en: It is the matrix of the map in the basis of eigenvectors.
+explicacion:
+  es: 'En esa base, cada vector solo se multiplica por su valor propio: $A$ es [[matriz-diagonalizable|diagonalizable]]
+    y sale la diagonal, en el orden de las columnas de $P$.'
+  en: 'In that basis, each vector is only multiplied by its eigenvalue: $A$ is [[matriz-diagonalizable|diagonalizable]]
+    and the result is the diagonal, in the order of the columns of $P$.'

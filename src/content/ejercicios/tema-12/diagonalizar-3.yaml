@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-diagonalizable
+enunciado:
+  es: Escribe una matriz $P$ que diagonalice a $A = \begin{pmatrix} 7 & -2 \\ 3 & 2 \end{pmatrix}$, es
+    decir, con $P^{-1}AP$ diagonal.
+  en: Write a matrix $P$ that diagonalizes $A = \begin{pmatrix} 7 & -2 \\ 3 & 2 \end{pmatrix}$, that is,
+    with $P^{-1}AP$ diagonal.
+respuesta:
+  matriz:
+  - - '1'
+    - '2'
+  - - '1'
+    - '3'
+diagonaliza:
+- - '7'
+  - '-2'
+- - '3'
+  - '2'
+etiqueta:
+  es: $P =$
+  en: $P =$
+pistas:
+- es: Calcula los valores propios y un vector propio de cada uno.
+  en: Find the eigenvalues and an eigenvector for each.
+- es: Los vectores propios van en columnas.
+  en: The eigenvectors go in columns.
+explicacion:
+  es: Los valores propios son $5$ y $4$, con vectores propios $(1, 1)$ y $(2, 3)$. $P = \begin{pmatrix}
+    1 & 2 \\ 1 & 3 \end{pmatrix}$ da $D = \begin{pmatrix} 5 & 0 \\ 0 & 4 \end{pmatrix}$. También vale
+    cualquier otra que [[matriz-diagonalizable|diagonalice]] a $A$.
+  en: The eigenvalues are $5$ and $4$, with eigenvectors $(1, 1)$ and $(2, 3)$. $P = \begin{pmatrix} 1
+    & 2 \\ 1 & 3 \end{pmatrix}$ gives $D = \begin{pmatrix} 5 & 0 \\ 0 & 4 \end{pmatrix}$. Any other matrix
+    that [[matriz-diagonalizable|diagonalizes]] $A$ is also right.

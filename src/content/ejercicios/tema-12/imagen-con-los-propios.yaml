@@ -1,0 +1,53 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vector-propio
+- aplicacion-lineal
+enunciado:
+  es: $\vec{v}$ y $\vec{w}$ son vectores propios de $A$, con valores propios $1$ y $2$. Calcula $A\vec{x}$.
+  en: $\vec{v}$ and $\vec{w}$ are eigenvectors of $A$, with eigenvalues $1$ and $2$. Find $A\vec{x}$.
+figura:
+  grafica:
+    descripcion:
+      es: 'Tres vectores desde el origen: v llega a (2, 1), w a (-1, 1) y x a (1, 2).'
+      en: 'Three vectors from the origin: v reaches (2, 1), w (-1, 1) and x (1, 2).'
+    igual: true
+    vectores:
+    - hasta:
+      - 2.0
+      - 1.0
+      color: 2
+      etiqueta: v
+      lado: e
+    - hasta:
+      - -1.0
+      - 1.0
+      color: 3
+      etiqueta: w
+      lado: 'no'
+    - hasta:
+      - 1.0
+      - 2.0
+      color: 1
+      etiqueta: x
+      lado: n
+    x:
+    - -3
+    - 4
+    y:
+    - -1
+    - 3
+respuesta:
+  punto:
+  - '0'
+  - '3'
+pistas:
+- es: Escribe $\vec{x}$ como combinación de $\vec{v}$ y $\vec{w}$.
+  en: Write $\vec{x}$ as a combination of $\vec{v}$ and $\vec{w}$.
+- es: Multiplica cada parte por su valor propio.
+  en: Multiply each part by its eigenvalue.
+explicacion:
+  es: $\vec{x} = (1, 2) = \vec{v} + \vec{w}$, así que $A\vec{x} = \vec{v} + 2\vec{w} = (0, 3)$. Con [[vector-propio|vectores
+    propios]] no hace falta la matriz.
+  en: $\vec{x} = (1, 2) = \vec{v} + \vec{w}$, so $A\vec{x} = \vec{v} + 2\vec{w} = (0, 3)$. With [[vector-propio|eigenvectors]]
+    the matrix is not needed.

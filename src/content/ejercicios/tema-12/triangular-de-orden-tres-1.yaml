@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-caracteristico
+enunciado:
+  es: ¿Cuáles son los valores propios de $\begin{pmatrix} 2 & 1 & 5 \\ 0 & 4 & 3 \\ 0 & 0 & -1 \end{pmatrix}$?
+  en: What are the eigenvalues of $\begin{pmatrix} 2 & 1 & 5 \\ 0 & 4 & 3 \\ 0 & 0 & -1 \end{pmatrix}$?
+respuesta:
+  soluciones:
+  - '-1'
+  - '2'
+  - '4'
+pistas:
+- es: La matriz es triangular.
+  en: The matrix is triangular.
+explicacion:
+  es: 'El [[polinomio-caracteristico|polinomio característico]] de una matriz triangular es el producto
+    de la diagonal menos $\lambda$: las raíces son $-1$, $2$ y $4$.'
+  en: 'The [[polinomio-caracteristico|characteristic polynomial]] of a triangular matrix is the product
+    of the diagonal entries minus $\lambda$: the roots are $-1$, $2$ and $4$.'

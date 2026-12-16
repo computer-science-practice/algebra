@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vector-propio
+enunciado:
+  es: Los valores propios de $A$ son $-1$ y $4$. ¿Cuáles son los de $2A$?
+  en: The eigenvalues of $A$ are $-1$ and $4$. What are those of $2A$?
+respuesta:
+  soluciones:
+  - '-2'
+  - '8'
+pistas:
+- es: Aplica esa matriz a un vector propio de $A$.
+  en: Apply that matrix to an eigenvector of $A$.
+- es: Los vectores propios son los mismos.
+  en: The eigenvectors are the same.
+explicacion:
+  es: Si $A\vec{v} = \lambda\vec{v}$, $(2A)\vec{v} = 2\lambda\vec{v}$. Los [[vector-propio|vectores propios]]
+    no cambian, y los valores propios son $-2$ y $8$.
+  en: If $A\vec{v} = \lambda\vec{v}$, $(2A)\vec{v} = 2\lambda\vec{v}$. The [[vector-propio|eigenvectors]]
+    do not change, and the eigenvalues are $-2$ and $8$.

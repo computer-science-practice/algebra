@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- criterio-de-diagonalizacion
+enunciado:
+  es: ¿Por qué $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ no es diagonalizable en $\mathbb{R}$?
+  en: Why is $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ not diagonalizable over $\mathbb{R}$?
+opciones:
+- texto:
+    es: Porque su determinante es cero
+    en: Because its determinant is zero
+  porque:
+    es: Vale $1$.
+    en: It is $1$.
+- texto:
+    es: Porque tiene un valor propio doble
+    en: Because it has a double eigenvalue
+  porque:
+    es: Tiene dos distintos, $i$ y $-i$.
+    en: It has two different ones, $i$ and $-i$.
+- texto:
+    es: Porque no tiene valores propios reales
+    en: Because it has no real eigenvalues
+  correcta: true
+  porque:
+    es: Su polinomio es $\lambda^2 + 1$.
+    en: Its polynomial is $\lambda^2 + 1$.
+- texto:
+    es: Porque tiene ceros en la diagonal
+    en: Because it has zeros on the diagonal
+  porque:
+    es: $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ también, y es diagonalizable.
+    en: So does $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, and it is diagonalizable.
+pistas:
+- es: Escribe el polinomio característico.
+  en: Write the characteristic polynomial.
+explicacion:
+  es: '$\lambda^2 + 1$ no tiene raíces reales: falla la primera condición del [[criterio-de-diagonalizacion|criterio]].
+    Con números complejos sí se puede.'
+  en: '$\lambda^2 + 1$ has no real roots: the first condition of the [[criterio-de-diagonalizacion|criterion]]
+    fails. With complex numbers it can be done.'

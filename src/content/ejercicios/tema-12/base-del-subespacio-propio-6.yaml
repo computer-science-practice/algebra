@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- subespacio-propio
+- nucleo
+enunciado:
+  es: Calcula una base del subespacio propio del valor propio $2$ de $\begin{pmatrix} 0 & 1 & 1 \\ 1 &
+    0 & 1 \\ 1 & 1 & 0 \end{pmatrix}$.
+  en: Find a basis of the eigenspace of the eigenvalue $2$ of $\begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 1
+    \\ 1 & 1 & 0 \end{pmatrix}$.
+respuesta:
+  base:
+  - - '1'
+    - '1'
+    - '1'
+pistas:
+- es: Resuelve $(A - 2I)\vec{v} = \vec{0}$.
+  en: Solve $(A - 2I)\vec{v} = \vec{0}$.
+- es: $\operatorname{rg}(A - 2I) = 2$. ¿Cuántas incógnitas quedan libres?
+  en: $\operatorname{rg}(A - 2I) = 2$. How many unknowns are free?
+explicacion:
+  es: $A - 2I \sim \begin{pmatrix} 1 & 0 & -1 \\ 0 & 1 & -1 \\ 0 & 0 & 0 \end{pmatrix}$, así que $E_2
+    = \langle (1, 1, 1) \rangle$. El [[subespacio-propio|subespacio propio]] tiene dimensión $1$.
+  en: $A - 2I \sim \begin{pmatrix} 1 & 0 & -1 \\ 0 & 1 & -1 \\ 0 & 0 & 0 \end{pmatrix}$, so $E_2 = \langle
+    (1, 1, 1) \rangle$. The [[subespacio-propio|eigenspace]] has dimension $1$.

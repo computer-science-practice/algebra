@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- traza
+- nucleo
+enunciado:
+  es: $0$ es un valor propio de $A$. ¿Qué se puede asegurar?
+  en: $0$ is an eigenvalue of $A$. What can be said for sure?
+opciones:
+- texto:
+    es: Que $A$ no es diagonalizable
+    en: $A$ is not diagonalizable
+  porque:
+    es: 'No tiene que ver: $\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ ya es diagonal.'
+    en: 'It is unrelated: $\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ is already diagonal.'
+- texto:
+    es: Que $A$ es la matriz cero
+    en: $A$ is the zero matrix
+  porque:
+    es: Basta con que un vector vaya a $\vec{0}$.
+    en: It is enough for one vector to go to $\vec{0}$.
+- texto:
+    es: Que $A$ no tiene inversa
+    en: $A$ has no inverse
+  correcta: true
+  porque:
+    es: Su determinante es $0$.
+    en: Its determinant is $0$.
+- texto:
+    es: 'Nada: $0$ no puede ser un valor propio'
+    en: 'Nothing: $0$ cannot be an eigenvalue'
+  porque:
+    es: Lo que no puede ser $\vec{0}$ es el vector.
+    en: It is the vector that cannot be $\vec{0}$.
+pistas:
+- es: Pon $\lambda = 0$ en $|A - \lambda I| = 0$.
+  en: Put $\lambda = 0$ in $|A - \lambda I| = 0$.
+explicacion:
+  es: '$|A - 0I| = |A| = 0$. También se ve con la [[traza|regla del producto]]: el determinante es el
+    producto de los valores propios.'
+  en: '$|A - 0I| = |A| = 0$. It also follows from the [[traza|product rule]]: the determinant is the product
+    of the eigenvalues.'

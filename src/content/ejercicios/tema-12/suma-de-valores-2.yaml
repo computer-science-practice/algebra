@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- traza
+enunciado:
+  es: ¿Cuánto suman los valores propios de $\begin{pmatrix} 1 & 9 \\ 4 & -6 \end{pmatrix}$, contando cada
+    uno tantas veces como su multiplicidad?
+  en: What do the eigenvalues of $\begin{pmatrix} 1 & 9 \\ 4 & -6 \end{pmatrix}$ add up to, counting each
+    as many times as its multiplicity?
+respuesta:
+  valor: '-5'
+pistas:
+- es: No hace falta calcularlos.
+  en: There is no need to find them.
+explicacion:
+  es: 'Suman lo mismo que la diagonal, la [[traza|traza]]: $-5$.'
+  en: 'They add up to the same as the diagonal, the [[traza|trace]]: $-5$.'

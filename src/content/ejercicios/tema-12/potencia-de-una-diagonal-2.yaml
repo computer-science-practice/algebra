@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- potencia-de-una-matriz
+enunciado:
+  es: Calcula $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 3 & 0 \\ 0 & 0 & -2 \end{pmatrix}^3$.
+  en: Find $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 3 & 0 \\ 0 & 0 & -2 \end{pmatrix}^3$.
+respuesta:
+  matriz:
+  - - '1'
+    - '0'
+    - '0'
+  - - '0'
+    - '27'
+    - '0'
+  - - '0'
+    - '0'
+    - '-8'
+pistas:
+- es: Eleva cada elemento de la diagonal.
+  en: Raise each diagonal entry.
+explicacion:
+  es: Es $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 27 & 0 \\ 0 & 0 & -8 \end{pmatrix}$. Con una matriz diagonal,
+    la [[potencia-de-una-matriz|potencia]] se hace elemento a elemento.
+  en: It is $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 27 & 0 \\ 0 & 0 & -8 \end{pmatrix}$. With a diagonal matrix,
+    the [[potencia-de-una-matriz|power]] is taken entry by entry.

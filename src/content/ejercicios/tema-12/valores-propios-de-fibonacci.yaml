@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- polinomio-caracteristico
+- sucesion-recurrente
+enunciado:
+  es: La matriz $\begin{pmatrix} 1 & 1 \\ 1 & 0 \end{pmatrix}$ da cada par de números de Fibonacci a partir
+    del anterior. ¿Cuáles son sus valores propios?
+  en: The matrix $\begin{pmatrix} 1 & 1 \\ 1 & 0 \end{pmatrix}$ gives each pair of Fibonacci numbers from
+    the previous one. What are its eigenvalues?
+respuesta:
+  soluciones:
+  - (1 + raiz(5))/2
+  - (1 - raiz(5))/2
+pistas:
+- es: El polinomio es $\lambda^2 - \lambda - 1$.
+  en: The polynomial is $\lambda^2 - \lambda - 1$.
+- es: Usa la fórmula de segundo grado.
+  en: Use the quadratic formula.
+explicacion:
+  es: '$\lambda^2 - \lambda - 1 = 0$ da $\lambda = \frac{1 \pm \sqrt{5}}{2}$. El mayor, $1{,}618\ldots$,
+    es el número áureo: los términos crecen en esa proporción. Son las raíces del [[polinomio-caracteristico|polinomio
+    característico]].'
+  en: '$\lambda^2 - \lambda - 1 = 0$ gives $\lambda = \frac{1 \pm \sqrt{5}}{2}$. The larger one, $1{,}618\ldots$,
+    is the golden ratio: the terms grow in that proportion. They are the roots of the [[polinomio-caracteristico|characteristic
+    polynomial]].'

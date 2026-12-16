@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- criterio-de-diagonalizacion
+- multiplicidad
+enunciado:
+  es: ¿Es diagonalizable en $\mathbb{R}$ la matriz $\begin{pmatrix} 5 & 0 & 0 \\ 3 & 2 & 0 \\ 1 & 0 &
+    2 \end{pmatrix}$?
+  en: Is the matrix $\begin{pmatrix} 5 & 0 & 0 \\ 3 & 2 & 0 \\ 1 & 0 & 2 \end{pmatrix}$ diagonalizable
+    over $\mathbb{R}$?
+opciones:
+- texto:
+    es: 'Sí: sus valores propios son reales y distintos'
+    en: 'Yes: its eigenvalues are real and different'
+  porque:
+    es: Mira si se repite alguno o si falta alguno real.
+    en: Check whether any is repeated or not real.
+- texto:
+    es: 'Sí: el valor propio doble tiene subespacio propio de dimensión $2$'
+    en: 'Yes: the double eigenvalue has an eigenspace of dimension $2$'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: 'No: el valor propio doble tiene subespacio propio de dimensión $1$'
+    en: 'No: the double eigenvalue has an eigenspace of dimension $1$'
+  porque:
+    es: Calcula los valores propios y el rango de $A - \lambda I$.
+    en: Find the eigenvalues and the rank of $A - \lambda I$.
+- texto:
+    es: 'No: no todas las raíces del polinomio son reales'
+    en: 'No: not all the roots of the polynomial are real'
+  porque:
+    es: Las raíces del polinomio característico son reales.
+    en: The roots of the characteristic polynomial are real.
+pistas:
+- es: Calcula los valores propios. Si alguno es doble, mira su subespacio propio.
+  en: Find the eigenvalues. If any is double, check its eigenspace.
+explicacion:
+  es: $2$ es doble y $\operatorname{rg}(A - 2I) = 1$, así que $\dim E_2 = 2$. Cumple el [[criterio-de-diagonalizacion|criterio]].
+  en: $2$ is double and $\operatorname{rg}(A - 2I) = 1$, so $\dim E_2 = 2$. It satisfies the [[criterio-de-diagonalizacion|criterion]].

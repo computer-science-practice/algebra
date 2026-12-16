@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- criterio-de-diagonalizacion
+enunciado:
+  es: ¿Verdadero o falso? Si una matriz tiene un valor propio repetido, no es diagonalizable.
+  en: True or false? If a matrix has a repeated eigenvalue, it is not diagonalizable.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Piensa en la identidad.
+  en: Think of the identity.
+explicacion:
+  es: La identidad tiene el valor propio $1$ repetido y ya es diagonal. Con valores repetidos hay que
+    mirar la dimensión del subespacio propio, como dice el [[criterio-de-diagonalizacion|criterio]].
+  en: The identity has the repeated eigenvalue $1$ and is already diagonal. With repeated eigenvalues
+    you must check the dimension of the eigenspace, as the [[criterio-de-diagonalizacion|criterion]] says.

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- vector-propio
+enunciado:
+  es: $(1, -1)$ es un vector propio de $\begin{pmatrix} 3 & 1 \\ 1 & 3 \end{pmatrix}$. ¿Con qué valor
+    propio?
+  en: $(1, -1)$ is an eigenvector of $\begin{pmatrix} 3 & 1 \\ 1 & 3 \end{pmatrix}$. What is its eigenvalue?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $\lambda =$
+  en: $\lambda =$
+pistas:
+- es: Multiplica la matriz por el vector y compara.
+  en: Multiply the matrix by the vector and compare.
+explicacion:
+  es: '$A\vec{v} = (2, -2) = 2(1, -1)$: el valor propio es $2$, el número por el que se multiplica el
+    [[vector-propio|vector propio]].'
+  en: '$A\vec{v} = (2, -2) = 2(1, -1)$: the eigenvalue is $2$, the number the [[vector-propio|eigenvector]]
+    is multiplied by.'

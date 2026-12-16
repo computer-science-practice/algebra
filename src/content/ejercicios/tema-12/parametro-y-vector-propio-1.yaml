@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vector-propio
+enunciado:
+  es: ¿Para qué valor de $k$ es $(1, 1)$ un vector propio de $\begin{pmatrix} 1 & k \\ 3 & 2 \end{pmatrix}$?
+  en: For which value of $k$ is $(1, 1)$ an eigenvector of $\begin{pmatrix} 1 & k \\ 3 & 2 \end{pmatrix}$?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Multiplica la matriz por el vector.
+  en: Multiply the matrix by the vector.
+- es: El resultado tiene que ser un múltiplo del vector. La fila sin $k$ da el valor propio.
+  en: The result must be a multiple of the vector. The row without $k$ gives the eigenvalue.
+explicacion:
+  es: La fila sin $k$ da el valor propio, $5$, y la otra, $k = 4$. Entonces $A(1, 1) = (5, 5)$, y es un
+    [[vector-propio|vector propio]].
+  en: The row without $k$ gives the eigenvalue, $5$, and the other one, $k = 4$. Then $A(1, 1) = (5, 5)$,
+    and it is an [[vector-propio|eigenvector]].

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- criterio-de-diagonalizacion
+enunciado:
+  es: ¿Cuál de estas matrices **no** es diagonalizable en $\mathbb{R}$?
+  en: Which of these matrices is **not** diagonalizable over $\mathbb{R}$?
+opciones:
+- texto:
+    es: La matriz $\begin{pmatrix} 3 & 1 \\ 1 & 3 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 3 & 1 \\ 1 & 3 \end{pmatrix}$
+  porque:
+    es: Es simétrica.
+    en: It is symmetric.
+- texto:
+    es: La matriz $\begin{pmatrix} 3 & 1 \\ 0 & 3 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 3 & 1 \\ 0 & 3 \end{pmatrix}$
+  correcta: true
+  porque:
+    es: El $3$ es doble y solo tiene una recta de vectores propios.
+    en: $3$ is double and has only a line of eigenvectors.
+- texto:
+    es: La matriz $\begin{pmatrix} 3 & 1 \\ 0 & 2 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 3 & 1 \\ 0 & 2 \end{pmatrix}$
+  porque:
+    es: Valores propios distintos.
+    en: Different eigenvalues.
+- texto:
+    es: La matriz $\begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix}$
+    en: The matrix $\begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix}$
+  porque:
+    es: Ya es diagonal.
+    en: It is already diagonal.
+pistas:
+- es: Busca la que tiene un valor propio doble sin vectores suficientes.
+  en: Look for the one with a double eigenvalue and not enough eigenvectors.
+explicacion:
+  es: 'En la primera, $\operatorname{rg}(A - 3I) = 1$, así que $\dim E_3 = 1 < 2$: no cumple el [[criterio-de-diagonalizacion|criterio]].'
+  en: 'In the first one, $\operatorname{rg}(A - 3I) = 1$, so $\dim E_3 = 1 < 2$: it does not satisfy the
+    [[criterio-de-diagonalizacion|criterion]].'

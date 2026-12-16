@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vector-propio
+enunciado:
+  es: $A^2 = A$. ¿Qué valores propios puede tener $A$?
+  en: $A^2 = A$. Which eigenvalues can $A$ have?
+opciones:
+- texto:
+    es: Cualquiera
+    en: Any
+  porque:
+    es: Con $\lambda = 2$, $A^2\vec{v} = 4\vec{v}$ no sería $A\vec{v} = 2\vec{v}$.
+    en: With $\lambda = 2$, $A^2\vec{v} = 4\vec{v}$ would not be $A\vec{v} = 2\vec{v}$.
+- texto:
+    es: Solo $1$
+    en: Only $1$
+  porque:
+    es: La matriz cero también cumple $A^2 = A$.
+    en: The zero matrix also satisfies $A^2 = A$.
+- texto:
+    es: Solo $0$ y $1$
+    en: Only $0$ and $1$
+  correcta: true
+  porque:
+    es: $\lambda^2 = \lambda$.
+    en: $\lambda^2 = \lambda$.
+- texto:
+    es: Solo $1$ y $-1$
+    en: Only $1$ and $-1$
+  porque:
+    es: Esos son los de $A^2 = I$.
+    en: Those are the ones for $A^2 = I$.
+pistas:
+- es: Aplica los dos lados a un vector propio.
+  en: Apply both sides to an eigenvector.
+explicacion:
+  es: '$A^2\vec{v} = \lambda^2\vec{v}$ y $A\vec{v} = \lambda\vec{v}$, así que $\lambda^2 = \lambda$. Es
+    lo que les pasa a las proyecciones: un [[vector-propio|vector propio]] se queda igual o va a $\vec{0}$.'
+  en: '$A^2\vec{v} = \lambda^2\vec{v}$ and $A\vec{v} = \lambda\vec{v}$, so $\lambda^2 = \lambda$. This
+    is what happens with projections: an [[vector-propio|eigenvector]] stays the same or goes to $\vec{0}$.'

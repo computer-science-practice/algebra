@@ -1,0 +1,45 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- vector-propio
+enunciado:
+  es: En la figura, $A\vec{v}$ es la imagen de $\vec{v}$. ¿Qué valor propio tiene $\vec{v}$?
+  en: In the figure, $A\vec{v}$ is the image of $\vec{v}$. What is the eigenvalue of $\vec{v}$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos vectores sobre la misma recta: v llega a (2, 1) y Av, a (4, 2).'
+      en: 'Two vectors on the same line: v reaches (2, 1) and Av, (4, 2).'
+    igual: true
+    vectores:
+    - hasta:
+      - 4.0
+      - 2.0
+      color: 3
+      etiqueta: Av
+      lado: se
+    - hasta:
+      - 2.0
+      - 1.0
+      color: 2
+      etiqueta: v
+      lado: 'no'
+    x:
+    - -1
+    - 5
+    y:
+    - -1
+    - 4
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $\lambda =$
+  en: $\lambda =$
+pistas:
+- es: ¿Cuántas veces más larga es la imagen?
+  en: How many times longer is the image?
+explicacion:
+  es: '$\vec{v} = (2, 1)$ y $A\vec{v} = (4, 2) = 2\vec{v}$: el valor propio del [[vector-propio|vector
+    propio]] es $2$.'
+  en: '$\vec{v} = (2, 1)$ and $A\vec{v} = (4, 2) = 2\vec{v}$: the eigenvalue of the [[vector-propio|eigenvector]]
+    is $2$.'

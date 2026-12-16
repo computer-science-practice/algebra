@@ -1,0 +1,35 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- matriz-diagonalizable
+enunciado:
+  es: Escribe una matriz $P$ que diagonalice a $A = \begin{pmatrix} 6 & 2 \\ 2 & 3 \end{pmatrix}$, es
+    decir, con $P^{-1}AP$ diagonal.
+  en: Write a matrix $P$ that diagonalizes $A = \begin{pmatrix} 6 & 2 \\ 2 & 3 \end{pmatrix}$, that is,
+    with $P^{-1}AP$ diagonal.
+respuesta:
+  matriz:
+  - - '2'
+    - '1'
+  - - '1'
+    - '-2'
+diagonaliza:
+- - '6'
+  - '2'
+- - '2'
+  - '3'
+etiqueta:
+  es: $P =$
+  en: $P =$
+pistas:
+- es: Calcula los valores propios y un vector propio de cada uno.
+  en: Find the eigenvalues and an eigenvector for each.
+- es: Los vectores propios van en columnas.
+  en: The eigenvectors go in columns.
+explicacion:
+  es: Los valores propios son $7$ y $2$, con vectores propios $(2, 1)$ y $(1, -2)$. $P = \begin{pmatrix}
+    2 & 1 \\ 1 & -2 \end{pmatrix}$ da $D = \begin{pmatrix} 7 & 0 \\ 0 & 2 \end{pmatrix}$. También vale
+    cualquier otra que [[matriz-diagonalizable|diagonalice]] a $A$.
+  en: The eigenvalues are $7$ and $2$, with eigenvectors $(2, 1)$ and $(1, -2)$. $P = \begin{pmatrix}
+    2 & 1 \\ 1 & -2 \end{pmatrix}$ gives $D = \begin{pmatrix} 7 & 0 \\ 0 & 2 \end{pmatrix}$. Any other
+    matrix that [[matriz-diagonalizable|diagonalizes]] $A$ is also right.

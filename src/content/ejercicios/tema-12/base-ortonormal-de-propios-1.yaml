@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- diagonalizacion-ortogonal
+- base-ortonormal
+enunciado:
+  es: Los valores propios de $\begin{pmatrix} 2 & 2 \\ 2 & 5 \end{pmatrix}$ son $6$ y $1$. Escribe un
+    vector propio **unitario** de $6$, con la primera coordenada positiva.
+  en: The eigenvalues of $\begin{pmatrix} 2 & 2 \\ 2 & 5 \end{pmatrix}$ are $6$ and $1$. Write a **unit**
+    eigenvector of $6$, with the first coordinate positive.
+respuesta:
+  punto:
+  - 1/raiz(5)
+  - 2/raiz(5)
+pistas:
+- es: Calcula un vector propio.
+  en: Find an eigenvector.
+- es: Divídelo entre su norma.
+  en: Divide it by its norm.
+explicacion:
+  es: 'Un vector propio es $(1, 2)$, de norma $\sqrt{5}$: el unitario es $\frac{1}{\sqrt{5}}(1, 2)$. Como
+    la matriz es [[diagonalizacion-ortogonal|simétrica]], es ortogonal a los de $1$.'
+  en: 'An eigenvector is $(1, 2)$, with norm $\sqrt{5}$: the unit one is $\frac{1}{\sqrt{5}}(1, 2)$. Since
+    the matrix is [[diagonalizacion-ortogonal|symmetric]], it is orthogonal to those of $1$.'
