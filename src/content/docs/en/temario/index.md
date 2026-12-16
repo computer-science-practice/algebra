@@ -24,7 +24,7 @@ A full explanation of each topic of the subject. Topics are published block by b
 ## Vector spaces
 
 8. [Subspaces, bases and dimension](tema-8/)
-9. Coordinates and change of basis
+9. [Coordinates and change of basis](tema-9/)
 10. Dot product and orthogonality
 
 ## Linear maps

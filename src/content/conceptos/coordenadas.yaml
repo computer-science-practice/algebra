@@ -1,0 +1,14 @@
+nombre: { es: "Coordenadas en una base", en: "Coordinates in a basis" }
+tipo: definicion
+definicion:
+  es: 'Números por los que hay que multiplicar los vectores de una base, en su orden, para obtener un vector. Son únicos: cada vector tiene unas solas coordenadas en cada base.'
+  en: 'Numbers by which the vectors of a basis must be multiplied, in order, to obtain a vector. They are unique: each vector has just one set of coordinates in each basis.'
+formula: '$\vec{x} = c_1 \vec{v}_1 + \dots + c_n \vec{v}_n \iff [\vec{x}]_B = (c_1, \dots, c_n)$'
+ejemplo:
+  es: 'En la base $B = \{(1, 1), (1, -1)\}$, las coordenadas de $(5, 1)$ son $(3, 2)$, porque $3(1, 1) + 2(1, -1) = (5, 1)$.'
+  en: 'In the basis $B = \{(1, 1), (1, -1)\}$, the coordinates of $(5, 1)$ are $(3, 2)$, because $3(1, 1) + 2(1, -1) = (5, 1)$.'
+alias: { es: ["coordenadas de un vector", "componentes"], en: ["coordinates of a vector", "components"] }
+relacionados: [base, matriz-de-cambio-de-base, combinacion-lineal]
+errores:
+  - es: 'Cambiar el orden de los vectores de la base: cambia también el orden de las coordenadas.'
+    en: 'Changing the order of the vectors in the basis: the order of the coordinates changes too.'

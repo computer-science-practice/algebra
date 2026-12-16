@@ -1,0 +1,13 @@
+nombre: { es: "De la canónica a otra base", en: "From the standard basis to another one" }
+tipo: regla
+definicion:
+  es: 'Se multiplica por la inversa de la matriz que tiene como columnas los vectores de la base. Es lo mismo que resolver el sistema que da las coordenadas.'
+  en: 'Multiply by the inverse of the matrix whose columns are the vectors of the basis. It is the same as solving the system that gives the coordinates.'
+formula: '$M_{C \to B} = (M_{B \to C})^{-1}$'
+ejemplo:
+  es: 'Con $B = \{(1, 1), (1, -1)\}$, $M_{C \to B} = \frac{1}{2}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$, que lleva $(5, 1)$ a $(3, 2)$.'
+  en: 'With $B = \{(1, 1), (1, -1)\}$, $M_{C \to B} = \frac{1}{2}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$, which takes $(5, 1)$ to $(3, 2)$.'
+relacionados: [cambio-a-la-canonica, matriz-inversa, coordenadas]
+errores:
+  - es: 'Usar la matriz sin invertir: esa va en el otro sentido.'
+    en: 'Using the matrix without inverting it: that one goes the other way.'

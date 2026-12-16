@@ -1,0 +1,10 @@
+nombre: { es: "De una base a la canónica", en: "From a basis to the standard one" }
+tipo: regla
+definicion:
+  es: 'Se multiplica por la matriz que tiene como columnas los vectores de la base. No hay que calcular nada más.'
+  en: 'Multiply by the matrix whose columns are the vectors of the basis. Nothing else needs to be calculated.'
+formula: '$M_{B \to C} = \begin{pmatrix} \vec{v}_1 & \cdots & \vec{v}_n \end{pmatrix}$'
+ejemplo:
+  es: 'Con $B = \{(1, 1), (1, -1)\}$, $M_{B \to C} = \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$, y $\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}\begin{pmatrix} 3 \\ 2 \end{pmatrix} = \begin{pmatrix} 5 \\ 1 \end{pmatrix}$.'
+  en: 'With $B = \{(1, 1), (1, -1)\}$, $M_{B \to C} = \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$, and $\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}\begin{pmatrix} 3 \\ 2 \end{pmatrix} = \begin{pmatrix} 5 \\ 1 \end{pmatrix}$.'
+relacionados: [matriz-de-cambio-de-base, cambio-desde-la-canonica, coordenadas]

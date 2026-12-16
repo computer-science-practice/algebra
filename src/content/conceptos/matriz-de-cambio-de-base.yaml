@@ -1,0 +1,11 @@
+nombre: { es: "Matriz de cambio de base", en: "Change of basis matrix" }
+tipo: definicion
+definicion:
+  es: 'Matriz que convierte las coordenadas de un vector en una base en sus coordenadas en otra. Sus columnas son los vectores de la base de partida, escritos en la base de llegada.'
+  en: 'A matrix that turns the coordinates of a vector in one basis into its coordinates in another. Its columns are the vectors of the starting basis, written in the target basis.'
+formula: '$[\vec{x}]_{B''} = M_{B \to B''} \, [\vec{x}]_B$'
+alias: { es: ["cambio de base", "matriz de paso"], en: ["change of basis", "transition matrix"] }
+relacionados: [coordenadas, cambio-a-la-canonica, cambio-entre-dos-bases]
+errores:
+  - es: 'Poner los vectores por filas.'
+    en: 'Writing the vectors as rows.'

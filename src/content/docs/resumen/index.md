@@ -24,7 +24,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Espacios vectoriales
 
 8. [Subespacios, bases y dimensión](tema-8/)
-9. Coordenadas y cambio de base
+9. [Coordenadas y cambio de base](tema-9/)
 10. Producto escalar y ortogonalidad
 
 ## Aplicaciones lineales

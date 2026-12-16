@@ -1,0 +1,9 @@
+nombre: { es: "Coordenadas en un subespacio", en: "Coordinates in a subspace" }
+tipo: metodo
+definicion:
+  es: 'Un vector de un subespacio de dimensión $k$ tiene $k$ coordenadas en una base suya, aunque tenga más números en la canónica. Se hallan resolviendo un sistema con más ecuaciones que incógnitas.'
+  en: 'A vector of a subspace of dimension $k$ has $k$ coordinates in a basis of it, even if it has more numbers in the standard basis. They are found by solving a system with more equations than unknowns.'
+ejemplo:
+  es: 'En el plano $\langle (1, 0, 1), (0, 1, 1) \rangle$, el vector $(2, 3, 5)$ tiene coordenadas $(2, 3)$.'
+  en: 'In the plane $\langle (1, 0, 1), (0, 1, 1) \rangle$, the vector $(2, 3, 5)$ has coordinates $(2, 3)$.'
+relacionados: [coordenadas, dimension, subespacio-generado]

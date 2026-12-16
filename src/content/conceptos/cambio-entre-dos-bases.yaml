@@ -1,0 +1,14 @@
+nombre: { es: "Cambio entre dos bases", en: "Change between two bases" }
+tipo: regla
+definicion:
+  es: 'Se pasa por la canónica: primero de la base de partida a la canónica y después de la canónica a la de llegada.'
+  en: 'Go through the standard basis: first from the starting basis to the standard one, and then from the standard one to the target basis.'
+formula: '$M_{B \to B''} = M_{C \to B''} \, M_{B \to C}$'
+ejemplo:
+  es: 'Con $B = \{(1, 1), (1, -1)\}$ y $B'' = \{(1, 0), (1, 1)\}$, $M_{B \to B''} = \begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix} = \begin{pmatrix} 0 & 2 \\ 1 & -1 \end{pmatrix}$.'
+  en: 'With $B = \{(1, 1), (1, -1)\}$ and $B'' = \{(1, 0), (1, 1)\}$, $M_{B \to B''} = \begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix} = \begin{pmatrix} 0 & 2 \\ 1 & -1 \end{pmatrix}$.'
+alias: { es: ["encadenar cambios de base"], en: ["chaining changes of basis"] }
+relacionados: [matriz-de-cambio-de-base, cambio-a-la-canonica, cambio-desde-la-canonica]
+errores:
+  - es: 'Escribir los productos de izquierda a derecha: el primer cambio que se aplica va a la derecha.'
+    en: 'Writing the products from left to right: the first change applied goes on the right.'

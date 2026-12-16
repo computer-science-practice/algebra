@@ -1,0 +1,151 @@
+---
+title: 'Tema 9. Coordenadas y cambio de base'
+description: Qué son las coordenadas de un vector en una base cualquiera, cómo se construye la matriz de cambio de base y cómo se pasa de una base a otra.
+sidebar:
+  label: '9. Coordenadas y cambio de base'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+"Dos calles al norte y tres al este" funciona en una ciudad con las calles en cuadrícula recta. Si la
+cuadrícula está torcida, conviene contar a lo largo de sus calles. El destino es el mismo; cambian los
+números con los que se dice.
+
+Eso es cambiar de base. Se hace sin parar en gráficos por ordenador: cada objeto tiene sus propios ejes, la
+escena tiene los suyos y la cámara, otros.
+
+## Coordenadas
+
+<Explica concepto="coordenadas">
+
+Si $B = \lbrace \vec{v}_1, \dots, \vec{v}_n\rbrace$ es una [[base|base]], cada vector se escribe como
+combinación de los suyos, y **de una sola forma**. Los números de esa combinación son sus **coordenadas** en
+$B$:
+
+$$
+\vec{x} = c_1 \vec{v}_1 + \dots + c_n \vec{v}_n \iff [\vec{x}]_B = (c_1, \dots, c_n).
+$$
+
+¿Por qué de una sola forma? Si hubiera dos, al restarlas saldría una combinación que da $\vec{0}$ con algún
+coeficiente distinto de cero, y los vectores de una base son independientes.
+
+**Ejemplo.** En $B = \lbrace (2, 1), (-1, 1)\rbrace$, ¿qué coordenadas tiene $(4, 5)$? Se plantea
+$a(2, 1) + b(-1, 1) = (4, 5)$:
+
+$$
+\left\lbrace \begin{aligned} 2a - b &= 4 \\ a + b &= 5 \end{aligned}\right. \implies a = 3, \ b = 2, \qquad [(4, 5)]_B = (3, 2).
+$$
+
+Los números de siempre, $(4, 5)$, son las coordenadas en la **base canónica**: $4\vec{e}_1 + 5\vec{e}_2$. El
+orden de la base importa, porque dice qué número va con qué vector.
+
+</Explica>
+
+<Grafica
+  descripcion="La base B, con v₁ = (2, 1) y v₂ = (−1, 1). Tres veces v₁ lleva al punto (6, 3), y dos veces v₂ desde ahí, al punto (4, 5)."
+  x={[-2, 7]} y={[-1, 6]} igual
+  vectores={[
+    { hasta: [2, 1], color: 2, etiqueta: 'v₁', lado: 's' },
+    { hasta: [-1, 1], color: 3, etiqueta: 'v₂', lado: 'no' },
+    { desde: [2, 1], hasta: [4, 2], color: 2, discontinuo: true },
+    { desde: [4, 2], hasta: [6, 3], color: 2, discontinuo: true },
+    { desde: [6, 3], hasta: [5, 4], color: 3, discontinuo: true },
+    { desde: [5, 4], hasta: [4, 5], color: 3, discontinuo: true },
+    { hasta: [4, 5], color: 1, etiqueta: 'x', lado: 'no' },
+  ]}
+/>
+
+Para ir al punto se avanza $3$ veces $\vec{v}_1$ y $2$ veces $\vec{v}_2$. Es el mismo punto, contado sobre
+otra cuadrícula.
+
+<Explica concepto="coordenadas-en-un-subespacio">
+
+Un subespacio también tiene bases, y un vector suyo, coordenadas en ellas: tantas como la
+[[dimension|dimensión]]. En el plano $S = \langle (1, 0, 2), (0, 1, -1) \rangle$, el vector $(3, 1, 5)$ es
+$3(1, 0, 2) + 1(0, 1, -1)$: sus coordenadas son $(3, 1)$. Son **dos** números, aunque el vector tenga tres.
+
+El sistema tiene más ecuaciones que incógnitas. Si resulta incompatible, el vector no está en el subespacio
+y no tiene coordenadas en esa base.
+
+</Explica>
+
+## La matriz de cambio
+
+<Explica concepto="matriz-de-cambio-de-base">
+
+Resolver un sistema por cada vector es lento. Una sola matriz sirve para todos. La **matriz de cambio de
+base** de $B$ a $B'$, $M_{B \to B'}$, transforma las coordenadas en $B$ en las coordenadas en $B'$:
+
+$$
+[\vec{x}]_{B'} = M_{B \to B'} \, [\vec{x}]_B,
+$$
+
+con las coordenadas escritas en **columna**. Se construye siempre igual: sus columnas son los vectores de la
+base **de partida**, escritos en la base **de llegada**.
+
+Cada libro la llama de una manera, y a veces "de $B$ a $B'$" significa justo lo contrario. Por eso conviene
+fijarse en lo que hace: qué coordenadas entran y cuáles salen.
+
+</Explica>
+
+Con la base canónica, $C$, hay dos casos: uno es gratis y el otro cuesta una inversa.
+
+<Explica concepto="cambio-a-la-canonica">
+
+**De $B$ a la canónica.** Los vectores de $B$ ya están escritos en la canónica, así que se ponen como
+columnas y ya está. Con $B = \lbrace (2, 1), (-1, 1)\rbrace$:
+
+$$
+M_{B \to C} = \begin{pmatrix} 2 & -1 \\ 1 & 1 \end{pmatrix}, \qquad \begin{pmatrix} 2 & -1 \\ 1 & 1 \end{pmatrix} \begin{pmatrix} 3 \\ 2 \end{pmatrix} = \begin{pmatrix} 4 \\ 5 \end{pmatrix}.
+$$
+
+</Explica>
+
+<Explica concepto="cambio-desde-la-canonica">
+
+**De la canónica a $B$.** Es el camino de vuelta, así que es la [[matriz-inversa|matriz inversa]]:
+
+$$
+M_{C \to B} = (M_{B \to C})^{-1} = \frac{1}{3} \begin{pmatrix} 1 & 1 \\ -1 & 2 \end{pmatrix}, \qquad \frac{1}{3} \begin{pmatrix} 1 & 1 \\ -1 & 2 \end{pmatrix} \begin{pmatrix} 4 \\ 5 \end{pmatrix} = \begin{pmatrix} 3 \\ 2 \end{pmatrix}.
+$$
+
+La inversa existe siempre, porque los vectores de una base son independientes.
+
+</Explica>
+
+<Explica concepto="cambio-entre-dos-bases">
+
+**De $B$ a $B'$.** Se hace escala en la canónica: de $B$ a $C$ y de $C$ a $B'$. La matriz que actúa primero
+va a la **derecha**:
+
+$$
+M_{B \to B'} = M_{C \to B'} \, M_{B \to C} = (M_{B' \to C})^{-1} \, M_{B \to C}.
+$$
+
+**Ejemplo.** Con $B = \lbrace (2, 1), (-1, 1)\rbrace$ y $B' = \lbrace (1, 1), (1, 2)\rbrace$:
+
+$$
+M_{B \to B'} = \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}^{-1} \begin{pmatrix} 2 & -1 \\ 1 & 1 \end{pmatrix} = \begin{pmatrix} 2 & -1 \\ -1 & 1 \end{pmatrix} \begin{pmatrix} 2 & -1 \\ 1 & 1 \end{pmatrix} = \begin{pmatrix} 3 & -3 \\ -1 & 2 \end{pmatrix}.
+$$
+
+El vector de coordenadas $(3, 2)$ en $B$ tiene en $B'$ las coordenadas
+$(3 \cdot 3 - 3 \cdot 2, -3 + 2 \cdot 2) = (3, 1)$. Se comprueba: $3(1, 1) + 1(1, 2) = (4, 5)$, el mismo
+vector de antes.
+
+Los cambios se encadenan, $M_{B' \to B''} \, M_{B \to B'} = M_{B \to B''}$, y el cambio contrario es siempre
+la inversa: $M_{B' \to B} = (M_{B \to B'})^{-1}$.
+
+</Explica>
+
+La cuenta se puede hacer de una vez con Gauss: se escribe $(M_{B' \to C} \mid M_{B \to C})$ y se llega a
+$(I \mid M_{B \to B'})$.
+
+## Para practicar
+
+1. Calcula las coordenadas de $(7, 4)$ en la base $\lbrace (1, 1), (2, 1)\rbrace$.
+2. ¿Qué vector tiene coordenadas $(1, -2, 1)$ en la base $\lbrace (1, 0, 1), (0, 1, 1), (1, 1, 0)\rbrace$?
+3. Escribe $M_{C \to B}$ con $B = \lbrace (3, 1), (5, 2)\rbrace$.
+4. Calcula $M_{B \to B'}$ con $B = \lbrace (1, 2), (0, 1)\rbrace$ y $B' = \lbrace (1, 1), (1, 0)\rbrace$.
+5. ¿Tiene $(1, 2, 3)$ coordenadas en la base $\lbrace (1, 1, 1), (0, 1, 2)\rbrace$ de un plano?
