@@ -1,0 +1,14 @@
+nombre: { es: "Posición de dos rectas", en: "Relative position of two lines" }
+tipo: metodo
+definicion:
+  es: 'Con los vectores directores y un vector que une un punto de cada recta se distinguen los cuatro casos: coinciden, son paralelas, se cortan en un punto o, solo en el espacio, se cruzan.'
+  en: 'The direction vectors and a vector joining a point of each line tell the four cases apart: they coincide, are parallel, meet at a point or, only in space, are skew.'
+formula: '$\operatorname{rg}(\vec{u}, \vec{v}), \quad \operatorname{rg}(\vec{u}, \vec{v}, \overrightarrow{PQ})$'
+ejemplo:
+  es: 'Los ejes $X$ e $Y$ se cortan. El eje $X$ y la recta $(0, t, 1)$ se cruzan: no son paralelas ni tienen puntos en común.'
+  en: 'The $x$ and $y$ axes meet. The $x$ axis and the line $(0, t, 1)$ are skew: they are not parallel and have no points in common.'
+alias: { es: ["rectas secantes", "rectas paralelas", "rectas que se cruzan"], en: ["intersecting lines", "parallel lines", "skew lines"] }
+relacionados: [vector-director, recta-en-parametricas, rango]
+errores:
+  - es: 'Decir que son paralelas porque no se cortan: en el espacio pueden cruzarse.'
+    en: 'Saying they are parallel because they do not meet: in space they may be skew.'

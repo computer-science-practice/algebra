@@ -1,0 +1,208 @@
+---
+title: 'Tema 7. Rectas y planos'
+description: Cómo se escriben rectas y planos con parámetros y con ecuaciones, cómo se pasa de una forma a otra y cómo se sabe si se cortan.
+sidebar:
+  label: '7. Rectas y planos'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+import Escena from '@computer-science-practice/toolkit/components/Escena.astro';
+
+En un videojuego, un disparo es una recta, y el suelo, un plano. Saber si el disparo da en el suelo, y
+dónde, es resolver un sistema pequeño miles de veces por segundo.
+
+Este tema pone dibujo a los [[sistema-lineal|sistemas]]: sus ecuaciones son rectas y planos, y sus
+soluciones, los puntos donde se cortan.
+
+## Rectas
+
+<Explica concepto="vector-director">
+
+Para ir del punto $A = (1, 2)$ al punto $B = (4, 0)$ hay que avanzar $3$ y bajar $2$. Ese desplazamiento es
+el **vector** $\overrightarrow{AB}$, y se calcula restando: final menos principio.
+
+$$
+\overrightarrow{AB} = B - A = (4 - 1, 0 - 2) = (3, -2).
+$$
+
+Ese vector marca la dirección de la recta que pasa por los dos puntos: es un **vector director** suyo.
+También lo son $(-3, 2)$ o $(6, -4)$, porque un múltiplo distinto de cero sigue la misma dirección.
+
+</Explica>
+
+<Explica concepto="recta-en-parametricas">
+
+Si se conoce un punto $P$ de la recta y un vector director $\vec{u}$, a cualquier otro punto se llega
+saliendo de $P$ y avanzando $t$ veces $\vec{u}$. Son las **ecuaciones paramétricas**. En el espacio, con
+$P = (1, 0, 2)$ y $\vec{u} = (2, 1, -1)$:
+
+$$
+(x, y, z) = (1, 0, 2) + t(2, 1, -1) = (1 + 2t,\ t,\ 2 - t).
+$$
+
+Cada valor de $t$ es un punto: con $t = 0$ sale $P$; con $t = 1$, $(3, 1, 1)$. Para saber si un punto está
+en la recta se busca un $t$ que dé **todas** sus coordenadas. El $(5, 2, 1)$ no está: la segunda pide
+$t = 2$, y la tercera sería $0$.
+
+Si se despeja $t$ en las tres y se igualan, sale la **ecuación continua**:
+$\frac{x - 1}{2} = y = \frac{z - 2}{-1}$. Debajo están las coordenadas de $\vec{u}$, y solo se puede
+escribir así si ninguna es cero.
+
+</Explica>
+
+<Grafica
+  descripcion="La recta que pasa por P = (1, 1) con vector director u = (2, 1). Con t = 1 se llega a (3, 2) y con t = −1, a (−1, 0)."
+  x={[-3, 6]} y={[-2, 4]} igual
+  curvas={[{ f: '0.5*x + 0.5' }]}
+  vectores={[{ desde: [1, 1], hasta: [3, 2], color: 2, etiqueta: 'u', lado: 's' }]}
+  puntos={[{ x: 1, y: 1, etiqueta: 'P', lado: 'no' }, { x: -1, y: 0, etiqueta: 't = −1', lado: 'no' }, { x: 3, y: 2, etiqueta: 't = 1', lado: 'no' }]}
+/>
+
+<Explica concepto="recta-como-sistema">
+
+La otra forma de dar una recta es decir qué cumplen sus puntos. En el **plano** basta una ecuación, como
+$x - 2y = -1$, que es la de la figura. En el **espacio** hacen falta **dos**, porque hay tres incógnitas y
+solo puede quedar libre una. La recta del ejemplo anterior es
+
+$$
+\left\{\begin{aligned} x - 2y &= 1 \\ y + z &= 2 \end{aligned}\right.
+$$
+
+Se puede pasar de una forma a otra:
+
+- **de ecuaciones a paramétricas**, se resuelve el sistema: son sus
+  [[solucion-con-parametros|soluciones con un parámetro]];
+- **de paramétricas a ecuaciones**, se despeja $t$ en una coordenada y se sustituye en las otras. Aquí
+  $t = y$, así que $x = 1 + 2y$ y $z = 2 - y$.
+
+</Explica>
+
+## Planos
+
+<Explica concepto="plano-en-parametricas">
+
+En un plano se puede avanzar en dos direcciones, así que hacen falta un punto $P$ y **dos** vectores que no
+sean proporcionales. Cualquier punto del plano es $P$ más una [[combinacion-lineal|combinación lineal]] de
+ellos. Con $P = (1, 0, 1)$, $\vec{u} = (1, 1, 0)$ y $\vec{v} = (0, 1, 2)$:
+
+$$
+(x, y, z) = (1, 0, 1) + s(1, 1, 0) + t(0, 1, 2) = (1 + s,\ s + t,\ 1 + 2t).
+$$
+
+Si lo que se tiene son tres puntos $A$, $B$ y $C$, sirven $\overrightarrow{AB}$ y $\overrightarrow{AC}$,
+siempre que los tres no estén en la misma recta.
+
+</Explica>
+
+<Explica concepto="ecuacion-del-plano">
+
+Un punto $(x, y, z)$ está en ese plano si el vector que va de $P$ hasta él es combinación de $\vec{u}$ y
+$\vec{v}$. Es decir, si los tres son [[independencia-lineal|dependientes]], y eso se ve con un
+[[determinante|determinante]] igual a cero:
+
+$$
+\begin{vmatrix} x - 1 & y & z - 1 \\ 1 & 1 & 0 \\ 0 & 1 & 2 \end{vmatrix} = 2(x - 1) - 2y + (z - 1) = 0 \implies 2x - 2y + z = 3.
+$$
+
+Es la **ecuación general** del plano, $ax + by + cz = d$. Multiplicarla por un número que no sea cero da el
+mismo plano. Con $d = 0$, el plano pasa por el origen.
+
+Al revés es más fácil: se resuelve la ecuación con dos parámetros. En $x + 2y - z = 4$, con $y = s$ y
+$z = t$, sale $(4 - 2s + t, s, t)$.
+
+</Explica>
+
+Si en la ecuación falta una incógnita, esa coordenada puede valer lo que sea. En el espacio, $z = 2$ es un
+plano horizontal, y $x + y = 1$ es un plano vertical, no una recta.
+
+<Explica concepto="puntos-alineados">
+
+¿Están varios puntos en la misma recta, o en el mismo plano? Se toma uno y se calculan los vectores hasta
+los demás. Lo dice el [[rango|rango]] de esos vectores: si es $1$, los puntos están **alineados**; si es
+$2$, son **coplanarios**, es decir, están en un mismo plano, pero no en una recta; si es $3$, ni eso.
+
+Con cuatro puntos del espacio basta un determinante: $(0, 0, 1)$, $(1, 0, 2)$, $(0, 1, 3)$ y $(1, 1, 4)$ son
+coplanarios porque $\begin{vmatrix} 1 & 0 & 1 \\ 0 & 1 & 2 \\ 1 & 1 & 3 \end{vmatrix} = 0$.
+
+</Explica>
+
+## Quién corta a quién
+
+Estudiar la **posición relativa** es saber cuántos puntos comparten. Siempre es un sistema: los puntos
+comunes son sus soluciones.
+
+<Explica concepto="posicion-de-planos">
+
+**Dos planos.** El sistema tiene dos ecuaciones y tres incógnitas. Si los coeficientes no son
+proporcionales, el rango es $2$ y los planos se cortan en una **recta**. Si lo son, se miran los términos
+independientes: con la misma proporción, los planos **coinciden**; con otra, son **paralelos**.
+
+<Escena
+  descripcion="Dos planos que no son paralelos y se cortan en una recta, dibujada encima."
+  planos={[{ ecuacion: [0, 0, 1, 0], etiqueta: 'π₁' }, { ecuacion: [1, 0, -1, 0], etiqueta: 'π₂' }]}
+  rectas={[{ punto: [0, 0, 0], direccion: [0, 1, 0], color: 3, etiqueta: 'r' }]}
+/>
+
+**Tres planos.** Ahora hay tres ecuaciones y se [[discutir-un-sistema|discute]] como siempre:
+
+| $\operatorname{rg}(A)$ | $\operatorname{rg}(A \mid B)$ | Los tres planos |
+|---|---|---|
+| $3$ | $3$ | Se cortan en un punto |
+| $2$ | $2$ | Comparten una recta |
+| $2$ | $3$ | No comparten ningún punto, pero no son los tres paralelos |
+| $1$ | $1$ | Son el mismo plano |
+| $1$ | $2$ | Son paralelos, y no todos coinciden |
+
+El caso $2$ y $3$ engaña: los planos pueden cortarse de dos en dos, como las tres caras laterales de una
+tienda de campaña, y no tener ningún punto común a los tres.
+
+</Explica>
+
+<Explica concepto="posicion-de-recta-y-plano">
+
+Con la recta en paramétricas, se sustituye en la ecuación del plano y queda una ecuación con $t$. Con la
+recta $(1 + 2t, t, 2 - t)$:
+
+- en $x + y + z = 5$ queda $3 + 2t = 5$, así que $t = 1$: se **cortan** en $(3, 1, 1)$;
+- en $x - y + z = 3$ queda $3 = 3$, que se cumple siempre: la recta está **contenida** en el plano;
+- en $x - y + z = 0$ queda $3 = 0$, que no se cumple nunca: son **paralelos**.
+
+</Explica>
+
+<Escena
+  descripcion="Una recta que atraviesa un plano y lo corta en un solo punto. La parte que queda detrás del plano se ve más apagada."
+  planos={[{ ecuacion: [0, 0, 1, 0], etiqueta: 'π' }]}
+  rectas={[{ punto: [0.5, 1, 0], direccion: [-1, 1.2, 1.8], color: 2, etiqueta: 'r' }]}
+  puntos={[{ en: [0.5, 1, 0], color: 3, etiqueta: 'P' }]}
+/>
+
+<Explica concepto="posicion-de-dos-rectas">
+
+Dos rectas $P + t\vec{u}$ y $Q + s\vec{v}$. Se miran primero los vectores directores y después el vector
+$\overrightarrow{PQ}$:
+
+| $\operatorname{rg}(\vec{u}, \vec{v})$ | $\operatorname{rg}(\vec{u}, \vec{v}, \overrightarrow{PQ})$ | Las rectas |
+|---|---|---|
+| $1$ | $1$ | Coinciden |
+| $1$ | $2$ | Son paralelas |
+| $2$ | $2$ | Se cortan en un punto |
+| $2$ | $3$ | Se cruzan |
+
+**Cruzarse** es propio del espacio: las rectas no son paralelas y tampoco se tocan, como una carretera y
+otra que pasa por un puente encima. En el plano ese caso no existe.
+
+Para hallar el punto de corte se igualan las coordenadas, con **letras distintas** en cada recta. Con
+$(1 + 2t, t, 2 - t)$ y $(2 + s, 1, -1 + 2s)$, la segunda coordenada da $t = 1$; la primera, $s = 1$; y la
+tercera se cumple, $1 = 1$. Se cortan en $(3, 1, 1)$. Si la tercera no se cumpliera, se cruzarían.
+
+</Explica>
+
+## Para practicar
+
+1. Escribe en paramétricas la recta que pasa por $(2, 1, 0)$ y $(3, 3, -1)$, y después con dos ecuaciones.
+2. Calcula la ecuación del plano que pasa por $(1, 0, 0)$, $(0, 2, 0)$ y $(0, 0, 3)$.
+3. ¿Son coplanarios $(1, 1, 1)$, $(2, 1, 0)$, $(0, 2, 1)$ y $(1, 2, 2)$?
+4. ¿Dónde corta la recta $(t, 1 - t, 2t)$ al plano $2x + y - z = 4$?
+5. Estudia la posición de $(1 + t, 2, t)$ y $(s, s, 1 + s)$.

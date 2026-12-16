@@ -1,0 +1,14 @@
+nombre: { es: "Plano en paramétricas", en: "Parametric form of a plane" }
+tipo: definicion
+definicion:
+  es: 'Forma de dar todos los puntos de un plano con dos parámetros: un punto y dos vectores del plano que no sean proporcionales.'
+  en: 'A way of giving all the points of a plane with two parameters: a point and two vectors of the plane that are not proportional.'
+formula: '$(x, y, z) = P + s \, \vec{u} + t \, \vec{v}$'
+ejemplo:
+  es: 'El plano por $(1, 0, 1)$ con direcciones $(1, 1, 0)$ y $(0, 1, 2)$ es $(1 + s, s + t, 1 + 2t)$.'
+  en: 'The plane through $(1, 0, 1)$ with directions $(1, 1, 0)$ and $(0, 1, 2)$ is $(1 + s, s + t, 1 + 2t)$.'
+alias: { es: ["ecuaciones paramétricas del plano"], en: ["parametric equations of a plane"] }
+relacionados: [ecuacion-del-plano, combinacion-lineal]
+errores:
+  - es: 'Usar dos vectores proporcionales: entonces no sale un plano, sino una recta.'
+    en: 'Using two proportional vectors: then we get a line, not a plane.'

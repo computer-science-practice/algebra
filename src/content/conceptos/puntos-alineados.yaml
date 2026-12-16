@@ -1,0 +1,10 @@
+nombre: { es: "Puntos alineados y coplanarios", en: "Collinear and coplanar points" }
+tipo: regla
+definicion:
+  es: 'Varios puntos están alineados si los vectores que van del primero a los demás tienen rango $1$, y son coplanarios si tienen rango $2$ o menos.'
+  en: 'Several points are collinear if the vectors from the first one to the others have rank $1$, and coplanar if they have rank $2$ or less.'
+ejemplo:
+  es: '$(0, 1)$, $(1, 3)$ y $(3, 7)$ están alineados: los vectores $(1, 2)$ y $(3, 6)$ son proporcionales.'
+  en: '$(0, 1)$, $(1, 3)$ and $(3, 7)$ are collinear: the vectors $(1, 2)$ and $(3, 6)$ are proportional.'
+alias: { es: ["puntos coplanarios", "colineales"], en: ["collinear points", "coplanar points"] }
+relacionados: [vector-director, rango]

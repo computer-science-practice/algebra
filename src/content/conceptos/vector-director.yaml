@@ -1,0 +1,14 @@
+nombre: { es: "Vector director", en: "Direction vector" }
+tipo: definicion
+definicion:
+  es: 'Vector que indica la dirección de una recta. Sirve el que va de un punto de la recta a otro cualquiera, y también todos sus múltiplos distintos de cero.'
+  en: 'A vector that gives the direction of a line. The one going from one point of the line to any other works, and so do all its non-zero multiples.'
+formula: '$\overrightarrow{AB} = B - A$'
+ejemplo:
+  es: 'La recta que pasa por $A = (1, 2)$ y $B = (4, 0)$ tiene vector director $B - A = (3, -2)$.'
+  en: 'The line through $A = (1, 2)$ and $B = (4, 0)$ has direction vector $B - A = (3, -2)$.'
+alias: { es: ["dirección de una recta", "vector que une dos puntos"], en: ["direction of a line", "vector joining two points"] }
+relacionados: [recta-en-parametricas, independencia-lineal]
+errores:
+  - es: 'Restar al revés en unas coordenadas y en otras no.'
+    en: 'Subtracting in one order in some coordinates and in the other order in the rest.'

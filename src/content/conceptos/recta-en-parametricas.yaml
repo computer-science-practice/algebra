@@ -1,0 +1,11 @@
+nombre: { es: "Recta en paramétricas", en: "Parametric form of a line" }
+tipo: definicion
+definicion:
+  es: 'Forma de dar todos los puntos de una recta con un parámetro: se parte de un punto y se avanza cualquier múltiplo del vector director.'
+  en: 'A way of giving all the points of a line with one parameter: start from a point and move any multiple of the direction vector.'
+formula: '$(x, y, z) = P + t \, \vec{u}$'
+ejemplo:
+  es: 'La recta por $(1, 0, 2)$ con dirección $(2, 1, -1)$ es $(1 + 2t, t, 2 - t)$.'
+  en: 'The line through $(1, 0, 2)$ with direction $(2, 1, -1)$ is $(1 + 2t, t, 2 - t)$.'
+alias: { es: ["ecuaciones paramétricas de la recta", "ecuación continua"], en: ["parametric equations of a line", "symmetric equations"] }
+relacionados: [vector-director, recta-como-sistema, solucion-con-parametros]

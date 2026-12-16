@@ -19,7 +19,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 4. [Matrices y determinantes](tema-4/)
 5. [Rango de una matriz](tema-5/)
 6. [Sistemas de ecuaciones lineales](tema-6/)
-7. Rectas y planos
+7. [Rectas y planos](tema-7/)
 
 ## Espacios vectoriales
 

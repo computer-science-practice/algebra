@@ -1,0 +1,208 @@
+---
+title: 'Topic 7. Lines and planes'
+description: How to write lines and planes with parameters and with equations, how to go from one form to the other and how to know whether they meet.
+sidebar:
+  label: '7. Lines and planes'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+import Escena from '@computer-science-practice/toolkit/components/Escena.astro';
+
+In a video game, a shot is a line, and the ground, a plane. Knowing whether the shot hits the ground, and
+where, means solving a small system thousands of times per second.
+
+This topic puts a picture to [[sistema-lineal|systems]]: their equations are lines and planes, and their
+solutions, the points where they meet.
+
+## Lines
+
+<Explica concepto="vector-director">
+
+To go from the point $A = (1, 2)$ to the point $B = (4, 0)$ we move $3$ to the right and $2$ down. That
+displacement is the **vector** $\overrightarrow{AB}$, and it is found by subtracting: end minus start.
+
+$$
+\overrightarrow{AB} = B - A = (4 - 1, 0 - 2) = (3, -2).
+$$
+
+That vector gives the direction of the line through the two points: it is a **direction vector** of the
+line. So are $(-3, 2)$ and $(6, -4)$, because a non-zero multiple follows the same direction.
+
+</Explica>
+
+<Explica concepto="recta-en-parametricas">
+
+If we know a point $P$ of the line and a direction vector $\vec{u}$, any other point is reached by leaving
+from $P$ and moving $t$ times $\vec{u}$. These are the **parametric equations**. In space, with
+$P = (1, 0, 2)$ and $\vec{u} = (2, 1, -1)$:
+
+$$
+(x, y, z) = (1, 0, 2) + t(2, 1, -1) = (1 + 2t,\ t,\ 2 - t).
+$$
+
+Each value of $t$ is a point: $t = 0$ gives $P$; $t = 1$, $(3, 1, 1)$. To know whether a point is on the
+line, look for a $t$ that gives **all** its coordinates. The point $(5, 2, 1)$ is not: the second one
+requires $t = 2$, and the third would be $0$.
+
+Solving for $t$ in all three and setting them equal gives the **symmetric equations**:
+$\frac{x - 1}{2} = y = \frac{z - 2}{-1}$. The coordinates of $\vec{u}$ are at the bottom, and this form is
+only possible if none of them is zero.
+
+</Explica>
+
+<Grafica
+  descripcion="The line through P = (1, 1) with direction vector u = (2, 1). With t = 1 we reach (3, 2) and with t = −1, (−1, 0)."
+  x={[-3, 6]} y={[-2, 4]} igual
+  curvas={[{ f: '0.5*x + 0.5' }]}
+  vectores={[{ desde: [1, 1], hasta: [3, 2], color: 2, etiqueta: 'u', lado: 's' }]}
+  puntos={[{ x: 1, y: 1, etiqueta: 'P', lado: 'no' }, { x: -1, y: 0, etiqueta: 't = −1', lado: 'no' }, { x: 3, y: 2, etiqueta: 't = 1', lado: 'no' }]}
+/>
+
+<Explica concepto="recta-como-sistema">
+
+The other way of giving a line is saying what its points satisfy. In the **plane** one equation is enough,
+such as $x - 2y = -1$, the one in the figure. In **space** we need **two**, because there are three unknowns
+and only one may be left free. The line in the previous example is
+
+$$
+\left\{\begin{aligned} x - 2y &= 1 \\ y + z &= 2 \end{aligned}\right.
+$$
+
+We can go from one form to the other:
+
+- **from equations to parametric form**, solve the system: they are its
+  [[solucion-con-parametros|solutions with one parameter]];
+- **from parametric form to equations**, solve for $t$ in one coordinate and substitute in the others. Here
+  $t = y$, so $x = 1 + 2y$ and $z = 2 - y$.
+
+</Explica>
+
+## Planes
+
+<Explica concepto="plano-en-parametricas">
+
+In a plane we can move in two directions, so we need a point $P$ and **two** vectors that are not
+proportional. Any point of the plane is $P$ plus a [[combinacion-lineal|linear combination]] of them. With
+$P = (1, 0, 1)$, $\vec{u} = (1, 1, 0)$ and $\vec{v} = (0, 1, 2)$:
+
+$$
+(x, y, z) = (1, 0, 1) + s(1, 1, 0) + t(0, 1, 2) = (1 + s,\ s + t,\ 1 + 2t).
+$$
+
+If we have three points $A$, $B$ and $C$ instead, $\overrightarrow{AB}$ and $\overrightarrow{AC}$ will do,
+as long as the three are not on the same line.
+
+</Explica>
+
+<Explica concepto="ecuacion-del-plano">
+
+A point $(x, y, z)$ is in that plane if the vector going from $P$ to it is a combination of $\vec{u}$ and
+$\vec{v}$. That is, if the three are [[independencia-lineal|dependent]], and we can see that with a
+[[determinante|determinant]] equal to zero:
+
+$$
+\begin{vmatrix} x - 1 & y & z - 1 \\ 1 & 1 & 0 \\ 0 & 1 & 2 \end{vmatrix} = 2(x - 1) - 2y + (z - 1) = 0 \implies 2x - 2y + z = 3.
+$$
+
+This is the **general equation** of the plane, $ax + by + cz = d$. Multiplying it by a non-zero number gives
+the same plane. With $d = 0$, the plane goes through the origin.
+
+The other way round is easier: solve the equation with two parameters. In $x + 2y - z = 4$, with $y = s$ and
+$z = t$, we get $(4 - 2s + t, s, t)$.
+
+</Explica>
+
+If an unknown is missing from the equation, that coordinate can be anything. In space, $z = 2$ is a
+horizontal plane, and $x + y = 1$ is a vertical plane, not a line.
+
+<Explica concepto="puntos-alineados">
+
+Are several points on the same line, or in the same plane? Take one and find the vectors to the others. The
+[[rango|rank]] of those vectors gives the answer: if it is $1$, the points are **collinear**; if it is $2$,
+they are **coplanar**, that is, in the same plane but not on a line; if it is $3$, not even that.
+
+With four points in space one determinant is enough: $(0, 0, 1)$, $(1, 0, 2)$, $(0, 1, 3)$ and $(1, 1, 4)$
+are coplanar because $\begin{vmatrix} 1 & 0 & 1 \\ 0 & 1 & 2 \\ 1 & 1 & 3 \end{vmatrix} = 0$.
+
+</Explica>
+
+## What meets what
+
+Studying the **relative position** means knowing how many points they share. It is always a system: the
+common points are its solutions.
+
+<Explica concepto="posicion-de-planos">
+
+**Two planes.** The system has two equations and three unknowns. If the coefficients are not proportional,
+the rank is $2$ and the planes meet in a **line**. If they are, look at the constant terms: with the same
+ratio, the planes **coincide**; with a different one, they are **parallel**.
+
+<Escena
+  descripcion="Two planes that are not parallel and meet in a line, drawn on top."
+  planos={[{ ecuacion: [0, 0, 1, 0], etiqueta: 'π₁' }, { ecuacion: [1, 0, -1, 0], etiqueta: 'π₂' }]}
+  rectas={[{ punto: [0, 0, 0], direccion: [0, 1, 0], color: 3, etiqueta: 'r' }]}
+/>
+
+**Three planes.** Now there are three equations, and we [[discutir-un-sistema|discuss]] as usual:
+
+| $\operatorname{rg}(A)$ | $\operatorname{rg}(A \mid B)$ | The three planes |
+|---|---|---|
+| $3$ | $3$ | Meet at a point |
+| $2$ | $2$ | Share a line |
+| $2$ | $3$ | Share no point, but are not all parallel |
+| $1$ | $1$ | Are the same plane |
+| $1$ | $2$ | Are parallel, and not all the same |
+
+The case $2$ and $3$ is deceptive: the planes may meet two by two, like the three long sides of a tent, and
+have no point common to all three.
+
+</Explica>
+
+<Explica concepto="posicion-de-recta-y-plano">
+
+With the line in parametric form, substitute in the equation of the plane to get an equation in $t$. With
+the line $(1 + 2t, t, 2 - t)$:
+
+- in $x + y + z = 5$ we get $3 + 2t = 5$, so $t = 1$: they **meet** at $(3, 1, 1)$;
+- in $x - y + z = 3$ we get $3 = 3$, which is always true: the line is **contained** in the plane;
+- in $x - y + z = 0$ we get $3 = 0$, which is never true: they are **parallel**.
+
+</Explica>
+
+<Escena
+  descripcion="A line that goes through a plane and meets it at a single point. The part behind the plane looks fainter."
+  planos={[{ ecuacion: [0, 0, 1, 0], etiqueta: 'π' }]}
+  rectas={[{ punto: [0.5, 1, 0], direccion: [-1, 1.2, 1.8], color: 2, etiqueta: 'r' }]}
+  puntos={[{ en: [0.5, 1, 0], color: 3, etiqueta: 'P' }]}
+/>
+
+<Explica concepto="posicion-de-dos-rectas">
+
+Two lines $P + t\vec{u}$ and $Q + s\vec{v}$. First look at the direction vectors and then at the vector
+$\overrightarrow{PQ}$:
+
+| $\operatorname{rg}(\vec{u}, \vec{v})$ | $\operatorname{rg}(\vec{u}, \vec{v}, \overrightarrow{PQ})$ | The lines |
+|---|---|---|
+| $1$ | $1$ | Coincide |
+| $1$ | $2$ | Are parallel |
+| $2$ | $2$ | Meet at a point |
+| $2$ | $3$ | Are skew |
+
+Being **skew** only happens in space: the lines are not parallel and do not touch either, like a road and
+another one passing over it on a bridge. In the plane this case does not exist.
+
+To find the meeting point, set the coordinates equal, using **different letters** for each line. With
+$(1 + 2t, t, 2 - t)$ and $(2 + s, 1, -1 + 2s)$, the second coordinate gives $t = 1$; the first, $s = 1$; and
+the third holds, $1 = 1$. They meet at $(3, 1, 1)$. If the third did not hold, they would be skew.
+
+</Explica>
+
+## Practice
+
+1. Write in parametric form the line through $(2, 1, 0)$ and $(3, 3, -1)$, and then with two equations.
+2. Find the equation of the plane through $(1, 0, 0)$, $(0, 2, 0)$ and $(0, 0, 3)$.
+3. Are $(1, 1, 1)$, $(2, 1, 0)$, $(0, 2, 1)$ and $(1, 2, 2)$ coplanar?
+4. Where does the line $(t, 1 - t, 2t)$ meet the plane $2x + y - z = 4$?
+5. Study the position of $(1 + t, 2, t)$ and $(s, s, 1 + s)$.

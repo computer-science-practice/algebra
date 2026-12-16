@@ -1,0 +1,11 @@
+nombre: { es: "Ecuación del plano", en: "Equation of a plane" }
+tipo: definicion
+definicion:
+  es: 'En el espacio, una sola ecuación lineal con algún coeficiente distinto de cero es un plano. Con un punto y dos direcciones, se obtiene igualando a cero un determinante.'
+  en: 'In space, a single linear equation with some non-zero coefficient is a plane. Given a point and two directions, it is obtained by setting a determinant equal to zero.'
+formula: '$\begin{vmatrix} x - p_1 & y - p_2 & z - p_3 \\ u_1 & u_2 & u_3 \\ v_1 & v_2 & v_3 \end{vmatrix} = 0$'
+ejemplo:
+  es: 'El plano por $(1, 0, 1)$ con direcciones $(1, 1, 0)$ y $(0, 1, 2)$ es $2x - 2y + z = 3$.'
+  en: 'The plane through $(1, 0, 1)$ with directions $(1, 1, 0)$ and $(0, 1, 2)$ is $2x - 2y + z = 3$.'
+alias: { es: ["ecuación general del plano", "ecuación implícita del plano", "ecuación cartesiana del plano"], en: ["general equation of a plane", "implicit equation of a plane", "Cartesian equation of a plane"] }
+relacionados: [plano-en-parametricas, determinante, posicion-de-planos]

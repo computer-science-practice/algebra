@@ -1,0 +1,10 @@
+nombre: { es: "Posición de recta y plano", en: "Relative position of a line and a plane" }
+tipo: metodo
+definicion:
+  es: 'Se sustituyen las coordenadas de la recta en la ecuación del plano. Si sale un valor de $t$, se cortan en un punto; si sale algo que se cumple siempre, la recta está en el plano; si sale algo imposible, son paralelos.'
+  en: 'Substitute the coordinates of the line in the equation of the plane. If one value of $t$ comes out, they meet at a point; if something always true comes out, the line lies in the plane; if something impossible comes out, they are parallel.'
+ejemplo:
+  es: 'La recta $(1 + 2t, t, 2 - t)$ corta al plano $x + y + z = 5$ en $(3, 1, 1)$, porque $3 + 2t = 5$ da $t = 1$.'
+  en: 'The line $(1 + 2t, t, 2 - t)$ meets the plane $x + y + z = 5$ at $(3, 1, 1)$, because $3 + 2t = 5$ gives $t = 1$.'
+alias: { es: ["recta y plano paralelos", "recta contenida en un plano"], en: ["line and plane parallel", "line contained in a plane"] }
+relacionados: [recta-en-parametricas, ecuacion-del-plano, tipos-de-sistemas]

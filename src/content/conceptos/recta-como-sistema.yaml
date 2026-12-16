@@ -1,0 +1,14 @@
+nombre: { es: "Recta como sistema", en: "Line as a system" }
+tipo: definicion
+definicion:
+  es: 'En el plano, una recta es una ecuación con dos incógnitas. En el espacio hacen falta dos ecuaciones, cada una de un plano: la recta es donde se cortan.'
+  en: 'In the plane, a line is one equation with two unknowns. In space two equations are needed, each of them a plane: the line is where they meet.'
+formula: '$\left\{\begin{aligned} ax + by + cz &= d \\ a''x + b''y + c''z &= d'' \end{aligned}\right.$'
+ejemplo:
+  es: 'La recta $(1 + 2t, t, 2 - t)$ es $\left\{\begin{aligned} x - 2y &= 1 \\ y + z &= 2 \end{aligned}\right.$'
+  en: 'The line $(1 + 2t, t, 2 - t)$ is $\left\{\begin{aligned} x - 2y &= 1 \\ y + z &= 2 \end{aligned}\right.$'
+alias: { es: ["ecuaciones implícitas de la recta", "ecuaciones cartesianas de la recta"], en: ["implicit equations of a line", "Cartesian equations of a line"] }
+relacionados: [recta-en-parametricas, ecuacion-del-plano, sistema-lineal]
+errores:
+  - es: 'Creer que una sola ecuación, como $x + y = 1$, es una recta en el espacio: es un plano.'
+    en: 'Thinking that a single equation, such as $x + y = 1$, is a line in space: it is a plane.'

@@ -19,7 +19,7 @@ A condensed version of each topic, meant for revision.
 4. [Matrices and determinants](tema-4/)
 5. [Rank of a matrix](tema-5/)
 6. [Systems of linear equations](tema-6/)
-7. Lines and planes
+7. [Lines and planes](tema-7/)
 
 ## Vector spaces
 

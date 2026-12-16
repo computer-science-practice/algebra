@@ -19,7 +19,7 @@ A full explanation of each topic of the subject. Topics are published block by b
 4. [Matrices and determinants](tema-4/)
 5. [Rank of a matrix](tema-5/)
 6. [Systems of linear equations](tema-6/)
-7. Lines and planes
+7. [Lines and planes](tema-7/)
 
 ## Vector spaces
 

@@ -1,0 +1,10 @@
+nombre: { es: "Posición de planos", en: "Relative position of planes" }
+tipo: metodo
+definicion:
+  es: 'Es la discusión del sistema que forman sus ecuaciones. Dos planos coinciden, son paralelos o se cortan en una recta. Tres planos se cortan en un punto solo si el rango de los coeficientes es $3$.'
+  en: 'It is the discussion of the system formed by their equations. Two planes coincide, are parallel or meet in a line. Three planes meet at a single point only if the rank of the coefficients is $3$.'
+ejemplo:
+  es: '$x + y + z = 1$ y $2x + 2y + 2z = 5$ son paralelos: los coeficientes son proporcionales y los términos independientes, no.'
+  en: '$x + y + z = 1$ and $2x + 2y + 2z = 5$ are parallel: the coefficients are proportional and the constant terms are not.'
+alias: { es: ["planos paralelos", "planos secantes"], en: ["parallel planes", "intersecting planes"] }
+relacionados: [ecuacion-del-plano, teorema-de-rouche-frobenius, discutir-un-sistema]
