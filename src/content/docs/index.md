@@ -15,10 +15,12 @@ los vectores y las aplicaciones que los transforman.
 - **Conceptos**: una ficha por definición, propiedad o método. Los términos enlazados del texto
   abren una ventanita con la definición, sin salir de la página.
 - **Resumen**: cada tema en una página, para repasar.
+- **Ejercicios**: de nivel fácil, medio y difícil, con pistas y corrección al momento. Unos son de
+  tipo test y en otros escribes tú el resultado: un número, una matriz, una base o la ecuación de un
+  plano. Cada tema tiene además un examen.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
-Los temas se publican uno a uno, por bloques. Si hace tiempo que no operas con fracciones, potencias o
-ecuaciones, empieza por
+Si hace tiempo que no operas con fracciones, potencias o ecuaciones, empieza por
 [Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/).
 
 ## Los temas

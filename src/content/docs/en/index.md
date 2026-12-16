@@ -15,10 +15,12 @@ that transform them.
 - **Concepts**: one card per definition, property or method. Linked terms in the text open a small
   window with the definition, without leaving the page.
 - **Summary**: each topic on one page, for revision.
+- **Exercises**: easy, intermediate and hard, with hints and instant checking. Some are multiple
+  choice and in others you write the result yourself: a number, a matrix, a basis or the equation of a
+  plane. Each topic also has an exam.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
-Topics are published one at a time, block by block. If it has been a while since you worked with
-fractions, powers or equations, start with
+If it has been a while since you worked with fractions, powers or equations, start with
 [Mathematics for Engineering](https://computer-science-practice.github.io/matematicas/en/).
 
 ## The topics
