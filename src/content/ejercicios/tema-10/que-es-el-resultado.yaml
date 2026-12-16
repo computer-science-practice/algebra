@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- producto-escalar
+enunciado:
+  es: ¿Cuál de estas expresiones **no** tiene sentido?
+  en: Which of these expressions does **not** make sense?
+opciones:
+- texto:
+    es: La suma $(\vec{u} \cdot \vec{v}) + \vec{w}$
+    en: The sum $(\vec{u} \cdot \vec{v}) + \vec{w}$
+  correcta: true
+  porque:
+    es: Suma un número y un vector.
+    en: It adds a number and a vector.
+- texto:
+    es: El producto $\vec{u} \cdot (\vec{v} + \vec{w})$
+    en: The product $\vec{u} \cdot (\vec{v} + \vec{w})$
+  porque:
+    es: Es el producto escalar de dos vectores.
+    en: It is the dot product of two vectors.
+- texto:
+    es: El producto $(\vec{u} \cdot \vec{v}) \, \vec{w}$
+    en: The product $(\vec{u} \cdot \vec{v}) \, \vec{w}$
+  porque:
+    es: Es un número por un vector.
+    en: It is a number times a vector.
+- texto:
+    es: La suma $\vec{u} \cdot \vec{v} + \|\vec{w}\|$
+    en: The sum $\vec{u} \cdot \vec{v} + \|\vec{w}\|$
+  porque:
+    es: Suma dos números.
+    en: It adds two numbers.
+pistas:
+- es: Mira en cada una si lo que se junta son números o vectores.
+  en: In each one, check whether numbers or vectors are being combined.
+explicacion:
+  es: El [[producto-escalar|producto escalar]] da un número, y un número no se puede sumar a un vector.
+  en: The [[producto-escalar|dot product]] gives a number, and a number cannot be added to a vector.

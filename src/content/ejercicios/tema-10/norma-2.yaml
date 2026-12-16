@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- norma
+enunciado:
+  es: ¿Cuál es la norma de $(2, 3, 6)$?
+  en: What is the norm of $(2, 3, 6)$?
+respuesta:
+  valor: '7'
+pistas:
+- es: Es la raíz del producto escalar del vector por sí mismo.
+  en: It is the square root of the dot product of the vector with itself.
+explicacion:
+  es: $\sqrt{2^2 + 3^2 + 6^2} = \sqrt{49} = 7$. Es la longitud del vector, su [[norma|norma]].
+  en: $\sqrt{2^2 + 3^2 + 6^2} = \sqrt{49} = 7$. It is the length of the vector, its [[norma|norm]].

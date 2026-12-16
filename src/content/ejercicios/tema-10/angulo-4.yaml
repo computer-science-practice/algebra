@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- angulo-entre-vectores
+enunciado:
+  es: ¿Qué ángulo forman $(2, -1)$ y $(-3, -1)$? En grados o en radianes, entre $0$ y $\pi$.
+  en: What is the angle between $(2, -1)$ and $(-3, -1)$? In degrees or radians, between $0$ and $\pi$.
+respuesta:
+  valor: 3pi/4
+angulo: true
+etiqueta:
+  es: $\theta =$
+  en: $\theta =$
+pistas:
+- es: Calcula el producto escalar y las dos normas.
+  en: Find the dot product and the two norms.
+- es: El coseno es uno de los conocidos.
+  en: The cosine is one of the well-known ones.
+explicacion:
+  es: $\cos \theta = \frac{-5}{\sqrt{5} \sqrt{10}} = -\frac{\sqrt{2}}{2}$, y el [[angulo-entre-vectores|ángulo]]
+    es $\frac{3\pi}{4}$, es decir, $135^\circ$.
+  en: $\cos \theta = \frac{-5}{\sqrt{5} \sqrt{10}} = -\frac{\sqrt{2}}{2}$, and the [[angulo-entre-vectores|angle]]
+    is $\frac{3\pi}{4}$, that is, $135^\circ$.

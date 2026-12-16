@@ -1,0 +1,58 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- proyeccion-ortogonal
+enunciado:
+  es: El vector $\vec{y}$ es el reflejo de $\vec{x}$ en la recta de $\vec{u}$, como si la recta fuera
+    un espejo. Calcula $\vec{y}$.
+  en: The vector $\vec{y}$ is the reflection of $\vec{x}$ in the line of $\vec{u}$, as if the line were
+    a mirror. Find $\vec{y}$.
+figura:
+  grafica:
+    descripcion:
+      es: El vector x llega a (5, 0) y u, a (2, 1). La recta de u está dibujada a trazos.
+      en: The vector x reaches (5, 0) and u, (2, 1). The line of u is dashed.
+    igual: true
+    vectores:
+    - hasta:
+      - 5.0
+      - 0.0
+      color: 1
+      etiqueta: x
+      lado: n
+    - hasta:
+      - 2.0
+      - 1.0
+      color: 2
+      etiqueta: u
+      lado: n
+    x:
+    - -1
+    - 6
+    y:
+    - -1
+    - 5
+    curvas:
+    - f: 0.5*x
+      discontinua: true
+respuesta:
+  punto:
+  - '3'
+  - '4'
+etiqueta:
+  es: $\vec{y} =$
+  en: $\vec{y} =$
+pistas:
+- es: 'Calcula la proyección $\vec{p}$ de $\vec{x}$ sobre $\vec{u}$: está a medio camino entre $\vec{x}$
+    e $\vec{y}$.'
+  en: 'Find the projection $\vec{p}$ of $\vec{x}$ onto $\vec{u}$: it is halfway between $\vec{x}$ and
+    $\vec{y}$.'
+- es: $\vec{y} = 2\vec{p} - \vec{x}$.
+  en: $\vec{y} = 2\vec{p} - \vec{x}$.
+explicacion:
+  es: '$\vec{x} = (5, 0)$ y $\vec{u} = (2, 1)$: la [[proyeccion-ortogonal|proyección]] es $\frac{10}{5}(2,
+    1) = (4, 2)$, y $\vec{y} = 2(4, 2) - (5, 0) = (3, 4)$. Tiene la misma norma que $\vec{x}$, como debe
+    ser.'
+  en: '$\vec{x} = (5, 0)$ and $\vec{u} = (2, 1)$: the [[proyeccion-ortogonal|projection]] is $\frac{10}{5}(2,
+    1) = (4, 2)$, and $\vec{y} = 2(4, 2) - (5, 0) = (3, 4)$. It has the same norm as $\vec{x}$, as it
+    should.'

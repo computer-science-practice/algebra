@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- proyeccion-ortogonal
+enunciado:
+  es: Calcula la proyección ortogonal de $(1, 2, 3)$ sobre $(1, 1, 1)$.
+  en: Find the orthogonal projection of $(1, 2, 3)$ onto $(1, 1, 1)$.
+respuesta:
+  punto:
+  - '2'
+  - '2'
+  - '2'
+pistas:
+- es: Divide el producto escalar de los dos entre el del segundo por sí mismo.
+  en: Divide the dot product of the two by that of the second with itself.
+- es: Ese número multiplica al segundo vector.
+  en: That number multiplies the second vector.
+explicacion:
+  es: '$\frac{6}{3} (1, 1, 1) = (2, 2, 2)$. Se comprueba: $(1, 2, 3) - (2, 2, 2) = (-1, 0, 1)$ es ortogonal
+    a $(1, 1, 1)$, como pide la [[proyeccion-ortogonal|proyección]].'
+  en: '$\frac{6}{3} (1, 1, 1) = (2, 2, 2)$. Check: $(1, 2, 3) - (2, 2, 2) = (-1, 0, 1)$ is orthogonal
+    to $(1, 1, 1)$, as the [[proyeccion-ortogonal|projection]] requires.'

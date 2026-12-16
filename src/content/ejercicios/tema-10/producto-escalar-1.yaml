@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- producto-escalar
+enunciado:
+  es: Calcula $(3, -1) \cdot (2, 5)$.
+  en: Find $(3, -1) \cdot (2, 5)$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Multiplica coordenada a coordenada y suma.
+  en: Multiply coordinate by coordinate and add.
+explicacion:
+  es: $3 \cdot 2 + (-1) \cdot 5 = 1$. El [[producto-escalar|producto escalar]] es un número.
+  en: $3 \cdot 2 + (-1) \cdot 5 = 1$. The [[producto-escalar|dot product]] is a number.

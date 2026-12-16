@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- norma
+enunciado:
+  es: ¿Qué distancia hay entre $P = (1, 0, 2)$ y $Q = (3, 3, -4)$?
+  en: What is the distance between $P = (1, 0, 2)$ and $Q = (3, 3, -4)$?
+respuesta:
+  valor: '7'
+pistas:
+- es: Es la norma del vector que va de un punto al otro.
+  en: It is the norm of the vector from one point to the other.
+explicacion:
+  es: $\overrightarrow{PQ} = (2, 3, -6)$, y su [[norma|norma]] es $\sqrt{49} = 7$.
+  en: $\overrightarrow{PQ} = (2, 3, -6)$, and its [[norma|norm]] is $\sqrt{49} = 7$.

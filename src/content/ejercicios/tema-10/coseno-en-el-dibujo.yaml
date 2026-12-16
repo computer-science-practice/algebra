@@ -1,0 +1,47 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- angulo-entre-vectores
+enunciado:
+  es: Calcula el coseno del ángulo que forman los dos vectores de la figura.
+  en: Find the cosine of the angle between the two vectors in the figure.
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos vectores desde el origen: u llega a (4, 2) y v, a (2, 4).'
+      en: 'Two vectors from the origin: u reaches (4, 2) and v, (2, 4).'
+    igual: true
+    vectores:
+    - hasta:
+      - 4.0
+      - 2.0
+      color: 2
+      etiqueta: u
+      lado: s
+    - hasta:
+      - 2.0
+      - 4.0
+      color: 3
+      etiqueta: v
+      lado: 'no'
+    x:
+    - -1
+    - 5
+    y:
+    - -1
+    - 5
+respuesta:
+  valor: 4/5
+etiqueta:
+  es: $\cos \theta =$
+  en: $\cos \theta =$
+pistas:
+- es: Lee los dos vectores en la cuadrícula.
+  en: Read the two vectors on the grid.
+- es: Divide el producto escalar entre las dos normas.
+  en: Divide the dot product by both norms.
+explicacion:
+  es: '$\vec{u} = (4, 2)$ y $\vec{v} = (2, 4)$: $\cos \theta = \frac{16}{\sqrt{20} \sqrt{20}} = \frac{4}{5}$.
+    Es la fórmula del [[angulo-entre-vectores|ángulo]].'
+  en: '$\vec{u} = (4, 2)$ and $\vec{v} = (2, 4)$: $\cos \theta = \frac{16}{\sqrt{20} \sqrt{20}} = \frac{4}{5}$.
+    It is the formula for the [[angulo-entre-vectores|angle]].'

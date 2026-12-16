@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- proyeccion-ortogonal
+- recta-en-parametricas
+enunciado:
+  es: ¿Qué punto de la recta $(0, 1, 2) + t(2, 1, 2)$ está más cerca de $Q = (3, 4, 0)$?
+  en: Which point of the line $(0, 1, 2) + t(2, 1, 2)$ is closest to $Q = (3, 4, 0)$?
+respuesta:
+  punto:
+  - 10/9
+  - 14/9
+  - 28/9
+pistas:
+- es: Proyecta el vector que va del punto de la recta a $Q$ sobre el vector director.
+  en: Project the vector from the point on the line to $Q$ onto the direction vector.
+- es: El factor de la proyección es el valor de $t$.
+  en: The factor in the projection is the value of $t$.
+explicacion:
+  es: $t = \frac{(3, 3, -2) \cdot (2, 1, 2)}{9} = \frac{5}{9}$, y el punto es $(\frac{10}{9}, \frac{14}{9},
+    \frac{28}{9})$. La distancia hasta $Q$ es $\frac{\sqrt{173}}{3}$. Es la [[proyeccion-ortogonal|proyección]]
+    sobre la recta.
+  en: $t = \frac{(3, 3, -2) \cdot (2, 1, 2)}{9} = \frac{5}{9}$, and the point is $(\frac{10}{9}, \frac{14}{9},
+    \frac{28}{9})$. The distance to $Q$ is $\frac{\sqrt{173}}{3}$. It is the [[proyeccion-ortogonal|projection]]
+    onto the line.

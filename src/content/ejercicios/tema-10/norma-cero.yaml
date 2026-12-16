@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- norma
+enunciado:
+  es: ¿Verdadero o falso? Un vector distinto de cero puede tener norma $0$.
+  en: True or false? A non-zero vector can have norm $0$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: La norma es la raíz de una suma de cuadrados.
+  en: The norm is the square root of a sum of squares.
+explicacion:
+  es: Una suma de cuadrados solo es $0$ si todos lo son, así que el único vector con [[norma|norma]] $0$
+    es $\vec{0}$.
+  en: A sum of squares is only $0$ if all of them are, so the only vector with [[norma|norm]] $0$ is $\vec{0}$.

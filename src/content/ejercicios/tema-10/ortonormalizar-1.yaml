@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- gram-schmidt
+- base-ortonormal
+enunciado:
+  es: Obtén una base **ortonormal** del subespacio generado por $(3, 4)$ y $(1, 2)$.
+  en: Find an **orthonormal** basis of the subspace spanned by $(3, 4)$ and $(1, 2)$.
+respuesta:
+  base:
+  - - 3/5
+    - 4/5
+  - - -4/5
+    - 3/5
+condicion: ortonormal
+pistas:
+- es: 'Primero, que sean ortogonales: Gram-Schmidt.'
+  en: 'First, make them orthogonal: Gram-Schmidt.'
+- es: Después, divide cada uno entre su norma.
+  en: Then divide each one by its norm.
+explicacion:
+  es: Con [[gram-schmidt|Gram-Schmidt]], $\vec{u}_1 = (3, 4)$ y $\vec{u}_2 = (-\frac{8}{25}, \frac{6}{25})$.
+    Al dividirlos entre sus normas quedan $(\frac{3}{5}, \frac{4}{5})$ y $(-\frac{4}{5}, \frac{3}{5})$.
+  en: With [[gram-schmidt|Gram-Schmidt]], $\vec{u}_1 = (3, 4)$ and $\vec{u}_2 = (-\frac{8}{25}, \frac{6}{25})$.
+    Dividing them by their norms gives $(\frac{3}{5}, \frac{4}{5})$ and $(-\frac{4}{5}, \frac{3}{5})$.

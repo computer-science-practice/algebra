@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- norma
+enunciado:
+  es: ¿Cuál es la norma de $(1, -1, 3)$?
+  en: What is the norm of $(1, -1, 3)$?
+respuesta:
+  valor: raiz(11)
+pistas:
+- es: Es la raíz del producto escalar del vector por sí mismo.
+  en: It is the square root of the dot product of the vector with itself.
+explicacion:
+  es: $\sqrt{1^2 + (-1)^2 + 3^2} = \sqrt{11}$. Es la longitud del vector, su [[norma|norma]].
+  en: $\sqrt{1^2 + (-1)^2 + 3^2} = \sqrt{11}$. It is the length of the vector, its [[norma|norm]].

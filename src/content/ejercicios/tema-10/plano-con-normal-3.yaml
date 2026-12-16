@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vector-normal
+- ecuacion-del-plano
+enunciado:
+  es: Escribe la ecuación del plano que pasa por $(1, 5, -1)$ y tiene vector normal $(3, 0, -2)$.
+  en: Write the equation of the plane through $(1, 5, -1)$ with normal vector $(3, 0, -2)$.
+respuesta:
+  ecuaciones:
+  - 3x - 2z = 5
+variables:
+- x
+- y
+- z
+pistas:
+- es: Los coeficientes son los del vector normal.
+  en: The coefficients are those of the normal vector.
+- es: El término independiente sale de que el punto cumpla la ecuación.
+  en: The constant term comes from the point satisfying the equation.
+explicacion:
+  es: 'Con el [[vector-normal|vector normal]], $3x - 2z = d$, y al sustituir el punto, $d = 5$: $3x -
+    2z = 5$.'
+  en: 'With the [[vector-normal|normal vector]], $3x - 2z = d$, and substituting the point, $d = 5$: $3x
+    - 2z = 5$.'

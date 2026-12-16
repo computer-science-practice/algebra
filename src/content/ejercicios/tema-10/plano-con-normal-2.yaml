@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vector-normal
+- ecuacion-del-plano
+enunciado:
+  es: Escribe la ecuación del plano que pasa por $(3, 0, 1)$ y tiene vector normal $(1, -2, 4)$.
+  en: Write the equation of the plane through $(3, 0, 1)$ with normal vector $(1, -2, 4)$.
+respuesta:
+  ecuaciones:
+  - x - 2y + 4z = 7
+variables:
+- x
+- y
+- z
+pistas:
+- es: Los coeficientes son los del vector normal.
+  en: The coefficients are those of the normal vector.
+- es: El término independiente sale de que el punto cumpla la ecuación.
+  en: The constant term comes from the point satisfying the equation.
+explicacion:
+  es: 'Con el [[vector-normal|vector normal]], $x - 2y + 4z = d$, y al sustituir el punto, $d = 7$: $x
+    - 2y + 4z = 7$.'
+  en: 'With the [[vector-normal|normal vector]], $x - 2y + 4z = d$, and substituting the point, $d = 7$:
+    $x - 2y + 4z = 7$.'

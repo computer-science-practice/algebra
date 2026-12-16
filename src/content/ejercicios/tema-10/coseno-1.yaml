@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- angulo-entre-vectores
+enunciado:
+  es: Calcula el coseno del ángulo que forman $(3, 4)$ y $(4, 3)$.
+  en: Find the cosine of the angle between $(3, 4)$ and $(4, 3)$.
+respuesta:
+  valor: 24/25
+etiqueta:
+  es: $\cos \theta =$
+  en: $\cos \theta =$
+pistas:
+- es: Divide el producto escalar entre las dos normas.
+  en: Divide the dot product by both norms.
+- es: Las normas son $5$ y $5$.
+  en: The norms are $5$ and $5$.
+explicacion:
+  es: $\cos \theta = \frac{24}{5 \cdot 5} = \frac{24}{25}$, por la fórmula del [[angulo-entre-vectores|ángulo]].
+  en: $\cos \theta = \frac{24}{5 \cdot 5} = \frac{24}{25}$, by the formula for the [[angulo-entre-vectores|angle]].

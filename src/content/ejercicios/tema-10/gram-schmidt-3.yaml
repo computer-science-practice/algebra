@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- gram-schmidt
+enunciado:
+  es: Obtén una base **ortogonal** del subespacio generado por $(1, 0, 1)$ y $(2, 1, 0)$.
+  en: Find an **orthogonal** basis of the subspace spanned by $(1, 0, 1)$ and $(2, 1, 0)$.
+respuesta:
+  base:
+  - - '1'
+    - '0'
+    - '1'
+  - - '1'
+    - '1'
+    - '-1'
+condicion: ortogonal
+pistas:
+- es: Deja el primero como está.
+  en: Leave the first one as it is.
+- es: Al segundo, réstale su proyección sobre el primero.
+  en: From the second, subtract its projection onto the first.
+explicacion:
+  es: $\vec{u}_1 = (1, 0, 1)$ y $\vec{u}_2 = (2, 1, 0) - \frac{2}{2}(1, 0, 1) = (1, 1, -1)$, por [[gram-schmidt|Gram-Schmidt]].
+    Vale cualquier otra base ortogonal del mismo subespacio.
+  en: $\vec{u}_1 = (1, 0, 1)$ and $\vec{u}_2 = (2, 1, 0) - \frac{2}{2}(1, 0, 1) = (1, 1, -1)$, by [[gram-schmidt|Gram-Schmidt]].
+    Any other orthogonal basis of the same subspace is also right.

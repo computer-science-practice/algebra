@@ -1,0 +1,44 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- proyeccion-ortogonal
+enunciado:
+  es: ¿Cuál es la proyección ortogonal de $\vec{x}$ sobre $\vec{u}$?
+  en: What is the orthogonal projection of $\vec{x}$ onto $\vec{u}$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos vectores desde el origen: x llega a (3, 1) y u, a (3, 3).'
+      en: 'Two vectors from the origin: x reaches (3, 1) and u, (3, 3).'
+    igual: true
+    vectores:
+    - hasta:
+      - 3.0
+      - 1.0
+      color: 1
+      etiqueta: x
+      lado: e
+    - hasta:
+      - 3.0
+      - 3.0
+      color: 2
+      etiqueta: u
+      lado: 'no'
+    x:
+    - -3
+    - 5
+    y:
+    - -1
+    - 4
+respuesta:
+  punto:
+  - '2'
+  - '2'
+pistas:
+- es: Baja en perpendicular desde la punta de $\vec{x}$ hasta la recta de $\vec{u}$, o usa la fórmula.
+  en: Drop a perpendicular from the tip of $\vec{x}$ to the line of $\vec{u}$, or use the formula.
+explicacion:
+  es: '$\vec{x} = (3, 1)$ y $\vec{u} = (3, 3)$: la [[proyeccion-ortogonal|proyección]] es $\frac{12}{18}(3,
+    3) = (2, 2)$.'
+  en: '$\vec{x} = (3, 1)$ and $\vec{u} = (3, 3)$: the [[proyeccion-ortogonal|projection]] is $\frac{12}{18}(3,
+    3) = (2, 2)$.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- base-ortonormal
+enunciado:
+  es: ¿Cuál de estas es una base ortonormal de $\mathbb{R}^2$?
+  en: Which of these is an orthonormal basis of $\mathbb{R}^2$?
+opciones:
+- texto:
+    es: La base $\{(1, 1), (1, -1)\}$
+    en: The basis $\{(1, 1), (1, -1)\}$
+  porque:
+    es: Son ortogonales, pero de norma $\sqrt{2}$.
+    en: They are orthogonal, but have norm $\sqrt{2}$.
+- texto:
+    es: La base $\left\{\left(\frac{4}{5}, \frac{3}{5}\right), \left(\frac{3}{5}, \frac{4}{5}\right)\right\}$
+    en: The basis $\left\{\left(\frac{4}{5}, \frac{3}{5}\right), \left(\frac{3}{5}, \frac{4}{5}\right)\right\}$
+  porque:
+    es: Tienen norma $1$, pero no son ortogonales.
+    en: They have norm $1$, but are not orthogonal.
+- texto:
+    es: La base $\left\{\left(\frac{4}{5}, \frac{3}{5}\right), \left(-\frac{3}{5}, \frac{4}{5}\right)\right\}$
+    en: The basis $\left\{\left(\frac{4}{5}, \frac{3}{5}\right), \left(-\frac{3}{5}, \frac{4}{5}\right)\right\}$
+  correcta: true
+  porque:
+    es: Son ortogonales y de norma $1$.
+    en: They are orthogonal and have norm $1$.
+- texto:
+    es: La base $\{(4, 3), (-3, 4)\}$
+    en: The basis $\{(4, 3), (-3, 4)\}$
+  porque:
+    es: Son ortogonales, pero de norma $5$.
+    en: They are orthogonal, but have norm $5$.
+pistas:
+- es: 'Comprueba dos cosas: el producto escalar y las normas.'
+  en: 'Check two things: the dot product and the norms.'
+explicacion:
+  es: En una [[base-ortonormal|base ortonormal]] los vectores son ortogonales dos a dos y todos tienen
+    norma $1$.
+  en: In an [[base-ortonormal|orthonormal basis]] the vectors are orthogonal to each other and all have
+    norm $1$.

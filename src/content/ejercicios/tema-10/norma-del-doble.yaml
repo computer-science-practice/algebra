@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- norma
+enunciado:
+  es: $\|\vec{u}\| = 5$. ¿Cuál es la norma de $-2\vec{u}$?
+  en: $\|\vec{u}\| = 5$. What is the norm of $-2\vec{u}$?
+opciones:
+- texto:
+    es: Es $-10$
+    en: It is $-10$
+  porque:
+    es: Una longitud no puede ser negativa.
+    en: A length cannot be negative.
+- texto:
+    es: Es $3$
+    en: It is $3$
+  porque:
+    es: El número multiplica, no se suma.
+    en: The number multiplies, it is not added.
+- texto:
+    es: Es $10$
+    en: It is $10$
+  correcta: true
+  porque:
+    es: $|-2| \cdot 5$.
+    en: $|-2| \cdot 5$.
+- texto:
+    es: Es $20$
+    en: It is $20$
+  porque:
+    es: Ese factor, $4$, es el de la norma al cuadrado.
+    en: That factor, $4$, is the one for the norm squared.
+pistas:
+- es: Al multiplicar un vector por un número, ¿qué le pasa a su longitud?
+  en: When a vector is multiplied by a number, what happens to its length?
+explicacion:
+  es: '$\|k\vec{u}\| = |k| \, \|\vec{u}\|$: la [[norma|norma]] usa el valor absoluto.'
+  en: '$\|k\vec{u}\| = |k| \, \|\vec{u}\|$: the [[norma|norm]] uses the absolute value.'

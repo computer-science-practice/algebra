@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- vector-normal
+- norma
+enunciado:
+  es: ¿A qué distancia está $Q = (4, 1, 6)$ del plano $2x - y + 2z = 10$?
+  en: How far is $Q = (4, 1, 6)$ from the plane $2x - y + 2z = 10$?
+respuesta:
+  valor: '3'
+pistas:
+- es: El camino más corto va en la dirección del vector normal.
+  en: The shortest path goes in the direction of the normal vector.
+- es: Corta la recta $(4, 1, 6) + t(2, -1, 2)$ con el plano.
+  en: Find where the line $(4, 1, 6) + t(2, -1, 2)$ meets the plane.
+explicacion:
+  es: La recta que sale de $Q$ con el [[vector-normal|vector normal]] corta al plano con $t = -1$, en
+    $(2, 2, 4)$. La distancia es $|t| \, \|\vec{n}\| = 1 \cdot 3 = 3$.
+  en: The line from $Q$ with the [[vector-normal|normal vector]] meets the plane at $t = -1$, at $(2,
+    2, 4)$. The distance is $|t| \, \|\vec{n}\| = 1 \cdot 3 = 3$.

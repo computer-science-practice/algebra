@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- matriz-ortogonal
+enunciado:
+  es: $Q = \frac{1}{13} \begin{pmatrix} 5 & -12 \\ 12 & 5 \end{pmatrix}$ es ortogonal. ¿Cuál es su inversa?
+  en: $Q = \frac{1}{13} \begin{pmatrix} 5 & -12 \\ 12 & 5 \end{pmatrix}$ is orthogonal. What is its inverse?
+opciones:
+- texto:
+    es: La matriz $\frac{1}{13} \begin{pmatrix} 5 & -12 \\ 12 & 5 \end{pmatrix}$
+    en: The matrix $\frac{1}{13} \begin{pmatrix} 5 & -12 \\ 12 & 5 \end{pmatrix}$
+  porque:
+    es: Es la propia $Q$.
+    en: That is $Q$ itself.
+- texto:
+    es: La matriz $\frac{1}{13} \begin{pmatrix} -5 & 12 \\ -12 & -5 \end{pmatrix}$
+    en: The matrix $\frac{1}{13} \begin{pmatrix} -5 & 12 \\ -12 & -5 \end{pmatrix}$
+  porque:
+    es: Es $-Q$.
+    en: That is $-Q$.
+- texto:
+    es: La matriz $13 \begin{pmatrix} 5 & 12 \\ -12 & 5 \end{pmatrix}$
+    en: The matrix $13 \begin{pmatrix} 5 & 12 \\ -12 & 5 \end{pmatrix}$
+  porque:
+    es: Trasponer no cambia el $\frac{1}{13}$.
+    en: Transposing does not change the $\frac{1}{13}$.
+- texto:
+    es: La matriz $\frac{1}{13} \begin{pmatrix} 5 & 12 \\ -12 & 5 \end{pmatrix}$
+    en: The matrix $\frac{1}{13} \begin{pmatrix} 5 & 12 \\ -12 & 5 \end{pmatrix}$
+  correcta: true
+  porque:
+    es: Es la traspuesta.
+    en: It is the transpose.
+pistas:
+- es: No hay que calcular nada.
+  en: There is nothing to calculate.
+explicacion:
+  es: 'En una [[matriz-ortogonal|matriz ortogonal]], $Q^{-1} = Q^T$: basta con cambiar filas por columnas.'
+  en: 'In an [[matriz-ortogonal|orthogonal matrix]], $Q^{-1} = Q^T$: just swap rows and columns.'

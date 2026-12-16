@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- angulo-entre-vectores
+enunciado:
+  es: ¿Qué ángulo forman $(3, 1)$ y $(1, 2)$? En grados o en radianes, entre $0$ y $\pi$.
+  en: What is the angle between $(3, 1)$ and $(1, 2)$? In degrees or radians, between $0$ and $\pi$.
+respuesta:
+  valor: pi/4
+angulo: true
+etiqueta:
+  es: $\theta =$
+  en: $\theta =$
+pistas:
+- es: Calcula el producto escalar y las dos normas.
+  en: Find the dot product and the two norms.
+- es: El coseno es uno de los conocidos.
+  en: The cosine is one of the well-known ones.
+explicacion:
+  es: $\cos \theta = \frac{5}{\sqrt{10} \sqrt{5}} = \frac{\sqrt{2}}{2}$, y el [[angulo-entre-vectores|ángulo]]
+    es $\frac{\pi}{4}$, es decir, $45^\circ$.
+  en: $\cos \theta = \frac{5}{\sqrt{10} \sqrt{5}} = \frac{\sqrt{2}}{2}$, and the [[angulo-entre-vectores|angle]]
+    is $\frac{\pi}{4}$, that is, $45^\circ$.

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- angulo-entre-vectores
+enunciado:
+  es: ¿Qué ángulo forman $(1, 1, 0)$ y $(-1, 0, -1)$? En grados o en radianes, entre $0$ y $\pi$.
+  en: What is the angle between $(1, 1, 0)$ and $(-1, 0, -1)$? In degrees or radians, between $0$ and
+    $\pi$.
+respuesta:
+  valor: 2pi/3
+angulo: true
+etiqueta:
+  es: $\theta =$
+  en: $\theta =$
+pistas:
+- es: Calcula el producto escalar y las dos normas.
+  en: Find the dot product and the two norms.
+- es: El coseno es uno de los conocidos.
+  en: The cosine is one of the well-known ones.
+explicacion:
+  es: $\cos \theta = \frac{-1}{\sqrt{2} \sqrt{2}} = -\frac{1}{2}$, y el [[angulo-entre-vectores|ángulo]]
+    es $\frac{2\pi}{3}$, es decir, $120^\circ$.
+  en: $\cos \theta = \frac{-1}{\sqrt{2} \sqrt{2}} = -\frac{1}{2}$, and the [[angulo-entre-vectores|angle]]
+    is $\frac{2\pi}{3}$, that is, $120^\circ$.

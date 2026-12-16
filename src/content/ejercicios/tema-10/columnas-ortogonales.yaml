@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- matriz-ortogonal
+enunciado:
+  es: ¿Verdadero o falso? La matriz $\begin{pmatrix} 1 & 2 \\ 2 & -1 \end{pmatrix}$ es ortogonal, porque
+    sus columnas son ortogonales.
+  en: True or false? The matrix $\begin{pmatrix} 1 & 2 \\ 2 & -1 \end{pmatrix}$ is orthogonal, because
+    its columns are orthogonal.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Calcula la norma de las columnas.
+  en: Work out the norm of the columns.
+explicacion:
+  es: Las columnas son ortogonales, pero tienen norma $\sqrt{5}$. Para que sea una [[matriz-ortogonal|matriz
+    ortogonal]] hay que dividirla entre $\sqrt{5}$.
+  en: The columns are orthogonal, but have norm $\sqrt{5}$. To be an [[matriz-ortogonal|orthogonal matrix]]
+    it must be divided by $\sqrt{5}$.

@@ -1,0 +1,45 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- norma
+enunciado:
+  es: ¿Cuánto mide el segmento $AB$ de la figura?
+  en: How long is the segment $AB$ in the figure?
+figura:
+  grafica:
+    descripcion:
+      es: Segmento que une los puntos A = (-2, -1) y B = (2, 2).
+      en: Segment joining the points A = (-2, -1) and B = (2, 2).
+    igual: true
+    x:
+    - -4
+    - 4
+    y:
+    - -3
+    - 4
+    segmentos:
+    - desde:
+      - -2
+      - -1
+      hasta:
+      - 2
+      - 2
+    puntos:
+    - x: -2
+      y: -1
+      etiqueta: A
+      lado: so
+    - x: 2
+      y: 2
+      etiqueta: B
+      lado: ne
+respuesta:
+  valor: '5'
+pistas:
+- es: Lee los dos puntos en la cuadrícula.
+  en: Read the two points on the grid.
+- es: Es la norma de $\overrightarrow{AB}$.
+  en: It is the norm of $\overrightarrow{AB}$.
+explicacion:
+  es: $\overrightarrow{AB} = (2, 2) - (-2, -1) = (4, 3)$, y su [[norma|norma]] es $\sqrt{16 + 9} = 5$.
+  en: $\overrightarrow{AB} = (2, 2) - (-2, -1) = (4, 3)$, and its [[norma|norm]] is $\sqrt{16 + 9} = 5$.

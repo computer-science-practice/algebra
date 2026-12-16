@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vectores-ortogonales
+- sistema-homogeneo
+enunciado:
+  es: Encuentra un vector, distinto de cero, ortogonal a $(1, 2, -1)$ y a $(0, 1, 1)$.
+  en: Find a non-zero vector orthogonal to both $(1, 2, -1)$ and $(0, 1, 1)$.
+respuesta:
+  base:
+  - - '3'
+    - '-1'
+    - '1'
+pistas:
+- es: Llámalo $(x, y, z)$ y escribe los dos productos escalares.
+  en: Call it $(x, y, z)$ and write the two dot products.
+- es: Es un sistema homogéneo con una incógnita libre.
+  en: It is a homogeneous system with one free unknown.
+explicacion:
+  es: El sistema es $\left\{\begin{aligned} x + 2y - z &= 0 \\ y + z &= 0 \end{aligned}\right.$, y sus
+    soluciones son los múltiplos de $(3, -1, 1)$. Son [[vectores-ortogonales|ortogonales]] a los dos.
+  en: The system is $\left\{\begin{aligned} x + 2y - z &= 0 \\ y + z &= 0 \end{aligned}\right.$, and its
+    solutions are the multiples of $(3, -1, 1)$. They are [[vectores-ortogonales|orthogonal]] to both.

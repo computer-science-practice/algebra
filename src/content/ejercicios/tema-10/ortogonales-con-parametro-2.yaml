@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- vectores-ortogonales
+enunciado:
+  es: ¿Para qué valor de $k$ son ortogonales $(1, k, 2)$ y $(4, 2, -1)$?
+  en: For which value of $k$ are $(1, k, 2)$ and $(4, 2, -1)$ orthogonal?
+respuesta:
+  valor: '-1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: El producto escalar tiene que ser $0$.
+  en: The dot product must be $0$.
+explicacion:
+  es: El producto escalar da $2k + 2 = 0$, así que $k = -1$. Entonces son [[vectores-ortogonales|ortogonales]].
+  en: The dot product gives $2k + 2 = 0$, so $k = -1$. Then they are [[vectores-ortogonales|orthogonal]].

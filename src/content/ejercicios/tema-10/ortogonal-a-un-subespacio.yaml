@@ -1,0 +1,32 @@
+tipo: test
+dificultad: media
+conceptos:
+- vectores-ortogonales
+- subespacio-generado
+enunciado:
+  es: ¿Verdadero o falso? Si $\vec{n}$ es ortogonal a $\vec{u}$ y a $\vec{v}$, también lo es a $3\vec{u}
+    - 2\vec{v}$.
+  en: True or false? If $\vec{n}$ is orthogonal to $\vec{u}$ and to $\vec{v}$, it is also orthogonal to
+    $3\vec{u} - 2\vec{v}$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Multiplica $\vec{n}$ por la combinación.
+  en: Multiply $\vec{n}$ by the combination.
+explicacion:
+  es: $\vec{n} \cdot (3\vec{u} - 2\vec{v}) = 3 \cdot 0 - 2 \cdot 0 = 0$. Por eso, para ser [[vectores-ortogonales|ortogonal]]
+    a un subespacio basta con serlo a una base.
+  en: $\vec{n} \cdot (3\vec{u} - 2\vec{v}) = 3 \cdot 0 - 2 \cdot 0 = 0$. That is why, to be [[vectores-ortogonales|orthogonal]]
+    to a subspace, it is enough to be orthogonal to a basis.

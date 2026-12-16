@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- producto-escalar
+enunciado:
+  es: Calcula $(1, 4, -2) \cdot (3, 1, 2)$.
+  en: Find $(1, 4, -2) \cdot (3, 1, 2)$.
+respuesta:
+  valor: '3'
+pistas:
+- es: Multiplica coordenada a coordenada y suma.
+  en: Multiply coordinate by coordinate and add.
+explicacion:
+  es: $1 \cdot 3 + 4 \cdot 1 + (-2) \cdot 2 = 3$. El [[producto-escalar|producto escalar]] es un número.
+  en: $1 \cdot 3 + 4 \cdot 1 + (-2) \cdot 2 = 3$. The [[producto-escalar|dot product]] is a number.

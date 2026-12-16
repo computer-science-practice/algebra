@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- angulo-entre-vectores
+enunciado:
+  es: $\vec{u} \cdot \vec{v} = -3$. ¿Qué se sabe del ángulo que forman?
+  en: $\vec{u} \cdot \vec{v} = -3$. What is known about the angle between them?
+opciones:
+- texto:
+    es: Es recto
+    en: It is a right angle
+  porque:
+    es: Entonces el producto sería $0$.
+    en: Then the product would be $0$.
+- texto:
+    es: Nada, faltan las normas
+    en: Nothing, the norms are missing
+  porque:
+    es: 'Las normas son positivas: no cambian el signo.'
+    en: 'Norms are positive: they do not change the sign.'
+- texto:
+    es: Es menor que el recto
+    en: It is smaller than a right angle
+  porque:
+    es: Entonces el producto sería positivo.
+    en: Then the product would be positive.
+- texto:
+    es: Es mayor que el recto
+    en: It is larger than a right angle
+  correcta: true
+  porque:
+    es: Su coseno es negativo.
+    en: Its cosine is negative.
+pistas:
+- es: El signo del producto es el del coseno.
+  en: The sign of the product is that of the cosine.
+explicacion:
+  es: '$\vec{u} \cdot \vec{v} = \|\vec{u}\| \, \|\vec{v}\| \cos \theta$, y las normas son positivas: el
+    [[angulo-entre-vectores|ángulo]] tiene coseno negativo.'
+  en: '$\vec{u} \cdot \vec{v} = \|\vec{u}\| \, \|\vec{v}\| \cos \theta$, and the norms are positive: the
+    [[angulo-entre-vectores|angle]] has a negative cosine.'

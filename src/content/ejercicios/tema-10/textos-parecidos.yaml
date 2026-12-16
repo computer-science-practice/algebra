@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- angulo-entre-vectores
+enunciado:
+  es: Un buscador representa cada texto con un vector que cuenta sus palabras. ¿Por qué compara los textos
+    con el coseno y no con el producto escalar?
+  en: A search engine represents each text with a vector that counts its words. Why does it compare texts
+    with the cosine and not with the dot product?
+opciones:
+- texto:
+    es: Para que no influya lo largo que sea cada texto
+    en: So that the length of each text has no effect
+  correcta: true
+  porque:
+    es: Al dividir entre las normas solo cuenta la dirección.
+    en: Dividing by the norms, only the direction counts.
+- texto:
+    es: Porque el coseno se calcula con menos operaciones
+    en: Because the cosine takes fewer operations
+  porque:
+    es: Necesita el producto y, además, las normas.
+    en: It needs the product and the norms as well.
+- texto:
+    es: Porque el producto escalar es un vector
+    en: Because the dot product is a vector
+  porque:
+    es: Es un número.
+    en: It is a number.
+- texto:
+    es: Porque el producto escalar puede ser negativo
+    en: Because the dot product can be negative
+  porque:
+    es: Con palabras contadas nunca lo es.
+    en: With word counts it never is.
+pistas:
+- es: Un texto repetido dos veces, ¿qué vector tiene?
+  en: What vector does a text repeated twice have?
+explicacion:
+  es: 'Un texto y el mismo texto repetido dan $\vec{u}$ y $2\vec{u}$: el producto escalar con otro se
+    dobla, pero el [[angulo-entre-vectores|ángulo]] no cambia.'
+  en: 'A text and the same text repeated give $\vec{u}$ and $2\vec{u}$: the dot product with another one
+    doubles, but the [[angulo-entre-vectores|angle]] does not change.'

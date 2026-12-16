@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- norma
+enunciado:
+  es: ¿Qué distancia hay entre $P = (1, 2)$ y $Q = (4, 6)$?
+  en: What is the distance between $P = (1, 2)$ and $Q = (4, 6)$?
+respuesta:
+  valor: '5'
+pistas:
+- es: Es la norma del vector que va de un punto al otro.
+  en: It is the norm of the vector from one point to the other.
+explicacion:
+  es: $\overrightarrow{PQ} = (3, 4)$, y su [[norma|norma]] es $\sqrt{25} = 5$.
+  en: $\overrightarrow{PQ} = (3, 4)$, and its [[norma|norm]] is $\sqrt{25} = 5$.

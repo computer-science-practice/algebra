@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- angulo-entre-vectores
+enunciado:
+  es: Calcula el coseno del ángulo que forman $(2, 1, 2)$ y $(3, 0, 4)$.
+  en: Find the cosine of the angle between $(2, 1, 2)$ and $(3, 0, 4)$.
+respuesta:
+  valor: 14/15
+etiqueta:
+  es: $\cos \theta =$
+  en: $\cos \theta =$
+pistas:
+- es: Divide el producto escalar entre las dos normas.
+  en: Divide the dot product by both norms.
+- es: Las normas son $3$ y $5$.
+  en: The norms are $3$ and $5$.
+explicacion:
+  es: $\cos \theta = \frac{14}{3 \cdot 5} = \frac{14}{15}$, por la fórmula del [[angulo-entre-vectores|ángulo]].
+  en: $\cos \theta = \frac{14}{3 \cdot 5} = \frac{14}{15}$, by the formula for the [[angulo-entre-vectores|angle]].

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- norma
+- vectores-ortogonales
+enunciado:
+  es: $\vec{u} + \vec{v}$ y $\vec{u} - \vec{v}$ son ortogonales. ¿Qué se sabe de $\vec{u}$ y $\vec{v}$?
+  en: $\vec{u} + \vec{v}$ and $\vec{u} - \vec{v}$ are orthogonal. What is known about $\vec{u}$ and $\vec{v}$?
+opciones:
+- texto:
+    es: Que los dos son unitarios
+    en: They are both unit vectors
+  porque:
+    es: Su longitud puede ser cualquiera, la misma en los dos.
+    en: Their length can be anything, the same for both.
+- texto:
+    es: Que tienen la misma norma
+    en: They have the same norm
+  correcta: true
+  porque:
+    es: Al multiplicar queda $\|\vec{u}\|^2 - \|\vec{v}\|^2 = 0$.
+    en: Multiplying leaves $\|\vec{u}\|^2 - \|\vec{v}\|^2 = 0$.
+- texto:
+    es: Que son ortogonales
+    en: They are orthogonal
+  porque:
+    es: 'Los términos con $\vec{u} \cdot \vec{v}$ se van: no dicen nada.'
+    en: 'The terms with $\vec{u} \cdot \vec{v}$ cancel: they say nothing.'
+- texto:
+    es: Que son iguales
+    en: They are equal
+  porque:
+    es: Basta con que midan lo mismo.
+    en: It is enough for them to have the same length.
+pistas:
+- es: Desarrolla $(\vec{u} + \vec{v}) \cdot (\vec{u} - \vec{v})$.
+  en: Expand $(\vec{u} + \vec{v}) \cdot (\vec{u} - \vec{v})$.
+explicacion:
+  es: El producto es $\|\vec{u}\|^2 - \|\vec{v}\|^2$, y vale $0$ justo cuando las [[norma|normas]] son
+    iguales. Por eso las diagonales de un rombo son perpendiculares.
+  en: The product is $\|\vec{u}\|^2 - \|\vec{v}\|^2$, which is $0$ exactly when the [[norma|norms]] are
+    equal. That is why the diagonals of a rhombus are perpendicular.

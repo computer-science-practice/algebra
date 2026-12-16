@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- vector-normal
+enunciado:
+  es: Escribe un vector normal del plano $4x - y + 2z = 7$.
+  en: Write a normal vector of the plane $4x - y + 2z = 7$.
+respuesta:
+  base:
+  - - '4'
+    - '-1'
+    - '2'
+pistas:
+- es: Se lee en la ecuación.
+  en: It can be read in the equation.
+explicacion:
+  es: 'Son los coeficientes: $(4, -1, 2)$, o cualquier múltiplo suyo distinto de cero. Es el [[vector-normal|vector
+    normal]].'
+  en: 'They are the coefficients: $(4, -1, 2)$, or any non-zero multiple. It is the [[vector-normal|normal
+    vector]].'

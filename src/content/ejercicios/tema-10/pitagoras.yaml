@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- norma
+- vectores-ortogonales
+enunciado:
+  es: Si $\vec{u}$ y $\vec{v}$ son ortogonales, ¿cuánto vale $\|\vec{u} + \vec{v}\|^2$?
+  en: If $\vec{u}$ and $\vec{v}$ are orthogonal, what is $\|\vec{u} + \vec{v}\|^2$?
+opciones:
+- texto:
+    es: Vale $\|\vec{u}\|^2 - \|\vec{v}\|^2$
+    en: It is $\|\vec{u}\|^2 - \|\vec{v}\|^2$
+  porque:
+    es: 'Es una suma: al desarrollar, los dos cuadrados van con $+$.'
+    en: 'It is a sum: when expanding, both squares have a $+$.'
+- texto:
+    es: Vale $(\|\vec{u}\| + \|\vec{v}\|)^2$
+    en: It is $(\|\vec{u}\| + \|\vec{v}\|)^2$
+  porque:
+    es: Eso pasa si apuntan hacia el mismo lado.
+    en: That happens when they point the same way.
+- texto:
+    es: Vale $0$
+    en: It is $0$
+  porque:
+    es: Es cero el producto escalar, no la suma.
+    en: The dot product is zero, not the sum.
+- texto:
+    es: Vale $\|\vec{u}\|^2 + \|\vec{v}\|^2$
+    en: It is $\|\vec{u}\|^2 + \|\vec{v}\|^2$
+  correcta: true
+  porque:
+    es: El término $2 \, \vec{u} \cdot \vec{v}$ es cero.
+    en: The term $2 \, \vec{u} \cdot \vec{v}$ is zero.
+pistas:
+- es: Desarrolla $(\vec{u} + \vec{v}) \cdot (\vec{u} + \vec{v})$.
+  en: Expand $(\vec{u} + \vec{v}) \cdot (\vec{u} + \vec{v})$.
+explicacion:
+  es: Sale $\|\vec{u}\|^2 + 2 \, \vec{u} \cdot \vec{v} + \|\vec{v}\|^2$, y el término del medio es cero.
+    Es el teorema de Pitágoras, escrito con la [[norma|norma]].
+  en: We get $\|\vec{u}\|^2 + 2 \, \vec{u} \cdot \vec{v} + \|\vec{v}\|^2$, and the middle term is zero.
+    It is Pythagoras' theorem, written with the [[norma|norm]].

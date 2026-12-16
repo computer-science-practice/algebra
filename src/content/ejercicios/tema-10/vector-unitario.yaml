@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- norma
+enunciado:
+  es: Escribe el vector unitario que apunta hacia el mismo lado que $(3, 0, -4)$.
+  en: Write the unit vector that points the same way as $(3, 0, -4)$.
+respuesta:
+  punto:
+  - 3/5
+  - '0'
+  - -4/5
+pistas:
+- es: Calcula la norma.
+  en: Find the norm.
+- es: Divide el vector entre ella.
+  en: Divide the vector by it.
+explicacion:
+  es: La [[norma|norma]] es $5$, así que es $\frac{1}{5}(3, 0, -4)$.
+  en: The [[norma|norm]] is $5$, so it is $\frac{1}{5}(3, 0, -4)$.

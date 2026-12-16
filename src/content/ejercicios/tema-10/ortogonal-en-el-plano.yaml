@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vectores-ortogonales
+enunciado:
+  es: ¿Cuál de estos vectores es ortogonal a $(5, 2)$?
+  en: Which of these vectors is orthogonal to $(5, 2)$?
+opciones:
+- texto:
+    es: El vector $(5, -2)$
+    en: The vector $(5, -2)$
+  porque:
+    es: $25 - 4 = 21$.
+    en: $25 - 4 = 21$.
+- texto:
+    es: El vector $(2, 5)$
+    en: The vector $(2, 5)$
+  porque:
+    es: $10 + 10 = 20$.
+    en: $10 + 10 = 20$.
+- texto:
+    es: El vector $(-5, -2)$
+    en: The vector $(-5, -2)$
+  porque:
+    es: 'Es el opuesto: está en la misma recta.'
+    en: 'It is the opposite one: it lies on the same line.'
+- texto:
+    es: El vector $(-2, 5)$
+    en: The vector $(-2, 5)$
+  correcta: true
+  porque:
+    es: $-10 + 10 = 0$.
+    en: $-10 + 10 = 0$.
+pistas:
+- es: Cambia de sitio las coordenadas y cambia un signo.
+  en: Swap the coordinates and change one sign.
+explicacion:
+  es: '$(a, b) \cdot (-b, a) = -ab + ab = 0$: así se obtiene siempre un vector [[vectores-ortogonales|ortogonal]]
+    en el plano.'
+  en: '$(a, b) \cdot (-b, a) = -ab + ab = 0$: this always gives an [[vectores-ortogonales|orthogonal]]
+    vector in the plane.'

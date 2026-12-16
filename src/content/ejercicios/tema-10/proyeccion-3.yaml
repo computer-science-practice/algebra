@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- proyeccion-ortogonal
+enunciado:
+  es: Calcula la proyección ortogonal de $(4, 0, 1)$ sobre $(2, -1, 1)$.
+  en: Find the orthogonal projection of $(4, 0, 1)$ onto $(2, -1, 1)$.
+respuesta:
+  punto:
+  - '3'
+  - -3/2
+  - 3/2
+pistas:
+- es: Divide el producto escalar de los dos entre el del segundo por sí mismo.
+  en: Divide the dot product of the two by that of the second with itself.
+- es: Ese número multiplica al segundo vector.
+  en: That number multiplies the second vector.
+explicacion:
+  es: '$\frac{9}{6} (2, -1, 1) = (3, -\frac{3}{2}, \frac{3}{2})$. Se comprueba: $(4, 0, 1) - (3, -\frac{3}{2},
+    \frac{3}{2}) = (1, \frac{3}{2}, -\frac{1}{2})$ es ortogonal a $(2, -1, 1)$, como pide la [[proyeccion-ortogonal|proyección]].'
+  en: '$\frac{9}{6} (2, -1, 1) = (3, -\frac{3}{2}, \frac{3}{2})$. Check: $(4, 0, 1) - (3, -\frac{3}{2},
+    \frac{3}{2}) = (1, \frac{3}{2}, -\frac{1}{2})$ is orthogonal to $(2, -1, 1)$, as the [[proyeccion-ortogonal|projection]]
+    requires.'

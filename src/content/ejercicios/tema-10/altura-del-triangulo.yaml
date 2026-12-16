@@ -1,0 +1,60 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- proyeccion-ortogonal
+- vectores-ortogonales
+enunciado:
+  es: En el triángulo de la figura, la altura que sale de $C$ llega al lado $AB$ en un punto $H$. ¿Qué
+    punto es?
+  en: In the triangle in the figure, the altitude from $C$ meets side $AB$ at a point $H$. Which point
+    is it?
+figura:
+  grafica:
+    descripcion:
+      es: Triángulo de vértices A = (-2, -1), B = (4, 1) y C = (1, 4).
+      en: Triangle with vertices A = (-2, -1), B = (4, 1) and C = (1, 4).
+    igual: true
+    x:
+    - -4
+    - 6
+    y:
+    - -3
+    - 6
+    poligonos:
+    - vertices:
+      - - -2.0
+        - -1.0
+      - - 4.0
+        - 1.0
+      - - 1.0
+        - 4.0
+    puntos:
+    - x: -2.0
+      y: -1.0
+      etiqueta: A
+      lado: s
+    - x: 4.0
+      y: 1.0
+      etiqueta: B
+      lado: e
+    - x: 1.0
+      y: 4.0
+      etiqueta: C
+      lado: n
+respuesta:
+  punto:
+  - 11/5
+  - 2/5
+etiqueta:
+  es: $H =$
+  en: $H =$
+pistas:
+- es: $H$ es $A$ más la proyección de $\overrightarrow{AC}$ sobre $\overrightarrow{AB}$.
+  en: $H$ is $A$ plus the projection of $\overrightarrow{AC}$ onto $\overrightarrow{AB}$.
+- es: $\overrightarrow{AB} = (6, 2)$ y $\overrightarrow{AC} = (3, 5)$.
+  en: $\overrightarrow{AB} = (6, 2)$ and $\overrightarrow{AC} = (3, 5)$.
+explicacion:
+  es: La [[proyeccion-ortogonal|proyección]] es $\frac{7}{10}(6, 2) = (\frac{21}{5}, \frac{7}{5})$, y
+    $H = (-2, -1) + (\frac{21}{5}, \frac{7}{5}) = (\frac{11}{5}, \frac{2}{5})$.
+  en: The [[proyeccion-ortogonal|projection]] is $\frac{7}{10}(6, 2) = (\frac{21}{5}, \frac{7}{5})$, and
+    $H = (-2, -1) + (\frac{21}{5}, \frac{7}{5}) = (\frac{11}{5}, \frac{2}{5})$.

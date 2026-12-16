@@ -1,0 +1,58 @@
+tipo: test
+dificultad: media
+conceptos:
+- vectores-ortogonales
+enunciado:
+  es: Los vectores de la figura, $\vec{u}$ y $\vec{v}$, ¿son ortogonales?
+  en: Are the vectors in the figure, $\vec{u}$ and $\vec{v}$, orthogonal?
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos vectores desde el origen: u llega a (1, 3) y v, a (-3, 1).'
+      en: 'Two vectors from the origin: u reaches (1, 3) and v, (-3, 1).'
+    igual: true
+    vectores:
+    - hasta:
+      - 1.0
+      - 3.0
+      color: 2
+      etiqueta: u
+      lado: e
+    - hasta:
+      - -3.0
+      - 1.0
+      color: 3
+      etiqueta: v
+      lado: n
+    x:
+    - -4
+    - 4
+    y:
+    - -1
+    - 4
+opciones:
+- texto:
+    es: Sí, lo son
+    en: Yes, they are
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: No, forman menos de $90°$
+    en: No, the angle is less than $90°$
+  porque:
+    es: Para eso, el producto escalar tendría que ser positivo.
+    en: For that, the dot product would have to be positive.
+- texto:
+    es: No, forman más de $90°$
+    en: No, the angle is more than $90°$
+  porque:
+    es: Para eso, el producto escalar tendría que ser negativo.
+    en: For that, the dot product would have to be negative.
+pistas:
+- es: Lee las coordenadas y multiplica.
+  en: Read the coordinates and multiply.
+explicacion:
+  es: '$(1, 3) \cdot (-3, 1) = -3 + 3 = 0$: son [[vectores-ortogonales|ortogonales]].'
+  en: '$(1, 3) \cdot (-3, 1) = -3 + 3 = 0$: they are [[vectores-ortogonales|orthogonal]].'

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- base-ortonormal
+- coordenadas
+enunciado:
+  es: $\left\{\frac{1}{5}(3, 4), \frac{1}{5}(-4, 3)\right\}$ es una base ortonormal. ¿Qué coordenadas
+    tiene en ella $(5, 5)$?
+  en: $\left\{\frac{1}{5}(3, 4), \frac{1}{5}(-4, 3)\right\}$ is an orthonormal basis. What are the coordinates
+    of $(5, 5)$ in it?
+respuesta:
+  punto:
+  - '7'
+  - '-1'
+pistas:
+- es: No hace falta ningún sistema.
+  en: No system is needed.
+- es: Cada coordenada es el producto escalar por un vector de la base.
+  en: Each coordinate is the dot product with a vector of the basis.
+explicacion:
+  es: 'Los productos escalares de $(5, 5)$ por los vectores de la base son $7$, $-1$: en una [[base-ortonormal|base
+    ortonormal]], son las coordenadas.'
+  en: 'The dot products of $(5, 5)$ with the vectors of the basis are $7$, $-1$: in an [[base-ortonormal|orthonormal
+    basis]], they are the coordinates.'

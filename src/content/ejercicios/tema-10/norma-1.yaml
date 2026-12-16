@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- norma
+enunciado:
+  es: ¿Cuál es la norma de $(3, -4)$?
+  en: What is the norm of $(3, -4)$?
+respuesta:
+  valor: '5'
+pistas:
+- es: Es la raíz del producto escalar del vector por sí mismo.
+  en: It is the square root of the dot product of the vector with itself.
+explicacion:
+  es: $\sqrt{3^2 + (-4)^2} = \sqrt{25} = 5$. Es la longitud del vector, su [[norma|norma]].
+  en: $\sqrt{3^2 + (-4)^2} = \sqrt{25} = 5$. It is the length of the vector, its [[norma|norm]].

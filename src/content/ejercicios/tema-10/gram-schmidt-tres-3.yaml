@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- gram-schmidt
+enunciado:
+  es: Aplica Gram-Schmidt a $\{(1, 1, 1), (1, 2, 0), (3, 0, 0)\}$ y obtén una base **ortogonal** de $\mathbb{R}^3$.
+    Escribe el tercer vector, que es único salvo un múltiplo.
+  en: Apply Gram-Schmidt to $\{(1, 1, 1), (1, 2, 0), (3, 0, 0)\}$ to get an **orthogonal** basis of $\mathbb{R}^3$.
+    Write the third vector, which is unique up to a multiple.
+respuesta:
+  base:
+  - - '2'
+    - '-1'
+    - '-1'
+pistas:
+- es: Calcula primero $\vec{u}_2$.
+  en: Find $\vec{u}_2$ first.
+- es: A $\vec{v}_3$ réstale sus proyecciones sobre $\vec{u}_1$ y sobre $\vec{u}_2$.
+  en: From $\vec{v}_3$ subtract its projections onto $\vec{u}_1$ and $\vec{u}_2$.
+explicacion:
+  es: $\vec{u}_1 = (1, 1, 1)$, $\vec{u}_2 = (0, 1, -1)$ y $\vec{u}_3 = (2, -1, -1)$. Se comprueba que
+    son ortogonales dos a dos, como da siempre [[gram-schmidt|Gram-Schmidt]].
+  en: $\vec{u}_1 = (1, 1, 1)$, $\vec{u}_2 = (0, 1, -1)$ and $\vec{u}_3 = (2, -1, -1)$. Check that they
+    are orthogonal to each other, as [[gram-schmidt|Gram-Schmidt]] always gives.

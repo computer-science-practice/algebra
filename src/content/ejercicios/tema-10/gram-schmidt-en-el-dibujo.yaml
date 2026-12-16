@@ -1,0 +1,48 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- gram-schmidt
+enunciado:
+  es: Aplica Gram-Schmidt a los vectores de la figura, empezando por $\vec{v}_1$. ¿Qué vector sale en
+    lugar de $\vec{v}_2$?
+  en: Apply Gram-Schmidt to the vectors in the figure, starting with $\vec{v}_1$. Which vector replaces
+    $\vec{v}_2$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos vectores desde el origen: v₁ llega a (2, 1) y v₂, a (0, 5).'
+      en: 'Two vectors from the origin: v₁ reaches (2, 1) and v₂, (0, 5).'
+    igual: true
+    vectores:
+    - hasta:
+      - 2.0
+      - 1.0
+      color: 2
+      etiqueta: v₁
+      lado: e
+    - hasta:
+      - 0.0
+      - 5.0
+      color: 3
+      etiqueta: v₂
+      lado: e
+    x:
+    - -3
+    - 4
+    y:
+    - -1
+    - 6
+respuesta:
+  base:
+  - - '-2'
+    - '4'
+pistas:
+- es: Lee los dos vectores.
+  en: Read the two vectors.
+- es: A $\vec{v}_2$ réstale su proyección sobre $\vec{v}_1$.
+  en: From $\vec{v}_2$ subtract its projection onto $\vec{v}_1$.
+explicacion:
+  es: $(0, 5) - \frac{5}{5}(2, 1) = (-2, 4)$, que es ortogonal a $(2, 1)$. Es lo que hace [[gram-schmidt|Gram-Schmidt]];
+    también sirve un múltiplo suyo.
+  en: $(0, 5) - \frac{5}{5}(2, 1) = (-2, 4)$, which is orthogonal to $(2, 1)$. That is what [[gram-schmidt|Gram-Schmidt]]
+    does; a multiple of it also works.
