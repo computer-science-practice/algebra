@@ -1,0 +1,14 @@
+nombre: { es: "Girar o escalar alrededor de un punto", en: "Rotating or scaling about a point" }
+tipo: metodo
+definicion:
+  es: 'Para usar como centro un punto $P$ que no es el origen: se traslada $P$ al origen, se aplica la transformación y se deshace la traslación.'
+  en: 'To use as centre a point $P$ that is not the origin: translate $P$ to the origin, apply the transformation and undo the translation.'
+formula: '$M = T_P \, A \, T_{-P}$'
+ejemplo:
+  es: 'El giro de $90°$ alrededor de $(3, 1)$ lleva $(5, 1)$ a $(3, 3)$.'
+  en: 'The $90°$ rotation about $(3, 1)$ takes $(5, 1)$ to $(3, 3)$.'
+alias: { es: ["centro de rotación", "punto fijo", "girar sobre su centro"], en: ["centre of rotation", "fixed point", "rotate about its centre"] }
+relacionados: [rotacion, escalado, traslacion, componer-transformaciones]
+errores:
+  - es: 'Trasladar primero $P$ en lugar de $-P$.'
+    en: 'Translating first by $P$ instead of $-P$.'

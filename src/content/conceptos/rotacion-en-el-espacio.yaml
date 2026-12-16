@@ -1,0 +1,14 @@
+nombre: { es: "Rotaciones en el espacio", en: "Rotations in space" }
+tipo: regla
+definicion:
+  es: 'Un giro alrededor de un eje de coordenadas deja igual esa coordenada y gira las otras dos como en el plano.'
+  en: 'A rotation about a coordinate axis leaves that coordinate unchanged and rotates the other two as in the plane.'
+formula: '$R_z(\theta) = \begin{pmatrix} \cos \theta & -\operatorname{sen} \theta & 0 \\ \operatorname{sen} \theta & \cos \theta & 0 \\ 0 & 0 & 1 \end{pmatrix}$'
+ejemplo:
+  es: 'El giro de $90°$ alrededor del eje $Z$ lleva $(1, 0, 5)$ a $(0, 1, 5)$.'
+  en: 'The $90°$ rotation about the $Z$ axis takes $(1, 0, 5)$ to $(0, 1, 5)$.'
+alias: { es: ["giro en 3D", "eje de rotación", "rotación alrededor de un eje"], en: ["3D rotation", "axis of rotation", "rotation about an axis"] }
+relacionados: [rotacion, componer-transformaciones, matriz-ortogonal]
+errores:
+  - es: 'Copiar los signos en el giro alrededor del eje $Y$: ahí el seno negativo va abajo a la izquierda.'
+    en: 'Copying the signs in the rotation about the $Y$ axis: there the negative sine goes at the bottom left.'

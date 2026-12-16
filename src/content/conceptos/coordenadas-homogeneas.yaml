@@ -1,0 +1,14 @@
+nombre: { es: "Coordenadas homogéneas", en: "Homogeneous coordinates" }
+tipo: definicion
+definicion:
+  es: 'Se añade una coordenada más a cada punto, igual a $1$, para que las traslaciones también sean productos de matrices. Los vectores, que no se trasladan, llevan un $0$.'
+  en: 'One more coordinate, equal to $1$, is added to each point so that translations are matrix products too. Vectors, which are not translated, carry a $0$.'
+formula: '$\begin{pmatrix} a & b & d_x \\ c & d & d_y \\ 0 & 0 & 1 \end{pmatrix} \begin{pmatrix} x \\ y \\ 1 \end{pmatrix}$'
+ejemplo:
+  es: '$(4, -2)$ se escribe $(4, -2, 1)$ si es un punto y $(4, -2, 0)$ si es un vector.'
+  en: '$(4, -2)$ is written $(4, -2, 1)$ if it is a point and $(4, -2, 0)$ if it is a vector.'
+alias: { es: ["transformación afín", "matriz afín", "matriz homogénea"], en: ["affine transformation", "affine matrix", "homogeneous matrix"] }
+relacionados: [traslacion, componer-transformaciones, transformacion-respecto-de-un-punto]
+errores:
+  - es: 'Poner el vector de la traslación en la última fila en lugar de en la última columna.'
+    en: 'Putting the translation vector in the last row instead of the last column.'

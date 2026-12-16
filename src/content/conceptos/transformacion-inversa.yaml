@@ -1,0 +1,14 @@
+nombre: { es: "Deshacer una transformación", en: "Undoing a transformation" }
+tipo: regla
+definicion:
+  es: 'La inversa gira el ángulo contrario, traslada el vector opuesto o escala con los factores inversos. Para deshacer una cadena se invierte cada paso y también el orden.'
+  en: 'The inverse rotates by the opposite angle, translates by the opposite vector or scales by the inverse factors. To undo a chain, invert each step and also the order.'
+formula: '$(M_2 M_1)^{-1} = M_1^{-1} M_2^{-1}$'
+ejemplo:
+  es: 'Para deshacer "girar $30°$ y trasladar $(1, 2)$" se traslada $(-1, -2)$ y luego se gira $-30°$.'
+  en: 'To undo "rotate by $30°$ and translate by $(1, 2)$", translate by $(-1, -2)$ and then rotate by $-30°$.'
+alias: { es: ["inversa de una rotación", "inversa de una traslación"], en: ["inverse of a rotation", "inverse of a translation"] }
+relacionados: [matriz-inversa, componer-transformaciones, rotacion]
+errores:
+  - es: 'Invertir cada paso sin cambiar el orden.'
+    en: 'Inverting each step without changing the order.'

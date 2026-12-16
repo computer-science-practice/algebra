@@ -1,0 +1,14 @@
+nombre: { es: "Escalado", en: "Scaling" }
+tipo: definicion
+definicion:
+  es: 'Multiplica cada coordenada por un factor: agranda, encoge o deforma la figura desde el origen. Si los factores son iguales, es uniforme y conserva la forma.'
+  en: 'It multiplies each coordinate by a factor: it enlarges, shrinks or distorts the shape from the origin. If the factors are equal, it is uniform and keeps the shape.'
+formula: '$\begin{pmatrix} s_x & 0 \\ 0 & s_y \end{pmatrix}$'
+ejemplo:
+  es: 'Con $\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}$, $(1, 4)$ pasa a $(2, 12)$.'
+  en: 'With $\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}$, $(1, 4)$ goes to $(2, 12)$.'
+alias: { es: ["cambio de escala", "ampliar", "homotecia"], en: ["scale", "resizing", "homothety"] }
+relacionados: [rotacion, transformacion-inversa, area-y-orientacion]
+errores:
+  - es: 'Esperar que la figura crezca sin moverse: si no está en el origen, también se aleja de él.'
+    en: 'Expecting the shape to grow without moving: if it is not at the origin, it also moves away from it.'

@@ -1,0 +1,220 @@
+---
+title: 'Topic 13. Geometric transformations'
+description: How to scale, rotate, reflect and slant a shape with matrices, what homogeneous coordinates are and how to rotate about any point.
+sidebar:
+  label: '13. Geometric transformations'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+import Escena from '@computer-science-practice/toolkit/components/Escena.astro';
+
+Each frame of a video game applies the same calculations thousands of times: moving, rotating and scaling
+points. All of them are matrix products, and chaining them means multiplying. This topic brings together
+what we have learnt about matrices, bases and linear maps.
+
+Points are written as columns, on the right of the matrix, and the $Y$ axis points up. On many screens it
+points down, and then rotations look reversed.
+
+## Linear transformations of the plane
+
+As in any [[matriz-de-una-aplicacion|linear map]], the columns of the matrix say where $(1, 0)$ and $(0, 1)$
+go. With that, each matrix can be worked out without memorising it.
+
+<Explica concepto="escalado">
+
+**Scaling.** It multiplies each coordinate by a factor. With the same factor in both, the shape is
+preserved:
+
+$$
+\begin{pmatrix} s_x & 0 \\ 0 & s_y \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} s_x \, x \\ s_y \, y \end{pmatrix}.
+$$
+
+</Explica>
+
+<Explica concepto="rotacion">
+
+**Rotation.** It turns by an angle $\theta$ about the origin; if it is positive, anticlockwise. $(1, 0)$
+goes to $(\cos \theta, \operatorname{sen} \theta)$, and $(0, 1)$, which is $90°$ further on, to
+$(-\operatorname{sen} \theta, \cos \theta)$:
+
+$$
+R(\theta) = \begin{pmatrix} \cos \theta & -\operatorname{sen} \theta \\ \operatorname{sen} \theta & \cos \theta \end{pmatrix}, \qquad R(90°) = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}.
+$$
+
+It is an [[matriz-ortogonal|orthogonal matrix]]: it changes neither lengths nor angles. Rotating is also
+multiplying by a complex number of modulus $1$, as we saw with the [[producto-en-forma-polar|polar form]].
+
+</Explica>
+
+<Grafica
+  descripcion="An L-shaped figure at the origin, dashed, and the same figure rotated 90 degrees anticlockwise."
+  x={[-4, 4]} y={[-1, 4]} igual
+  poligonos={[{ vertices: [[0, 0], [2, 0], [2, 1], [1, 1], [1, 3], [0, 3]], color: 3, discontinuo: true }, { vertices: [[0, 0], [0, 2], [-1, 2], [-1, 1], [-3, 1], [-3, 0]], color: 1 }]}
+  angulos={[{ desde: 0, hasta: 90, radio: 3.4, color: 2, etiqueta: '90°' }]}
+/>
+
+<Explica concepto="reflexion">
+
+**Reflection.** It is the mirror image, with a line through the origin as the mirror. The most common ones
+are
+
+| Mirror | Matrix | $(x, y)$ goes to |
+|---|---|---|
+| $X$ axis | $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ | $(x, -y)$ |
+| $Y$ axis | $\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}$ | $(-x, y)$ |
+| Line $y = x$ | $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ | $(y, x)$ |
+
+If the mirror makes an angle $\alpha$ with the $X$ axis, the matrix is
+$\begin{pmatrix} \cos 2\alpha & \operatorname{sen} 2\alpha \\ \operatorname{sen} 2\alpha & -\cos 2\alpha \end{pmatrix}$.
+With $\alpha = 45°$ we get the one for $y = x$.
+
+</Explica>
+
+<Explica concepto="cizallamiento">
+
+**Shear.** It slants the shape, like italic letters. With $\begin{pmatrix} 1 & k \\ 0 & 1 \end{pmatrix}$,
+$(x, y)$ goes to $(x + ky, y)$: the higher a point is, the more it moves horizontally. With $k$ at the
+bottom, $\begin{pmatrix} 1 & 0 \\ k & 1 \end{pmatrix}$, it slants vertically.
+
+</Explica>
+
+<Explica concepto="area-y-orientacion">
+
+The [[determinante|determinant]] sums up what happens to the shape. Its absolute value is the number the
+**area** is multiplied by, and its sign, the **orientation**: if it is negative, the shape looks as if seen
+in a mirror.
+
+| Transformation | Determinant |
+|---|---|
+| Scaling | $s_x s_y$ |
+| Rotation | $1$ |
+| Reflection | $-1$ |
+| Shear | $1$ |
+
+</Explica>
+
+## Translating
+
+<Explica concepto="traslacion">
+
+Moving a shape is adding a vector: $(x, y)$ goes to $(x + d_x, y + d_y)$. It looks like the simplest one,
+but it is **not a linear map**, because the origin does not stay where it was. No $2 \times 2$ matrix does
+it.
+
+</Explica>
+
+<Explica concepto="coordenadas-homogeneas">
+
+The trick is to add a coordinate. In **homogeneous coordinates**, the point $(x, y)$ is written $(x, y, 1)$,
+and the translation becomes a product:
+
+$$
+\begin{pmatrix} 1 & 0 & d_x \\ 0 & 1 & d_y \\ 0 & 0 & 1 \end{pmatrix} \begin{pmatrix} x \\ y \\ 1 \end{pmatrix} = \begin{pmatrix} x + d_x \\ y + d_y \\ 1 \end{pmatrix}.
+$$
+
+Linear transformations are written as before, with their matrix at the top left and zeros in the last
+column, except for the $1$ in the corner. In a homogeneous matrix everything can be read at a glance:
+
+$$
+\left(\begin{array}{cc|c} a & b & d_x \\ c & d & d_y \\ \hline 0 & 0 & 1 \end{array}\right).
+$$
+
+The $2 \times 2$ block is the linear part, and the last column, where the origin goes. A **vector** (a
+direction, a velocity) does not change when translated, so it is written with a $0$: $(x, y, 0)$.
+
+</Explica>
+
+## Chaining
+
+<Explica concepto="componer-transformaciones">
+
+Now all the transformations are $3 \times 3$ matrices, and applying them in a row means multiplying them, as
+in any [[composicion-de-aplicaciones|composition]]. The first one goes on the **right**. The order matters:
+
+- Translate by $(3, 0)$ and then rotate by $90°$: $(1, 0) \to (4, 0) \to (0, 4)$.
+- Rotate by $90°$ and then translate by $(3, 0)$: $(1, 0) \to (0, 1) \to (3, 1)$.
+
+The advantage is that the product is computed **once**. After that, each of the thousands of points of the
+shape needs a single product, however long the chain is.
+
+</Explica>
+
+<Explica concepto="transformacion-inversa">
+
+To undo a transformation use the [[matriz-inversa|inverse]], which almost never has to be calculated: rotate
+by $-\theta$, translate by $-\vec{d}$, scale by $\frac{1}{s_x}$ and $\frac{1}{s_y}$. A reflection is undone
+by repeating it. If there are several, they are undone in the **opposite** order, as when taking off shoes
+and socks: $(M_2 M_1)^{-1} = M_1^{-1} M_2^{-1}$.
+
+</Explica>
+
+## About a point
+
+<Explica concepto="transformacion-respecto-de-un-punto">
+
+The matrices above rotate and scale from the **origin**. To use another centre $P$, do it in three steps:
+take $P$ to the origin, transform and go back. From right to left:
+
+$$
+M = T_P \, A \, T_{-P}.
+$$
+
+**Example.** The $90°$ rotation about $P = (3, 1)$:
+
+$$
+\begin{pmatrix} 1 & 0 & 3 \\ 0 & 1 & 1 \\ 0 & 0 & 1 \end{pmatrix} \begin{pmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 & -3 \\ 0 & 1 & -1 \\ 0 & 0 & 1 \end{pmatrix} = \begin{pmatrix} 0 & -1 & 4 \\ 1 & 0 & -2 \\ 0 & 0 & 1 \end{pmatrix}.
+$$
+
+The best check is that $P$ does not move: $(3, 1) \to (4 - 1, 3 - 2) = (3, 1)$. And $(5, 1)$, which is $2$
+to the right of $P$, ends up $2$ above it: $(3, 3)$.
+
+</Explica>
+
+<Grafica
+  descripcion="A dashed triangle with vertices P = (3, 1), (5, 1) and (5, 2), and the same triangle rotated 90 degrees about P, with vertices (3, 1), (3, 3) and (2, 3)."
+  x={[-1, 6]} y={[-1, 4]} igual
+  poligonos={[{ vertices: [[3, 1], [5, 1], [5, 2]], color: 3, discontinuo: true }, { vertices: [[3, 1], [3, 3], [2, 3]], color: 1 }]}
+  angulos={[{ centro: [3, 1], desde: 0, hasta: 90, radio: 1, color: 2 }]}
+  puntos={[{ x: 3, y: 1, etiqueta: 'P', lado: 'so' }]}
+/>
+
+## In space
+
+<Explica concepto="rotacion-en-el-espacio">
+
+In three dimensions everything works in the same way, with $3 \times 3$ matrices, or $4 \times 4$ in
+homogeneous coordinates. What changes are the rotations, which are made about an **axis**. The coordinate of
+that axis does not change, and the other two rotate as in the plane:
+
+$$
+R_x = \begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos \theta & -\operatorname{sen} \theta \\ 0 & \operatorname{sen} \theta & \cos \theta \end{pmatrix}, \quad R_y = \begin{pmatrix} \cos \theta & 0 & \operatorname{sen} \theta \\ 0 & 1 & 0 \\ -\operatorname{sen} \theta & 0 & \cos \theta \end{pmatrix}, \quad R_z = \begin{pmatrix} \cos \theta & -\operatorname{sen} \theta & 0 \\ \operatorname{sen} \theta & \cos \theta & 0 \\ 0 & 0 & 1 \end{pmatrix}.
+$$
+
+In $R_y$ the signs look swapped, but they follow the same rule: a $90°$ rotation takes $X$ to $Y$, $Y$ to
+$Z$ and $Z$ to $X$, depending on the axis. The positive angle is the one seen turning anticlockwise when the
+axis points towards the viewer.
+
+In the plane, two rotations about the origin can be swapped. In space, if the axes are different, in general
+they **cannot**.
+
+</Explica>
+
+<Escena
+  descripcion="The vector v = (2, 0, 1) and its image after a 90-degree rotation about the Z axis, w = (0, 2, 1): both are at the same height."
+  planos={[{ ecuacion: [0, 0, 1, 1], color: 1 }]}
+  vectores={[{ hasta: [2, 0, 1], color: 2, etiqueta: 'v' }, { hasta: [0, 2, 1], color: 3, etiqueta: 'w' }]}
+/>
+
+The vector $\vec{v} = (2, 0, 1)$ turns by $90°$ about the $Z$ axis and ends up at $\vec{w} = (0, 2, 1)$, in
+the same horizontal plane.
+
+## Practice
+
+1. Where does $(2, -1)$ go when rotated by $180°$ about the origin? And when reflected in the line $y = x$?
+2. Write the matrix that scales by $3$ horizontally and then rotates by $90°$.
+3. A triangle has area $4$. What is its area after applying $\begin{pmatrix} 2 & 1 \\ 1 & -1 \end{pmatrix}$?
+   Does its orientation change?
+4. Write in homogeneous coordinates the scaling by a factor of $2$ with centre $(1, 4)$.
+5. Where does $(1, 2, 3)$ go when rotated by $90°$ about the $X$ axis?

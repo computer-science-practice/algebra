@@ -1,0 +1,14 @@
+nombre: { es: "Traslación", en: "Translation" }
+tipo: definicion
+definicion:
+  es: 'Mueve todos los puntos lo mismo, sumándoles un vector fijo. No es una aplicación lineal, porque mueve el origen.'
+  en: 'It moves every point by the same amount, adding a fixed vector. It is not a linear map, because it moves the origin.'
+formula: '$\vec{x} \mapsto \vec{x} + \vec{d}$, $\begin{pmatrix} 1 & 0 & d_x \\ 0 & 1 & d_y \\ 0 & 0 & 1 \end{pmatrix}$'
+ejemplo:
+  es: 'La traslación de vector $(2, -1)$ lleva $(3, 3)$ a $(5, 2)$.'
+  en: 'The translation by the vector $(2, -1)$ takes $(3, 3)$ to $(5, 2)$.'
+alias: { es: ["desplazamiento", "desplazar", "mover"], en: ["shift", "displacement", "move"] }
+relacionados: [coordenadas-homogeneas, aplicacion-lineal]
+errores:
+  - es: 'Buscarle una matriz $2 \times 2$: no la tiene.'
+    en: 'Looking for a $2 \times 2$ matrix: it has none.'

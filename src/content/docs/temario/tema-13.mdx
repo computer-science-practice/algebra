@@ -1,0 +1,221 @@
+---
+title: 'Tema 13. Transformaciones geométricas'
+description: Cómo escalar, girar, reflejar e inclinar una figura con matrices, qué son las coordenadas homogéneas y cómo girar alrededor de cualquier punto.
+sidebar:
+  label: '13. Transformaciones geométricas'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+import Escena from '@computer-science-practice/toolkit/components/Escena.astro';
+
+Cada fotograma de un videojuego aplica miles de veces las mismas cuentas: mover, girar y escalar puntos.
+Todas son productos de matrices, y encadenarlas es multiplicar. Este tema reúne lo aprendido sobre matrices,
+bases y aplicaciones lineales.
+
+Los puntos se escriben en columna, a la derecha de la matriz, y el eje $Y$ apunta hacia arriba. En muchas
+pantallas apunta hacia abajo, y entonces los giros se ven al revés.
+
+## Transformaciones lineales del plano
+
+Como en cualquier [[matriz-de-una-aplicacion|aplicación lineal]], las columnas de la matriz dicen adónde van
+$(1, 0)$ y $(0, 1)$. Con eso se puede deducir cada matriz sin memorizarla.
+
+<Explica concepto="escalado">
+
+**Escalado.** Multiplica cada coordenada por un factor. Con el mismo factor en las dos, la figura conserva
+la forma:
+
+$$
+\begin{pmatrix} s_x & 0 \\ 0 & s_y \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} s_x \, x \\ s_y \, y \end{pmatrix}.
+$$
+
+</Explica>
+
+<Explica concepto="rotacion">
+
+**Rotación.** Gira un ángulo $\theta$ alrededor del origen; si es positivo, en sentido contrario a las
+agujas del reloj. $(1, 0)$ va a $(\cos \theta, \operatorname{sen} \theta)$, y $(0, 1)$, que está $90°$ más
+adelante, a $(-\operatorname{sen} \theta, \cos \theta)$:
+
+$$
+R(\theta) = \begin{pmatrix} \cos \theta & -\operatorname{sen} \theta \\ \operatorname{sen} \theta & \cos \theta \end{pmatrix}, \qquad R(90°) = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}.
+$$
+
+Es una [[matriz-ortogonal|matriz ortogonal]]: no cambia ni longitudes ni ángulos. Girar es también
+multiplicar por un número complejo de módulo $1$, como se vio con la
+[[producto-en-forma-polar|forma polar]].
+
+</Explica>
+
+<Grafica
+  descripcion="Una figura en forma de L apoyada en el origen, a trazos, y la misma figura girada 90 grados en sentido contrario a las agujas del reloj."
+  x={[-4, 4]} y={[-1, 4]} igual
+  poligonos={[{ vertices: [[0, 0], [2, 0], [2, 1], [1, 1], [1, 3], [0, 3]], color: 3, discontinuo: true }, { vertices: [[0, 0], [0, 2], [-1, 2], [-1, 1], [-3, 1], [-3, 0]], color: 1 }]}
+  angulos={[{ desde: 0, hasta: 90, radio: 3.4, color: 2, etiqueta: '90°' }]}
+/>
+
+<Explica concepto="reflexion">
+
+**Reflexión.** Es la imagen en un espejo, una recta que pasa por el origen. Las más usadas son
+
+| Espejo | Matriz | $(x, y)$ va a |
+|---|---|---|
+| Eje $X$ | $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ | $(x, -y)$ |
+| Eje $Y$ | $\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}$ | $(-x, y)$ |
+| Recta $y = x$ | $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ | $(y, x)$ |
+
+Si el espejo forma un ángulo $\alpha$ con el eje $X$, la matriz es
+$\begin{pmatrix} \cos 2\alpha & \operatorname{sen} 2\alpha \\ \operatorname{sen} 2\alpha & -\cos 2\alpha \end{pmatrix}$.
+Con $\alpha = 45°$ sale la de $y = x$.
+
+</Explica>
+
+<Explica concepto="cizallamiento">
+
+**Cizallamiento.** Inclina la figura, como la letra cursiva. Con
+$\begin{pmatrix} 1 & k \\ 0 & 1 \end{pmatrix}$, $(x, y)$ va a $(x + ky, y)$: cuanto más arriba está un
+punto, más se mueve en horizontal. Con la $k$ abajo, $\begin{pmatrix} 1 & 0 \\ k & 1 \end{pmatrix}$, se
+inclina en vertical.
+
+</Explica>
+
+<Explica concepto="area-y-orientacion">
+
+El [[determinante|determinante]] resume lo que le pasa a la figura. Su valor absoluto es el número por el
+que se multiplica el **área**, y su signo, la **orientación**: si es negativo, la figura queda como vista en
+un espejo.
+
+| Transformación | Determinante |
+|---|---|
+| Escalado | $s_x s_y$ |
+| Rotación | $1$ |
+| Reflexión | $-1$ |
+| Cizallamiento | $1$ |
+
+</Explica>
+
+## Trasladar
+
+<Explica concepto="traslacion">
+
+Mover una figura es sumar un vector: $(x, y)$ va a $(x + d_x, y + d_y)$. Parece lo más sencillo, pero **no
+es una aplicación lineal**, porque el origen no se queda en su sitio. No hay ninguna matriz $2 \times 2$ que
+lo haga.
+
+</Explica>
+
+<Explica concepto="coordenadas-homogeneas">
+
+El truco es añadir una coordenada. En **coordenadas homogéneas**, el punto $(x, y)$ se escribe $(x, y, 1)$,
+y la traslación ya es un producto:
+
+$$
+\begin{pmatrix} 1 & 0 & d_x \\ 0 & 1 & d_y \\ 0 & 0 & 1 \end{pmatrix} \begin{pmatrix} x \\ y \\ 1 \end{pmatrix} = \begin{pmatrix} x + d_x \\ y + d_y \\ 1 \end{pmatrix}.
+$$
+
+Las transformaciones lineales se escriben igual que antes, con su matriz arriba a la izquierda y ceros en la
+última columna, menos el $1$ de la esquina. En una matriz homogénea se lee todo de un vistazo:
+
+$$
+\left(\begin{array}{cc|c} a & b & d_x \\ c & d & d_y \\ \hline 0 & 0 & 1 \end{array}\right).
+$$
+
+El bloque $2 \times 2$ es la parte lineal, y la última columna, adónde va el origen. Un **vector** (una
+dirección, una velocidad) no cambia al trasladarlo, y por eso se escribe con un $0$: $(x, y, 0)$.
+
+</Explica>
+
+## Encadenar
+
+<Explica concepto="componer-transformaciones">
+
+Ahora todas las transformaciones son matrices $3 \times 3$, y aplicarlas seguidas es multiplicarlas, como en
+cualquier [[composicion-de-aplicaciones|composición]]. La primera va a la **derecha**. El orden importa:
+
+- Trasladar $(3, 0)$ y después girar $90°$: $(1, 0) \to (4, 0) \to (0, 4)$.
+- Girar $90°$ y después trasladar $(3, 0)$: $(1, 0) \to (0, 1) \to (3, 1)$.
+
+La ventaja es que el producto se calcula **una vez**. Después, cada uno de los miles de puntos de la figura
+necesita un solo producto, por larga que sea la cadena.
+
+</Explica>
+
+<Explica concepto="transformacion-inversa">
+
+Para deshacer una transformación se usa la [[matriz-inversa|inversa]], que casi nunca hay que calcular:
+girar $-\theta$, trasladar $-\vec{d}$, escalar con $\frac{1}{s_x}$ y $\frac{1}{s_y}$. Una reflexión se
+deshace repitiéndola. Si hay varias, se deshacen en el orden **contrario**, como al quitarse los zapatos y
+los calcetines: $(M_2 M_1)^{-1} = M_1^{-1} M_2^{-1}$.
+
+</Explica>
+
+## Alrededor de un punto
+
+<Explica concepto="transformacion-respecto-de-un-punto">
+
+Las matrices de antes giran y escalan desde el **origen**. Para usar otro centro $P$ se hace en tres pasos:
+llevar $P$ al origen, transformar y volver. De derecha a izquierda:
+
+$$
+M = T_P \, A \, T_{-P}.
+$$
+
+**Ejemplo.** El giro de $90°$ alrededor de $P = (3, 1)$:
+
+$$
+\begin{pmatrix} 1 & 0 & 3 \\ 0 & 1 & 1 \\ 0 & 0 & 1 \end{pmatrix} \begin{pmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 & -3 \\ 0 & 1 & -1 \\ 0 & 0 & 1 \end{pmatrix} = \begin{pmatrix} 0 & -1 & 4 \\ 1 & 0 & -2 \\ 0 & 0 & 1 \end{pmatrix}.
+$$
+
+La mejor comprobación es que $P$ no se mueva: $(3, 1) \to (4 - 1, 3 - 2) = (3, 1)$. Y $(5, 1)$, que está $2$
+a la derecha de $P$, acaba $2$ por encima: $(3, 3)$.
+
+</Explica>
+
+<Grafica
+  descripcion="Un triángulo a trazos con vértices P = (3, 1), (5, 1) y (5, 2), y el mismo triángulo girado 90 grados alrededor de P, con vértices (3, 1), (3, 3) y (2, 3)."
+  x={[-1, 6]} y={[-1, 4]} igual
+  poligonos={[{ vertices: [[3, 1], [5, 1], [5, 2]], color: 3, discontinuo: true }, { vertices: [[3, 1], [3, 3], [2, 3]], color: 1 }]}
+  angulos={[{ centro: [3, 1], desde: 0, hasta: 90, radio: 1, color: 2 }]}
+  puntos={[{ x: 3, y: 1, etiqueta: 'P', lado: 'so' }]}
+/>
+
+## En el espacio
+
+<Explica concepto="rotacion-en-el-espacio">
+
+En tres dimensiones todo funciona igual, con matrices $3 \times 3$, o $4 \times 4$ en coordenadas
+homogéneas. Lo que cambia son los giros, que se hacen alrededor de un **eje**. La coordenada de ese eje no
+cambia, y las otras dos giran como en el plano:
+
+$$
+R_x = \begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos \theta & -\operatorname{sen} \theta \\ 0 & \operatorname{sen} \theta & \cos \theta \end{pmatrix}, \quad R_y = \begin{pmatrix} \cos \theta & 0 & \operatorname{sen} \theta \\ 0 & 1 & 0 \\ -\operatorname{sen} \theta & 0 & \cos \theta \end{pmatrix}, \quad R_z = \begin{pmatrix} \cos \theta & -\operatorname{sen} \theta & 0 \\ \operatorname{sen} \theta & \cos \theta & 0 \\ 0 & 0 & 1 \end{pmatrix}.
+$$
+
+En $R_y$ los signos parecen cambiados, pero siguen la misma regla: un giro de $90°$ lleva $X$ a $Y$, $Y$ a
+$Z$ y $Z$ a $X$, según el eje. El ángulo positivo es el que se ve girar en sentido contrario a las agujas
+del reloj cuando el eje apunta hacia quien mira.
+
+En el plano, dos giros alrededor del origen se pueden intercambiar. En el espacio, si los ejes son
+distintos, en general **no**.
+
+</Explica>
+
+<Escena
+  descripcion="El vector v = (2, 0, 1) y su imagen al girar 90 grados alrededor del eje Z, w = (0, 2, 1): los dos están a la misma altura."
+  planos={[{ ecuacion: [0, 0, 1, 1], color: 1 }]}
+  vectores={[{ hasta: [2, 0, 1], color: 2, etiqueta: 'v' }, { hasta: [0, 2, 1], color: 3, etiqueta: 'w' }]}
+/>
+
+El vector $\vec{v} = (2, 0, 1)$ gira $90°$ alrededor del eje $Z$ y acaba en $\vec{w} = (0, 2, 1)$, en el
+mismo plano horizontal.
+
+## Para practicar
+
+1. ¿Adónde va $(2, -1)$ al girar $180°$ alrededor del origen? ¿Y al reflejarlo en la recta $y = x$?
+2. Escribe la matriz que escala por $3$ en horizontal y después gira $90°$.
+3. Un triángulo tiene área $4$. ¿Qué área tiene después de aplicarle
+   $\begin{pmatrix} 2 & 1 \\ 1 & -1 \end{pmatrix}$? ¿Cambia de orientación?
+4. Escribe en coordenadas homogéneas el escalado de factor $2$ con centro en $(1, 4)$.
+5. ¿Adónde va $(1, 2, 3)$ al girar $90°$ alrededor del eje $X$?

@@ -1,0 +1,14 @@
+nombre: { es: "Encadenar transformaciones", en: "Chaining transformations" }
+tipo: regla
+definicion:
+  es: 'Aplicar varias transformaciones seguidas es multiplicar sus matrices, con la primera a la derecha. El orden importa: girar y trasladar no da lo mismo que trasladar y girar.'
+  en: 'Applying several transformations in a row means multiplying their matrices, with the first one on the right. The order matters: rotating and translating is not the same as translating and rotating.'
+formula: '$M = M_k \cdots M_2 \, M_1$'
+ejemplo:
+  es: '$(1, 0)$, si se traslada $(3, 0)$ y luego se gira $90°$, acaba en $(0, 4)$; al revés, en $(3, 1)$.'
+  en: '$(1, 0)$, if translated by $(3, 0)$ and then rotated by $90°$, ends at $(0, 4)$; the other way round, at $(3, 1)$.'
+alias: { es: ["composición de transformaciones", "orden de las transformaciones"], en: ["composition of transformations", "order of transformations"] }
+relacionados: [composicion-de-aplicaciones, coordenadas-homogeneas]
+errores:
+  - es: 'Escribir las matrices en el orden en que se aplican.'
+    en: 'Writing the matrices in the order in which they are applied.'

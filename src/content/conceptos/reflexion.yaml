@@ -1,0 +1,14 @@
+nombre: { es: "Reflexión", en: "Reflection" }
+tipo: definicion
+definicion:
+  es: 'Lleva cada punto a su imagen en el espejo, que es una recta que pasa por el origen y forma un ángulo $\alpha$ con el eje $X$. No cambia longitudes, pero sí la orientación.'
+  en: 'It takes each point to its mirror image, the mirror being a line through the origin at an angle $\alpha$ to the $X$ axis. It does not change lengths, but it does change the orientation.'
+formula: '$\begin{pmatrix} \cos 2\alpha & \operatorname{sen} 2\alpha \\ \operatorname{sen} 2\alpha & -\cos 2\alpha \end{pmatrix}$'
+ejemplo:
+  es: 'En la recta $y = x$, $(4, 1)$ pasa a $(1, 4)$.'
+  en: 'In the line $y = x$, $(4, 1)$ goes to $(1, 4)$.'
+alias: { es: ["simetría", "espejo", "reflejo", "simetría axial"], en: ["symmetry", "mirror", "axial symmetry"] }
+relacionados: [area-y-orientacion, matriz-ortogonal, vector-propio]
+errores:
+  - es: 'Confundir la reflexión en el eje $X$ con la del eje $Y$: en la primera cambia el signo de la $y$.'
+    en: 'Confusing reflection in the $X$ axis with that in the $Y$ axis: in the first, the sign of $y$ changes.'

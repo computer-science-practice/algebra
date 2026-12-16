@@ -1,0 +1,14 @@
+nombre: { es: "Rotación", en: "Rotation" }
+tipo: definicion
+definicion:
+  es: 'Gira cada punto un ángulo alrededor del origen, sin cambiar longitudes ni ángulos. Los ángulos positivos giran en sentido contrario a las agujas del reloj.'
+  en: 'It turns each point by an angle about the origin, without changing lengths or angles. Positive angles turn anticlockwise.'
+formula: '$\begin{pmatrix} \cos \theta & -\operatorname{sen} \theta \\ \operatorname{sen} \theta & \cos \theta \end{pmatrix}$'
+ejemplo:
+  es: 'Con $\theta = 90°$, $(3, 1)$ pasa a $(-1, 3)$.'
+  en: 'With $\theta = 90°$, $(3, 1)$ goes to $(-1, 3)$.'
+alias: { es: ["giro", "girar", "matriz de rotación"], en: ["turn", "rotate", "rotation matrix"] }
+relacionados: [matriz-ortogonal, transformacion-respecto-de-un-punto, rotacion-en-el-espacio, forma-polar]
+errores:
+  - es: 'Poner el signo menos en el seno de abajo: esa matriz gira al revés.'
+    en: 'Putting the minus sign on the lower sine: that matrix turns the other way.'

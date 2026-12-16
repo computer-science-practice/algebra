@@ -1,0 +1,14 @@
+nombre: { es: "Área y orientación", en: "Area and orientation" }
+tipo: regla
+definicion:
+  es: 'Una transformación lineal multiplica todas las áreas por el valor absoluto del determinante. Si el determinante es negativo, además da la vuelta a la figura, como un espejo.'
+  en: 'A linear transformation multiplies all areas by the absolute value of the determinant. If the determinant is negative, it also flips the shape, like a mirror.'
+formula: '$\text{área}'' = |\det A| \cdot \text{área}$'
+ejemplo:
+  es: '$\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}$ convierte un cuadrado de área $1$ en un rectángulo de área $6$.'
+  en: '$\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}$ turns a square of area $1$ into a rectangle of area $6$.'
+alias: { es: ["factor de área", "determinante geométrico"], en: ["area factor", "geometric determinant"] }
+relacionados: [determinante, reflexion, escalado]
+errores:
+  - es: 'Multiplicar el área solo por uno de los factores del escalado.'
+    en: 'Multiplying the area by only one of the scaling factors.'
