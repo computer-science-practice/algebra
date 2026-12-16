@@ -13,3 +13,4 @@ escribes tú el resultado, que se corrige al momento por lo que vale y no por c�
 
 1. [Demostrar por inducción](tema-1/) · [examen](tema-1/examen/)
 2. [Números complejos](tema-2/) · [examen](tema-2/examen/)
+3. [Forma polar y raíces](tema-3/) · [examen](tema-3/examen/)
