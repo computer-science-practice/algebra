@@ -31,3 +31,4 @@ escribes tú el resultado, que se corrige al momento por lo que vale y no por c�
 ## Aplicaciones lineales
 
 11. [Aplicaciones lineales](tema-11/) · [examen](tema-11/examen/)
+12. [Valores propios y diagonalización](tema-12/) · [examen](tema-12/examen/)

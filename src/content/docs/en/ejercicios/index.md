@@ -31,3 +31,4 @@ you write the result, which is checked by its value and not by how you write it.
 ## Linear maps
 
 11. [Linear maps](tema-11/) · [exam](tema-11/examen/)
+12. [Eigenvalues and diagonalisation](tema-12/) · [exam](tema-12/examen/)
