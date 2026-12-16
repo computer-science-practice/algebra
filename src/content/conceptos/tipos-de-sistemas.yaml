@@ -1,0 +1,10 @@
+nombre: { es: "Tipos de sistemas", en: "Types of systems" }
+tipo: definicion
+definicion:
+  es: 'Un sistema es compatible si tiene solución e incompatible si no tiene ninguna. Si tiene solución, es determinado cuando hay una sola e indeterminado cuando hay infinitas. No hay más casos.'
+  en: 'A system is consistent if it has a solution and inconsistent if it has none. If it has a solution, it is determinate when there is exactly one and indeterminate when there are infinitely many. There are no other cases.'
+ejemplo:
+  es: '$x + y = 2$ y $x + y = 5$ forman un sistema incompatible: dos números no pueden sumar a la vez $2$ y $5$.'
+  en: '$x + y = 2$ and $x + y = 5$ form an inconsistent system: two numbers cannot add up to $2$ and to $5$ at the same time.'
+alias: { es: ["compatible determinado", "compatible indeterminado", "incompatible", "SCD", "SCI", "SI"], en: ["consistent", "inconsistent", "unique solution", "infinitely many solutions"] }
+relacionados: [sistema-lineal, teorema-de-rouche-frobenius]

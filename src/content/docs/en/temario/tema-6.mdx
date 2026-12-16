@@ -1,0 +1,222 @@
+---
+title: 'Topic 6. Systems of linear equations'
+description: What a linear system is, how to solve it by Gaussian elimination and by Cramer's rule, how many solutions it has and how to discuss it depending on a parameter.
+sidebar:
+  label: '6. Systems of linear equations'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Three friends order different things in the same bar, and each one only knows the total of their bill. How
+much is each product? Each bill is an equation, each price an unknown, and all of them must hold at once:
+that is a **system**.
+
+Sometimes there is one answer, sometimes the bills do not give enough information and sometimes they
+contradict each other. This topic shows how to solve systems and, before doing so, how to know which of the
+three cases we are in.
+
+## A system is a matrix
+
+<Explica concepto="sistema-lineal">
+
+In a **linear system**, each equation is a sum of unknowns multiplied by numbers, equal to another number.
+There are no squares, no roots and no products of unknowns. For example:
+
+$$
+\left\{\begin{aligned} x + y + z &= 6 \\ 2x + 3y - z &= 5 \\ x - y + 2z &= 5 \end{aligned}\right.
+\qquad
+\begin{pmatrix} 1 & 1 & 1 \\ 2 & 3 & -1 \\ 1 & -1 & 2 \end{pmatrix} \begin{pmatrix} x \\ y \\ z \end{pmatrix} = \begin{pmatrix} 6 \\ 5 \\ 5 \end{pmatrix}.
+$$
+
+Both ways of writing it say the same, because of how [[producto-de-matrices|matrices are multiplied]]. In
+the second, $A X = B$: $A$ is the **coefficient matrix**; $X$, the column of unknowns, and $B$, the column
+of **constant terms**. Solving the system means finding **all** the solutions, that is, all the triples
+$(x, y, z)$ that satisfy the three equations.
+
+</Explica>
+
+<Explica concepto="matriz-ampliada">
+
+To work with it we do not need the letters: the numbers are enough. The **augmented matrix** $(A \mid B)$ is
+$A$ with the column $B$ next to it:
+
+$$
+\left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 2 & 3 & -1 & 5 \\ 1 & -1 & 2 & 5 \end{array}\right)
+$$
+
+Each row is an equation and each column, an unknown. If an unknown is missing from an equation, a $0$ goes
+in its place.
+
+</Explica>
+
+## Solving by Gaussian elimination
+
+<Explica concepto="resolver-por-gauss">
+
+Elementary [[transformaciones-elementales|row operations]] are things that can be done to equations without
+changing their solutions: reordering them, multiplying one by a non-zero number and adding a multiple of one
+to another. So we can take the augmented matrix to echelon form and solve the system that is left, which is
+much easier:
+
+$$
+\left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 2 & 3 & -1 & 5 \\ 1 & -1 & 2 & 5 \end{array}\right) \xrightarrow[F_3 - F_1]{F_2 - 2F_1} \left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & 1 & -3 & -7 \\ 0 & -2 & 1 & -1 \end{array}\right) \xrightarrow{F_3 + 2F_2} \left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & 1 & -3 & -7 \\ 0 & 0 & -5 & -15 \end{array}\right)
+$$
+
+Now solve **from the bottom up**:
+
+1. The last row is $-5z = -15$, so $z = 3$.
+2. The second, $y - 3z = -7$, gives $y = -7 + 9 = 2$.
+3. The first, $x + y + z = 6$, gives $x = 6 - 2 - 3 = 1$.
+
+The solution is $(1, 2, 3)$. Checking it takes little effort: substitute into the **original** equations,
+which give $6$, $5$ and $5$.
+
+</Explica>
+
+## How many solutions there are
+
+<Explica concepto="tipos-de-sistemas">
+
+A linear system has one solution, infinitely many or none. It never has two, or seven. Each case has its
+name:
+
+| Type | Solutions | In echelon form |
+|---|---|---|
+| Consistent, one solution | One | Each unknown has its pivot |
+| Consistent, infinitely many | Infinitely many | Some unknown has no pivot |
+| Inconsistent | None | A row $(0 \ 0 \ 0 \mid c)$ with $c \ne 0$ appears |
+
+The row $(0 \ 0 \ 0 \mid 4)$ says $0 = 4$, which is never true. On the other hand, $(0 \ 0 \ 0 \mid 0)$ says
+$0 = 0$: it does no harm, it is an equation that was redundant.
+
+</Explica>
+
+With two unknowns we can see it. Each equation is a line, and the solutions are the points that are on all
+of them. Two lines meet at a point, coincide or are parallel.
+
+<Grafica
+  descripcion="The lines x + y = 4 and x − y = 2, which meet at the point (3, 1), and the line x + y = 1, parallel to the first."
+  x={[-2, 6]} y={[-2, 5]} igual
+  curvas={[{ f: '4 - x', etiqueta: '$x + y = 4$' }, { f: 'x - 2', etiqueta: '$x - y = 2$' }, { f: '1 - x', etiqueta: '$x + y = 1$', discontinua: true }]}
+  puntos={[{ x: 3, y: 1, etiqueta: '(3, 1)', lado: 'e' }]}
+/>
+
+The system of the two solid lines has one solution, $(3, 1)$. The one with $x + y = 4$ and $x + y = 1$ has
+none.
+
+<Explica concepto="teorema-de-rouche-frobenius">
+
+What we see in echelon form can be said with [[rango|ranks]]. This is the **Rouché-Frobenius theorem**. With
+$n$ unknowns:
+
+- if $\operatorname{rg}(A) \ne \operatorname{rg}(A \mid B)$, the system is **inconsistent**;
+- if $\operatorname{rg}(A) = \operatorname{rg}(A \mid B) = n$, it has **one solution**;
+- if $\operatorname{rg}(A) = \operatorname{rg}(A \mid B) < n$, it has **infinitely many solutions**.
+
+The idea: the column $B$ adds no rank when it is a [[combinacion-lineal|linear combination]] of the columns
+of $A$, and the coefficients of that combination are precisely the solution. The augmented matrix only has
+one more column, so its rank is that of $A$ or one more.
+
+</Explica>
+
+### Infinitely many solutions
+
+<Explica concepto="solucion-con-parametros">
+
+Saying "infinitely many" is not enough: we have to write them. The unknowns left without a pivot can take
+any value; we give them a name, $t$ or $s$, and solve for the others. They are the **parameters**, and there
+are $n - \operatorname{rg}(A)$ of them.
+
+**Example.**
+
+$$
+\left(\begin{array}{rrr|r} 1 & 2 & -1 & 4 \\ 2 & 5 & 1 & 9 \\ 1 & 3 & 2 & 5 \end{array}\right) \xrightarrow[F_3 - F_1]{F_2 - 2F_1} \left(\begin{array}{rrr|r} 1 & 2 & -1 & 4 \\ 0 & 1 & 3 & 1 \\ 0 & 1 & 3 & 1 \end{array}\right) \xrightarrow{F_3 - F_2} \left(\begin{array}{rrr|r} 1 & 2 & -1 & 4 \\ 0 & 1 & 3 & 1 \\ 0 & 0 & 0 & 0 \end{array}\right)
+$$
+
+Both ranks are $2$ and there are $3$ unknowns: one parameter. The column without a pivot is that of $z$, so
+$z = t$. Then $y = 1 - 3t$ and $x = 4 - 2(1 - 3t) + t = 2 + 7t$. The solutions are
+
+$$
+(x, y, z) = (2 + 7t,\ 1 - 3t,\ t), \qquad t \in \mathbb{R}.
+$$
+
+With $t = 0$ we get $(2, 1, 0)$; with $t = 1$, $(9, -2, 1)$. Another unknown can be chosen as the parameter
+and the expression changes, but the set of solutions is the same.
+
+</Explica>
+
+<Explica concepto="sistema-homogeneo">
+
+A system is **homogeneous** if all the constant terms are $0$. Then $(0, 0, \dots, 0)$ is always a solution,
+the **trivial** one, and it cannot be inconsistent. The question is whether there are more, and there are
+only if $\operatorname{rg}(A) < n$. If the matrix is square, that is the same as $|A| = 0$.
+
+For example, $\left\{\begin{aligned} x + y - z &= 0 \\ 2x - y + z &= 0 \end{aligned}\right.$ has three
+unknowns and rank $2$: adding the equations, $3x = 0$, so $x = 0$ and $y = z$. The solutions are
+$(0, t, t)$.
+
+</Explica>
+
+## Solving with determinants
+
+<Explica concepto="regla-de-cramer">
+
+If there are as many equations as unknowns and $|A| \ne 0$, the solution is unique and there is a formula
+for it. For each unknown take $A$, replace **its** column with the constant terms and divide by $|A|$. In
+$\left\{\begin{aligned} 2x + y &= 7 \\ 3x - 2y &= 0 \end{aligned}\right.$, $|A| = -7$ and
+
+$$
+x = \frac{\begin{vmatrix} 7 & 1 \\ 0 & -2 \end{vmatrix}}{-7} = \frac{-14}{-7} = 2, \qquad y = \frac{\begin{vmatrix} 2 & 7 \\ 3 & 0 \end{vmatrix}}{-7} = \frac{-21}{-7} = 3.
+$$
+
+It is very handy when only one unknown is needed or when the coefficients contain letters. With numbers and
+three unknowns, Gaussian elimination is usually shorter.
+
+</Explica>
+
+## Discussing depending on a parameter
+
+<Explica concepto="discutir-un-sistema">
+
+If a coefficient is a letter, $k$, the number of solutions depends on it. **Discussing** the system means
+saying what happens in each case:
+
+1. Solve $|A| = 0$. For all other values, the rank is $n$: a unique solution.
+2. For each value with $|A| = 0$, substitute and take $(A \mid B)$ to echelon form.
+3. If $(0 \ 0 \ 0 \mid c)$ with $c \ne 0$ appears, there is no solution; otherwise, there are infinitely
+   many.
+
+**Example.**
+
+$$
+\left\{\begin{aligned} kx + y + z &= 1 \\ x + ky + z &= 1 \\ x + y + kz &= 1 \end{aligned}\right. \qquad |A| = (k - 1)^2(k + 2).
+$$
+
+- If $k \ne 1$ and $k \ne -2$, there is one solution.
+- If $k = 1$, the three equations are $x + y + z = 1$. Both ranks are $1$: infinitely many solutions, with
+  $3 - 1 = 2$ parameters.
+- If $k = -2$, adding the three equations gives $0 = 3$. The rank of $A$ is $2$ and that of the augmented
+  matrix, $3$: there is no solution.
+
+Notice that $|A| = 0$ settles nothing on its own: in the example, one value gives infinitely many solutions
+and the other, none.
+
+</Explica>
+
+If the matrix is not square, there is no determinant to look at: take the augmented matrix to echelon form
+with the letter in it, without dividing by expressions that may be zero.
+
+## Practice
+
+1. Solve by Gaussian elimination
+   $\left\{\begin{aligned} x - y + z &= 4 \\ 2x + y - z &= 2 \\ x + 2y + z &= 7 \end{aligned}\right.$
+2. Solve the same system by Cramer's rule.
+3. Write all the solutions of
+   $\left\{\begin{aligned} x + y + z &= 3 \\ x - y + 3z &= 1 \end{aligned}\right.$
+4. For which value of $k$ does $\left\{\begin{aligned} x + ky &= 0 \\ 2x + 6y &= 0 \end{aligned}\right.$
+   have more solutions than the trivial one?
+5. Discuss
+   $\left\{\begin{aligned} x + y + z &= 2 \\ x + 2y + kz &= 3 \\ 2x + 3y + 3z &= k + 3 \end{aligned}\right.$
+   depending on $k$.

@@ -1,0 +1,11 @@
+nombre: { es: "Solución con parámetros", en: "Solution with parameters" }
+tipo: metodo
+definicion:
+  es: 'Forma de escribir las infinitas soluciones de un sistema: las incógnitas sin pivote se llaman parámetros, pueden valer cualquier número, y las demás se despejan en función de ellas.'
+  en: 'Way of writing the infinitely many solutions of a system: the unknowns without a pivot are called parameters, can take any value, and the others are solved for in terms of them.'
+formula: '$n - \operatorname{rg}(A)$'
+ejemplo:
+  es: 'Las soluciones de $x + y - z = 2$ son $(2 - s + t, s, t)$, con $s$ y $t$ cualesquiera.'
+  en: 'The solutions of $x + y - z = 2$ are $(2 - s + t, s, t)$, for any $s$ and $t$.'
+alias: { es: ["grados de libertad", "solución general", "incógnitas libres"], en: ["degrees of freedom", "general solution", "free unknowns"] }
+relacionados: [resolver-por-gauss, tipos-de-sistemas, teorema-de-rouche-frobenius]

@@ -1,0 +1,14 @@
+nombre: { es: "Teorema de Rouché-Frobenius", en: "Rouché-Frobenius theorem" }
+tipo: teorema
+definicion:
+  es: 'Un sistema tiene solución si, y solo si, la matriz de coeficientes y la ampliada tienen el mismo rango. Si ese rango es igual al número de incógnitas, la solución es única; si es menor, hay infinitas.'
+  en: 'A system has a solution if and only if the coefficient matrix and the augmented matrix have the same rank. If that rank equals the number of unknowns, the solution is unique; if it is smaller, there are infinitely many.'
+formula: '$\operatorname{rg}(A) = \operatorname{rg}(A \mid B)$'
+ejemplo:
+  es: 'Con $3$ incógnitas y $\operatorname{rg}(A) = \operatorname{rg}(A \mid B) = 2$ hay infinitas soluciones.'
+  en: 'With $3$ unknowns and $\operatorname{rg}(A) = \operatorname{rg}(A \mid B) = 2$ there are infinitely many solutions.'
+alias: { es: ["teorema de Rouché", "teorema de Rouché-Capelli"], en: ["Rouché-Capelli theorem"] }
+relacionados: [rango, tipos-de-sistemas, discutir-un-sistema]
+errores:
+  - es: 'Comparar el rango con el número de ecuaciones en lugar de con el de incógnitas.'
+    en: 'Comparing the rank with the number of equations instead of the number of unknowns.'

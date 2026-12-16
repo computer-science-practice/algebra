@@ -1,0 +1,11 @@
+nombre: { es: "Sistema lineal", en: "Linear system" }
+tipo: definicion
+definicion:
+  es: 'Conjunto de ecuaciones de primer grado con las mismas incógnitas, que tienen que cumplirse a la vez. Se escribe como $A X = B$, con la matriz de coeficientes, la columna de incógnitas y la de términos independientes.'
+  en: 'A set of first-degree equations with the same unknowns, which must hold at the same time. It is written as $A X = B$, with the coefficient matrix, the column of unknowns and the column of constant terms.'
+formula: '$A X = B$'
+ejemplo:
+  es: '$\left\{\begin{aligned} x + 2y &= 5 \\ 3x - y &= 1 \end{aligned}\right.$ es $\begin{pmatrix} 1 & 2 \\ 3 & -1 \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 5 \\ 1 \end{pmatrix}$.'
+  en: '$\left\{\begin{aligned} x + 2y &= 5 \\ 3x - y &= 1 \end{aligned}\right.$ is $\begin{pmatrix} 1 & 2 \\ 3 & -1 \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 5 \\ 1 \end{pmatrix}$.'
+alias: { es: ["sistema de ecuaciones lineales", "término independiente", "matriz de coeficientes"], en: ["system of linear equations", "constant term", "coefficient matrix"] }
+relacionados: [matriz-ampliada, tipos-de-sistemas, ecuacion-matricial]

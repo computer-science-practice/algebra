@@ -1,0 +1,220 @@
+---
+title: 'Tema 6. Sistemas de ecuaciones lineales'
+description: Qué es un sistema lineal, cómo se resuelve por Gauss y por Cramer, cuántas soluciones tiene y cómo se discute según un parámetro.
+sidebar:
+  label: '6. Sistemas de ecuaciones lineales'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Tres amigos piden cosas distintas en el mismo bar y cada uno sabe solo el total de su cuenta. ¿Cuánto vale
+cada producto? Cada cuenta es una ecuación, cada precio una incógnita, y todas tienen que cumplirse a la
+vez: eso es un **sistema**.
+
+A veces hay una respuesta, a veces las cuentas no dan bastantes datos y a veces se contradicen. Este tema
+enseña a resolver los sistemas y, antes de hacerlo, a saber en cuál de los tres casos estamos.
+
+## Un sistema es una matriz
+
+<Explica concepto="sistema-lineal">
+
+En un **sistema lineal**, cada ecuación es una suma de incógnitas multiplicadas por números, igualada a otro
+número. No hay cuadrados, ni raíces, ni productos de incógnitas. Por ejemplo:
+
+$$
+\left\{\begin{aligned} x + y + z &= 6 \\ 2x + 3y - z &= 5 \\ x - y + 2z &= 5 \end{aligned}\right.
+\qquad
+\begin{pmatrix} 1 & 1 & 1 \\ 2 & 3 & -1 \\ 1 & -1 & 2 \end{pmatrix} \begin{pmatrix} x \\ y \\ z \end{pmatrix} = \begin{pmatrix} 6 \\ 5 \\ 5 \end{pmatrix}.
+$$
+
+Las dos escrituras dicen lo mismo, por cómo se [[producto-de-matrices|multiplican las matrices]]. En la
+segunda, $A X = B$: $A$ es la **matriz de coeficientes**; $X$, la columna de incógnitas, y $B$, la de
+**términos independientes**. Resolver el sistema es encontrar **todas** las soluciones, es decir, todas las
+ternas $(x, y, z)$ que cumplen las tres ecuaciones.
+
+</Explica>
+
+<Explica concepto="matriz-ampliada">
+
+Para trabajar sobran las letras: basta con los números. La **matriz ampliada** $(A \mid B)$ es $A$ con la
+columna $B$ al lado:
+
+$$
+\left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 2 & 3 & -1 & 5 \\ 1 & -1 & 2 & 5 \end{array}\right)
+$$
+
+Cada fila es una ecuación y cada columna, una incógnita. Si en una ecuación falta una incógnita, en su sitio
+va un $0$.
+
+</Explica>
+
+## Resolver por Gauss
+
+<Explica concepto="resolver-por-gauss">
+
+Las [[transformaciones-elementales|transformaciones elementales]] de filas son cosas que se pueden hacer con
+ecuaciones sin cambiar sus soluciones: cambiarlas de orden, multiplicar una por un número que no sea cero y
+sumar a una un múltiplo de otra. Así que se puede escalonar la matriz ampliada y resolver el sistema que
+queda, que es mucho más fácil:
+
+$$
+\left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 2 & 3 & -1 & 5 \\ 1 & -1 & 2 & 5 \end{array}\right) \xrightarrow[F_3 - F_1]{F_2 - 2F_1} \left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & 1 & -3 & -7 \\ 0 & -2 & 1 & -1 \end{array}\right) \xrightarrow{F_3 + 2F_2} \left(\begin{array}{rrr|r} 1 & 1 & 1 & 6 \\ 0 & 1 & -3 & -7 \\ 0 & 0 & -5 & -15 \end{array}\right)
+$$
+
+Ahora se despeja **de abajo arriba**:
+
+1. La última fila es $-5z = -15$, así que $z = 3$.
+2. La segunda, $y - 3z = -7$, da $y = -7 + 9 = 2$.
+3. La primera, $x + y + z = 6$, da $x = 6 - 2 - 3 = 1$.
+
+La solución es $(1, 2, 3)$. Comprobarla cuesta poco: se sustituye en las ecuaciones **del principio**, que
+salen $6$, $5$ y $5$.
+
+</Explica>
+
+## Cuántas soluciones hay
+
+<Explica concepto="tipos-de-sistemas">
+
+Un sistema lineal tiene una solución, infinitas o ninguna. Nunca tiene dos, ni siete. Cada caso tiene su
+nombre:
+
+| Tipo | Soluciones | Al escalonar |
+|---|---|---|
+| Compatible determinado | Una | Cada incógnita tiene su pivote |
+| Compatible indeterminado | Infinitas | Alguna incógnita se queda sin pivote |
+| Incompatible | Ninguna | Sale una fila $(0 \ 0 \ 0 \mid c)$ con $c \ne 0$ |
+
+La fila $(0 \ 0 \ 0 \mid 4)$ dice $0 = 4$, que no se cumple nunca. En cambio, $(0 \ 0 \ 0 \mid 0)$ dice
+$0 = 0$: no molesta, es una ecuación que sobraba.
+
+</Explica>
+
+Con dos incógnitas se puede ver. Cada ecuación es una recta, y las soluciones son los puntos que están en
+todas. Dos rectas se cortan en un punto, coinciden o son paralelas.
+
+<Grafica
+  descripcion="Las rectas x + y = 4 y x − y = 2, que se cortan en el punto (3, 1), y la recta x + y = 1, paralela a la primera."
+  x={[-2, 6]} y={[-2, 5]} igual
+  curvas={[{ f: '4 - x', etiqueta: '$x + y = 4$' }, { f: 'x - 2', etiqueta: '$x - y = 2$' }, { f: '1 - x', etiqueta: '$x + y = 1$', discontinua: true }]}
+  puntos={[{ x: 3, y: 1, etiqueta: '(3, 1)', lado: 'e' }]}
+/>
+
+El sistema de las dos rectas continuas tiene una solución, $(3, 1)$. El de $x + y = 4$ y $x + y = 1$,
+ninguna.
+
+<Explica concepto="teorema-de-rouche-frobenius">
+
+Lo que se ve al escalonar se puede decir con [[rango|rangos]]. Es el **teorema de Rouché-Frobenius**. Con
+$n$ incógnitas:
+
+- si $\operatorname{rg}(A) \ne \operatorname{rg}(A \mid B)$, el sistema es **incompatible**;
+- si $\operatorname{rg}(A) = \operatorname{rg}(A \mid B) = n$, es **compatible determinado**;
+- si $\operatorname{rg}(A) = \operatorname{rg}(A \mid B) < n$, es **compatible indeterminado**.
+
+La idea: la columna $B$ no añade rango cuando es [[combinacion-lineal|combinación lineal]] de las columnas
+de $A$, y los coeficientes de esa combinación son justo la solución. La ampliada solo tiene una columna más,
+así que su rango es el de $A$ o uno más.
+
+</Explica>
+
+### Infinitas soluciones
+
+<Explica concepto="solucion-con-parametros">
+
+Decir "infinitas" no basta: hay que escribirlas. Las incógnitas que se quedan sin pivote pueden valer lo que
+sea; se les da un nombre, $t$ o $s$, y las demás se despejan. Son los **parámetros**, y hay tantos como
+$n - \operatorname{rg}(A)$.
+
+**Ejemplo.**
+
+$$
+\left(\begin{array}{rrr|r} 1 & 2 & -1 & 4 \\ 2 & 5 & 1 & 9 \\ 1 & 3 & 2 & 5 \end{array}\right) \xrightarrow[F_3 - F_1]{F_2 - 2F_1} \left(\begin{array}{rrr|r} 1 & 2 & -1 & 4 \\ 0 & 1 & 3 & 1 \\ 0 & 1 & 3 & 1 \end{array}\right) \xrightarrow{F_3 - F_2} \left(\begin{array}{rrr|r} 1 & 2 & -1 & 4 \\ 0 & 1 & 3 & 1 \\ 0 & 0 & 0 & 0 \end{array}\right)
+$$
+
+Los dos rangos son $2$ y hay $3$ incógnitas: un parámetro. La columna sin pivote es la de $z$, así que
+$z = t$. Entonces $y = 1 - 3t$ y $x = 4 - 2(1 - 3t) + t = 2 + 7t$. Las soluciones son
+
+$$
+(x, y, z) = (2 + 7t,\ 1 - 3t,\ t), \qquad t \in \mathbb{R}.
+$$
+
+Con $t = 0$ sale $(2, 1, 0)$; con $t = 1$, $(9, -2, 1)$. Se puede elegir otra incógnita como parámetro y la
+expresión cambia, pero el conjunto de soluciones es el mismo.
+
+</Explica>
+
+<Explica concepto="sistema-homogeneo">
+
+Un sistema es **homogéneo** si todos los términos independientes son $0$. Entonces $(0, 0, \dots, 0)$ es
+siempre una solución, la **trivial**, y no puede ser incompatible. La pregunta es si hay más, y las hay solo
+si $\operatorname{rg}(A) < n$. Si la matriz es cuadrada, eso es lo mismo que $|A| = 0$.
+
+Por ejemplo, $\left\{\begin{aligned} x + y - z &= 0 \\ 2x - y + z &= 0 \end{aligned}\right.$ tiene tres
+incógnitas y rango $2$: sumando las ecuaciones, $3x = 0$, así que $x = 0$ e $y = z$. Las soluciones son
+$(0, t, t)$.
+
+</Explica>
+
+## Resolver con determinantes
+
+<Explica concepto="regla-de-cramer">
+
+Si hay tantas ecuaciones como incógnitas y $|A| \ne 0$, la solución es única y tiene fórmula. Para cada
+incógnita se toma $A$, se cambia **su** columna por la de términos independientes y se divide entre $|A|$.
+En $\left\{\begin{aligned} 2x + y &= 7 \\ 3x - 2y &= 0 \end{aligned}\right.$, $|A| = -7$ y
+
+$$
+x = \frac{\begin{vmatrix} 7 & 1 \\ 0 & -2 \end{vmatrix}}{-7} = \frac{-14}{-7} = 2, \qquad y = \frac{\begin{vmatrix} 2 & 7 \\ 3 & 0 \end{vmatrix}}{-7} = \frac{-21}{-7} = 3.
+$$
+
+Va muy bien cuando solo se pide una incógnita o cuando los coeficientes llevan letras. Con números y tres
+incógnitas, Gauss suele ser más corto.
+
+</Explica>
+
+## Discutir según un parámetro
+
+<Explica concepto="discutir-un-sistema">
+
+Si un coeficiente es una letra, $k$, el número de soluciones depende de ella. **Discutir** el sistema es
+decir qué pasa en cada caso:
+
+1. Se resuelve $|A| = 0$. Para los demás valores, el rango es $n$: solución única.
+2. Para cada valor en que $|A| = 0$, se sustituye y se escalona $(A \mid B)$.
+3. Si aparece $(0 \ 0 \ 0 \mid c)$ con $c \ne 0$, no hay solución; si no, hay infinitas.
+
+**Ejemplo.**
+
+$$
+\left\{\begin{aligned} kx + y + z &= 1 \\ x + ky + z &= 1 \\ x + y + kz &= 1 \end{aligned}\right. \qquad |A| = (k - 1)^2(k + 2).
+$$
+
+- Si $k \ne 1$ y $k \ne -2$, hay una solución.
+- Si $k = 1$, las tres ecuaciones son $x + y + z = 1$. Los dos rangos son $1$: infinitas soluciones, con
+  $3 - 1 = 2$ parámetros.
+- Si $k = -2$, sumando las tres ecuaciones sale $0 = 3$. El rango de $A$ es $2$ y el de la ampliada, $3$: no
+  hay solución.
+
+Fíjate en que $|A| = 0$ no decide nada por sí solo: en el ejemplo, un valor da infinitas soluciones y el
+otro, ninguna.
+
+</Explica>
+
+Si la matriz no es cuadrada, no hay determinante que mirar: se escalona la ampliada con la letra dentro, sin
+dividir por expresiones que puedan ser cero.
+
+## Para practicar
+
+1. Resuelve por Gauss
+   $\left\{\begin{aligned} x - y + z &= 4 \\ 2x + y - z &= 2 \\ x + 2y + z &= 7 \end{aligned}\right.$
+2. Resuelve el mismo sistema por Cramer.
+3. Escribe todas las soluciones de
+   $\left\{\begin{aligned} x + y + z &= 3 \\ x - y + 3z &= 1 \end{aligned}\right.$
+4. ¿Para qué valor de $k$ tiene $\left\{\begin{aligned} x + ky &= 0 \\ 2x + 6y &= 0 \end{aligned}\right.$
+   más soluciones que la trivial?
+5. Discute
+   $\left\{\begin{aligned} x + y + z &= 2 \\ x + 2y + kz &= 3 \\ 2x + 3y + 3z &= k + 3 \end{aligned}\right.$
+   según $k$.

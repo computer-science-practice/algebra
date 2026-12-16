@@ -1,0 +1,14 @@
+nombre: { es: "Regla de Cramer", en: "Cramer's rule" }
+tipo: regla
+definicion:
+  es: 'En un sistema con tantas ecuaciones como incógnitas y determinante distinto de cero, cada incógnita es un cociente: arriba, el determinante de $A$ con la columna de esa incógnita cambiada por los términos independientes; abajo, $|A|$.'
+  en: 'In a system with as many equations as unknowns and a non-zero determinant, each unknown is a quotient: at the top, the determinant of $A$ with the column of that unknown replaced by the constant terms; at the bottom, $|A|$.'
+formula: '$x_i = \frac{|A_i|}{|A|}$'
+ejemplo:
+  es: 'En $\left\{\begin{aligned} x + 2y &= 5 \\ 3x - y &= 1 \end{aligned}\right.$, $x = \frac{\begin{vmatrix} 5 & 2 \\ 1 & -1 \end{vmatrix}}{-7} = \frac{-7}{-7} = 1$.'
+  en: 'In $\left\{\begin{aligned} x + 2y &= 5 \\ 3x - y &= 1 \end{aligned}\right.$, $x = \frac{\begin{vmatrix} 5 & 2 \\ 1 & -1 \end{vmatrix}}{-7} = \frac{-7}{-7} = 1$.'
+alias: { es: ["método de Cramer"], en: ["Cramer's method"] }
+relacionados: [determinante, sistema-lineal]
+errores:
+  - es: 'Usarla cuando $|A| = 0$: no se puede, y tampoco significa que no haya solución.'
+    en: 'Using it when $|A| = 0$: it cannot be used, and that does not mean there is no solution either.'

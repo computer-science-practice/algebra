@@ -1,0 +1,13 @@
+nombre: { es: "Discutir un sistema", en: "Discussing a system" }
+tipo: metodo
+definicion:
+  es: 'Decir cuántas soluciones tiene un sistema según el valor de un parámetro. Si es cuadrado, se resuelve $|A| = 0$, que da los casos especiales, y cada uno se estudia aparte con el teorema de Rouché-Frobenius.'
+  en: 'Saying how many solutions a system has depending on the value of a parameter. If it is square, we solve $|A| = 0$, which gives the special cases, and study each one separately with the Rouché-Frobenius theorem.'
+ejemplo:
+  es: 'En $\left\{\begin{aligned} x + y &= 1 \\ x + ky &= k \end{aligned}\right.$, $|A| = k - 1$. Si $k \ne 1$ hay una solución; si $k = 1$, infinitas.'
+  en: 'In $\left\{\begin{aligned} x + y &= 1 \\ x + ky &= k \end{aligned}\right.$, $|A| = k - 1$. If $k \ne 1$ there is one solution; if $k = 1$, infinitely many.'
+alias: { es: ["discusión de un sistema", "sistema con parámetro"], en: ["system with a parameter"] }
+relacionados: [teorema-de-rouche-frobenius, rango-con-parametro, regla-de-cramer]
+errores:
+  - es: 'Dar por hecho que con $|A| = 0$ el sistema es incompatible: puede tener infinitas soluciones.'
+    en: 'Assuming that with $|A| = 0$ the system is inconsistent: it may have infinitely many solutions.'

@@ -1,0 +1,13 @@
+nombre: { es: "Resolver un sistema por Gauss", en: "Solving a system by Gaussian elimination" }
+tipo: metodo
+definicion:
+  es: 'Se escalona la matriz ampliada con transformaciones de filas, que no cambian las soluciones, y después se despejan las incógnitas de abajo arriba.'
+  en: 'The augmented matrix is taken to echelon form with row operations, which do not change the solutions, and then the unknowns are solved for from the bottom up.'
+ejemplo:
+  es: 'De $\left(\begin{array}{rr|r} 1 & 2 & 5 \\ 0 & -7 & -14 \end{array}\right)$ sale $y = 2$ y, después, $x = 5 - 2 \cdot 2 = 1$.'
+  en: 'From $\left(\begin{array}{rr|r} 1 & 2 & 5 \\ 0 & -7 & -14 \end{array}\right)$ we get $y = 2$ and then $x = 5 - 2 \cdot 2 = 1$.'
+alias: { es: ["sustitución hacia atrás", "sistemas equivalentes"], en: ["back substitution", "equivalent systems"] }
+relacionados: [metodo-de-gauss, matriz-ampliada, solucion-con-parametros]
+errores:
+  - es: 'Aplicar la transformación a los coeficientes y no al término independiente.'
+    en: 'Applying the operation to the coefficients but not to the constant term.'

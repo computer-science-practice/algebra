@@ -1,0 +1,13 @@
+nombre: { es: "Matriz ampliada", en: "Augmented matrix" }
+tipo: definicion
+definicion:
+  es: 'La matriz de coeficientes de un sistema con una columna más a la derecha: la de los términos independientes. Guarda todo el sistema sin escribir las incógnitas.'
+  en: 'The coefficient matrix of a system with one more column on the right: the constant terms. It holds the whole system without writing the unknowns.'
+formula: '$(A \mid B)$'
+ejemplo:
+  es: 'La de $\left\{\begin{aligned} x + 2y &= 5 \\ 3x - y &= 1 \end{aligned}\right.$ es $\left(\begin{array}{rr|r} 1 & 2 & 5 \\ 3 & -1 & 1 \end{array}\right)$.'
+  en: 'That of $\left\{\begin{aligned} x + 2y &= 5 \\ 3x - y &= 1 \end{aligned}\right.$ is $\left(\begin{array}{rr|r} 1 & 2 & 5 \\ 3 & -1 & 1 \end{array}\right)$.'
+relacionados: [sistema-lineal, resolver-por-gauss, teorema-de-rouche-frobenius]
+errores:
+  - es: 'Olvidar un $0$ cuando falta una incógnita en una ecuación: los coeficientes se descolocan.'
+    en: 'Forgetting a $0$ when an unknown is missing from an equation: the coefficients end up in the wrong place.'
