@@ -25,7 +25,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 
 8. [Subespacios, bases y dimensión](tema-8/)
 9. [Coordenadas y cambio de base](tema-9/)
-10. Producto escalar y ortogonalidad
+10. [Producto escalar y ortogonalidad](tema-10/)
 
 ## Aplicaciones lineales
 

@@ -1,0 +1,14 @@
+nombre: { es: "Matriz ortogonal", en: "Orthogonal matrix" }
+tipo: definicion
+definicion:
+  es: 'Matriz cuadrada cuya inversa es su traspuesta. Sus columnas forman una base ortonormal.'
+  en: 'A square matrix whose inverse is its transpose. Its columns form an orthonormal basis.'
+formula: '$Q^T Q = I \iff Q^{-1} = Q^T$'
+ejemplo:
+  es: '$\dfrac{1}{5} \begin{pmatrix} 3 & -4 \\ 4 & 3 \end{pmatrix}$'
+  en: '$\dfrac{1}{5} \begin{pmatrix} 3 & -4 \\ 4 & 3 \end{pmatrix}$'
+alias: { es: ["inversa igual a la traspuesta"], en: ["inverse equal to the transpose"] }
+relacionados: [base-ortonormal, matriz-inversa, matriz-traspuesta]
+errores:
+  - es: 'Pensar que basta con que las columnas sean ortogonales: también tienen que tener norma $1$.'
+    en: 'Thinking that orthogonal columns are enough: they must also have norm $1$.'

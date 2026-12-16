@@ -1,0 +1,14 @@
+nombre: { es: "Proyección ortogonal", en: "Orthogonal projection" }
+tipo: regla
+definicion:
+  es: 'Parte de un vector que va en la dirección de otro. Lo que falta para completar el vector es ortogonal a esa dirección.'
+  en: 'The part of a vector that goes in the direction of another one. What is missing to complete the vector is orthogonal to that direction.'
+formula: '$\operatorname{proy}_{\vec{u}}(\vec{x}) = \dfrac{\vec{x} \cdot \vec{u}}{\vec{u} \cdot \vec{u}} \, \vec{u}$'
+ejemplo:
+  es: 'La proyección de $(1, 3)$ sobre $(1, 1)$ es $\frac{4}{2}(1, 1) = (2, 2)$, y $(1, 3) - (2, 2) = (-1, 1)$ es ortogonal a $(1, 1)$.'
+  en: 'The projection of $(1, 3)$ onto $(1, 1)$ is $\frac{4}{2}(1, 1) = (2, 2)$, and $(1, 3) - (2, 2) = (-1, 1)$ is orthogonal to $(1, 1)$.'
+alias: { es: ["proyección de un vector sobre otro", "punto más cercano de una recta"], en: ["projection of a vector onto another", "closest point on a line"] }
+relacionados: [producto-escalar, vectores-ortogonales, gram-schmidt]
+errores:
+  - es: 'Dividir entre la norma en lugar de entre la norma al cuadrado.'
+    en: 'Dividing by the norm instead of by the norm squared.'

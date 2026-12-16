@@ -1,0 +1,14 @@
+nombre: { es: "Norma de un vector", en: "Norm of a vector" }
+tipo: definicion
+definicion:
+  es: 'Longitud del vector: la raíz cuadrada del producto escalar del vector por sí mismo.'
+  en: 'Length of the vector: the square root of the dot product of the vector with itself.'
+formula: '$\|\vec{u}\| = \sqrt{\vec{u} \cdot \vec{u}} = \sqrt{u_1^2 + \dots + u_n^2}$'
+ejemplo:
+  es: '$\|(2, -1, 2)\| = \sqrt{4 + 1 + 4} = 3$, y $\frac{1}{3}(2, -1, 2)$ es unitario: tiene norma $1$.'
+  en: '$\|(2, -1, 2)\| = \sqrt{4 + 1 + 4} = 3$, and $\frac{1}{3}(2, -1, 2)$ is a unit vector: its norm is $1$.'
+alias: { es: ["módulo de un vector", "longitud de un vector", "vector unitario", "distancia entre dos puntos"], en: ["magnitude of a vector", "length of a vector", "unit vector", "distance between two points"] }
+relacionados: [producto-escalar, base-ortonormal]
+errores:
+  - es: 'Sumar las coordenadas sin elevarlas al cuadrado, o sumar las normas al sumar vectores.'
+    en: 'Adding the coordinates without squaring them, or adding the norms when adding vectors.'

@@ -1,0 +1,14 @@
+nombre: { es: "Producto escalar", en: "Dot product" }
+tipo: definicion
+definicion:
+  es: 'Número que se obtiene al multiplicar dos vectores coordenada a coordenada y sumar los resultados.'
+  en: 'Number obtained by multiplying two vectors coordinate by coordinate and adding the results.'
+formula: '$\vec{u} \cdot \vec{v} = u_1 v_1 + u_2 v_2 + \dots + u_n v_n$'
+ejemplo:
+  es: '$(1, 2, -1) \cdot (3, 0, 4) = 3 + 0 - 4 = -1$'
+  en: '$(1, 2, -1) \cdot (3, 0, 4) = 3 + 0 - 4 = -1$'
+alias: { es: ["producto punto"], en: ["scalar product", "inner product"] }
+relacionados: [norma, angulo-entre-vectores, vectores-ortogonales]
+errores:
+  - es: 'Dar un vector como resultado: el producto escalar es un número.'
+    en: 'Giving a vector as the result: the dot product is a number.'

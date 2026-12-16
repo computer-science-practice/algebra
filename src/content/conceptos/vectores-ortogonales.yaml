@@ -1,0 +1,14 @@
+nombre: { es: "Vectores ortogonales", en: "Orthogonal vectors" }
+tipo: definicion
+definicion:
+  es: 'Vectores con producto escalar cero. Si ninguno es el vector cero, forman un ángulo recto.'
+  en: 'Vectors whose dot product is zero. If neither is the zero vector, they form a right angle.'
+formula: '$\vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0$'
+ejemplo:
+  es: '$(2, 3) \perp (-3, 2)$, porque $-6 + 6 = 0$.'
+  en: '$(2, 3) \perp (-3, 2)$, because $-6 + 6 = 0$.'
+alias: { es: ["perpendiculares", "ortogonalidad"], en: ["perpendicular vectors", "orthogonality"] }
+relacionados: [producto-escalar, vector-normal, base-ortonormal]
+errores:
+  - es: 'Confundir ortogonal con unitario: lo primero habla del ángulo y lo segundo, de la longitud.'
+    en: 'Confusing orthogonal with unit: the first is about the angle and the second, about the length.'

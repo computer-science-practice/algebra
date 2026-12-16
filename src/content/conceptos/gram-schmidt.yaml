@@ -1,0 +1,14 @@
+nombre: { es: "Método de Gram-Schmidt", en: "Gram-Schmidt process" }
+tipo: metodo
+definicion:
+  es: 'Convierte una base cualquiera en una ortogonal del mismo subespacio: a cada vector se le restan sus proyecciones sobre los que ya están hechos. Si al final se divide cada uno entre su norma, queda ortonormal.'
+  en: 'Turns any basis into an orthogonal one of the same subspace: subtract from each vector its projections onto the ones already done. Dividing each by its norm at the end makes it orthonormal.'
+formula: '$\vec{u}_k = \vec{v}_k - \operatorname{proy}_{\vec{u}_1}(\vec{v}_k) - \dots - \operatorname{proy}_{\vec{u}_{k-1}}(\vec{v}_k)$'
+ejemplo:
+  es: 'Con $\vec{v}_1 = (1, 1)$ y $\vec{v}_2 = (3, 1)$: $\vec{u}_1 = (1, 1)$ y $\vec{u}_2 = (3, 1) - \frac{4}{2}(1, 1) = (1, -1)$.'
+  en: 'With $\vec{v}_1 = (1, 1)$ and $\vec{v}_2 = (3, 1)$: $\vec{u}_1 = (1, 1)$ and $\vec{u}_2 = (3, 1) - \frac{4}{2}(1, 1) = (1, -1)$.'
+alias: { es: ["ortogonalización", "ortonormalizar"], en: ["orthogonalization", "orthonormalize"] }
+relacionados: [proyeccion-ortogonal, base-ortonormal]
+errores:
+  - es: 'Proyectar sobre los vectores de partida en lugar de sobre los ya ortogonales.'
+    en: 'Projecting onto the starting vectors instead of onto the ones already made orthogonal.'

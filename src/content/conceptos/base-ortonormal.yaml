@@ -1,0 +1,14 @@
+nombre: { es: "Base ortonormal", en: "Orthonormal basis" }
+tipo: definicion
+definicion:
+  es: 'Base de vectores ortogonales dos a dos y de norma $1$. Si solo son ortogonales, la base es ortogonal. En una base ortonormal, cada coordenada de un vector es un producto escalar.'
+  en: 'A basis of vectors that are orthogonal to each other and have norm $1$. If they are only orthogonal, the basis is orthogonal. In an orthonormal basis, each coordinate of a vector is a dot product.'
+formula: '$[\vec{x}]_B = (\vec{x} \cdot \vec{v}_1, \dots, \vec{x} \cdot \vec{v}_n)$'
+ejemplo:
+  es: '$\left\{\left(\frac{3}{5}, \frac{4}{5}\right), \left(-\frac{4}{5}, \frac{3}{5}\right)\right\}$'
+  en: '$\left\{\left(\frac{3}{5}, \frac{4}{5}\right), \left(-\frac{4}{5}, \frac{3}{5}\right)\right\}$'
+alias: { es: ["base ortogonal", "vectores ortonormales"], en: ["orthogonal basis", "orthonormal vectors"] }
+relacionados: [base, norma, gram-schmidt, matriz-ortogonal]
+errores:
+  - es: 'Usar la fórmula de las coordenadas con una base que no es ortonormal.'
+    en: 'Using the formula for the coordinates with a basis that is not orthonormal.'

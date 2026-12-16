@@ -1,0 +1,203 @@
+---
+title: 'Tema 10. Producto escalar y ortogonalidad'
+description: Cómo medir longitudes y ángulos con el producto escalar, qué son los vectores ortogonales y cómo se proyecta un vector sobre otro y se construye una base ortonormal.
+sidebar:
+  label: '10. Producto escalar y ortogonalidad'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+import Escena from '@computer-science-practice/toolkit/components/Escena.astro';
+
+Hasta ahora, en un espacio vectorial se sumaba y se multiplicaba por números, pero no se medía nada. Con una
+operación más aparecen las longitudes, los ángulos y la perpendicularidad.
+
+Un buscador la usa para saber si dos textos se parecen: convierte cada uno en un vector y mira si apuntan
+hacia el mismo lado. Un videojuego, para saber cuánta luz recibe una pared. En este tema se trabaja siempre
+en $\mathbb{R}^n$ y con las coordenadas de la base canónica.
+
+## Producto escalar y norma
+
+<Explica concepto="producto-escalar">
+
+El **producto escalar** de dos vectores multiplica coordenada a coordenada y suma. El resultado es un
+**número**, no un vector:
+
+$$
+\vec{u} \cdot \vec{v} = u_1 v_1 + \dots + u_n v_n, \qquad (2, 1, -3) \cdot (4, -2, 1) = 8 - 2 - 3 = 3.
+$$
+
+Se opera como con los números: $\vec{u} \cdot \vec{v} = \vec{v} \cdot \vec{u}$,
+$\vec{u} \cdot (\vec{v} + \vec{w}) = \vec{u} \cdot \vec{v} + \vec{u} \cdot \vec{w}$ y
+$(k\vec{u}) \cdot \vec{v} = k(\vec{u} \cdot \vec{v})$. Con los vectores en columna es un
+[[producto-de-matrices|producto de matrices]]: $\vec{u}^T \vec{v}$.
+
+</Explica>
+
+<Explica concepto="norma">
+
+La **norma** de un vector es su longitud. Sale del teorema de Pitágoras, y es la raíz del producto escalar
+del vector por sí mismo:
+
+$$
+\|\vec{u}\| = \sqrt{\vec{u} \cdot \vec{u}} = \sqrt{u_1^2 + \dots + u_n^2}, \qquad \|(1, -2, 2)\| = \sqrt{1 + 4 + 4} = 3.
+$$
+
+Al multiplicar por un número, la longitud se multiplica por su valor absoluto:
+$\|k\vec{u}\| = |k| \, \|\vec{u}\|$. Por eso, si se divide un vector distinto de cero entre su norma, queda
+uno **unitario**, de longitud $1$, que apunta hacia el mismo lado: $\frac{1}{3}(1, -2, 2)$.
+
+La distancia entre dos puntos $P$ y $Q$ es $\|\overrightarrow{PQ}\|$.
+
+</Explica>
+
+## Ángulos
+
+<Explica concepto="angulo-entre-vectores">
+
+El producto escalar sabe también qué ángulo $\theta$ forman dos vectores distintos de cero:
+
+$$
+\vec{u} \cdot \vec{v} = \|\vec{u}\| \, \|\vec{v}\| \cos \theta \implies \cos \theta = \frac{\vec{u} \cdot \vec{v}}{\|\vec{u}\| \, \|\vec{v}\|}, \qquad 0 \le \theta \le \pi.
+$$
+
+**Ejemplo.** Con $\vec{u} = (1, 1, 0)$ y $\vec{v} = (0, 1, 1)$,
+$\cos \theta = \frac{1}{\sqrt{2} \sqrt{2}} = \frac{1}{2}$, y el ángulo es $\frac{\pi}{3}$, es decir, $60°$.
+
+Muchas veces basta con el signo. Si el producto escalar es positivo, el ángulo es menor que el recto; si es
+negativo, mayor.
+
+</Explica>
+
+<Explica concepto="vectores-ortogonales">
+
+Si es cero, los vectores son **ortogonales**: $\vec{u} \perp \vec{v}$. Es la palabra que se usa para
+"perpendiculares" en cualquier dimensión. En el plano es fácil encontrar uno ortogonal a $(a, b)$: se
+cambian de sitio las coordenadas y se le cambia el signo a una, $(-b, a)$.
+
+Para saber si un vector es ortogonal a todo un subespacio basta con mirar los vectores de una base: si lo es
+a ellos, lo es a todas sus combinaciones.
+
+</Explica>
+
+Varios vectores ortogonales dos a dos y distintos de cero son siempre
+[[independencia-lineal|independientes]]. Al multiplicar $c_1 \vec{v}_1 + \dots + c_k \vec{v}_k = \vec{0}$
+por $\vec{v}_1$ desaparece todo menos $c_1 \|\vec{v}_1\|^2 = 0$, así que $c_1 = 0$. Lo mismo pasa con los
+demás.
+
+<Explica concepto="vector-normal">
+
+Con esto se entiende mejor la [[ecuacion-del-plano|ecuación de un plano]]. Los coeficientes de
+$ax + by + cz = d$ forman un vector, $\vec{n} = (a, b, c)$, ortogonal a todos los vectores que van por
+dentro del plano: es su **vector normal**. Para verlo, se restan las ecuaciones de dos puntos $P$ y $Q$ del
+plano y queda $\vec{n} \cdot \overrightarrow{PQ} = d - d = 0$.
+
+**Ejemplo.** El plano que pasa por $(1, 2, 0)$ y tiene vector normal $(3, -1, 2)$ es
+$3x - y + 2z = 3 \cdot 1 - 2 + 0 = 1$. Sale sin hacer ningún determinante.
+
+</Explica>
+
+<Escena
+  descripcion="Un plano con dos vectores, u y v, dibujados sobre él, y un vector n que sale del plano y es perpendicular a los dos."
+  planos={[{ ecuacion: [0, -0.4, 1, 0], etiqueta: 'π' }]}
+  vectores={[{ hasta: [2, 0, 0], color: 2, etiqueta: 'u' }, { hasta: [0, 2, 0.8], color: 2, etiqueta: 'v' }, { hasta: [0, -0.8, 2], color: 3, etiqueta: 'n' }]}
+/>
+
+## Proyección ortogonal
+
+<Explica concepto="proyeccion-ortogonal">
+
+La **proyección ortogonal** de $\vec{x}$ sobre $\vec{u}$ es la parte de $\vec{x}$ que va en la dirección de
+$\vec{u}$: su sombra, si la luz cae en perpendicular. Es un múltiplo de $\vec{u}$, $k\vec{u}$, y lo que
+sobra, $\vec{x} - k\vec{u}$, tiene que ser ortogonal a $\vec{u}$. De ahí sale $k$:
+
+$$
+(\vec{x} - k\vec{u}) \cdot \vec{u} = 0 \implies k = \frac{\vec{x} \cdot \vec{u}}{\vec{u} \cdot \vec{u}}, \qquad \operatorname{proy}_{\vec{u}}(\vec{x}) = \frac{\vec{x} \cdot \vec{u}}{\vec{u} \cdot \vec{u}} \, \vec{u}.
+$$
+
+**Ejemplo.** La proyección de $\vec{x} = (1, 3)$ sobre $\vec{u} = (2, 1)$ es $\frac{5}{5}(2, 1) = (2, 1)$.
+Sobra $(1, 3) - (2, 1) = (-1, 2)$, que es ortogonal a $(2, 1)$.
+
+</Explica>
+
+<Grafica
+  descripcion="El vector x = (1, 3) y la recta que pasa por el origen con dirección (2, 1). Desde la punta de x se baja en perpendicular hasta la recta, al punto (2, 1), que es la proyección p."
+  x={[-1, 5]} y={[-1, 4]} igual
+  curvas={[{ f: '0.5*x', discontinua: true }]}
+  vectores={[
+    { hasta: [1, 3], color: 1, etiqueta: 'x', lado: 'no' },
+    { hasta: [2, 1], color: 2, etiqueta: 'p', lado: 'se' },
+    { desde: [2, 1], hasta: [1, 3], color: 3, etiqueta: 'x − p', lado: 'ne', discontinuo: true },
+  ]}
+/>
+
+De todos los puntos de la recta, la proyección es el más cercano a la punta de $\vec{x}$, y la distancia es
+la norma de lo que sobra: aquí, $\|(-1, 2)\| = \sqrt{5}$.
+
+## Bases ortonormales
+
+<Explica concepto="base-ortonormal">
+
+Una base es **ortogonal** si sus vectores son ortogonales dos a dos, y **ortonormal** si además todos tienen
+norma $1$. La canónica lo es, y también esta:
+
+$$
+B = \left\lbrace \left(\tfrac{3}{5}, \tfrac{4}{5}\right), \left(-\tfrac{4}{5}, \tfrac{3}{5}\right) \right\rbrace .
+$$
+
+Son las más cómodas, porque las [[coordenadas|coordenadas]] salen **sin resolver ningún sistema**: cada una
+es un producto escalar. Las de $(5, 10)$ en $B$ son
+$(5, 10) \cdot \left(\frac{3}{5}, \frac{4}{5}\right) = 11$ y
+$(5, 10) \cdot \left(-\frac{4}{5}, \frac{3}{5}\right) = 2$. Si la base solo es ortogonal, cada producto se
+divide entre $\vec{v}_i \cdot \vec{v}_i$.
+
+</Explica>
+
+<Explica concepto="gram-schmidt">
+
+¿Y si la base no es así? El **método de Gram-Schmidt** la arregla. El primer vector se queda como está. A
+cada uno de los siguientes se le restan sus proyecciones sobre los que **ya están hechos**, y lo que queda
+es ortogonal a todos ellos.
+
+**Ejemplo.** Con $\vec{v}_1 = (1, 1, 0)$, $\vec{v}_2 = (2, 0, 1)$ y $\vec{v}_3 = (1, 2, 2)$:
+
+$$
+\begin{aligned}
+\vec{u}_1 &= (1, 1, 0) \\
+\vec{u}_2 &= (2, 0, 1) - \tfrac{2}{2}(1, 1, 0) = (1, -1, 1) \\
+\vec{u}_3 &= (1, 2, 2) - \tfrac{3}{2}(1, 1, 0) - \tfrac{1}{3}(1, -1, 1) = \left(-\tfrac{5}{6}, \tfrac{5}{6}, \tfrac{5}{3}\right)
+\end{aligned}
+$$
+
+Como lo que importa es la dirección, $\vec{u}_3$ se puede cambiar por un múltiplo suyo más cómodo:
+$\frac{6}{5}\vec{u}_3 = (-1, 1, 2)$. Para que la base sea ortonormal, se divide al final cada vector entre
+su norma: $\sqrt{2}$, $\sqrt{3}$ y $\sqrt{6}$.
+
+</Explica>
+
+El método sirve igual para una base de un subespacio: la nueva genera el mismo subespacio que la de partida.
+
+<Explica concepto="matriz-ortogonal">
+
+Si se ponen los vectores de una base ortonormal en las columnas de una matriz $Q$, en $Q^T Q$ aparecen todos
+sus productos escalares: $1$ en la diagonal y $0$ fuera. Es decir, $Q^T Q = I$, y la inversa sale gratis:
+$Q^{-1} = Q^T$. Una matriz así se llama **ortogonal**.
+
+$$
+Q = \frac{1}{5} \begin{pmatrix} 3 & -4 \\ 4 & 3 \end{pmatrix}, \qquad Q^{-1} = Q^T = \frac{1}{5} \begin{pmatrix} 3 & 4 \\ -4 & 3 \end{pmatrix}.
+$$
+
+El nombre engaña: no basta con que las columnas sean ortogonales, también tienen que tener norma $1$. Al
+multiplicar por una matriz ortogonal no cambian las longitudes ni los ángulos, porque
+$(Q\vec{x}) \cdot (Q\vec{y}) = \vec{x}^T Q^T Q \, \vec{y} = \vec{x} \cdot \vec{y}$.
+
+</Explica>
+
+## Para practicar
+
+1. Calcula $(3, -1, 2) \cdot (1, 4, 2)$ y la norma de los dos vectores.
+2. ¿Qué ángulo forman $(1, 0, 1)$ y $(1, 1, 0)$?
+3. ¿Para qué valor de $k$ son ortogonales $(2, k, 1)$ y $(3, -1, 4)$?
+4. Calcula la proyección de $(4, 2)$ sobre $(1, -1)$.
+5. Obtén una base ortogonal del subespacio $\langle (1, 0, 1), (3, 1, 1) \rangle$.

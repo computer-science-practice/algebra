@@ -1,0 +1,14 @@
+nombre: { es: "Vector normal de un plano", en: "Normal vector of a plane" }
+tipo: regla
+definicion:
+  es: 'Vector distinto de cero ortogonal a todos los vectores directores de un plano. Se lee en la ecuación: son los coeficientes de las incógnitas.'
+  en: 'A non-zero vector orthogonal to all the direction vectors of a plane. It can be read in the equation: it is made up of the coefficients of the unknowns.'
+formula: '$ax + by + cz = d \implies \vec{n} = (a, b, c)$'
+ejemplo:
+  es: 'El plano $2x - y + 3z = 5$ tiene vector normal $(2, -1, 3)$.'
+  en: 'The plane $2x - y + 3z = 5$ has normal vector $(2, -1, 3)$.'
+alias: { es: ["normal de un plano", "vector perpendicular a un plano"], en: ["normal to a plane", "vector perpendicular to a plane"] }
+relacionados: [ecuacion-del-plano, vectores-ortogonales]
+errores:
+  - es: 'Tomar el vector normal como vector director del plano.'
+    en: 'Taking the normal vector as a direction vector of the plane.'

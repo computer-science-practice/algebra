@@ -1,0 +1,14 @@
+nombre: { es: "Ángulo entre dos vectores", en: "Angle between two vectors" }
+tipo: regla
+definicion:
+  es: 'Su coseno es el producto escalar dividido entre el producto de las normas. Los dos vectores tienen que ser distintos de cero.'
+  en: 'Its cosine is the dot product divided by the product of the norms. Both vectors must be non-zero.'
+formula: '$\cos \theta = \dfrac{\vec{u} \cdot \vec{v}}{\|\vec{u}\| \, \|\vec{v}\|}$, $0 \le \theta \le \pi$'
+ejemplo:
+  es: 'Entre $(1, 0)$ y $(1, 1)$, $\cos \theta = \frac{1}{\sqrt{2}}$ y $\theta = \frac{\pi}{4}$.'
+  en: 'Between $(1, 0)$ and $(1, 1)$, $\cos \theta = \frac{1}{\sqrt{2}}$ and $\theta = \frac{\pi}{4}$.'
+alias: { es: ["coseno del ángulo", "similitud del coseno"], en: ["cosine of the angle", "cosine similarity"] }
+relacionados: [producto-escalar, norma, vectores-ortogonales]
+errores:
+  - es: 'Olvidar dividir entre las normas.'
+    en: 'Forgetting to divide by the norms.'
