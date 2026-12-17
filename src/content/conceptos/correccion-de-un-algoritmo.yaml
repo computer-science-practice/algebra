@@ -7,4 +7,4 @@ ejemplo:
   es: 'Probarlo con varios datos puede encontrar un fallo, pero no demuestra que no lo haya. Para eso se usa la inducción.'
   en: 'Testing it with some data may find a bug, but it does not prove that there is none. Induction is used for that.'
 alias: { es: ["algoritmo correcto"], en: ["correct algorithm"] }
-relacionados: [invariante-de-un-bucle, principio-de-induccion, grafos/algoritmo]
+relacionados: [invariante-de-un-bucle, principio-de-induccion, { id: grafos/algoritmo, nombre: { es: "Algoritmo", en: "Algorithm" } }]
